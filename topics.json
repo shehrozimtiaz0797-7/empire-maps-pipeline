@@ -72,6 +72,52 @@
   "peak": 1938
  },
  {
+  "id": "maurya",
+  "label": "MAURYAN EMPIRE",
+  "name": "the Mauryan Empire (from the kingdom of Magadha to Ashoka's empire)",
+  "names": [
+   "Magadha",
+   "Mauryan Empire"
+  ],
+  "years": [
+   -500,
+   -400,
+   -323,
+   -300,
+   -200
+  ],
+  "peak": -200
+ },
+ {
+  "id": "chile",
+  "label": "CHILE",
+  "name": "Chile (how it became the longest country in the world)",
+  "names": [
+   "Chile"
+  ],
+  "years": [
+   1878,
+   1880,
+   1914,
+   1920
+  ],
+  "peak": 1920
+ },
+ {
+  "id": "siam",
+  "label": "AYUTTHAYA",
+  "name": "the Ayutthaya Kingdom of Siam (Thailand)",
+  "names": [
+   "Ayutthaya"
+  ],
+  "years": [
+   1400,
+   1492,
+   1530
+  ],
+  "peak": 1530
+ },
+ {
   "id": "persia",
   "label": "PERSIA",
   "name": "the empires of Persia (the Achaemenids, Parthians, Sasanians, Safavids and Qajar Persia)",
