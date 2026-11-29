@@ -32,7 +32,31 @@ function pickSpread(ys, n, keep) {
   return [...idx].filter(i => i >= 0).sort((a, b) => a - b).map(i => ys[i]);
 }
 
+// "Made in <country>" Shorts (owner OK 29 Nov after a viral example with 6M+ views): famous companies of one country
+// shown one by one on its map. One a day, in the 12:50 MY slot; company names only (no logos).
+const BRANDS = [
+  ['italy', 'Italy', 'ITALY', '🇮🇹'], ['japan', 'Japan', 'JAPAN', '🇯🇵'], ['germany', 'Germany', 'GERMANY', '🇩🇪'],
+  ['korea', 'Korea, Republic of', 'SOUTH KOREA', '🇰🇷'], ['usa', 'United States', 'USA', '🇺🇸'], ['france', 'France', 'FRANCE', '🇫🇷'],
+  ['china', 'China', 'CHINA', '🇨🇳'], ['uk', 'United Kingdom', 'UK', '🇬🇧'], ['sweden', 'Sweden', 'SWEDEN', '🇸🇪'],
+  ['switzerland', 'Switzerland', 'SWITZERLAND', '🇨🇭'], ['pakistan', 'Pakistan', 'PAKISTAN', '🇵🇰'], ['india', 'India', 'INDIA', '🇮🇳'],
+  ['netherlands', 'Netherlands', 'NETHERLANDS', '🇳🇱'], ['turkey', 'Turkey', 'TURKEY', '🇹🇷'], ['spain', 'Spain', 'SPAIN', '🇪🇸'],
+  ['taiwan', 'Taiwan', 'TAIWAN', '🇹🇼'], ['finland', 'Finland', 'FINLAND', '🇫🇮'], ['denmark', 'Denmark', 'DENMARK', '🇩🇰'],
+  ['saudi', 'Saudi Arabia', 'SAUDI ARABIA', '🇸🇦'], ['uae', 'United Arab Emirates', 'UAE', '🇦🇪'], ['malaysia', 'Malaysia', 'MALAYSIA', '🇲🇾'],
+  ['canada', 'Canada', 'CANADA', '🇨🇦'], ['austria', 'Austria', 'AUSTRIA', '🇦🇹'], ['brazil', 'Brazil', 'BRAZIL', '🇧🇷'],
+].map(([id, country, label, flag]) => ({ id: `made_${id}`, country, label, flag, name: `famous companies made in ${label === 'USA' || label === 'UK' || label === 'UAE' ? 'the ' + label : country}`, names: [country] }));
+const N_BRANDS = 6;
+const brandPick = b => ({ topic: b, angle: 'brands', years: Array(N_BRANDS).fill(2010) });
+function brandTurn() {
+  const done = new Set(readHistory().map(h => h.topic));
+  const left = BRANDS.filter(b => !done.has(b.id));
+  if (!left.length) return null;
+  const h = new Date().getUTCHours(); // the 12:50 MY slot runs at 04:50 UTC
+  return process.env.FORCE_BRANDS === '1' || h === 4 || h === 5 ? brandPick(left[0]) : null;
+}
+
 function pickTopic(wanted) {
+  if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
+  if (!wanted) { const b = brandTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
@@ -115,7 +139,26 @@ const yearText = y => (y < 0 ? `${-y} BC` : y < 1000 ? `${y} AD` : String(y));
 const pastOf = id => { const same = id === 'byz_ott' || id === 'ottoman' ? ['ottoman', 'byz_ott'] : [id]; return readHistory().filter(h => same.includes(h.topic)).map(h => h.title).filter(Boolean); };
 const recentTitles = () => { const t = readHistory().slice(-12).map(h => h.title).filter(Boolean); return t.length ? ` (recent: ${t.map(x => `"${x}"`).join(', ')})` : ''; };
 
+function brandPrompt(p) {
+  const n = p.years.length, c = p.topic.country, lab = p.topic.label;
+  return `You write narration for "Empire Maps", a YouTube Shorts channel of animated maps. This Short is "Made in ${lab}": ${n} world-famous companies from ${c}, shown one by one on the map of ${c} at the city where each one has its headquarters.
+Write:
+- "lines": exactly ${n + 1} narration lines.
+  * Line 1 is the hook AND the first company, e.g. "You use these brands every day. Number one: Ferrari, born in Maranello in 1947."
+  * Lines 2 to ${n}: one company each, in order: its name, its home city, what it makes, and one surprising TRUE fact.
+  * The last line: one strong closing sentence, then ask viewers which country should be next.
+  * 10 to 18 words per line. ${Math.round((n + 1) * 13)} to ${Math.round((n + 1) * 16)} words in total. Simple, vivid English.
+  * Only very well-known companies that were really founded in ${c} and still have their headquarters there; ${n} DIFFERENT companies, different industries, best known first. No alcohol, tobacco, gambling or weapons companies. No politics. Only facts you are sure of: no statistics (no tons, revenue, sales or employee numbers); a founding year only if you are certain.
+- "scenes": exactly ${n} objects in the same order: {"markers": [{"name": "company name, max 18 characters", "lat": number, "lon": number}], "arrow": null}. The marker is the company's headquarters city (real decimal coordinates inside ${c}).
+- "hook_text": the on-screen title, 2 to 5 words, e.g. "MADE IN ${lab}".
+- "title": YouTube title under 70 characters with ${p.topic.flag} at the end, it must contain "Made in ${lab === 'USA' || lab === 'UK' || lab === 'UAE' ? 'the ' + lab : c}" (e.g. "Famous Brands Made in ${c} ${p.topic.flag}"). Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences about the video, then a blank line, then 4 hashtags (#madein${c.replace(/[^A-Za-z]/g, '').toLowerCase()} #brands #maps #shorts).
+- "tags": 10 to 14 search tags.
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
+}
+
 function prompt(p) {
+  if (p.angle === 'brands') return brandPrompt(p);
   const ys = p.years.map(yearText).join(', ');
   const story = { rise: `how ${p.topic.name} grew from small beginnings to its peak`, fall: `how ${p.topic.name} shrank and fell after its peak`, full: `the whole rise and fall of ${p.topic.name}` }[p.angle];
   return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps (like Kings and Generals, but 50 seconds).
@@ -139,6 +182,11 @@ Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title":
 }
 
 function checkPrompt(p, s) {
+  if (p.angle === 'brands') return `You are a careful fact-checker. These narration lines present famous companies from ${p.topic.country}, one per line (the last line is a closing line):
+${JSON.stringify(s.lines, null, 1)}
+
+Fix any line with a wrong fact: wrong home city or country of headquarters, wrong founding year, wrong product, or an exaggeration presented as fact. Keep the same number of lines, the same companies in the same order, the same style and about the same length (10 to 18 words each). Keep correct lines exactly as they are.
+Return ONLY JSON: {"lines": [...], "changed": number of lines you changed}`;
   return `You are a careful history fact-checker. These narration lines go with maps of ${p.topic.name} at the years ${p.years.map(yearText).join(', ')} (the last line is a closing line).
 ${JSON.stringify(s.lines, null, 1)}
 
@@ -208,14 +256,19 @@ async function writeScript(wanted) {
 }
 
 function finish(p, s) {
-  const scenes = p.years.map((y, i) => ({ year: y, ...s.scenes[i] }));
+  let scenes = p.years.map((y, i) => ({ year: y, ...s.scenes[i] }));
   scenes.push({ year: p.years[p.years.length - 1], markers: [], arrow: null }); // closing line on the last map
+  if (p.angle === 'brands') {
+    // every company stays on the map after its line; the current one pulses with a big label
+    const cur = scenes.map(sc => (sc.markers || []).slice(0, 1));
+    scenes = scenes.map((sc, i) => ({ ...sc, arrow: null, brand: (cur[i][0] || {}).name || '', markers: [...cur.slice(0, i).flat().map(m => ({ ...m, old: true })), ...cur[i]] }));
+  }
   const credit = 'Map borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.';
   return {
-    topic: { id: p.topic.id, label: p.topic.label, name: p.topic.name, names: p.topic.names }, angle: p.angle, years: p.years,
+    topic: { id: p.topic.id, label: p.topic.label, name: p.topic.name, names: p.topic.names }, angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : 'map',
     lines: s.lines, scenes, hook_text: s.hook_text,
     title: s.title, description: `${s.description}\n\n${credit}`.trim(), tags: s.tags,
   };
 }
 
-module.exports = { writeScript, readHistory, addHistory, pickTopic, finish, TOPICS };
+module.exports = { BRANDS, writeScript, readHistory, addHistory, pickTopic, finish, TOPICS };
