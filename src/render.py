@@ -23,6 +23,7 @@ TOTAL = float(spec["total"])
 INTRO = float(spec["intro"])
 VEND = float(spec["voice_end"])
 scenes = spec["scenes"]
+BRANDS = spec.get("mode") == "brands"
 starts = spec["line_starts"]
 ends = spec["line_ends"]
 lines = spec["lines"]
@@ -384,11 +385,21 @@ for fi in range(nframes):
 
     # markers and arrow for this scene
     if t >= INTRO:
+        cur_k = 0
         for k, m in enumerate(sc.get("markers") or []):
             try:
                 mx, my = to_frame(float(m["lon"]), float(m["lat"]), box)
             except Exception:
                 continue
+            if m.get("old"):
+                # a company from an earlier line: small dot and a quiet label
+                if -50 < mx < W + 50 and 380 < my < 1300:
+                    d.ellipse((mx - 8, my - 8, mx + 8, my + 8), fill=(255, 214, 90, 210), outline=(30, 16, 6, 220), width=3)
+                    nm = str(m.get("name", ""))[:18]
+                    d.text((mx, my - 30), nm, font=f_nb, fill=(255, 255, 255, 200), stroke_width=4, stroke_fill=(10, 8, 6, 200), anchor="mm")
+                continue
+            k = cur_k
+            cur_k += 1
             ap = ease((t - st - 0.5 - 0.3 * k) / 0.4)
             if ap <= 0 or not (-50 < mx < W + 50 and 380 < my < 1300):
                 continue
@@ -434,7 +445,24 @@ for fi in range(nframes):
             text_c(d, (W / 2, 150 + k * 84), ln, f_title, (255, 248, 230), stroke=6)
 
     # year counter + timeline
-    if t >= INTRO - 0.2:
+    if BRANDS and t >= INTRO - 0.2:
+        nb_ = len(scenes) - 1
+        bn = str(sc.get("brand") or "").upper()
+        if bn and t >= INTRO:
+            a_ = int(255 * ease((t - st) / 0.5))
+            fb = f_year
+            for sz in (150, 128, 108, 92, 78, 66):
+                fb = font(F_SERIF, sz, "Bold")
+                if fb.getlength(bn) < 980:
+                    break
+            d.text((W / 2 + 4, 1402), bn, font=fb, fill=(0, 0, 0, int(160 * a_ / 255)), anchor="mm")
+            text_c(d, (W / 2, 1396), bn, fb, GOLD + (a_,), stroke=3, sfill=(40, 22, 4, a_))
+        x0, x1, ty = 200, 880, 1508
+        for k in range(nb_):
+            tx = x0 + (x1 - x0) * k / max(1, nb_ - 1)
+            on = k <= min(i, nb_ - 1)
+            d.ellipse((tx - 11, ty - 11, tx + 11, ty + 11), fill=(242, 193, 78, 255) if on else (255, 255, 255, 110), outline=(40, 22, 4), width=2)
+    elif t >= INTRO - 0.2:
         yv = y_prev + (y_now - y_prev) * ease((t - st) / 0.9) if t >= INTRO else y_now
         txt = year_text(yv)
         d.text((W / 2 + 4, 1402), txt, font=f_year, fill=(0, 0, 0, 160), anchor="mm")
@@ -487,7 +515,7 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), "WHICH EMPIRE NEXT?", f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if BRANDS else "WHICH EMPIRE NEXT?", f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
 
     d.text((W / 2, 1885), "Borders: historical-basemaps (A. Ourednik, GPL-3.0)", font=f_small, fill=(255, 255, 255, 70), anchor="mm")
