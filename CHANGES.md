@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-11-29 (17:45 MY) More fresh content: 3 new rise topics + one FALL Short per famous empire (owner: "4 he rahny do topic tm dhoodo khai sy b mujh channel grow chaye")
+- Owner keeps 4 Shorts a day. Scanned every name in historical-basemaps for land that grows over 3+ maps: added maurya
+  (Magadha -> Mauryan Empire, 500-200 BC), chile (1878-1920), siam (Ayutthaya 1400-1530).
+- On the famous turn, when no famous empire is left without a rise Short, a famous empire gets ONE fall Short (peak -> end,
+  a different shrinking map): famous 2nd videos with a different story did well (Roman full 1,397, Ottoman full 1,466,
+  Byzantine full 1,265) while 2nd rise videos were barely shown (Rome 9, Mongol 3).
+- Simulated 10 days on the real history: 7 days without any repeated rise.
+
 ## 2026-11-29 (17:10 MY) Never-shown empires first + 4 new rise topics
 - 29 Nov data: second rise Shorts of an empire were barely shown (Rome 9, Mongol 3 after 25 h, British 62), while empires
   never shown before did 270-660 (Assyria 656, Mamluk 432, Venice 274 in 11 h; Ottoman 3rd video 466).
