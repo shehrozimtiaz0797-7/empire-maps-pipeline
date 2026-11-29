@@ -75,12 +75,28 @@ function pickTopic(wanted) {
   // British 62 after a day) while empires never shown before do 270-660 (Assyria 656, Ottoman-3rd 466, Mamluk 432,
   // Venice 274 in 11 h). So empires that never had a rise Short always come first; repeats only when none is left.
   const fresh = ready.filter(x => !count[x.topic.id] && !(x.topic.id === 'ottoman' && count.byz_ott) && !(x.topic.id === 'byz_ott' && count.ottoman));
+  // A famous empire whose rise was already shown can still get one FALL Short (a different, shrinking map). On the
+  // famous turn these come first, because famous 2nd videos with a different story did well (Roman full 1,397,
+  // Ottoman full 1,466, Byzantine full 1,265) while 2nd RISE videos were barely shown.
+  const fallsDone = new Set(H.filter(h => h.angle === 'fall').map(h => key(h.topic)));
+  const falls = TOPICS.filter(t => isF(t.id) && count[t.id] && !fallsDone.has(key(t.id))).map(fallOf).filter(Boolean)
+    .filter(x => now - (last[key(x.topic.id)] || 0) > rest);
+  if (wantFamous && !fresh.some(x => isF(x.topic.id)) && falls.length) { falls.sort((a, b) => FAMOUS.indexOf(a.topic.id) - FAMOUS.indexOf(b.topic.id)); return falls[0]; }
   const base = fresh.length ? fresh : ready;
   let pool = base.filter(x => isF(x.topic.id) === wantFamous);
   if (!pool.length) pool = base;
   if (!pool.length) { const recent = H.slice(-8).map(h => h.topic); pool = rises.filter(x => !recent.includes(x.topic.id)).sort((a, b) => score(a) - score(b)); return pool[0] || rises[0]; }
   pool.sort(byAge);
   return pool[0];
+}
+
+// The decline story of an empire: from its peak to its last map (needs 3+ maps from the peak on).
+function fallOf(t) {
+  const i = t.years.indexOf(t.peak);
+  if (i < 0 || t.years.length - i < 3) return null;
+  let ys = t.years.slice(i);
+  if (ys.length > MAX_MAPS) ys = pickSpread(ys, MAX_MAPS, t.peak);
+  return { topic: t, angle: 'fall', years: ys };
 }
 
 // The growth story of an empire: from its first map to its peak (needs 3+ maps before the peak, so the land visibly grows).
