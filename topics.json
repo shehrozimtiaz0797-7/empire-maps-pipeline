@@ -1,5 +1,77 @@
 [
  {
+  "id": "brazil",
+  "label": "BRAZIL",
+  "name": "Brazil (from Portuguese colony to the giant of South America)",
+  "names": [
+   "Portuguese Brazil",
+   "Viceroyalty of Brazil",
+   "Kingdom of Brazil",
+   "Brazil"
+  ],
+  "years": [
+   1650,
+   1715,
+   1783,
+   1914
+  ],
+  "peak": 1914
+ },
+ {
+  "id": "saudi",
+  "label": "SAUDI STATE",
+  "name": "the Saudi state (from Nejd to Saudi Arabia)",
+  "names": [
+   "Nejd",
+   "Arabia (Nejd)",
+   "Saudi Arabia",
+   "Hejaz"
+  ],
+  "years": [
+   1783,
+   1914,
+   1938
+  ],
+  "peak": 1938
+ },
+ {
+  "id": "kievan_rus",
+  "label": "KIEVAN RUS",
+  "name": "Kievan Rus",
+  "names": [
+   "Rus' Khaganate",
+   "Kyivan Rus",
+   "Kievan Rus"
+  ],
+  "years": [
+   800,
+   900,
+   1000,
+   1100
+  ],
+  "peak": 1100
+ },
+ {
+  "id": "italy",
+  "label": "ITALY",
+  "name": "Italy (from the Kingdom of Sardinia to an Italian empire)",
+  "names": [
+   "Kingdom of Sardinia",
+   "Italy",
+   "Kingdom of Italy",
+   "Italian Somaliland",
+   "Eritrea (Italy)",
+   "Ethiopia (Italy)"
+  ],
+  "years": [
+   1815,
+   1880,
+   1914,
+   1938
+  ],
+  "peak": 1938
+ },
+ {
   "id": "persia",
   "label": "PERSIA",
   "name": "the empires of Persia (the Achaemenids, Parthians, Sasanians, Safavids and Qajar Persia)",
