@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-11-29 (17:10 MY) Never-shown empires first + 4 new rise topics
+- 29 Nov data: second rise Shorts of an empire were barely shown (Rome 9, Mongol 3 after 25 h, British 62), while empires
+  never shown before did 270-660 (Assyria 656, Mamluk 432, Venice 274 in 11 h; Ottoman 3rd video 466).
+- pickTopic: empires that never had a rise Short come first (famous/new alternation inside them); repeats only when none is left.
+- New topics (names checked per year in historical-basemaps, land grows on every map): brazil (1650-1914), saudi (1783-1938),
+  kievan_rus (800-1100), italy (1815-1938). Added to the famous list.
+- Tested on branch fresh-test (topic saudi, upload off): built fine. Fresh rise topics left: ~8 (about 2 days) - add more.
+
 ## 2026-11-28 (06:10 MY) Repeat Shorts must look new
 - The 27 Nov 22:50 Rome rise Short got only 3 views in 15 h (Assyria, a new empire, got 277 in 3 h). Its on-screen hook
   "How Rome Conquered the Ancient World" was the same as the 14 Nov Rome Short (the prompt even used it as an example),
