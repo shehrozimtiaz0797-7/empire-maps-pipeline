@@ -59,7 +59,8 @@ function pickTopic(wanted) {
   }
   const rest = Number(process.env.REST_DAYS || 6) * 86400000;
   const FAMOUS = ['roman', 'ottoman', 'mongol', 'british', 'spanish', 'japan', 'qing', 'russian', 'mughal', 'usa',
-    'austria', 'germany', 'poland', 'french', 'byz_ott', 'holy_roman', 'portuguese', 'swedish', 'india', 'china'];
+    'austria', 'germany', 'poland', 'french', 'byz_ott', 'holy_roman', 'portuguese', 'swedish', 'india', 'china',
+    'brazil', 'saudi', 'italy', 'kievan_rus'];
   const isF = id => FAMOUS.includes(id);
   const seen = x => key(x.topic.id) in last;
   const lastT = H.length ? H[H.length - 1].topic : null;
@@ -70,8 +71,13 @@ function pickTopic(wanted) {
   const score = x => (seen(x) ? last[key(x.topic.id)] : -1);
   // famous: the most popular first (Rome, Ottoman, Mongol, British...); others: never made first, then the oldest
   const byAge = (a, b) => (isF(a.topic.id) && isF(b.topic.id) ? FAMOUS.indexOf(a.topic.id) - FAMOUS.indexOf(b.topic.id) : score(a) - score(b) || TOPICS.indexOf(a.topic) - TOPICS.indexOf(b.topic));
-  let pool = ready.filter(x => isF(x.topic.id) === wantFamous);
-  if (!pool.length) pool = ready;
+  // 29 Nov data: a second rise Short of the same empire is often barely shown by YouTube (Rome 9 views, Mongol 3,
+  // British 62 after a day) while empires never shown before do 270-660 (Assyria 656, Ottoman-3rd 466, Mamluk 432,
+  // Venice 274 in 11 h). So empires that never had a rise Short always come first; repeats only when none is left.
+  const fresh = ready.filter(x => !count[x.topic.id] && !(x.topic.id === 'ottoman' && count.byz_ott) && !(x.topic.id === 'byz_ott' && count.ottoman));
+  const base = fresh.length ? fresh : ready;
+  let pool = base.filter(x => isF(x.topic.id) === wantFamous);
+  if (!pool.length) pool = base;
   if (!pool.length) { const recent = H.slice(-8).map(h => h.topic); pool = rises.filter(x => !recent.includes(x.topic.id)).sort((a, b) => score(a) - score(b)); return pool[0] || rises[0]; }
   pool.sort(byAge);
   return pool[0];
