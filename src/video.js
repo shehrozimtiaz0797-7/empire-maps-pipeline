@@ -24,7 +24,7 @@ async function buildVideo(script, voice, dir) {
   }
   const silent = path.join(dir, 'silent.mp4');
   const spec = {
-    topic: script.topic, scenes: script.scenes, lines: script.lines, hook_text: script.hook_text,
+    topic: script.topic, scenes: script.scenes, lines: script.lines, hook_text: script.hook_text, mode: script.mode || 'map',
     line_starts: starts, line_ends: ends, total, intro: VSTART, voice_end: VSTART + speakDur,
     font_serif: path.join(ROOT, 'fonts', 'Lora-Variable.ttf'), font_bold: path.join(ROOT, 'fonts', 'Poppins-Bold.ttf'),
     font_medium: path.join(ROOT, 'fonts', 'Poppins-Medium.ttf'),
