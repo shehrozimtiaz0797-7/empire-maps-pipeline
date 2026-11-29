@@ -1,5 +1,14 @@
 # Changes
 
+## 2026-11-29 (23:55 MY) New format: "Made in <country>" Shorts, one a day (owner OK after a viral example with 6M+ views)
+- The 12:50 MY slot (04:50 UTC) now makes a "Made in <country>" Short: 6 world-famous companies of one country appear
+  one by one at their headquarters city on the country's map (company NAMES only, no logos), each stays on the map,
+  the current one is shown big at the bottom with 6 progress dots; outro "WHICH COUNTRY NEXT?".
+- 24 countries queued (Italy, Japan, Germany, South Korea, USA, France, China, UK, Sweden, Switzerland, Pakistan, India,
+  Netherlands, Turkey, Spain, Taiwan, Finland, Denmark, Saudi Arabia, UAE, Malaysia, Canada, Austria, Brazil).
+- Script: own prompt + own fact-check (HQ city, founding year, product); no alcohol/tobacco/gambling/weapons; no statistics.
+- Other 3 slots stay empire Shorts. Tested on branch brands-test (made_italy, upload off): 48 s, all 6 companies drawn.
+
 ## 2026-11-29 (17:45 MY) More fresh content: 3 new rise topics + one FALL Short per famous empire (owner: "4 he rahny do topic tm dhoodo khai sy b mujh channel grow chaye")
 - Owner keeps 4 Shorts a day. Scanned every name in historical-basemaps for land that grows over 3+ maps: added maurya
   (Magadha -> Mauryan Empire, 500-200 BC), chile (1878-1920), siam (Ayutthaya 1400-1530).
