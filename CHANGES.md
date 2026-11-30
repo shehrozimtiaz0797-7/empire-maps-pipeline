@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-11-30 (18:20 MY) 4 weak Shorts deleted (owner confirmed in chat: "han karo delete")
+- Deleted from YouTube: UkkyyBtqAt8 (Rome repeat, 9 views), WQC997XsFF4 (Mongol repeat, 9), Bf4IQ0eFJcU (Persia, 8),
+  Mh3rcpMNGPA (Carthage, 50). Their history.json entries stay, so these empires are not picked again as "fresh".
+
 ## 2026-11-29 (23:55 MY) New format: "Made in <country>" Shorts, one a day (owner OK after a viral example with 6M+ views)
 - The 12:50 MY slot (04:50 UTC) now makes a "Made in <country>" Short: 6 world-famous companies of one country appear
   one by one at their headquarters city on the country's map (company NAMES only, no logos), each stays on the map,
