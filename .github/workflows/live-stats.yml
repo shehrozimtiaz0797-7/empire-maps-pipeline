@@ -1,9 +1,10 @@
 name: Live stats for the HTML dashboard
 
 on:
-  # every 10 minutes (GitHub may run it a few minutes late); ~5 YouTube quota units per run
+  # GitHub's own timer is often late, so each run stays up ~57 min and refreshes every 5 min;
+  # the hourly start just keeps it going. ~5 YouTube quota units per refresh (~1,400 a day).
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,23 +17,24 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 62
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - run: node stats.js
-      - name: Publish stats.json on the stats branch
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Refresh stats.json every 5 minutes for ~57 minutes
         run: |
-          cd stats-out
-          git init -q -b stats
-          git add stats.json
-          git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm "stats $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats
+          for i in $(seq 1 12); do
+            if node stats.js; then
+              ( cd stats-out && rm -rf .git && git init -q -b stats && git add stats.json \
+                && git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm "stats $(date -u +%FT%TZ)" \
+                && git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats ) || echo "push failed"
+            fi
+            [ "$i" -lt 12 ] && sleep 285
+          done
