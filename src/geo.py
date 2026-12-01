@@ -91,7 +91,7 @@ class Topic:
         lats = np.array(lats)
         # Empires across the 180° line (Russia): shift the west part by 360 if that makes the map narrower.
         w_norm = np.percentile(lons, 99.5) - np.percentile(lons, 0.5)
-        shifted = np.where(lons < 0, lons + 360, lons)
+        shifted = np.where(lons < -100, lons + 360, lons)  # only the far west (Chukotka, Alaska), not Africa/Europe at lon < 0
         w_shift = np.percentile(shifted, 99.5) - np.percentile(shifted, 0.5)
         self.wrap = bool(w_shift < w_norm * 0.7)
         L = shifted if self.wrap else lons
@@ -115,16 +115,29 @@ class Topic:
 
     # lon/lat -> canvas pixel
     def xy(self, lon, lat):
-        if self.wrap and lon < 0:
+        if self.wrap and lon < -100:
             lon += 360
         return ((lon - self.lon0) * self.k * self.ppd, (self.lat1 - lat) * self.ppd)
 
     def _ring_px(self, ring):
-        pts = [self.xy(lon, lat) for lon, lat in ring]
+        if not self.wrap and any(abs(ring[k][0] - ring[k - 1][0]) > 180 for k in range(1, len(ring))):
+            # a ring that jumps across the 180° line (Russia's far east) would draw a band over the whole map:
+            # draw it whole on the east side instead (the part past the canvas edge is simply cut off)
+            return \
+                [(((lon + 360 if lon < 0 else lon) - self.lon0) * self.k * self.ppd, (self.lat1 - lat) * self.ppd) for lon, lat in ring]
         if self.wrap:
-            return pts
-        # a ring that jumps across the map edge (180°) would draw a band over the whole map: skip those jumps
-        return pts
+            # shift a whole ring to the east side, or only the far-west points of a ring that crosses the 180° line;
+            # shifting point by point would cut rings like Canada (-141..-52) into a band across the map
+            lons = [p[0] for p in ring]
+            lo_, hi_ = min(lons), max(lons)
+            if lo_ < -100 and hi_ > 100:
+                f = lambda lon: lon + 360 if lon < 0 else lon
+            elif sum(lons) / len(lons) < -100:
+                f = lambda lon: lon + 360
+            else:
+                f = lambda lon: lon
+            return [((f(lon) - self.lon0) * self.k * self.ppd, (self.lat1 - lat) * self.ppd) for lon, lat in ring]
+        return [self.xy(lon, lat) for lon, lat in ring]
 
     def _fill(self, draw, feats, value=255):
         for f in feats:
@@ -155,10 +168,16 @@ class Topic:
                     d.line(self._ring_px(poly[0]) + [self._ring_px(poly[0])[0]], fill=255, width=w)
         return img
 
-    def empire(self, y):
+    def empire(self, y, names=None):
         img = Image.new("L", (self.W, self.H), 0)
-        self._fill(ImageDraw.Draw(img), [f for f in self.feats[y] if matches(f, self.names)])
+        nm = set(names) if names else self.names
+        self._fill(ImageDraw.Draw(img), [f for f in self.feats[y] if matches(f, nm)])
         return img
+
+    def area_weights(self):
+        """Per-row weight so that a sum of mask pixels is proportional to real area (cos(lat) / squeeze)."""
+        lat = self.lat1 - (np.arange(self.H) + 0.5) / self.ppd
+        return np.clip(np.cos(np.radians(lat)), 0, 1) / self.k
 
     def neighbours(self, y, n=12):
         """Biggest other countries this year: [(name, x, y, area_px)]."""
