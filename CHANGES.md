@@ -147,3 +147,4 @@
   may fail today; they are made up after the 16:00 reset.
 - Long video approved by the owner (22 Nov 04:52 MY): daily schedule on (16:35 MY), goes public 00:30 MY.
   Order of empires in long/queue.json (Rome first: best Shorts), then the rest of topics.json.
+- 2 Dec: fix Short failure (1 Dec 22:50 MY, Spanish fall): some yearly border files (1878) have 3-number points; geo.py now keeps only lon/lat.
