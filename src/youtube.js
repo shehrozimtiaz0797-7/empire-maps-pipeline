@@ -27,9 +27,26 @@ async function channelName(token) {
   return data?.items?.[0]?.snippet?.title || '(no channel found on this Google account)';
 }
 
+// 2 Dec: ~65% of views come from the US (Analytics, 10 Nov - 2 Dec: US 29,433 of ~45,000). Two slots went out while
+// the US sleeps or works (12:50 MY = 23:50 New York, 22:50 MY = 09:50 New York), so those uploads are scheduled
+// (private + publishAt) for US afternoon/evening. PUBLISH_SHIFT = "<MY slot hour>=<MY publish time>,...".
+function publishAt() {
+  const rules = Object.fromEntries(env('PUBLISH_SHIFT', '').split(',').filter(Boolean).map(r => r.split('=')));
+  const MY = 8 * 3600e3, now = Date.now();
+  const slot = String(new Date(now + MY - 20 * 60e3).getUTCHours()).padStart(2, '0'); // same rule as the workflow gate
+  const at = rules[slot];
+  if (!at) return null;
+  const [h, m] = at.split(':').map(Number);
+  const local = new Date(now + MY);
+  let t = Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate(), h, m) - MY;
+  if (t < now + 20 * 60e3) t += 24 * 3600e3;
+  return new Date(t).toISOString();
+}
+
 async function upload(file, quiz) {
   const token = await accessToken();
   const size = fs.statSync(file).size;
+  const when = env('PRIVACY', 'public') === 'public' ? publishAt() : null;
   const meta = {
     snippet: {
       title: quiz.title,
@@ -40,7 +57,8 @@ async function upload(file, quiz) {
       defaultAudioLanguage: 'en',
     },
     status: {
-      privacyStatus: env('PRIVACY', 'public'),
+      privacyStatus: when ? 'private' : env('PRIVACY', 'public'),
+      ...(when ? { publishAt: when } : {}),
       selfDeclaredMadeForKids: false,
       containsSyntheticMedia: false,
     },
@@ -67,8 +85,8 @@ async function upload(file, quiz) {
   const text = await put.text();
   if (!put.ok) throw new Error(`YouTube upload failed HTTP ${put.status}: ${text.slice(0, 400)}`);
   const data = JSON.parse(text);
-  log(`Uploaded: https://youtube.com/shorts/${data.id} (${meta.status.privacyStatus})`);
+  log(`Uploaded: https://youtube.com/shorts/${data.id} (${meta.status.privacyStatus}${when ? `, goes public ${when}` : ''})`);
   return { id: data.id };
 }
 
-module.exports = { accessToken, channelName, upload };
+module.exports = { accessToken, channelName, upload, _publishAt: publishAt };
