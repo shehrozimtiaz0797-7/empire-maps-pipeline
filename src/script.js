@@ -54,9 +54,38 @@ function brandTurn() {
   return process.env.FORCE_BRANDS === '1' || h === 4 || h === 5 ? brandPick(left[0]) : null;
 }
 
+// "<A> vs <B>" Shorts (2 Dec): the 1,000+ view Shorts were all FAMOUS empires on first use (Rome 2,505, Mongol 1,604,
+// Ottoman 1,566, Qing 1,516...), and those first-time rises are used up. Rivals put two famous empires on one map
+// (A red, B blue) so famous names come back with new content. Years: both empires exist in each one (checked in
+// historical-basemaps on 2 Dec, both > 50,000 km2). One a day, in the 22:50 MY slot (14:50 UTC).
+const RIVALS = [
+  ['ottoman', 'russian', [1500, 1600, 1700, 1800, 1878, 1914]],
+  ['ottoman', 'safavid', [1530, 1600, 1650, 1700, 1715]],
+  ['spanish', 'portuguese', [1492, 1530, 1600, 1715, 1783, 1815]],
+  ['mughal', 'safavid', [1530, 1600, 1650, 1700, 1715]],
+  ['qing', 'russian', [1650, 1715, 1783, 1815, 1880, 1914]],
+  ['ottoman', 'spanish', [1492, 1530, 1600, 1700, 1783, 1815]],
+  ['holy_roman', 'french', [1492, 1530, 1600, 1650, 1700]],
+].map(([a, b, years]) => ({ id: `vs_${a}_${b}`, a, b, years }));
+const topicById = id => TOPICS.find(t => t.id === id);
+function versusPick(r) {
+  const VS_LABEL = { russian: 'RUSSIAN EMPIRE', french: 'FRANCE' }; // short on-map names for the rivalry
+  const lab = t => ({ ...t, label: VS_LABEL[t.id] || t.label });
+  const A = lab(topicById(r.a)), B = lab(topicById(r.b));
+  return { topic: { id: r.id, label: A.label, name: `${A.name} and ${B.name}`, names: A.names, a: A, b: B }, angle: 'versus', years: r.years };
+}
+function versusTurn() {
+  const done = new Set(readHistory().map(h => h.topic));
+  const left = RIVALS.filter(r => !done.has(r.id) && topicById(r.a) && topicById(r.b));
+  if (!left.length) return null;
+  const h = new Date().getUTCHours(); // the 22:50 MY slot runs at 14:50 UTC
+  return process.env.FORCE_VERSUS === '1' || h === 14 || h === 15 ? versusPick(left[0]) : null;
+}
+
 function pickTopic(wanted) {
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
-  if (!wanted) { const b = brandTurn(); if (b) return b; }
+  if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
+  if (!wanted) { const b = brandTurn() || versusTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
@@ -157,8 +186,28 @@ Write:
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
 
+function versusPrompt(p) {
+  const A = p.topic.a, B = p.topic.b, n = p.years.length, ys = p.years.map(yearText).join(', ');
+  return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps.
+This Short is a RIVALRY: ${A.name} (shown in RED) versus ${B.name} (shown in BLUE), drawn on the same map at these snapshot years, one after another: ${ys}. A bar on screen shows which one held more land each year.
+Write:
+- "lines": exactly ${n + 1} narration lines. Line 1 goes with the map of ${yearText(p.years[0])}, line 2 with ${yearText(p.years[1])}, and so on; the LAST line is extra and goes with the final map.
+  * Line 1 is the hook: set up the rivalry so people stay, e.g. "Two empires, one border, four hundred years of war. Who really came out on top?"
+  * Each middle line starts with its year ("By 1600, ...") and says what happened between the two rivals around then: wars, treaties, lost or won lands, famous rulers. Name real places, battles and rulers. Say "red" or "blue" at most once in the whole script.
+  * The last line says who ended up stronger by the final map, in one strong sentence, then asks viewers which rivalry they want next.
+  * 10 to 18 words per line. ${Math.round((n + 1) * 13)} to ${Math.round((n + 1) * 16)} words in total. Simple, vivid English, like a great documentary narrator.
+  * Only well-known, true history. No made-up numbers, no area or population numbers. Neutral tone: no praise or hate of any religion, nation or people.
+- "scenes": exactly ${n} objects, one per snapshot year, in order: {"markers": [up to 2 famous cities or battle sites the line talks about, each {"name": "short name", "lat": number, "lon": number}], "arrow": null or {"from": {"lat","lon"}, "to": {"lat","lon"}} for a famous campaign in that line}. Real decimal coordinates.
+- "hook_text": the on-screen title, 3 to 6 words, e.g. "${A.label} VS ${B.label}".
+- "title": YouTube title under 70 characters with 1 emoji at the end, searchable: both best-known names with "vs", e.g. "Ottoman Empire vs Russian Empire: Who Was Bigger? ⚔️". Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences about the video, then a blank line, then 4 hashtags (#history #maps #shorts and one about the rivalry).
+- "tags": 10 to 14 search tags.
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
+}
+
 function prompt(p) {
   if (p.angle === 'brands') return brandPrompt(p);
+  if (p.angle === 'versus') return versusPrompt(p);
   const ys = p.years.map(yearText).join(', ');
   const story = { rise: `how ${p.topic.name} grew from small beginnings to its peak`, fall: `how ${p.topic.name} shrank and fell after its peak`, full: `the whole rise and fall of ${p.topic.name}` }[p.angle];
   return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps (like Kings and Generals, but 50 seconds).
@@ -264,11 +313,14 @@ function finish(p, s) {
     scenes = scenes.map((sc, i) => ({ ...sc, arrow: null, brand: (cur[i][0] || {}).name || '', markers: [...cur.slice(0, i).flat().map(m => ({ ...m, old: true })), ...cur[i]] }));
   }
   const credit = 'Map borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.';
+  const vs = p.angle === 'versus';
   return {
-    topic: { id: p.topic.id, label: p.topic.label, name: p.topic.name, names: p.topic.names }, angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : 'map',
+    topic: { id: p.topic.id, label: vs ? p.topic.a.label : p.topic.label, name: p.topic.name, names: vs ? p.topic.a.names : p.topic.names },
+    ...(vs ? { topic2: { id: p.topic.b.id, label: p.topic.b.label, names: p.topic.b.names } } : {}),
+    angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : 'map',
     lines: s.lines, scenes, hook_text: s.hook_text,
     title: s.title, description: `${s.description}\n\n${credit}`.trim(), tags: s.tags,
   };
 }
 
-module.exports = { BRANDS, writeScript, readHistory, addHistory, pickTopic, finish, TOPICS };
+module.exports = { BRANDS, RIVALS, writeScript, readHistory, addHistory, pickTopic, finish, TOPICS };
