@@ -24,6 +24,7 @@ INTRO = float(spec["intro"])
 VEND = float(spec["voice_end"])
 scenes = spec["scenes"]
 BRANDS = spec.get("mode") == "brands"
+VERSUS = spec.get("mode") == "versus" and bool(spec.get("topic2"))
 starts = spec["line_starts"]
 ends = spec["line_ends"]
 lines = spec["lines"]
@@ -41,6 +42,8 @@ LAND = np.array([214, 196, 152], np.float32)
 LAND_DARK = np.array([186, 166, 120], np.float32)
 BORDER = (110, 88, 58)
 EMPIRE = (176, 32, 38)
+EMPIRE2 = (34, 86, 190)  # versus mode: the second empire
+GLOW2 = (140, 200, 255)
 GLOW = (255, 206, 92)
 NEW = (255, 228, 120)
 GOLD = (242, 193, 78)
@@ -74,7 +77,10 @@ f_tick = font(F_MED, 26)
 # ---------------- map layers ----------------
 topic = spec["topic"]
 years = sorted(set(s["year"] for s in scenes))
-geo = Topic(topic["names"], years, spec["data_dir"], log=log)
+topic2 = spec.get("topic2") if VERSUS else None
+names_a = list(topic["names"])
+names_b = [n for n in (topic2 or {}).get("names", []) if n not in names_a]
+geo = Topic(names_a + names_b, years, spec["data_dir"], log=log)
 land = geo.land()
 log("land drawn", round(time.time() - t0, 1), "s")
 
@@ -97,9 +103,28 @@ del ocean, la, base, noise, shadow, coast, land_col, small_noise
 
 layers = {}
 prev_mask = None
+rowsw = geo.area_weights() if VERSUS else None
+
+
+def union_box(a, b):
+    if a is None or b is None:
+        return a or b
+    return (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]), (a[4] + b[4]) / 2, (a[5] + b[5]) / 2)
+
+
 for y in years:
-    m = geo.empire(y)
+    m = geo.empire(y, names_a)
     new = None
+    if VERSUS:
+        m2 = geo.empire(y, names_b)
+        ba, bb = mask_box(m), mask_box(m2)
+        wa = float((np.asarray(m, np.float32).sum(axis=1) * rowsw).sum())
+        wb = float((np.asarray(m2, np.float32).sum(axis=1) * rowsw).sum())
+        layers[y] = {"mask": m, "glow": edge_glow(m, geo.ppd), "mask2": m2, "glow2": edge_glow(m2, geo.ppd),
+                     "borders": geo.borders(y), "new": None, "box": union_box(ba, bb), "boxA": ba, "boxB": bb,
+                     "share": wa / max(1.0, wa + wb), "nb": geo.neighbours(y)}
+        prev_mask = m
+        continue
     if prev_mask is not None:
         new = Image.fromarray(np.clip(np.asarray(m, np.int16) - np.asarray(prev_mask, np.int16), 0, 255).astype(np.uint8))
         new = new.filter(ImageFilter.MinFilter(3))
@@ -308,6 +333,8 @@ border_col = Image.new("RGB", (W, H), BORDER)
 empire_col = Image.new("RGB", (W, H), EMPIRE)
 glow_col = Image.new("RGB", (W, H), GLOW)
 new_col = Image.new("RGB", (W, H), NEW)
+empire2_col = Image.new("RGB", (W, H), EMPIRE2)
+glow2_col = Image.new("RGB", (W, H), GLOW2)
 
 
 def layer(y, key, box):
@@ -340,6 +367,9 @@ for fi in range(nframes):
     frame = Image.composite(empire_col, frame, emask)
     gmask = blended("glow").point(lambda v: min(255, v * 1.1))
     frame = Image.composite(glow_col, frame, gmask)
+    if VERSUS:
+        frame = Image.composite(empire2_col, frame, blended("mask2").point(lambda v: v * 0.80))
+        frame = Image.composite(glow2_col, frame, blended("glow2").point(lambda v: min(255, v * 1.1)))
     new = layers[y_now]["new"]
     if new is not None and y_prev != y_now:
         fl = max(0.0, 1 - (t - st) / 2.2) * min(1.0, (t - st) / 0.35)
@@ -364,8 +394,24 @@ for fi in range(nframes):
         if shown >= 5:
             break
 
-    # empire name on the map
-    b = layers[y_now]["box"]
+    # empire name on the map (versus: both names, each in its own colour)
+    if VERSUS and t >= INTRO:
+        a = int(255 * ease((t - st - 0.3) / 0.6))
+        placed = []
+        for bk, lab, sc_ in (("boxA", topic["label"], (90, 6, 10)), ("boxB", topic2["label"], (6, 22, 70))):
+            bx = layers[y_now][bk]
+            if not bx or a <= 0:
+                continue
+            fsz = f_label if f_label.getlength(lab) < 700 else font(F_SERIF, 46, "Bold")
+            hw = fsz.getlength(lab) / 2 + 4 * len(lab) / 2 + 30
+            ex = min(max((bx[4] - box[0]) * sx, hw), W - hw)
+            ey = min(max((bx[5] - box[1]) * sx, 470), 1220)
+            for px, py in placed:
+                if abs(py - ey) < 90 and abs(px - ex) < 700:
+                    ey = py + 100 if py < 1100 else py - 100
+            placed.append((ex, ey))
+            spaced(d, ex, ey, lab, fsz, (255, 244, 225, a), 4, stroke=6, sfill=sc_ + (a,))
+    b = None if VERSUS else layers[y_now]["box"]
     if b:
         ex, ey = (b[4] - box[0]) * sx, (b[5] - box[1]) * sx
         ex = min(max(ex, 230), W - 230)
@@ -462,6 +508,22 @@ for fi in range(nframes):
             tx = x0 + (x1 - x0) * k / max(1, nb_ - 1)
             on = k <= min(i, nb_ - 1)
             d.ellipse((tx - 11, ty - 11, tx + 11, ty + 11), fill=(242, 193, 78, 255) if on else (255, 255, 255, 110), outline=(40, 22, 4), width=2)
+    elif VERSUS and t >= INTRO - 0.2:
+        yv = y_prev + (y_now - y_prev) * ease((t - st) / 0.9) if t >= INTRO else y_now
+        txt = year_text(yv)
+        d.text((W / 2 + 4, 1402), txt, font=f_year, fill=(0, 0, 0, 160), anchor="mm")
+        text_c(d, (W / 2, 1396), txt, f_year, GOLD, stroke=3, sfill=(40, 22, 4))
+        sh0 = layers[y_prev]["share"]
+        sh = sh0 + (layers[y_now]["share"] - sh0) * (trans if y_prev != y_now else 1.0)
+        x0, x1, ty = 110, 970, 1512
+        xm = x0 + (x1 - x0) * sh
+        d.rounded_rectangle((x0 - 4, ty - 22, x1 + 4, ty + 22), 22, fill=(0, 0, 0, 150))
+        d.rounded_rectangle((x0, ty - 18, max(x0 + 36, xm), ty + 18), 18, fill=EMPIRE + (255,))
+        d.rounded_rectangle((min(x1 - 36, xm), ty - 18, x1, ty + 18), 18, fill=EMPIRE2 + (255,))
+        d.line((xm, ty - 26, xm, ty + 26), fill=(255, 248, 230), width=5)
+        d.text((x0, ty + 46), "%d%%" % round(100 * sh), font=f_tick, fill=(255, 190, 190), anchor="lm")
+        d.text((x1, ty + 46), "%d%%" % round(100 * (1 - sh)), font=f_tick, fill=(180, 210, 255), anchor="rm")
+        d.text((W / 2, ty + 46), "SHARE OF LAND", font=f_tick, fill=(255, 255, 255, 150), anchor="mm")
     elif t >= INTRO - 0.2:
         yv = y_prev + (y_now - y_prev) * ease((t - st) / 0.9) if t >= INTRO else y_now
         txt = year_text(yv)
@@ -515,7 +577,7 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if BRANDS else "WHICH EMPIRE NEXT?", f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if BRANDS else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
 
     d.text((W / 2, 1885), "Borders: historical-basemaps (A. Ourednik, GPL-3.0)", font=f_small, fill=(255, 255, 255, 70), anchor="mm")
