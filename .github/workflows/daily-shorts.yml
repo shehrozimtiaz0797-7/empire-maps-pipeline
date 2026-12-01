@@ -50,6 +50,8 @@ jobs:
       FFMPEG_PATH: ffmpeg
       PYTHON: python
       PRIVACY: public
+      # 65% of views are US: these slots go public later (MY time) = 21:30 / 16:30 New York. See src/youtube.js
+      PUBLISH_SHIFT: "12=10:30,22=05:30"
       YT_CATEGORY: "27"
       GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_TTS_MODEL: gemini-3.8-flash-tts
