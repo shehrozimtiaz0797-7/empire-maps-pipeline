@@ -34,10 +34,13 @@ def polygons(geom):
         return []
     t, c = geom.get("type"), geom.get("coordinates") or []
     if t == "Polygon":
-        return [c]
-    if t == "MultiPolygon":
-        return c
-    return []
+        polys = [c]
+    elif t == "MultiPolygon":
+        polys = c
+    else:
+        return []
+    # some yearly files (e.g. 1878) have 3-number points (lon, lat, z): keep only lon, lat
+    return [[[(pt[0], pt[1]) for pt in ring] for ring in poly] for poly in polys]
 
 
 def matches(feat, names):
