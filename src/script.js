@@ -158,14 +158,24 @@ function pickTopic(wanted) {
   // 29 Nov data: a second rise Short of the same empire is often barely shown by YouTube (Rome 9 views, Mongol 3,
   // British 62 after a day) while empires never shown before do 270-660 (Assyria 656, Ottoman-3rd 466, Mamluk 432,
   // Venice 274 in 11 h). So empires that never had a rise Short always come first; repeats only when none is left.
-  const fresh = ready.filter(x => !count[x.topic.id] && !(x.topic.id === 'ottoman' && count.byz_ott) && !(x.topic.id === 'byz_ott' && count.ottoman));
+  // 2 Dec: 3-map Shorts are only ~27-31 s and did badly (Siam 3 maps: 2 views in 15 h; Spanish fall 3 maps: 208) while
+  // 50-60 s Shorts have the best median views (1,306). So a new rise or fall needs MIN_MAPS (default 4) maps.
+  const minMaps = Number(process.env.MIN_MAPS || 4);
+  const fresh = ready.filter(x => x.years.length >= minMaps).filter(x => !count[x.topic.id] && !(x.topic.id === 'ottoman' && count.byz_ott) && !(x.topic.id === 'byz_ott' && count.ottoman));
   // A famous empire whose rise was already shown can still get one FALL Short (a different, shrinking map). On the
   // famous turn these come first, because famous 2nd videos with a different story did well (Roman full 1,397,
   // Ottoman full 1,466, Byzantine full 1,265) while 2nd RISE videos were barely shown.
   const fallsDone = new Set(H.filter(h => h.angle === 'fall').map(h => key(h.topic)));
   const falls = TOPICS.filter(t => isF(t.id) && count[t.id] && !fallsDone.has(key(t.id))).map(fallOf).filter(Boolean)
-    .filter(x => now - (last[key(x.topic.id)] || 0) > rest);
+    .filter(x => now - (last[key(x.topic.id)] || 0) > rest).filter(x => x.years.length >= minMaps);
   if (wantFamous && !fresh.some(x => isF(x.topic.id)) && falls.length) { falls.sort((a, b) => FAMOUS.indexOf(a.topic.id) - FAMOUS.indexOf(b.topic.id)); return falls[0]; }
+  // No new rise left: a fall of a famous empire, else a "Made in <country>" Short (Made in Italy 625 and Japan 599
+  // views by 2 Dec, more than the latest rises: Kievan Rus 271, Italy 296, Chile 135), never a repeat rise.
+  if (!wanted && !fresh.length) {
+    if (falls.length) { falls.sort((a, b) => FAMOUS.indexOf(a.topic.id) - FAMOUS.indexOf(b.topic.id)); return falls[0]; }
+    const doneB = new Set(H.map(h => h.topic)), b = BRANDS.find(x => !doneB.has(x.id));
+    if (b) return brandPick(b);
+  }
   const base = fresh.length ? fresh : ready;
   let pool = base.filter(x => isF(x.topic.id) === wantFamous);
   if (!pool.length) pool = base;
