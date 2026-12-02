@@ -82,10 +82,41 @@ function versusTurn() {
   return process.env.FORCE_VERSUS === '1' || h === 14 || h === 15 ? versusPick(left[0]) : null;
 }
 
+// "Countries and their biggest empire" (2 Dec): this exact phrase is a top YouTube search of the channel's viewers
+// (Studio > Trends). Each Short shows 4 countries: the country today (blue), then its biggest empire at its peak (red).
+// Pairs checked in historical-basemaps on 2 Dec (empire land / country land today, both from the same data): Mongolia x19,
+// Italy x17, Spain x25, Netherlands x57, Turkey x7, France x22, Portugal x10, Uzbekistan x11, Japan x6, Iran x4,
+// Austria x8, Tunisia x4, Cambodia x3, Poland x3, Sweden x2, Peru x1.7. Contested pairings (Greece/Macedon,
+// Ukraine/Kievan Rus, Pakistan/Mughal) and pairs whose data undercounts the empire (UK/British) are left out on purpose.
+// One a day in the 08:50 MY slot (00:50 UTC).
+const BIGGEST = [
+  ['big_1', [['Mongolia', 'mongol'], ['Italy', 'roman'], ['Spain', 'spanish'], ['Netherlands', 'dutch']]],
+  ['big_2', [['Turkey', 'ottoman'], ['France', 'french'], ['Portugal', 'portuguese'], ['Uzbekistan', 'timurid']]],
+  ['big_3', [['Japan', 'japan'], ['Iran', 'persia'], ['Austria', 'austria'], ['Tunisia', 'carthage']]],
+  ['big_4', [['Cambodia', 'khmer'], ['Poland', 'poland'], ['Sweden', 'swedish'], ['Peru', 'inca']]],
+].map(([id, pairs]) => ({ id, pairs }));
+function biggestPick(b) {
+  const steps = [];
+  for (const [country, tid] of b.pairs) {
+    const T = topicById(tid);
+    steps.push({ kind: 'country', label: country.toUpperCase(), names: [country], real_year: 2010, country });
+    steps.push({ kind: 'empire', label: T.label, names: T.names, real_year: T.peak, empire: T.name, country });
+  }
+  return { topic: { id: b.id, label: 'COUNTRIES & THEIR BIGGEST EMPIRE', name: 'countries and their biggest empires', names: [] }, angle: 'biggest', years: steps.map((_, i) => i), steps };
+}
+function biggestTurn() {
+  const done = new Set(readHistory().map(h => h.topic));
+  const left = BIGGEST.filter(b => !done.has(b.id) && b.pairs.every(([, t]) => topicById(t)));
+  if (!left.length) return null;
+  const h = new Date().getUTCHours(); // the 08:50 MY slot runs at 00:50 UTC
+  return process.env.FORCE_BIGGEST === '1' || h === 0 || h === 1 ? biggestPick(left[0]) : null;
+}
+
 function pickTopic(wanted) {
+  if (wanted && String(wanted).toLowerCase().startsWith('big_')) { const b = BIGGEST.find(x => x.id === String(wanted).toLowerCase()); if (b) return biggestPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
-  if (!wanted) { const b = brandTurn() || versusTurn(); if (b) return b; }
+  if (!wanted) { const b = brandTurn() || versusTurn() || biggestTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
@@ -205,8 +236,31 @@ Write:
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
 
+function biggestPrompt(p) {
+  const n = p.steps.length;
+  const list = p.steps.map((s, i) => `  map ${i + 1}: ${s.kind === 'country' ? `${s.country} today (its borders in 2010, BLUE)` : `${s.empire} at its peak around ${yearText(s.real_year)} (RED) — the biggest empire tied to ${s.country}`}`).join('\n');
+  return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps.
+This Short is "Countries and Their Biggest Empire": for each of 4 countries the map first shows the country today, then grows into its biggest historical empire. The maps, in order:
+${list}
+Write:
+- "lines": exactly ${n + 1} narration lines, one per map in order, plus one extra closing line.
+  * Line 1 opens with a short hook, then introduces the first country, e.g. "Every country had a golden age. This is Mongolia today." (do not copy).
+  * A country line is short: it names the country as it is today, e.g. "Now look at Spain today, small corner of Europe."
+  * The next empire line names the empire and says one vivid true fact about how big or far it reached at its peak, with a famous ruler or city when it helps. Never give area, population or other numbers except well-known years.
+  * The closing line asks which country's empire viewers want next.
+  * 7 to 14 words per line. ${Math.round((n + 1) * 10)} to ${Math.round((n + 1) * 13)} words in total. Simple, vivid English.
+  * Neutral tone: no praise of conquest, no insults to any nation, religion or people.
+- "scenes": exactly ${n} objects in order: {"markers": [at most 1 famous capital or city of that map, {"name": "short name", "lat": number, "lon": number}], "arrow": null}.
+- "hook_text": the on-screen title, exactly "COUNTRIES & THEIR BIGGEST EMPIRE".
+- "title": YouTube title under 70 characters with 1 emoji at the end, starting with "Countries and Their Biggest Empire", e.g. "Countries and Their Biggest Empire 🗺️ (Part ${p.topic.id.split('_')[1]})". Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences naming the 4 countries and empires, using the phrases "countries and their biggest empire" and "at its greatest extent". Then a blank line, then 4 hashtags (#history #maps #shorts #empires).
+- "tags": 10 to 14 search tags, including "countries and their biggest empire", "biggest empires in history", "empire at its greatest extent", "history of empires", and each empire's name with "map".
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
+}
+
 function prompt(p) {
   if (p.angle === 'brands') return brandPrompt(p);
+  if (p.angle === 'biggest') return biggestPrompt(p);
   if (p.angle === 'versus') return versusPrompt(p);
   const ys = p.years.map(yearText).join(', ');
   const story = { rise: `how ${p.topic.name} grew from small beginnings to its peak`, fall: `how ${p.topic.name} shrank and fell after its peak`, full: `the whole rise and fall of ${p.topic.name}` }[p.angle];
@@ -236,7 +290,7 @@ ${JSON.stringify(s.lines, null, 1)}
 
 Fix any line with a wrong fact: wrong home city or country of headquarters, wrong founding year, wrong product, or an exaggeration presented as fact. Keep the same number of lines, the same companies in the same order, the same style and about the same length (10 to 18 words each). Keep correct lines exactly as they are.
 Return ONLY JSON: {"lines": [...], "changed": number of lines you changed}`;
-  return `You are a careful history fact-checker. These narration lines go with maps of ${p.topic.name} at the years ${p.years.map(yearText).join(', ')} (the last line is a closing line).
+  return `You are a careful history fact-checker. These narration lines go with maps of ${p.angle === 'biggest' ? p.steps.map(st => st.kind === 'country' ? `${st.country} today` : `${st.empire} at its peak (${yearText(st.real_year)})`).join(', then ') : `${p.topic.name} at the years ${p.years.map(yearText).join(', ')}`} (the last line is a closing line).
 ${JSON.stringify(s.lines, null, 1)}
 
 Fix any line that has a wrong fact, a wrong date, an exaggeration presented as fact, or that does not fit its year. Keep the same number of lines, the same style and about the same length (10 to 18 words each). Keep correct lines exactly as they are.
@@ -307,6 +361,10 @@ async function writeScript(wanted) {
 function finish(p, s) {
   let scenes = p.years.map((y, i) => ({ year: y, ...s.scenes[i] }));
   scenes.push({ year: p.years[p.years.length - 1], markers: [], arrow: null }); // closing line on the last map
+  if (p.angle === 'biggest') {
+    // scene "year" is the step number; the real map year, names and label travel with each step
+    scenes = scenes.map(sc => { const st = p.steps[sc.year]; return { ...sc, arrow: null, real_year: st.real_year, names: st.names, label: st.label, kind: st.kind }; });
+  }
   if (p.angle === 'brands') {
     // every company stays on the map after its line; the current one pulses with a big label
     const cur = scenes.map(sc => (sc.markers || []).slice(0, 1));
@@ -317,7 +375,7 @@ function finish(p, s) {
   return {
     topic: { id: p.topic.id, label: vs ? p.topic.a.label : p.topic.label, name: p.topic.name, names: vs ? p.topic.a.names : p.topic.names },
     ...(vs ? { topic2: { id: p.topic.b.id, label: p.topic.b.label, names: p.topic.b.names } } : {}),
-    angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : 'map',
+    angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : p.angle === 'biggest' ? 'biggest' : 'map',
     lines: s.lines, scenes, hook_text: s.hook_text,
     title: s.title, description: `${s.description}\n\n${credit}`.trim(), tags: s.tags,
   };
