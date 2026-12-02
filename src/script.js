@@ -200,8 +200,8 @@ Write:
 - "scenes": exactly ${n} objects, one per snapshot year, in order: {"markers": [up to 2 famous cities or battle sites the line talks about, each {"name": "short name", "lat": number, "lon": number}], "arrow": null or {"from": {"lat","lon"}, "to": {"lat","lon"}} for a famous campaign in that line}. Real decimal coordinates.
 - "hook_text": the on-screen title, 3 to 6 words, e.g. "${A.label} VS ${B.label}".
 - "title": YouTube title under 70 characters with 1 emoji at the end, searchable: both best-known names with "vs", e.g. "Ottoman Empire vs Russian Empire: Who Was Bigger? ⚔️". Do not copy these recent titles${recentTitles()}.
-- "description": 2 short sentences about the video, then a blank line, then 4 hashtags (#history #maps #shorts and one about the rivalry).
-- "tags": 10 to 14 search tags.
+- "description": 2 short sentences about the video; the first one should name both empires and say "expansion map" or "at their greatest extent" naturally (what viewers search). Then a blank line, then 4 hashtags (#history #maps #shorts and one about the rivalry).
+- "tags": 10 to 14 search tags. Include: "<A> vs <B>", "<A> expansion map", "<B> expansion map", "history of european empires" or "asian empires history map" (whichever fits), "biggest empires in history", "empire map".
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
 
@@ -224,8 +224,8 @@ Write:
 - "scenes": exactly ${p.years.length} objects, one per snapshot year, in order: {"markers": [up to 2 famous cities or battle sites that the line for that year talks about, each {"name": "short name", "lat": number, "lon": number}], "arrow": null or {"from": {"lat","lon"}, "to": {"lat","lon"}} for a famous campaign or conquest in that line}. Coordinates must be real (decimal degrees).
 ${pastOf(p.topic.id).length ? `IMPORTANT: this channel already has Shorts about this empire: ${pastOf(p.topic.id).map(x => `"${x}"`).join(", ")}. This one must feel NEW: a different hook line, different rulers, battles and turning points, and a title and hook_text that share no phrase with those.\n` : ""}- "hook_text": the on-screen title, 4 to 7 words, a curiosity title different from line 1 and from every earlier title of this empire (e.g. "From One City to Three Continents", "The Empire That Ruled 3 Continents").
 - "title": YouTube title under 70 characters with 1 emoji at the end. Use the format that works best on this channel (its top Shorts, 1,200-2,500 views each): "How [the] <Empire> <strong verb phrase>", e.g. "How the Mongol Empire Rose to Greatness 🐎", "How Poland-Lithuania Became Europe's Superpower ⚔️", "How the Khmer Empire Took Over Southeast Asia 🗺️" (never copy an example or an earlier title). Put the empire's best-known name first so it is searchable. Do NOT start with "Rise and Fall" or "Why". Do not copy these recent titles word for word${recentTitles()}.
-- "description": 2 short sentences about the video, then a blank line, then 4 hashtags (#history #maps #shorts and one about the empire).
-- "tags": 10 to 14 search tags.
+- "description": 2 short sentences about the video; the first one must contain the phrase "${p.topic.label.toLowerCase().replace(/\b\w/g, ch => ch.toUpperCase())} expansion map" or "at its greatest extent" naturally (these are what viewers type into YouTube search). Then a blank line, then 4 hashtags (#history #maps #shorts and one about the empire).
+- "tags": 10 to 14 search tags. Include these real top searches of this channel's viewers, adapted to the empire: "<empire> expansion map", "<empire> map history", "<empire> at its greatest extent", "history of empires", "biggest empires in history", "empire map".
 
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
