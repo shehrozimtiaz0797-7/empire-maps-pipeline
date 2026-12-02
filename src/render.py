@@ -25,6 +25,7 @@ VEND = float(spec["voice_end"])
 scenes = spec["scenes"]
 BRANDS = spec.get("mode") == "brands"
 VERSUS = spec.get("mode") == "versus" and bool(spec.get("topic2"))
+BIGGEST = spec.get("mode") == "biggest"  # countries today (blue) -> their biggest empire (red); scene "year" = step number
 starts = spec["line_starts"]
 ends = spec["line_ends"]
 lines = spec["lines"]
@@ -80,7 +81,15 @@ years = sorted(set(s["year"] for s in scenes))
 topic2 = spec.get("topic2") if VERSUS else None
 names_a = list(topic["names"])
 names_b = [n for n in (topic2 or {}).get("names", []) if n not in names_a]
-geo = Topic(names_a + names_b, years, spec["data_dir"], log=log)
+steps = {}
+if BIGGEST:
+    for sc in scenes:
+        steps[sc["year"]] = sc
+    names_a = sorted({n for sc in scenes for n in sc["names"]})
+    names_b = []
+    geo = Topic(names_a, sorted({sc["real_year"] for sc in scenes}), spec["data_dir"], log=log)
+else:
+    geo = Topic(names_a + names_b, years, spec["data_dir"], log=log)
 land = geo.land()
 log("land drawn", round(time.time() - t0, 1), "s")
 
@@ -112,7 +121,17 @@ def union_box(a, b):
     return (min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]), (a[4] + b[4]) / 2, (a[5] + b[5]) / 2)
 
 
+empty = Image.new("L", (geo.W, geo.H), 0) if BIGGEST else None
 for y in years:
+    if BIGGEST:
+        st_ = steps[y]
+        m = geo.empire(st_["real_year"], st_["names"])
+        g = edge_glow(m, geo.ppd)
+        red = st_["kind"] == "empire"
+        layers[y] = {"mask": m if red else empty, "glow": g if red else empty, "mask2": empty if red else m,
+                     "glow2": empty if red else g, "borders": geo.borders(st_["real_year"]), "new": None,
+                     "box": mask_box(m), "nb": geo.neighbours(st_["real_year"])}
+        continue
     m = geo.empire(y, names_a)
     new = None
     if VERSUS:
@@ -367,7 +386,7 @@ for fi in range(nframes):
     frame = Image.composite(empire_col, frame, emask)
     gmask = blended("glow").point(lambda v: min(255, v * 1.1))
     frame = Image.composite(glow_col, frame, gmask)
-    if VERSUS:
+    if VERSUS or BIGGEST:
         frame = Image.composite(empire2_col, frame, blended("mask2").point(lambda v: v * 0.80))
         frame = Image.composite(glow2_col, frame, blended("glow2").point(lambda v: min(255, v * 1.1)))
     new = layers[y_now]["new"]
@@ -411,7 +430,7 @@ for fi in range(nframes):
                     ey = py + 100 if py < 1100 else py - 100
             placed.append((ex, ey))
             spaced(d, ex, ey, lab, fsz, (255, 244, 225, a), 4, stroke=6, sfill=sc_ + (a,))
-    b = None if VERSUS else layers[y_now]["box"]
+    b = None if (VERSUS or BIGGEST) else layers[y_now]["box"]
     if b:
         ex, ey = (b[4] - box[0]) * sx, (b[5] - box[1]) * sx
         ex = min(max(ex, 230), W - 230)
@@ -508,6 +527,24 @@ for fi in range(nframes):
             tx = x0 + (x1 - x0) * k / max(1, nb_ - 1)
             on = k <= min(i, nb_ - 1)
             d.ellipse((tx - 11, ty - 11, tx + 11, ty + 11), fill=(242, 193, 78, 255) if on else (255, 255, 255, 110), outline=(40, 22, 4), width=2)
+    elif BIGGEST and t >= INTRO - 0.2:
+        a_ = int(255 * ease((t - st - 0.15) / 0.45)) if (t >= INTRO and y_prev != y_now) else 255
+        lab = steps[y_now]["label"]
+        sub = "TODAY" if steps[y_now]["kind"] == "country" else "AT ITS PEAK · " + year_text(steps[y_now]["real_year"])
+        for sz in (120, 104, 90, 78, 66, 56):
+            fb = font(F_SERIF, sz, "Bold")
+            if fb.getlength(lab) < 980:
+                break
+        colr = GOLD if steps[y_now]["kind"] == "empire" else (190, 215, 255)
+        d.text((W / 2 + 4, 1392), lab, font=fb, fill=(0, 0, 0, int(160 * a_ / 255)), anchor="mm")
+        text_c(d, (W / 2, 1386), lab, fb, colr + (a_,), stroke=3, sfill=(20, 14, 4, a_))
+        text_c(d, (W / 2, 1468), sub, f_cap, (255, 255, 255, a_), stroke=4, sfill=(0, 0, 0, a_))
+        npair = (len(years) + 1) // 2
+        x0, x1, ty = 330, 750, 1530
+        for k in range(npair):
+            tx = x0 + (x1 - x0) * k / max(1, npair - 1)
+            on = k <= y_now // 2
+            d.ellipse((tx - 11, ty - 11, tx + 11, ty + 11), fill=(242, 193, 78, 255) if on else (255, 255, 255, 110), outline=(40, 22, 4), width=2)
     elif VERSUS and t >= INTRO - 0.2:
         yv = y_prev + (y_now - y_prev) * ease((t - st) / 0.9) if t >= INTRO else y_now
         txt = year_text(yv)
@@ -577,7 +614,7 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if BRANDS else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
 
     d.text((W / 2, 1885), "Borders: historical-basemaps (A. Ourednik, GPL-3.0)", font=f_small, fill=(255, 255, 255, 70), anchor="mm")
