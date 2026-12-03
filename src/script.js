@@ -94,6 +94,9 @@ const BIGGEST = [
   ['big_2', [['Turkey', 'ottoman'], ['France', 'french'], ['Portugal', 'portuguese'], ['Uzbekistan', 'timurid']]],
   ['big_3', [['Japan', 'japan'], ['Iran', 'persia'], ['Austria', 'austria'], ['Tunisia', 'carthage']]],
   ['big_4', [['Cambodia', 'khmer'], ['Poland', 'poland'], ['Sweden', 'swedish'], ['Peru', 'inca']]],
+  // added 3 Dec after big_1 got 430 views in its first ~15 h (best new Short that day): famous countries first
+  ['big_5', [['Russia', 'russian'], ['China', 'qing'], ['Germany', 'holy_roman'], ['Thailand', 'siam']]],
+  ['big_6', [['India', 'mughal'], ['Saudi Arabia', 'caliphates'], ['Mali', 'mali'], ['Lithuania', 'poland']]],
 ].map(([id, pairs]) => ({ id, pairs }));
 function biggestPick(b) {
   const steps = [];
