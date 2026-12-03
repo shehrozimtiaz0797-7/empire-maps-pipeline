@@ -616,6 +616,14 @@ for fi in range(nframes):
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
         text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
+        # 3 Dec Studio: 99.3% of viewers are new and subscribers are 0.7% of watch time, so ask for the follow
+        a2 = int(255 * ease((t - VEND - 0.7) / 0.5))
+        if a2 > 0:
+            txt = "FOLLOW FOR A NEW MAP EVERY DAY"
+            fp = font(F_BOLD, 36)
+            tw = fp.getlength(txt)
+            d.rounded_rectangle((W / 2 - tw / 2 - 30, 1802, W / 2 + tw / 2 + 30, 1854), 26, fill=(204, 0, 0, int(a2 * 0.92)))
+            text_c(d, (W / 2, 1828), txt, fp, (255, 255, 255, a2), stroke=0)
 
     d.text((W / 2, 1885), "Borders: historical-basemaps (A. Ourednik, GPL-3.0)", font=f_small, fill=(255, 255, 255, 70), anchor="mm")
 
