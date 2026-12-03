@@ -36,14 +36,15 @@ function pickSpread(ys, n, keep) {
 // shown one by one on its map. One a day, in the 12:50 MY slot; company names only (no logos).
 const BRANDS = [
   ['italy', 'Italy', 'ITALY', '🇮🇹'], ['japan', 'Japan', 'JAPAN', '🇯🇵'], ['germany', 'Germany', 'GERMANY', '🇩🇪'],
-  ['korea', 'Korea, Republic of', 'SOUTH KOREA', '🇰🇷'], ['usa', 'United States', 'USA', '🇺🇸'], ['france', 'France', 'FRANCE', '🇫🇷'],
+  ['korea', 'South Korea', 'SOUTH KOREA', '🇰🇷', 'Korea, Republic of'], ['usa', 'United States', 'USA', '🇺🇸'], ['france', 'France', 'FRANCE', '🇫🇷'],
   ['china', 'China', 'CHINA', '🇨🇳'], ['uk', 'United Kingdom', 'UK', '🇬🇧'], ['sweden', 'Sweden', 'SWEDEN', '🇸🇪'],
   ['switzerland', 'Switzerland', 'SWITZERLAND', '🇨🇭'], ['pakistan', 'Pakistan', 'PAKISTAN', '🇵🇰'], ['india', 'India', 'INDIA', '🇮🇳'],
   ['netherlands', 'Netherlands', 'NETHERLANDS', '🇳🇱'], ['turkey', 'Turkey', 'TURKEY', '🇹🇷'], ['spain', 'Spain', 'SPAIN', '🇪🇸'],
   ['taiwan', 'Taiwan', 'TAIWAN', '🇹🇼'], ['finland', 'Finland', 'FINLAND', '🇫🇮'], ['denmark', 'Denmark', 'DENMARK', '🇩🇰'],
   ['saudi', 'Saudi Arabia', 'SAUDI ARABIA', '🇸🇦'], ['uae', 'United Arab Emirates', 'UAE', '🇦🇪'], ['malaysia', 'Malaysia', 'MALAYSIA', '🇲🇾'],
   ['canada', 'Canada', 'CANADA', '🇨🇦'], ['austria', 'Austria', 'AUSTRIA', '🇦🇹'], ['brazil', 'Brazil', 'BRAZIL', '🇧🇷'],
-].map(([id, country, label, flag]) => ({ id: `made_${id}`, country, label, flag, name: `famous companies made in ${label === 'USA' || label === 'UK' || label === 'UAE' ? 'the ' + label : country}`, names: [country] }));
+// 5th value: the name in the border files when it differs (3 Dec: 'Korea, Republic of' ended up in a title)
+].map(([id, country, label, flag, mapName]) => ({ id: `made_${id}`, country, label, flag, name: `famous companies made in ${label === 'USA' || label === 'UK' || label === 'UAE' ? 'the ' + label : country}`, names: [mapName || country] }));
 const N_BRANDS = 6;
 const brandPick = b => ({ topic: b, angle: 'brands', years: Array(N_BRANDS).fill(2010) });
 function brandTurn() {
