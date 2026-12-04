@@ -98,29 +98,39 @@ const BIGGEST = [
   // added 3 Dec after big_1 got 430 views in its first ~15 h (best new Short that day): famous countries first
   ['big_5', [['Russia', 'russian'], ['China', 'qing'], ['Germany', 'holy_roman'], ['Thailand', 'siam']]],
   ['big_6', [['India', 'mughal'], ['Saudi Arabia', 'caliphates'], ['Mali', 'mali'], ['Lithuania', 'poland']]],
-].map(([id, pairs]) => ({ id, pairs }));
+  // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
+  // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
+  ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],
+  ['ext_asia', [[null, 'mongol'], [null, 'qing'], [null, 'mughal'], [null, 'timurid'], [null, 'japan'], [null, 'khmer'], [null, 'maurya']], 'Asian'],
+  ['ext_mideast_africa', [[null, 'persia'], [null, 'caliphates'], [null, 'ottoman'], [null, 'mamluk'], [null, 'carthage'], [null, 'mali'], [null, 'songhai']], 'Middle Eastern and African'],
+  ['ext_ancient', [[null, 'egypt_ancient'], [null, 'assyria'], [null, 'persia'], [null, 'alexander'], [null, 'maurya'], [null, 'carthage'], [null, 'roman']], 'Ancient'],
+].map(([id, pairs, region]) => ({ id, pairs, region }));
 function biggestPick(b) {
   const steps = [];
   for (const [country, tid] of b.pairs) {
     const T = topicById(tid);
+    if (!country) { steps.push({ kind: 'empire', label: tid === 'russian' ? 'RUSSIAN EMPIRE' : T.label, names: T.names, real_year: T.peak, empire: T.name, country: null }); continue; }
     steps.push({ kind: 'country', label: country.toUpperCase(), names: [country], real_year: 2010, country });
     steps.push({ kind: 'empire', label: T.label, names: T.names, real_year: T.peak, empire: T.name, country });
   }
-  return { topic: { id: b.id, label: 'COUNTRIES & THEIR BIGGEST EMPIRE', name: 'countries and their biggest empires', names: [] }, angle: 'biggest', years: steps.map((_, i) => i), steps };
+  const label = b.region ? `${b.region.toUpperCase()} EMPIRES AT THEIR PEAK` : 'COUNTRIES & THEIR BIGGEST EMPIRE';
+  return { topic: { id: b.id, label, name: b.region ? `${b.region.toLowerCase()} empires at their greatest extent` : 'countries and their biggest empires', names: [], region: b.region || null }, angle: 'biggest', years: steps.map((_, i) => i), steps };
 }
 function biggestTurn() {
   const done = new Set(readHistory().map(h => h.topic));
   const left = BIGGEST.filter(b => !done.has(b.id) && b.pairs.every(([, t]) => topicById(t)));
   if (!left.length) return null;
   const h = new Date().getUTCHours(); // the 08:50 MY slot runs at 00:50 UTC
-  return process.env.FORCE_BIGGEST === '1' || h === 0 || h === 1 ? biggestPick(left[0]) : null;
+  // 4 Dec: Biggest #1 922 views in 39 h, #2 448 in 15 h, ahead of Made in Germany 195 / South Korea 42 and versus
+  // (303 / 41), so the 12:50 MY slot (04:50 UTC) also gets one while sets are left; Made-in is the fallback.
+  return process.env.FORCE_BIGGEST === '1' || [0, 1, 4, 5].includes(h) ? biggestPick(left[0]) : null;
 }
 
 function pickTopic(wanted) {
-  if (wanted && String(wanted).toLowerCase().startsWith('big_')) { const b = BIGGEST.find(x => x.id === String(wanted).toLowerCase()); if (b) return biggestPick(b); }
+  if (wanted && /^(big|ext)_/.test(String(wanted).toLowerCase())) { const b = BIGGEST.find(x => x.id === String(wanted).toLowerCase()); if (b) return biggestPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
-  if (!wanted) { const b = brandTurn() || versusTurn() || biggestTurn(); if (b) return b; }
+  if (!wanted) { const b = biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
@@ -250,7 +260,29 @@ Write:
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
 
+function extentPrompt(p) {
+  const n = p.steps.length, R = p.topic.region;
+  const list = p.steps.map((s, i) => `  map ${i + 1}: ${s.empire} at its greatest extent, around ${yearText(s.real_year)}`).join('\n');
+  return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps.
+This Short is "${R} Empires at Their Greatest Extent": one empire after another, each shown in RED at its peak. The maps, in order:
+${list}
+Write:
+- "lines": exactly ${n + 1} narration lines, one per map in order, plus one extra closing line.
+  * Line 1 opens with a short hook, then names the first empire, e.g. "These ${R.toLowerCase()} empires once ruled huge parts of the world. First, ..." (do not copy).
+  * Each line names its empire, its peak year and one vivid true fact about how far it reached (a famous ruler, capital or border).
+  * The closing line asks which empire was the greatest and to say it in the comments.
+  * 9 to 16 words per line. ${Math.round((n + 1) * 11)} to ${Math.round((n + 1) * 14)} words in total. Simple, vivid English.
+  * Never give area, population or other numbers except well-known years. Neutral tone: no praise of conquest, no insults to any nation, religion or people.
+- "scenes": exactly ${n} objects in order: {"markers": [at most 1 capital of that empire, {"name": "short name", "lat": number, "lon": number}], "arrow": null}.
+- "hook_text": the on-screen title, exactly "${R.toUpperCase()} EMPIRES AT THEIR PEAK".
+- "title": YouTube title under 70 characters with 1 emoji at the end, e.g. "${R} Empires at Their Greatest Extent 🗺️". Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences naming the empires, using the phrases "at their greatest extent" and "${R.toLowerCase()} empires history map". Then a blank line, then 4 hashtags (#history #maps #shorts #empires).
+- "tags": 10 to 14 search tags, including "${R.toLowerCase()} empires at their greatest extent", "history of ${R.toLowerCase()} empires", "${R.toLowerCase()} empires history map", "biggest empires in history", and each empire's name with "map".
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
+}
+
 function biggestPrompt(p) {
+  if (p.topic.region) return extentPrompt(p);
   const n = p.steps.length;
   const list = p.steps.map((s, i) => `  map ${i + 1}: ${s.kind === 'country' ? `${s.country} today (its borders in 2010, BLUE)` : `${s.empire} at its peak around ${yearText(s.real_year)} (RED) — the biggest empire tied to ${s.country}`}`).join('\n');
   return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps.
