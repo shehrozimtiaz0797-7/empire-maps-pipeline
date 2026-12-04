@@ -539,11 +539,16 @@ for fi in range(nframes):
         d.text((W / 2 + 4, 1392), lab, font=fb, fill=(0, 0, 0, int(160 * a_ / 255)), anchor="mm")
         text_c(d, (W / 2, 1386), lab, fb, colr + (a_,), stroke=3, sfill=(20, 14, 4, a_))
         text_c(d, (W / 2, 1468), sub, f_cap, (255, 255, 255, a_), stroke=4, sfill=(0, 0, 0, a_))
-        npair = (len(years) + 1) // 2
+        pair_of, j_, prev_ = {}, -1, None
+        for k_ in years:  # a country step starts a new pair; an empire step after an empire step too
+            if steps[k_]["kind"] == "country" or prev_ != "country":
+                j_ += 1
+            pair_of[k_], prev_ = j_, steps[k_]["kind"]
+        npair = j_ + 1
         x0, x1, ty = 330, 750, 1530
         for k in range(npair):
             tx = x0 + (x1 - x0) * k / max(1, npair - 1)
-            on = k <= y_now // 2
+            on = k <= pair_of[y_now]
             d.ellipse((tx - 11, ty - 11, tx + 11, ty + 11), fill=(242, 193, 78, 255) if on else (255, 255, 255, 110), outline=(40, 22, 4), width=2)
     elif VERSUS and t >= INTRO - 0.2:
         yv = y_prev + (y_now - y_prev) * ease((t - st) / 0.9) if t >= INTRO else y_now
@@ -614,7 +619,7 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), "WHICH COUNTRY NEXT?" if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), ("WHICH WAS THE GREATEST?" if BIGGEST and all(sc.get("kind") == "empire" for sc in scenes) else "WHICH COUNTRY NEXT?") if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
         # 3 Dec Studio: 99.3% of viewers are new and subscribers are 0.7% of watch time, so ask for the follow
         a2 = int(255 * ease((t - VEND - 0.7) / 0.5))
