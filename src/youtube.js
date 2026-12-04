@@ -43,6 +43,22 @@ function publishAt() {
   return new Date(t).toISOString();
 }
 
+// 4 Dec: one playlist per format (playlists.json, made with the owner's OK on 3 Dec) so viewers binge the series.
+// Never fails the upload: a playlist error is only logged.
+async function addToPlaylist(token, videoId, angle) {
+  try {
+    const ids = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'playlists.json'), 'utf8'));
+    const key = { rise: 'rise', full: 'rise', fall: 'fall', biggest: 'biggest', versus: 'versus', brands: 'brands' }[angle];
+    if (!key || !ids[key]) return;
+    const r = await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ snippet: { playlistId: ids[key], resourceId: { kind: 'youtube#video', videoId } } }),
+    });
+    log(r.ok ? `Added to playlist '${key}'` : `Playlist add failed HTTP ${r.status}: ${(await r.text()).slice(0, 200)}`);
+  } catch (e) { log(`Playlist add skipped: ${e.message}`); }
+}
+
 async function upload(file, quiz) {
   const token = await accessToken();
   const size = fs.statSync(file).size;
@@ -86,6 +102,7 @@ async function upload(file, quiz) {
   if (!put.ok) throw new Error(`YouTube upload failed HTTP ${put.status}: ${text.slice(0, 400)}`);
   const data = JSON.parse(text);
   log(`Uploaded: https://youtube.com/shorts/${data.id} (${meta.status.privacyStatus}${when ? `, goes public ${when}` : ''})`);
+  await addToPlaylist(token, data.id, quiz.angle);
   return { id: data.id };
 }
 
