@@ -1,5 +1,26 @@
 [
  {
+  "id": "ottoman",
+  "label": "OTTOMAN EMPIRE",
+  "name": "the Ottoman Empire",
+  "names": [
+   "Ottoman Empire",
+   "Ottoman Sultanate"
+  ],
+  "years": [
+   1400,
+   1492,
+   1530,
+   1600,
+   1700,
+   1800,
+   1878,
+   1914,
+   1920
+  ],
+  "peak": 1600
+ },
+ {
   "id": "brazil",
   "label": "BRAZIL",
   "name": "Brazil (from Portuguese colony to the giant of South America)",
@@ -495,27 +516,6 @@
    1960
   ],
   "peak": 1938
- },
- {
-  "id": "ottoman",
-  "label": "OTTOMAN EMPIRE",
-  "name": "the Ottoman Empire",
-  "names": [
-   "Ottoman Empire",
-   "Ottoman Sultanate"
-  ],
-  "years": [
-   1400,
-   1492,
-   1530,
-   1600,
-   1700,
-   1800,
-   1878,
-   1914,
-   1920
-  ],
-  "peak": 1600
  },
  {
   "id": "roman",
