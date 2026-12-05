@@ -104,6 +104,10 @@ const BIGGEST = [
   ['ext_asia', [[null, 'mongol'], [null, 'qing'], [null, 'mughal'], [null, 'timurid'], [null, 'japan'], [null, 'khmer'], [null, 'maurya']], 'Asian'],
   ['ext_mideast_africa', [[null, 'persia'], [null, 'caliphates'], [null, 'ottoman'], [null, 'mamluk'], [null, 'carthage'], [null, 'mali'], [null, 'songhai']], 'Middle Eastern and African'],
   ['ext_ancient', [[null, 'egypt_ancient'], [null, 'assyria'], [null, 'persia'], [null, 'alexander'], [null, 'maurya'], [null, 'carthage'], [null, 'roman']], 'Ancient'],
+  // 5 Dec: Biggest #3 814 views in 15 h (best of all new Shorts), so more sets
+  ['ext_india', [[null, 'maurya'], [null, 'chola'], [null, 'delhi'], [null, 'vijayanagara'], [null, 'mughal'], [null, 'maratha']], 'Indian'],
+  ['ext_medieval', [[null, 'carolingian'], [null, 'byzantine'], [null, 'kievan_rus'], [null, 'holy_roman'], [null, 'golden_horde'], [null, 'mamluk'], [null, 'venice']], 'Medieval'],
+  ['ext_colonial', [[null, 'spanish'], [null, 'portuguese'], [null, 'dutch'], [null, 'french'], [null, 'germany'], [null, 'italy'], [null, 'japan']], 'Colonial'],
 ].map(([id, pairs, region]) => ({ id, pairs, region }));
 function biggestPick(b) {
   const steps = [];
