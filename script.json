@@ -1,0 +1,165 @@
+{
+  "topic": {
+    "id": "vs_mughal_safavid",
+    "label": "MUGHAL EMPIRE",
+    "name": "the Mughal Empire and the Safavid Empire",
+    "names": [
+      "Mughal Empire"
+    ]
+  },
+  "topic2": {
+    "id": "safavid",
+    "label": "SAFAVID EMPIRE",
+    "names": [
+      "Safavid Empire"
+    ]
+  },
+  "angle": "versus",
+  "years": [
+    1530,
+    1600,
+    1650,
+    1700,
+    1715
+  ],
+  "mode": "versus",
+  "lines": [
+    "By 1530, Babur established the Mughal Empire, while the Safavids consolidated control across neighboring Persia.",
+    "By 1600, Akbar expanded Mughal rule southward, having secured strategic Kandahar from the Safavids.",
+    "By 1650, Mughal emperor Shah Jahan repeatedly besieged Kandahar, but Safavid defenses stubbornly held the fortress.",
+    "By 1700, Aurangzeb pushed Mughal borders deep into southern India, eclipsing blue Safavid lands in size.",
+    "By 1715, internal rebellions and Afghan uprisings began fracturing both mighty dynasties along their frontier.",
+    "The Mughals held vastly more land before both collapsed. Which imperial rivalry should we map next?"
+  ],
+  "scenes": [
+    {
+      "year": 1530,
+      "markers": [
+        {
+          "name": "Agra",
+          "lat": 27.1767,
+          "lon": 78.0081
+        },
+        {
+          "name": "Tabriz",
+          "lat": 38.08,
+          "lon": 46.2919
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1600,
+      "markers": [
+        {
+          "name": "Isfahan",
+          "lat": 32.6546,
+          "lon": 51.668
+        },
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 32.6546,
+          "lon": 51.668
+        },
+        "to": {
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      }
+    },
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Delhi",
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        "to": {
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      }
+    },
+    {
+      "year": 1700,
+      "markers": [
+        {
+          "name": "Delhi",
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        {
+          "name": "Golconda",
+          "lat": 17.3833,
+          "lon": 78.4011
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        "to": {
+          "lat": 17.3833,
+          "lon": 78.4011
+        }
+      }
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        },
+        {
+          "name": "Isfahan",
+          "lat": 32.6546,
+          "lon": 51.668
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1715,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "hook_text": "MUGHAL EMPIRE VS SAFAVID EMPIRE",
+  "title": "Mughal Empire vs Safavid Empire: Who Controlled More? ⚔️",
+  "description": "Watch the Mughal Empire vs Safavid Empire expansion map as these two gunpowder empires battle for territory across Asia. See how their borders shifted through centuries of conflict and imperial rivalry.\n\n#history #maps #shorts #mughalempire\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.",
+  "tags": [
+    "Mughal vs Safavid",
+    "Mughal Empire expansion map",
+    "Safavid Empire expansion map",
+    "asian empires history map",
+    "biggest empires in history",
+    "empire map",
+    "mughal empire",
+    "safavid empire",
+    "history maps",
+    "animated history map",
+    "persia vs mughal",
+    "aurangzeb"
+  ]
+}

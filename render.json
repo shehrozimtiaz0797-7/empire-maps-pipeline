@@ -1,0 +1,167 @@
+{
+  "topic": {
+    "id": "vs_mughal_safavid",
+    "label": "MUGHAL EMPIRE",
+    "name": "the Mughal Empire and the Safavid Empire",
+    "names": [
+      "Mughal Empire"
+    ]
+  },
+  "topic2": {
+    "id": "safavid",
+    "label": "SAFAVID EMPIRE",
+    "names": [
+      "Safavid Empire"
+    ]
+  },
+  "scenes": [
+    {
+      "year": 1530,
+      "markers": [
+        {
+          "name": "Agra",
+          "lat": 27.1767,
+          "lon": 78.0081
+        },
+        {
+          "name": "Tabriz",
+          "lat": 38.08,
+          "lon": 46.2919
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1600,
+      "markers": [
+        {
+          "name": "Isfahan",
+          "lat": 32.6546,
+          "lon": 51.668
+        },
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 32.6546,
+          "lon": 51.668
+        },
+        "to": {
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      }
+    },
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Delhi",
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        "to": {
+          "lat": 31.6289,
+          "lon": 65.7372
+        }
+      }
+    },
+    {
+      "year": 1700,
+      "markers": [
+        {
+          "name": "Delhi",
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        {
+          "name": "Golconda",
+          "lat": 17.3833,
+          "lon": 78.4011
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 28.6139,
+          "lon": 77.209
+        },
+        "to": {
+          "lat": 17.3833,
+          "lon": 78.4011
+        }
+      }
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Kandahar",
+          "lat": 31.6289,
+          "lon": 65.7372
+        },
+        {
+          "name": "Isfahan",
+          "lat": 32.6546,
+          "lon": 51.668
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1715,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "lines": [
+    "By 1530, Babur established the Mughal Empire, while the Safavids consolidated control across neighboring Persia.",
+    "By 1600, Akbar expanded Mughal rule southward, having secured strategic Kandahar from the Safavids.",
+    "By 1650, Mughal emperor Shah Jahan repeatedly besieged Kandahar, but Safavid defenses stubbornly held the fortress.",
+    "By 1700, Aurangzeb pushed Mughal borders deep into southern India, eclipsing blue Safavid lands in size.",
+    "By 1715, internal rebellions and Afghan uprisings began fracturing both mighty dynasties along their frontier.",
+    "The Mughals held vastly more land before both collapsed. Which imperial rivalry should we map next?"
+  ],
+  "hook_text": "MUGHAL EMPIRE VS SAFAVID EMPIRE",
+  "mode": "versus",
+  "line_starts": [
+    1.55,
+    10.411957999999998,
+    18.354938,
+    26.689833,
+    34.734875,
+    42.795354
+  ],
+  "line_ends": [
+    8.835667,
+    16.207479,
+    24.926104000000002,
+    32.509583,
+    40.823,
+    48.470854
+  ],
+  "total": 50.670854000000006,
+  "intro": 1.6,
+  "voice_end": 48.470854,
+  "font_serif": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Lora-Variable.ttf",
+  "font_bold": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Bold.ttf",
+  "font_medium": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Medium.ttf",
+  "data_dir": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/data",
+  "ffmpeg": "ffmpeg",
+  "out": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-05_22-56_vs-mughal-safavid-versus/silent.mp4",
+  "seed": 92540
+}
