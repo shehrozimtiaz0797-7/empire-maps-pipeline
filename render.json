@@ -1,0 +1,161 @@
+{
+  "topic": {
+    "id": "vs_qing_russian",
+    "label": "QING EMPIRE",
+    "name": "the Qing Empire and Russia",
+    "names": [
+      "Manchu Empire",
+      "Qing Empire"
+    ]
+  },
+  "topic2": {
+    "id": "russian",
+    "label": "RUSSIAN EMPIRE",
+    "names": [
+      "Grand Duchy of Moscow",
+      "Tsardom of Muscovy",
+      "Russian Empire"
+    ]
+  },
+  "scenes": [
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Albazin",
+          "lat": 53.38,
+          "lon": 124.08
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9,
+          "lon": 116.4
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Nerchinsk",
+          "lat": 51.98,
+          "lon": 116.58
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1783,
+      "markers": [
+        {
+          "name": "Sevastopol",
+          "lat": 44.61,
+          "lon": 33.52
+        },
+        {
+          "name": "Kashgar",
+          "lat": 39.47,
+          "lon": 75.99
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1815,
+      "markers": [
+        {
+          "name": "Moscow",
+          "lat": 55.75,
+          "lon": 37.61
+        },
+        {
+          "name": "Paris",
+          "lat": 48.85,
+          "lon": 2.35
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 48.85,
+          "lon": 2.35
+        },
+        "to": {
+          "lat": 55.75,
+          "lon": 37.61
+        }
+      }
+    },
+    {
+      "year": 1880,
+      "markers": [
+        {
+          "name": "Vladivostok",
+          "lat": 43.12,
+          "lon": 131.89
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9,
+          "lon": 116.4
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1914,
+      "markers": [
+        {
+          "name": "St. Petersburg",
+          "lat": 59.93,
+          "lon": 30.31
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1914,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "lines": [
+    "Two massive Eurasian powers clash along the Amur River to claim control over northern Asia.",
+    "By 1715, the Treaty of Nerchinsk secured Qing borders and temporarily halted Russian southward advances.",
+    "By 1783, Emperor Qianlong expanded Qing territory, while Catherine the Great expanded Russia southward.",
+    "By 1815, Russia defeated Napoleon, establishing dominance in Europe while eyeing further expansion eastward.",
+    "By 1880, a weakened Qing dynasty ceded Outer Manchuria and Amur lands to Russia.",
+    "By 1914, Imperial Russia had built a colossal empire spanning from Europe to the Pacific.",
+    "Russia emerged as the larger empire, but which great historical rivalry should we map next?"
+  ],
+  "hook_text": "QING EMPIRE VS RUSSIAN EMPIRE",
+  "mode": "versus",
+  "line_starts": [
+    1.55,
+    8.238624999999999,
+    16.027937,
+    23.661208000000002,
+    31.328063,
+    37.588146,
+    44.392458000000005
+  ],
+  "line_ends": [
+    7.350208,
+    15.201103999999999,
+    22.784042000000003,
+    30.510229000000002,
+    36.745646,
+    43.554437,
+    50.033208
+  ],
+  "total": 52.233208000000005,
+  "intro": 1.6,
+  "voice_end": 50.033208,
+  "font_serif": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Lora-Variable.ttf",
+  "font_bold": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Bold.ttf",
+  "font_medium": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Medium.ttf",
+  "data_dir": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/data",
+  "ffmpeg": "ffmpeg",
+  "out": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-06_22-59_vs-qing-russian-versus/silent.mp4",
+  "seed": 65155
+}

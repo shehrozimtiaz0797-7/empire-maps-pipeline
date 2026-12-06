@@ -1,0 +1,157 @@
+{
+  "topic": {
+    "id": "vs_qing_russian",
+    "label": "QING EMPIRE",
+    "name": "the Qing Empire and Russia",
+    "names": [
+      "Manchu Empire",
+      "Qing Empire"
+    ]
+  },
+  "topic2": {
+    "id": "russian",
+    "label": "RUSSIAN EMPIRE",
+    "names": [
+      "Grand Duchy of Moscow",
+      "Tsardom of Muscovy",
+      "Russian Empire"
+    ]
+  },
+  "angle": "versus",
+  "years": [
+    1650,
+    1715,
+    1783,
+    1815,
+    1880,
+    1914
+  ],
+  "mode": "versus",
+  "lines": [
+    "Two massive Eurasian powers clash along the Amur River to claim control over northern Asia.",
+    "By 1715, the Treaty of Nerchinsk secured Qing borders and temporarily halted Russian southward advances.",
+    "By 1783, Emperor Qianlong expanded Qing territory, while Catherine the Great expanded Russia southward.",
+    "By 1815, Russia defeated Napoleon, establishing dominance in Europe while eyeing further expansion eastward.",
+    "By 1880, a weakened Qing dynasty ceded Outer Manchuria and Amur lands to Russia.",
+    "By 1914, Imperial Russia had built a colossal empire spanning from Europe to the Pacific.",
+    "Russia emerged as the larger empire, but which great historical rivalry should we map next?"
+  ],
+  "scenes": [
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Albazin",
+          "lat": 53.38,
+          "lon": 124.08
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9,
+          "lon": 116.4
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Nerchinsk",
+          "lat": 51.98,
+          "lon": 116.58
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1783,
+      "markers": [
+        {
+          "name": "Sevastopol",
+          "lat": 44.61,
+          "lon": 33.52
+        },
+        {
+          "name": "Kashgar",
+          "lat": 39.47,
+          "lon": 75.99
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1815,
+      "markers": [
+        {
+          "name": "Moscow",
+          "lat": 55.75,
+          "lon": 37.61
+        },
+        {
+          "name": "Paris",
+          "lat": 48.85,
+          "lon": 2.35
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 48.85,
+          "lon": 2.35
+        },
+        "to": {
+          "lat": 55.75,
+          "lon": 37.61
+        }
+      }
+    },
+    {
+      "year": 1880,
+      "markers": [
+        {
+          "name": "Vladivostok",
+          "lat": 43.12,
+          "lon": 131.89
+        },
+        {
+          "name": "Beijing",
+          "lat": 39.9,
+          "lon": 116.4
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1914,
+      "markers": [
+        {
+          "name": "St. Petersburg",
+          "lat": 59.93,
+          "lon": 30.31
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1914,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "hook_text": "QING EMPIRE VS RUSSIAN EMPIRE",
+  "title": "Qing Empire vs Russian Empire: The Clash for Asia ⚔️",
+  "description": "The Qing Empire and Russian Empire expansion map reveals how these two super powers competed across Asia. Compare their land mass growth from the seventeenth century to the First World War.\n\n#history #maps #shorts #qing\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.",
+  "tags": [
+    "Qing Empire vs Russian Empire",
+    "Qing Empire expansion map",
+    "Russian Empire expansion map",
+    "asian empires history map",
+    "biggest empires in history",
+    "empire map",
+    "qing dynasty history",
+    "russian empire history",
+    "animated history map",
+    "world history shorts",
+    "map comparison"
+  ]
+}

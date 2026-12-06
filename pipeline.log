@@ -1,0 +1,16 @@
+[2026-12-06 14:50:47] Topic: the Qing Empire and Russia (versus: 1650, 1715, 1783, 1815, 1880, 1914)
+[2026-12-06 14:59:11] Fact-check changed 2 line(s)
+[2026-12-06 14:59:25] Voice ready (Charon, 48.4s, line pauses found: 6/6)
+[2026-12-06 14:59:25] Drawing map video (52.2s)...
+[2026-12-06 15:07:24] Video ready: /home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-06_22-59_vs-qing-russian-versus/final.mp4
+[2026-12-06 15:07:26] Uploaded: https://youtube.com/shorts/HmLjKLP7W7E (private, goes public 2026-12-06T21:00:00.000Z)
+[2026-12-06 15:07:26] Playlist add failed HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "errors": [
+      {
+        "message": "Insufficient Permission",
+        "domain": "global",
+    
+[2026-12-06 15:07:26] Done: "Qing Empire vs Russian Empire: The Clash for Asia ⚔️" https://youtube.com/shorts/HmLjKLP7W7E
