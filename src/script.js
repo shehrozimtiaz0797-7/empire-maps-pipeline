@@ -108,6 +108,11 @@ const BIGGEST = [
   ['ext_india', [[null, 'maurya'], [null, 'chola'], [null, 'delhi'], [null, 'vijayanagara'], [null, 'mughal'], [null, 'maratha']], 'Indian'],
   ['ext_medieval', [[null, 'carolingian'], [null, 'byzantine'], [null, 'kievan_rus'], [null, 'holy_roman'], [null, 'golden_horde'], [null, 'mamluk'], [null, 'venice']], 'Medieval'],
   ['ext_colonial', [[null, 'spanish'], [null, 'portuguese'], [null, 'dutch'], [null, 'french'], [null, 'germany'], [null, 'italy'], [null, 'japan']], 'Colonial'],
+  // 6 Dec: biggest-style still best (#5 812 views in 16 h, #3 854 in 39 h); 6 sets were left (~3 days), so 4 more region sets
+  ['ext_africa', [[null, 'egypt_ancient'], [null, 'carthage'], [null, 'axum'], [null, 'ghana_empire'], [null, 'mali'], [null, 'songhai'], [null, 'mamluk']], 'African'],
+  ['ext_steppe', [[null, 'mongol'], [null, 'golden_horde'], [null, 'timurid'], [null, 'khazar']], 'Steppe Nomad'],
+  ['ext_sea', [[null, 'portuguese'], [null, 'spanish'], [null, 'dutch'], [null, 'venice'], [null, 'srivijaya'], [null, 'japan']], 'Sea'],
+  ['ext_1914', [[null, 'russian'], [null, 'french'], [null, 'germany'], [null, 'austria'], [null, 'ottoman'], [null, 'japan'], [null, 'italy']], 'World War Era'],
 ].map(([id, pairs, region]) => ({ id, pairs, region }));
 function biggestPick(b) {
   const steps = [];
