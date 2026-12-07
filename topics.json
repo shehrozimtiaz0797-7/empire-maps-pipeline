@@ -1,5 +1,21 @@
 [
  {
+  "id": "golden_horde",
+  "label": "GOLDEN HORDE",
+  "name": "the Golden Horde",
+  "names": [
+   "Khanate of the Golden Horde",
+   "Golden Horde"
+  ],
+  "years": [
+   1279,
+   1300,
+   1492,
+   1500
+  ],
+  "peak": 1300
+ },
+ {
   "id": "ottoman",
   "label": "OTTOMAN EMPIRE",
   "name": "the Ottoman Empire",
@@ -398,22 +414,6 @@
    900
   ],
   "peak": 500
- },
- {
-  "id": "golden_horde",
-  "label": "GOLDEN HORDE",
-  "name": "the Golden Horde",
-  "names": [
-   "Khanate of the Golden Horde",
-   "Golden Horde"
-  ],
-  "years": [
-   1279,
-   1300,
-   1492,
-   1500
-  ],
-  "peak": 1300
  },
  {
   "id": "ghana_empire",
