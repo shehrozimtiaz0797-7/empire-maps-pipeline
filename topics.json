@@ -1,5 +1,25 @@
 [
  {
+  "id": "persia",
+  "label": "PERSIA",
+  "name": "the empires of Persia (the Achaemenids, Parthians, Sasanians, Safavids and Qajar Persia)",
+  "names": [
+   "Achaemenid Empire",
+   "Parthian Empire",
+   "Sasanian Empire",
+   "Safavid Empire",
+   "Persia"
+  ],
+  "years": [
+   -500,
+   -1,
+   600,
+   1600,
+   1800
+  ],
+  "peak": -500
+ },
+ {
   "id": "golden_horde",
   "label": "GOLDEN HORDE",
   "name": "the Golden Horde",
@@ -153,26 +173,6 @@
    1530
   ],
   "peak": 1530
- },
- {
-  "id": "persia",
-  "label": "PERSIA",
-  "name": "the empires of Persia (the Achaemenids, Parthians, Sasanians, Safavids and Qajar Persia)",
-  "names": [
-   "Achaemenid Empire",
-   "Parthian Empire",
-   "Sasanian Empire",
-   "Safavid Empire",
-   "Persia"
-  ],
-  "years": [
-   -500,
-   -1,
-   600,
-   1600,
-   1800
-  ],
-  "peak": -500
  },
  {
   "id": "alexander",
