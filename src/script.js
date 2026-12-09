@@ -101,6 +101,10 @@ const BIGGEST = [
   // added 3 Dec after big_1 got 430 views in its first ~15 h (best new Short that day): famous countries first
   ['big_5', [['Russia', 'russian'], ['China', 'qing'], ['Germany', 'holy_roman'], ['Thailand', 'siam']]],
   ['big_6', [['India', 'mughal'], ['Saudi Arabia', 'caliphates'], ['Mali', 'mali'], ['Lithuania', 'poland']]],
+  // 9 Dec: 'countries' sets keep winning (big_6 847) while regional sets collapsed (Ancient 74, India 47 after ~1 day).
+  // Land checked in historical-basemaps on 9 Dec: Greece x23 (Byzantine 600), Syria x8.7 (Umayyad capital Damascus),
+  // Hungary x6.8 (Austria-Hungary 1914), Ecuador x8.9 (Inca, northern capital Quito).
+  ['big_7', [['Greece', 'byzantine'], ['Syria', 'caliphates'], ['Hungary', 'austria'], ['Ecuador', 'inca']]],
   // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
   // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
   ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],
@@ -112,11 +116,9 @@ const BIGGEST = [
   ['ext_medieval', [[null, 'carolingian'], [null, 'byzantine'], [null, 'kievan_rus'], [null, 'holy_roman'], [null, 'golden_horde'], [null, 'mamluk'], [null, 'venice']], 'Medieval'],
   // 9 Dec: regional sets are weaker than the 'countries' sets (European 535, Asian 127, Middle East & African 75),
   // so the sets with the most famous empires go first and the least known (Africa, Steppe) last.
+  // 9 Dec 16:30 MY: regional sets now flop (Ancient 74, India 47), so the unused ones (Colonial, Sea, African, Steppe)
+  // were removed; without a 'countries' set the biggest slots fall back to Made-in / the normal picker.
   ['ext_1914', [[null, 'russian'], [null, 'french'], [null, 'germany'], [null, 'austria'], [null, 'ottoman'], [null, 'japan'], [null, 'italy']], 'World War Era'],
-  ['ext_colonial', [[null, 'spanish'], [null, 'portuguese'], [null, 'dutch'], [null, 'french'], [null, 'germany'], [null, 'italy'], [null, 'japan']], 'Colonial'],
-  ['ext_sea', [[null, 'portuguese'], [null, 'spanish'], [null, 'dutch'], [null, 'venice'], [null, 'srivijaya'], [null, 'japan']], 'Sea'],
-  ['ext_africa', [[null, 'egypt_ancient'], [null, 'carthage'], [null, 'axum'], [null, 'ghana_empire'], [null, 'mali'], [null, 'songhai'], [null, 'mamluk']], 'African'],
-  ['ext_steppe', [[null, 'mongol'], [null, 'golden_horde'], [null, 'timurid'], [null, 'khazar']], 'Steppe Nomad'],
 ].map(([id, pairs, region]) => ({ id, pairs, region }));
 function biggestPick(b) {
   const steps = [];
