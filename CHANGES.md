@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-09 (16:45 MY) Regional "biggest" sets stopped, new countries set big_7
+- Views 9 Dec 16:30 MY: "Countries and Their Biggest Empire" big_6 847, while the regional sets collapsed: Ancient 74,
+  India 47 (~1.5 days), Middle East & African 149, Asian 387. Versus: Ottoman-Spain now 1,049, Holy Roman-French 81.
+- Removed the unused regional sets (Colonial, Sea, African, Steppe). Added big_7: Greece -> Byzantine (x23), Syria ->
+  Umayyad/Abbasid caliphates (x8.7), Hungary -> Austria-Hungary (x6.8), Ecuador -> Inca (x8.9); land checked in
+  historical-basemaps. After big_7 the biggest slots fall back to Made-in / the normal picker until more country sets exist.
+- Tested on branch big7-test (topic big_7, upload off): script + fact-check + render OK.
+
 ## 2026-12-09 (10:40 MY) Famous-first for versus and regional "biggest" sets
 - Data (8 Dec 16:30 MY): versus works only with FAMOUS pairs (Spain-Portugal 700, Ottoman-Spain 834) while lesser-known
   pairs flop (Mughal-Safavid 167, Qing-Russia 72). Regional "empires at their peak" sets are weaker than the
