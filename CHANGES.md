@@ -1,5 +1,18 @@
 # Changes
 
+## 2026-12-09 (10:40 MY) Famous-first for versus and regional "biggest" sets
+- Data (8 Dec 16:30 MY): versus works only with FAMOUS pairs (Spain-Portugal 700, Ottoman-Spain 834) while lesser-known
+  pairs flop (Mughal-Safavid 167, Qing-Russia 72). Regional "empires at their peak" sets are weaker than the
+  "Countries and Their Biggest Empire" sets (817-992): European 535, Asian 127, Middle East & African 75. Falls stay
+  strong (Ottoman 808, Portuguese 814, Holy Roman 699).
+- All 7 rivalries were used up, so one more FAMOUS rivalry: Ottoman Empire vs Habsburg Austria (1700, 1783, 1815, 1914;
+  both > 400,000 km2 in each year, checked in historical-basemaps). Other famous pairs (Rome-Carthage, Rome-Persia,
+  Britain-France) do not have 4+ years with both empires in the map data, so they were not added. When no rivalry is
+  left the 22:50 MY slot falls back to the normal picker (famous falls first).
+- Remaining regional sets reordered, most famous empires first: World War Era (1914), Colonial, Sea, then African and
+  Steppe last.
+- Tested on branch vs-austria-test (topic vs_ottoman_austria, upload off): script + fact-check + render OK.
+
 ## 2026-11-30 (18:20 MY) 4 weak Shorts deleted (owner confirmed in chat: "han karo delete")
 - Deleted from YouTube: UkkyyBtqAt8 (Rome repeat, 9 views), WQC997XsFF4 (Mongol repeat, 9), Bf4IQ0eFJcU (Persia, 8),
   Mh3rcpMNGPA (Carthage, 50). Their history.json entries stay, so these empires are not picked again as "fresh".
