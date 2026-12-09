@@ -1,5 +1,23 @@
 [
  {
+  "id": "ethiopia",
+  "label": "ETHIOPIAN EMPIRE",
+  "name": "the Ethiopian Empire (Abyssinia)",
+  "names": [
+   "Ethiopia"
+  ],
+  "years": [
+   1300,
+   1492,
+   1600,
+   1783,
+   1880,
+   1900,
+   1930
+  ],
+  "peak": 1900
+ },
+ {
   "id": "persia",
   "label": "PERSIA",
   "name": "the empires of Persia (the Achaemenids, Parthians, Sasanians, Safavids and Qajar Persia)",
