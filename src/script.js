@@ -67,6 +67,9 @@ const RIVALS = [
   ['qing', 'russian', [1650, 1715, 1783, 1815, 1880, 1914]],
   ['ottoman', 'spanish', [1492, 1530, 1600, 1700, 1783, 1815]],
   ['holy_roman', 'french', [1492, 1530, 1600, 1650, 1700]],
+  // 9 Dec: versus works only with famous pairs (Spain-Portugal 700, Ottoman-Spain 834 vs Mughal-Safavid 167, Qing-Russia 72).
+  // Ottoman-Habsburg wars: both > 400,000 km2 in each of these years (checked in historical-basemaps on 9 Dec).
+  ['ottoman', 'austria', [1700, 1783, 1815, 1914]],
 ].map(([a, b, years]) => ({ id: `vs_${a}_${b}`, a, b, years }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
@@ -107,12 +110,13 @@ const BIGGEST = [
   // 5 Dec: Biggest #3 814 views in 15 h (best of all new Shorts), so more sets
   ['ext_india', [[null, 'maurya'], [null, 'chola'], [null, 'delhi'], [null, 'vijayanagara'], [null, 'mughal'], [null, 'maratha']], 'Indian'],
   ['ext_medieval', [[null, 'carolingian'], [null, 'byzantine'], [null, 'kievan_rus'], [null, 'holy_roman'], [null, 'golden_horde'], [null, 'mamluk'], [null, 'venice']], 'Medieval'],
+  // 9 Dec: regional sets are weaker than the 'countries' sets (European 535, Asian 127, Middle East & African 75),
+  // so the sets with the most famous empires go first and the least known (Africa, Steppe) last.
+  ['ext_1914', [[null, 'russian'], [null, 'french'], [null, 'germany'], [null, 'austria'], [null, 'ottoman'], [null, 'japan'], [null, 'italy']], 'World War Era'],
   ['ext_colonial', [[null, 'spanish'], [null, 'portuguese'], [null, 'dutch'], [null, 'french'], [null, 'germany'], [null, 'italy'], [null, 'japan']], 'Colonial'],
-  // 6 Dec: biggest-style still best (#5 812 views in 16 h, #3 854 in 39 h); 6 sets were left (~3 days), so 4 more region sets
+  ['ext_sea', [[null, 'portuguese'], [null, 'spanish'], [null, 'dutch'], [null, 'venice'], [null, 'srivijaya'], [null, 'japan']], 'Sea'],
   ['ext_africa', [[null, 'egypt_ancient'], [null, 'carthage'], [null, 'axum'], [null, 'ghana_empire'], [null, 'mali'], [null, 'songhai'], [null, 'mamluk']], 'African'],
   ['ext_steppe', [[null, 'mongol'], [null, 'golden_horde'], [null, 'timurid'], [null, 'khazar']], 'Steppe Nomad'],
-  ['ext_sea', [[null, 'portuguese'], [null, 'spanish'], [null, 'dutch'], [null, 'venice'], [null, 'srivijaya'], [null, 'japan']], 'Sea'],
-  ['ext_1914', [[null, 'russian'], [null, 'french'], [null, 'germany'], [null, 'austria'], [null, 'ottoman'], [null, 'japan'], [null, 'italy']], 'World War Era'],
 ].map(([id, pairs, region]) => ({ id, pairs, region }));
 function biggestPick(b) {
   const steps = [];
