@@ -55,10 +55,12 @@ async function askJSON(prompt, { temperature = 0.9 } = {}) {
 }
 
 // Returns raw 16-bit mono PCM at 24000 Hz.
-async function speak(text, voice) {
+// style: optional director's note (how to say it). The model follows it and does not read it out.
+async function speak(text, voice, style) {
   const model = env('GEMINI_TTS_MODEL', 'gemini-3.8-flash-tts');
+  const said = style ? `${style}\n\n${text}` : text;
   const data = await call(model, {
-    contents: [{ role: 'user', parts: [{ text }] }],
+    contents: [{ role: 'user', parts: [{ text: said }] }],
     generationConfig: {
       responseModalities: ['AUDIO'],
       speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } },
