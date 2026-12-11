@@ -2,8 +2,7 @@
 
 Backup of the Claude scheduled task "Empire Maps playlist sync" (11 Dec 2026). The pipeline's own YouTube
 token cannot add to playlists (HTTP 403), so this uses the Composio YouTube connection through the REST API.
-Secrets: COMPOSIO_API_KEY, COMPOSIO_YT_ACCOUNT (connected account id of the Empire Maps YouTube
-connection, starts with "ca_"), optional COMPOSIO_USER_ID.
+Secret: COMPOSIO_API_KEY. Optional: COMPOSIO_YT_ACCOUNT (default youtube_edea-unprop), COMPOSIO_USER_ID.
 Only adds videos to playlists. Never deletes, never changes privacy, titles or other settings.
 """
 import datetime
@@ -15,7 +14,7 @@ import urllib.request
 
 API = "https://backend.composio.dev/api/v3/tools/execute/"
 KEY = os.environ.get("COMPOSIO_API_KEY", "").strip()
-ACC = os.environ.get("COMPOSIO_YT_ACCOUNT", "").strip()
+ACC = os.environ.get("COMPOSIO_YT_ACCOUNT", "").strip() or "youtube_edea-unprop"  # Empire Maps connection (not secret)
 USER = os.environ.get("COMPOSIO_USER_ID", "").strip()
 FORMAT = {"rise": "rise", "full": "rise", "biggest": "biggest", "versus": "versus", "brands": "brands", "fall": "fall"}
 
@@ -40,7 +39,7 @@ def items(d):
 
 def main():
     if not (KEY and ACC):
-        sys.exit("Missing secrets COMPOSIO_API_KEY / COMPOSIO_YT_ACCOUNT")
+        sys.exit("Missing secret COMPOSIO_API_KEY")
     playlists = json.load(open("playlists.json"))
     history = json.load(open("history.json"))
     since = datetime.datetime.utcnow() - datetime.timedelta(days=7)
