@@ -25,7 +25,30 @@ def load_year(y, data_dir):
         urllib.request.urlretrieve(BASE_URL + year_file(y), tmp)
         os.replace(tmp, path)
     with open(path, encoding="utf-8") as f:
-        return json.load(f)["features"]
+        feats = json.load(f)["features"]
+    for (lon, lat), name in UNNAMED.get(y, []):
+        for ft in feats:
+            pr = ft.get("properties") or {}
+            if not pr.get("NAME") and any(inside(lon, lat, poly[0]) for poly in polygons(ft.get("geometry"))):
+                pr["NAME"] = pr["SUBJECTO"] = name
+    return feats
+
+
+# Countries whose main shape has no name in the border file (11 Dec: Switzerland in 2010 was only a 4-point sliver,
+# so the "Made in Switzerland" map was empty and the run failed). A point inside the shape -> its name.
+UNNAMED = {2010: [((8.2, 46.8), "Switzerland")]}
+
+
+def inside(x, y, ring):
+    """Point-in-polygon (ray casting)."""
+    c = False
+    n = len(ring)
+    for i in range(n):
+        x1, y1 = ring[i]
+        x2, y2 = ring[i - 1]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            c = not c
+    return c
 
 
 def polygons(geom):
