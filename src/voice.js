@@ -47,6 +47,23 @@ async function lineSegments(dryWav, dur, lines) {
   return { segs, snapped, need: lines.length - 1 };
 }
 
+// How the narrator should sound. Shorts are won or lost in the first 2 seconds, so the hook line gets the most energy.
+// Gemini's own prompt layout: notes first, then the TRANSCRIPT, so only the transcript is spoken.
+// (11 Dec test: a plain one-paragraph note was read out loud as part of line 1, so this layout + the check below.)
+// VOICE_STYLE=off sends only the words (the old sound).
+const STYLE = [
+  '# AUDIO PROFILE: The Narrator',
+  'A world-class history documentary trailer narrator. Deep, confident, captivating.',
+  '',
+  '### DIRECTOR\'S NOTES',
+  'Style: gripping and suspenseful, like a movie trailer. A real storyteller, never robotic.',
+  'Hook: hit the first sentence hard, full of intrigue, so the listener stops scrolling.',
+  'Pacing: fast and punchy. Stress names, years and numbers. Build excitement line by line; the last line carries awe.',
+  'Speak ONLY the transcript below. Never read these notes aloud.',
+  '',
+  '#### TRANSCRIPT',
+].join('\n');
+
 let turn = 0;
 async function makeVoice(script, dir, n) {
   if (!env('GEMINI_API_KEY') || env('VOICE', 'on') === 'off') return null;
@@ -54,11 +71,12 @@ async function makeVoice(script, dir, n) {
   const voice = voices[(n + turn++) % voices.length];
   // only the words: one sentence per line, with pauses between lines
   const text = script.lines.map(l => l.replace(/\*/g, '').replace(/([^.!?])$/, '$1.')).join('\n\n...\n\n');
-  try {
-    const pcm = await withRetry('Voice', () => speak(text, voice), { tries: 2, waitMs: 20000, log });
+  const pitch = Number(env('VOICE_PITCH', '0.97')); const pace = Number(env('VOICE_PACE', '1.03'));
+
+  async function build(style) {
+    const pcm = await withRetry('Voice', () => speak(text, voice, style), { tries: 2, waitMs: 20000, log });
     const raw = path.join(dir, 'voice.pcm'); const wav = path.join(dir, 'voice.wav');
     fs.writeFileSync(raw, pcm);
-    const pitch = Number(env('VOICE_PITCH', '0.97')); const pace = Number(env('VOICE_PACE', '1.03'));
     await run(FFMPEG(), ['-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', raw, '-af',
       `${TRIM},asetrate=${Math.round(24000 * pitch)},aresample=48000,atempo=${(pace / pitch).toFixed(4)},` +
       'highpass=f=70,equalizer=f=120:t=q:w=1:g=3,equalizer=f=3000:t=q:w=1.2:g=2,' +
@@ -72,8 +90,30 @@ async function makeVoice(script, dir, n) {
     const dur = await duration(wav);
     const found = await lineSegments(dry, dur, script.lines);
     fs.rmSync(dry, { force: true });
-    log(`Voice ready (${voice}, ${dur.toFixed(1)}s, line pauses found: ${found.snapped}/${found.need})`);
-    return { file: wav, dur, segments: found.segs };
+    return { file: wav, dur, found };
+  }
+
+  // Was the note read out? Then line 1 is far longer than its words need (speed taken from the other lines).
+  function noteSpoken(v) {
+    const segs = v.found.segs; const ch = script.lines.map(l => l.replace(/\*/g, '').length);
+    if (segs.length < 3) return false;
+    const restDur = segs.slice(1).reduce((x, s) => x + s.end - s.start, 0);
+    const restCh = ch.slice(1).reduce((x, y) => x + y, 0);
+    const want = ch[0] * restDur / Math.max(1, restCh);
+    return segs[0].end - segs[0].start > want * 2 + 1.5;
+  }
+
+  try {
+    const st = env('VOICE_STYLE', '') === 'off' ? '' : (env('VOICE_STYLE', '') || STYLE);
+    let v = await build(st);
+    let note = '';
+    if (st && noteSpoken(v)) {
+      log(`Voice: line 1 too long (${(v.found.segs[0].end - v.found.segs[0].start).toFixed(1)}s), the style note was spoken; plain voice instead`);
+      v = await build('');
+      note = ', plain';
+    }
+    log(`Voice ready (${voice}${note}${st && !note ? ', styled' : ''}, ${v.dur.toFixed(1)}s, line pauses found: ${v.found.snapped}/${v.found.need}, line 1: ${(v.found.segs[0].end - v.found.segs[0].start).toFixed(1)}s)`);
+    return { file: v.file, dur: v.dur, segments: v.found.segs };
   } catch (e) {
     log(`Voice failed: ${String(e.message).slice(0, 200)}`);
     return null;
