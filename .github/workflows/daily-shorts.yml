@@ -59,7 +59,9 @@ jobs:
       # documentary voices, one per video in turn
       GEMINI_TTS_VOICE: Charon,Orus
       VOICE_PITCH: "0.97"
-      VOICE_PACE: "1.06"
+      VOICE_PACE: "1.03"
+      # owner 11 Dec: the old plain voice is better (no trailer-style notes)
+      VOICE_STYLE: "off"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
