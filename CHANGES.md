@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-11 (23:00 MY) Voice back to the old one
+- Owner listened to the trailer-style test and prefers the old voice. daily-shorts.yml: VOICE_STYLE "off" (only the
+  words are sent, exactly as before) and VOICE_PACE back to 1.03. The Switzerland map fix stays.
+
 ## 2026-12-11 (22:55 MY) More gripping narrator voice + Made in Switzerland fix
 - Owner asked (11 Dec): make the voice attract and hook every viewer.
 - The Gemini TTS request now carries director's notes (src/voice.js STYLE): trailer-style storyteller, first line hit
