@@ -65,9 +65,29 @@ def _connect():
         pass
 
 
+_ready = set()
+# A fresh MCP session only "sees" a toolkit after COMPOSIO_SEARCH_TOOLS has looked it up once.
+_USE_CASE = {"YOUTUBE": "add a video to a YouTube playlist",
+             "FACEBOOK": "publish a reel video on a Facebook page",
+             "INSTAGRAM": "publish a reel video on Instagram"}
+
+
+def _prepare(slug):
+    kit = slug.split("_", 1)[0]
+    if kit in _ready:
+        return
+    _rpc("tools/call", {"name": "COMPOSIO_SEARCH_TOOLS", "arguments": {
+        "queries": [{"use_case": _USE_CASE.get(kit, slug.lower().replace("_", " "))}]}})
+    _ready.add(kit)
+
+
 def _first_result(obj):
     """Dig the single tool's {successful, data, error} out of the multi-execute answer."""
     if isinstance(obj, dict):
+        if "tool_slug" in obj and "error" in obj and "successful" not in obj:
+            return {"successful": False, "data": obj.get("response") or obj.get("data"), "error": obj["error"]}
+        if "tool_slug" in obj and "response" in obj:
+            return _first_result(obj["response"]) or obj["response"]
         if "successful" in obj and ("data" in obj or "error" in obj) and "results" not in obj:
             inner = obj.get("data")
             if isinstance(inner, dict) and "results" in inner:
@@ -91,6 +111,7 @@ def run(slug, account, args, tries=3):
     for a in range(tries):
         try:
             _connect()
+            _prepare(slug)
             msg = _rpc("tools/call", {"name": "COMPOSIO_MULTI_EXECUTE_TOOL", "arguments": {
                 "tools": [{"tool_slug": slug, "arguments": args, "account": account}],
                 "sync_response_to_workbench": False, "memory": {},
@@ -119,9 +140,11 @@ def run(slug, account, args, tries=3):
             if e.code in (401, 403):
                 return out
             _session["id"] = None
+            _ready.clear()
         except Exception as e:  # network hiccup
             out = {"successful": False, "error": repr(e)}
             _session["id"] = None
+            _ready.clear()
         if out["successful"]:
             return out
         err = str(out.get("error"))
