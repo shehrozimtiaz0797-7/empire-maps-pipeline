@@ -29,7 +29,7 @@ def items(d):
 
 
 def main():
-    if not (KEY and ACC):
+    if not KEY:
         sys.exit("Missing secret COMPOSIO_API_KEY")
     playlists = json.load(open("playlists.json"))
     history = json.load(open("history.json"))
