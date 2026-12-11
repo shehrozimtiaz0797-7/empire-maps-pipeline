@@ -175,6 +175,6 @@ def connect_links(toolkits):
     res = json.loads(txt).get("data", {}).get("results", {})
     out = {}
     for kit, r in res.items():
-        active = [a for a in r.get("accounts", []) if a.get("status") == "ACTIVE"]
+        active = [a for a in r.get("accounts", []) if str(a.get("status", "")).upper() == "ACTIVE"]
         out[kit] = {"active": [a.get("id") for a in active], "link": r.get("redirect_url")}
     return out
