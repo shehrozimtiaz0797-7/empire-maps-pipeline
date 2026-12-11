@@ -12,7 +12,6 @@ import sys
 import urllib.error
 import urllib.request
 
-API = "https://backend.composio.dev/api/v3/tools/execute/"
 KEY = os.environ.get("COMPOSIO_API_KEY", "").strip()
 ACC = os.environ.get("COMPOSIO_YT_ACCOUNT", "").strip() or "youtube_edea-unprop"  # Empire Maps connection (not secret)
 USER = os.environ.get("COMPOSIO_USER_ID", "").strip()
@@ -20,16 +19,8 @@ FORMAT = {"rise": "rise", "full": "rise", "biggest": "biggest", "versus": "versu
 
 
 def run(slug, args):
-    body = {"connected_account_id": ACC, "arguments": args}
-    if USER:
-        body["user_id"] = USER
-    req = urllib.request.Request(API + slug, data=json.dumps(body).encode(), method="POST",
-                                 headers={"x-api-key": KEY, "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return json.loads(r.read().decode())
-    except urllib.error.HTTPError as e:
-        return {"successful": False, "error": f"HTTP {e.code}: {e.read().decode()[:300]}"}
+    from composio_mcp import run as mcp_run  # Composio MCP with the ck_ consumer key
+    return mcp_run(slug, ACC, args)
 
 
 def items(d):
