@@ -76,8 +76,20 @@ def _prepare(slug):
     kit = slug.split("_", 1)[0]
     if kit in _ready:
         return
-    _rpc("tools/call", {"name": "COMPOSIO_SEARCH_TOOLS", "arguments": {
+    msg = _rpc("tools/call", {"name": "COMPOSIO_SEARCH_TOOLS", "arguments": {
         "queries": [{"use_case": _USE_CASE.get(kit, slug.lower().replace("_", " "))}]}})
+    try:
+        txt = "".join(c.get("text", "") for c in msg["result"]["content"])
+        st = json.loads(txt).get("data", {}).get("toolkit_connection_statuses", [])
+        for s in st:
+            print("  composio:", s.get("toolkit"), "active" if s.get("has_active_connection") else "NOT connected",
+                  [a.get("id") for a in s.get("accounts", [])])
+        if not any(s.get("has_active_connection") for s in st if s.get("toolkit", "").upper() == kit):
+            msg2 = _rpc("tools/call", {"name": "COMPOSIO_MANAGE_CONNECTIONS", "arguments": {"toolkits": [kit.lower()]}})
+            txt2 = "".join(c.get("text", "") for c in msg2["result"]["content"])
+            print("  composio connections:", txt2[:600])
+    except Exception as e:
+        print("  composio lookup note:", repr(e)[:200])
     _ready.add(kit)
 
 
