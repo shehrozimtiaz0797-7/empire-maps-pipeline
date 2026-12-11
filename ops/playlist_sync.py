@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 
 KEY = os.environ.get("COMPOSIO_API_KEY", "").strip()
-ACC = os.environ.get("COMPOSIO_YT_ACCOUNT", "").strip() or "youtube_edea-unprop"  # Empire Maps connection (not secret)
+ACC = os.environ.get("COMPOSIO_YT_ACCOUNT", "").strip()  # optional; default = the YouTube connection under the key
 USER = os.environ.get("COMPOSIO_USER_ID", "").strip()
 FORMAT = {"rise": "rise", "full": "rise", "biggest": "biggest", "versus": "versus", "brands": "brands", "fall": "fall"}
 
