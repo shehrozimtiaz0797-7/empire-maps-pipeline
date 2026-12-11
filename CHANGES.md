@@ -1,5 +1,18 @@
 # Changes
 
+## 2026-12-11 (22:55 MY) More gripping narrator voice + Made in Switzerland fix
+- Owner asked (11 Dec): make the voice attract and hook every viewer.
+- The Gemini TTS request now carries director's notes (src/voice.js STYLE): trailer-style storyteller, first line hit
+  hard as a hook, fast punchy rhythm, names/years/numbers stressed, awe on the last line. Pace 1.03 -> 1.06.
+- Test 1 (one-paragraph note): the note was read aloud inside line 1 (28 s instead of ~6 s). Fixed by Gemini's own
+  layout (AUDIO PROFILE / DIRECTOR'S NOTES / TRANSCRIPT) and a check: if line 1 is far too long for its words, the
+  voice is made again without the note (log says "plain"). Test 3: styled, 46.9 s, line 1 7.3 s, pauses 6/6.
+- VOICE_STYLE=off in the workflow brings back the old plain voice.
+- Bug found in the test: Switzerland's main shape has no name in world_2010.geojson (only a 4-point sliver is named),
+  so "Made in Switzerland" crashed in render.py. src/geo.py now names unnamed shapes by a point inside (UNNAMED).
+  All other Made-in countries checked: their shapes are fine.
+- Judge after 2-3 days: average view duration / views of new Shorts vs the days before.
+
 ## 2026-12-09 (16:45 MY) Regional "biggest" sets stopped, new countries set big_7
 - Views 9 Dec 16:30 MY: "Countries and Their Biggest Empire" big_6 847, while the regional sets collapsed: Ancient 74,
   India 47 (~1.5 days), Middle East & African 149, Asian 387. Versus: Ottoman-Spain now 1,049, Holy Roman-French 81.
