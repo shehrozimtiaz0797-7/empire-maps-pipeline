@@ -2,7 +2,7 @@
 
 The owner's Composio key starts with "ck_" (a Connect consumer key). It is sent as the
 x-consumer-api-key header to https://connect.composio.dev/mcp, and tools are run through
-COMPOSIO_MULTI_EXECUTE_TOOL with the connection picked by its account id (e.g. "facebook_retame-seta").
+COMPOSIO_MULTI_EXECUTE_TOOL (the default connection of each app, or the account id/alias given).
 
 run(slug, account, args) -> {"successful": bool, "data": ..., "error": ...}
 """
@@ -125,7 +125,7 @@ def run(slug, account, args, tries=3):
             _connect()
             _prepare(slug)
             msg = _rpc("tools/call", {"name": "COMPOSIO_MULTI_EXECUTE_TOOL", "arguments": {
-                "tools": [{"tool_slug": slug, "arguments": args, "account": account}],
+                "tools": [dict({"tool_slug": slug, "arguments": args}, **({"account": account} if account else {}))],
                 "sync_response_to_workbench": False, "memory": {},
                 "thought": "Scheduled Empire Maps automation from GitHub Actions."}})
             if not msg:
@@ -164,4 +164,17 @@ def run(slug, account, args, tries=3):
             return out
         print(f"  {slug} try {a + 1} failed: {err[:300]}")
         time.sleep(15 * (a + 1))
+    return out
+
+
+def connect_links(toolkits):
+    """Ask Composio for sign-in links for apps that are not connected under this key (valid ~10 minutes)."""
+    _connect()
+    msg = _rpc("tools/call", {"name": "COMPOSIO_MANAGE_CONNECTIONS", "arguments": {"toolkits": toolkits}})
+    txt = "".join(c.get("text", "") for c in msg["result"]["content"])
+    res = json.loads(txt).get("data", {}).get("results", {})
+    out = {}
+    for kit, r in res.items():
+        active = [a for a in r.get("accounts", []) if a.get("status") == "ACTIVE"]
+        out[kit] = {"active": [a.get("id") for a in active], "link": r.get("redirect_url")}
     return out
