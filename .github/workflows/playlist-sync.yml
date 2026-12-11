@@ -1,0 +1,25 @@
+name: Playlist sync (GitHub mode)
+
+# Backup of the Claude scheduled task "Empire Maps playlist sync" (11 Dec 2026).
+# Only active when the repo VARIABLE RUN_ON_GITHUB is "true"; a manual run always works.
+on:
+  schedule:
+    - cron: "23 8 * * *"    # 16:23 MY, after the YouTube quota resets
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || vars.RUN_ON_GITHUB == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add new Shorts to their playlists
+        env:
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          COMPOSIO_YT_ACCOUNT: ${{ secrets.COMPOSIO_YT_ACCOUNT }}
+          COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
+        run: python ops/playlist_sync.py
