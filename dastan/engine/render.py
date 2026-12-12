@@ -369,9 +369,11 @@ class Story:
             b = starts[i + 1] if i + 1 < n else self.total
             self.spans.append((a, b))
         # map items persist across later map scenes: absolute times
-        self.map_items, self.terr = [], {}
+        self.map_items, self.terr, self.hide = [], {}, {}
         for i, sc in enumerate(story["scenes"]):
             a, b = self.spans[i]
+            for hid in sc.get("hide", []):
+                self.hide.setdefault(hid, a)
             if sc["type"] != "map":
                 continue
             for it in sc.get("items", []):
@@ -427,7 +429,16 @@ class Story:
             layer = cv2.resize(cv2.GaussianBlur(q, (0, 0), 15), (W, H), interpolation=cv2.INTER_LINEAR)
             fr = cv2.add(fr, (layer * min(1, u * 3)).astype(np.uint8))
         # paths first, then sprites sorted by latitude (north first = drawn behind), then tokens
-        items = [it for it in self.map_items if T >= it["T"]]
+        items = []
+        for it in self.map_items:
+            if T < it["T"]:
+                continue
+            h = self.hide.get(it.get("id"))
+            al = 1.0 if h is None else 1 - ease((T - h) / 0.5)
+            if al <= 0.01:
+                continue
+            it["_al"] = al
+            items.append(it)
         for it in items:
             if "path" not in it:
                 continue
@@ -446,8 +457,8 @@ class Story:
             if im is None:
                 continue
             sh, dy = shadow_for(im, blur=max(3, int(px / 18)))
-            paste(fr, sh, x + px * 0.04, y + dy)
-            paste(fr, im, x, y)
+            paste(fr, sh, x + px * 0.04, y + dy, it["_al"])
+            paste(fr, im, x, y, it["_al"])
         for it in items:
             if "token" not in it:
                 continue
@@ -465,8 +476,8 @@ class Story:
             if tk is None:
                 continue
             sh, dy = shadow_for(tk, blur=8, strength=0.55, dy=0.05)
-            paste(fr, sh, x, y + dy)
-            paste(fr, tk, x, y)
+            paste(fr, sh, x, y + dy, it["_al"])
+            paste(fr, tk, x, y, it["_al"])
         if sc.get("title"):
             a = ease((u - 0.35) / 0.25)
             if a > 0:
