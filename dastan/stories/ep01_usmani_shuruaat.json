@@ -1,0 +1,1306 @@
+{
+ "title": "Saltanat-e-Usmania Ki Shuruaat: 400 Khaimon Se Saltanat Tak | Episode 1 | Dastan-e-Saltanat",
+ "brand": "DASTAN-E-SALTANAT",
+ "tail": 3.5,
+ "region": {
+  "west": 24.5,
+  "east": 37.0,
+  "south": 35.2,
+  "north": 44.0,
+  "zoom": 10
+ },
+ "territories": {
+  "rum": {
+   "color": [
+    190,
+    30,
+    35
+   ],
+   "poly": [
+    [
+     41.13,
+     30.62
+    ],
+    [
+     40.95,
+     30.42
+    ],
+    [
+     40.75,
+     30.45
+    ],
+    [
+     40.6,
+     30.38
+    ],
+    [
+     40.5,
+     30.3
+    ],
+    [
+     40.35,
+     30.2
+    ],
+    [
+     40.25,
+     30.1
+    ],
+    [
+     40.08,
+     30.06
+    ],
+    [
+     39.9,
+     29.95
+    ],
+    [
+     39.6,
+     29.55
+    ],
+    [
+     39.3,
+     28.8
+    ],
+    [
+     39.15,
+     27.8
+    ],
+    [
+     39.2,
+     26.5
+    ],
+    [
+     39.6,
+     25.9
+    ],
+    [
+     40.2,
+     25.8
+    ],
+    [
+     40.7,
+     26.0
+    ],
+    [
+     41.2,
+     26.2
+    ],
+    [
+     41.8,
+     27.6
+    ],
+    [
+     41.5,
+     28.8
+    ],
+    [
+     41.25,
+     29.3
+    ]
+   ]
+  },
+  "osm1": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.35,
+     29.95
+    ],
+    [
+     40.3,
+     29.6
+    ],
+    [
+     40.15,
+     29.4
+    ],
+    [
+     39.85,
+     29.45
+    ],
+    [
+     39.7,
+     29.8
+    ],
+    [
+     39.68,
+     30.45
+    ],
+    [
+     39.9,
+     30.62
+    ],
+    [
+     40.1,
+     30.4
+    ],
+    [
+     40.25,
+     30.15
+    ]
+   ]
+  },
+  "osm2": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.45,
+     29.95
+    ],
+    [
+     40.38,
+     29.5
+    ],
+    [
+     40.32,
+     29.0
+    ],
+    [
+     40.15,
+     28.8
+    ],
+    [
+     39.95,
+     28.95
+    ],
+    [
+     39.8,
+     29.4
+    ],
+    [
+     39.65,
+     29.8
+    ],
+    [
+     39.68,
+     30.5
+    ],
+    [
+     39.95,
+     30.7
+    ],
+    [
+     40.25,
+     30.45
+    ],
+    [
+     40.45,
+     30.2
+    ]
+   ]
+  }
+ },
+ "assets": {
+  "throne_room": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view of a grand Seljuk sultan's throne hall, golden throne on a raised dais at the top, long patterned carpet in the middle leading to it, ornate stone pillars, hanging oil lamps, red banners with gold eagle, warm candle light, highly detailed 3D game environment, Age of Empires style, no people"
+  },
+  "scroll_map": {
+   "kind": "scene",
+   "prompt": "Old parchment map card, hand-painted fantasy style map of a green valley with a small tent camp on the left and a stone fortress with red banners on the right, a river between them, ornate aged paper border, top-down, game UI illustration, no text"
+  },
+  "yurt": {
+   "kind": "sprite",
+   "prompt": "a single round nomad yurt tent, beige felt with brown wooden ribs and a small crown on top, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "sultan_tent": {
+   "kind": "sprite",
+   "prompt": "a single large royal round pavilion tent, bright golden yellow fabric with ornate blue and gold patterns, tassels, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "tree": {
+   "kind": "sprite",
+   "prompt": "a single big leafy green oak tree, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "castle": {
+   "kind": "sprite",
+   "prompt": "a single medieval Byzantine stone fortress with round towers, crenellated walls and small red banners, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "village": {
+   "kind": "sprite",
+   "prompt": "a small cluster of Byzantine village houses with red terracotta roofs, stone walls and a little church, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "coins": {
+   "kind": "sprite",
+   "prompt": "a single large ancient gold coin with an embossed emperor face, slightly tilted, 3D game icon, highly detailed, shiny"
+  },
+  "p_ertugrul": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Turkic tribal chieftain, about 50 years old, strong face, thick dark beard with grey streaks, white felt cap wrapped with cloth, dark leather and fur armour, noble and serious, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_sultan": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Seljuk sultan, middle aged, neat black beard, tall white turban with a jewel, rich dark brocade robe with gold trim, calm and powerful, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_warrior": {
+   "kind": "portrait",
+   "prompt": "Portrait of a medieval Turkic horseman warrior with a black cloth mask covering the lower face and a black hood, only intense eyes visible, head and shoulders, centered, painted realistic historical game art, plain light grey background"
+  },
+  "p_tekfur": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Byzantine fortress governor, short brown beard, gold and purple robe, small gold crown band, proud and cunning, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "tent_interior": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view inside a large Turkic nomad chieftain's felt tent, carpets and cushions on the floor, a low wooden table with a candle and an old book, warm firelight, hanging lanterns, highly detailed 3D game environment, Age of Empires style, no people"
+  },
+  "dream": {
+   "kind": "scene",
+   "prompt": "Mystical painting of a giant glowing tree growing from the chest of a sleeping warrior, its huge branches spreading over mountains, rivers and distant cities, golden light, dreamlike, hand-painted fantasy game illustration on aged parchment"
+  },
+  "bursa_city": {
+   "kind": "sprite",
+   "prompt": "a large medieval walled city on a hill with stone walls, towers, a citadel and many red-roof houses, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "army": {
+   "kind": "sprite",
+   "prompt": "a group of medieval Turkic cavalry horsemen with round shields, spears and red banners charging, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "byz_army": {
+   "kind": "sprite",
+   "prompt": "a group of Byzantine soldiers in shining armour with tall rectangular shields, spears and purple banners, standing in formation, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "swords": {
+   "kind": "sprite",
+   "prompt": "two crossed medieval steel swords with golden hilts, 3D game icon, highly detailed, shiny"
+  },
+  "p_osman": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Turkic warrior chief about 30 years old, strong determined face, short black beard, tall white felt cap wrapped with white cloth, dark red kaftan with fur collar, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_orhan": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Ottoman prince about 40 years old, full dark beard, white turban, rich green kaftan with gold buttons, calm and wise, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_edebali": {
+   "kind": "portrait",
+   "prompt": "Portrait of an old wise Sufi sheikh about 70 years old, long white beard, white turban, simple brown wool cloak, kind eyes, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_mongol": {
+   "kind": "portrait",
+   "prompt": "Portrait of a fierce 13th century Mongol general, fur-trimmed pointed helmet, thin moustache, lamellar armour, cold stare, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  }
+ },
+ "lines": [
+  "کہا جاتا ہے، صرف چار سو خیموں کا ایک چھوٹا سا قبیلہ تھا... اور اسی سے بنی تاریخ کی سب سے لمبی چلنے والی سلطنتوں میں سے ایک۔ یہ ہے سلطنتِ عثمانیہ کی شروعات کی داستان۔",
+  "تیرہویں صدی۔ مشرق سے منگول طوفان اٹھا، اور ہزاروں ترک قبیلے اپنا سب کچھ چھوڑ کر مغرب، اناطولیہ کی طرف بھاگے۔",
+  "انہی میں کائی قبیلہ بھی تھا، جس کے سردار تھے ارطغرل غازی۔ ایک بہادر جنگجو، اور ایک سمجھدار سردار۔",
+  "روایت ہے کہ سلجوقی سلطان نے ارطغرل کو رومی سرحد کے پاس سوغوت کی زمین دی، تاکہ وہ اس سرحد کی حفاظت کریں۔",
+  "سرحد کے اُس پار بازنطینی سلطنت تھی: مضبوط قلعے، امیر شہر، اور سونے سے بھرے خزانے۔",
+  "ارطغرل کی وفات کے بعد، تقریباً بارہ سو اسی میں، ان کے بیٹے عثمان قبیلے کے سردار بنے۔",
+  "کہا جاتا ہے کہ عثمان نے ایک خواب دیکھا: ان کے سینے سے ایک درخت نکلا، جس کا سایہ پوری دنیا پر پھیل گیا۔",
+  "شیخ ادہ بالی نے اس خواب کو ایک عظیم سلطنت کی بشارت کہا، اور اپنی بیٹی کا نکاح عثمان سے کر دیا۔ قبیلہ تیزی سے بڑھنے لگا۔",
+  "پھر سرحدی قلعوں پر حملے شروع ہوئے۔ قراجہ حصار، بلیجک، یار حصار اور اینہ گول، ایک کے بعد ایک عثمان کے قبضے میں آتے گئے۔",
+  "تیرہ سو کے آس پاس عثمان ایک آزاد ریاست کے حکمران بن چکے تھے۔ انہی کے نام پر یہ سلطنت، عثمانی کہلائی۔",
+  "تیرہ سو دو میں بافیوس کے میدان میں عثمان کی فوج نے بازنطینی لشکر کو شکست دی، اور دنیا نے جان لیا کہ ایک نئی طاقت ابھر رہی ہے۔",
+  "لیکن عثمان کا سب سے بڑا خواب تھا بُرصہ: اس پورے علاقے کا سب سے امیر اور مضبوط شہر۔",
+  "برسوں کے محاصرے کے بعد، تیرہ سو چھبیس میں، عثمان کے بیٹے اورخان نے بُرصہ فتح کر لیا۔ روایت ہے کہ عثمان نے یہ خبر بسترِ مرگ پر سنی۔",
+  "اورخان نے بُرصہ کو اپنا دارالحکومت بنایا۔ چار سو خیموں کا قبیلہ اب ایک مضبوط ریاست بن چکا تھا۔",
+  "اور یہ تو صرف شروعات تھی۔ اگلی قسط میں: اورخان غازی، اور یورپ کی طرف پہلا قدم۔ داستانِ سلطنت کو سبسکرائب کریں۔"
+ ],
+ "scenes": [
+  {
+   "type": "map",
+   "cam": [
+    [
+     39.6,
+     31.5,
+     520
+    ],
+    [
+     40.03,
+     30.19,
+     34
+    ]
+   ],
+   "cam_end": 0.75,
+   "items": [
+    {
+     "sprite": "tree",
+     "at": [
+      40.13,
+      30.04
+     ],
+     "size": 5.5,
+     "t": 0.55
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.04,
+      30.23
+     ],
+     "size": 3.4,
+     "t": 0.59
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.99,
+      30.13
+     ],
+     "size": 3.4,
+     "t": 0.64
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.97,
+      30.26
+     ],
+     "size": 3.4,
+     "t": 0.68
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.07,
+      30.14
+     ],
+     "size": 3.4,
+     "t": 0.72
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.94,
+      30.18
+     ],
+     "size": 3.4,
+     "t": 0.76
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.08,
+      30.29
+     ],
+     "size": 3.4,
+     "t": 0.81
+    },
+    {
+     "sprite": "sultan_tent",
+     "at": [
+      40.02,
+      30.18
+     ],
+     "size": 7.5,
+     "t": 0.85
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     39.8,
+     31.2,
+     480
+    ],
+    [
+     39.6,
+     32.2,
+     500
+    ]
+   ],
+   "items": [
+    {
+     "token": "p_mongol",
+     "name": "MONGOL",
+     "at": [
+      39.4,
+      35.6
+     ],
+     "t": 0.05
+    },
+    {
+     "path": [
+      [
+       39.0,
+       36.6
+      ],
+      [
+       39.3,
+       34.0
+      ],
+      [
+       39.7,
+       32.0
+      ],
+      [
+       40.0,
+       30.4
+      ]
+     ],
+     "t": 0.15,
+     "dur": 0.6
+    },
+    {
+     "path": [
+      [
+       38.4,
+       36.4
+      ],
+      [
+       38.5,
+       34.5
+      ],
+      [
+       39.0,
+       32.8
+      ],
+      [
+       39.5,
+       31.4
+      ]
+     ],
+     "t": 0.25,
+     "dur": 0.6
+    },
+    {
+     "path": [
+      [
+       40.2,
+       36.6
+      ],
+      [
+       40.3,
+       34.6
+      ],
+      [
+       40.1,
+       32.6
+      ],
+      [
+       40.0,
+       31.2
+      ]
+     ],
+     "t": 0.35,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     39.9,
+     30.8,
+     220
+    ],
+    [
+     40.03,
+     30.19,
+     34
+    ]
+   ],
+   "cam_end": 0.6,
+   "items": [
+    {
+     "token": "p_ertugrul",
+     "name": "ERTUGRUL",
+     "at": [
+      39.95,
+      30.19
+     ],
+     "t": 0.6,
+     "id": "ert"
+    }
+   ]
+  },
+  {
+   "type": "throne",
+   "bg": "throne_room",
+   "items": [
+    {
+     "token": "p_sultan",
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "t": 0.0,
+     "big": true,
+     "name": "SULTAN"
+    },
+    {
+     "token": "p_ertugrul",
+     "pos": [
+      0.5,
+      0.82
+     ],
+     "t": 0.05,
+     "name": "ERTUGRUL"
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.2,
+      0.86
+     ],
+     "t": 0.1
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.8,
+      0.86
+     ],
+     "t": 0.12
+    },
+    {
+     "arrow": [
+      [
+       0.5,
+       0.74
+      ],
+      [
+       0.5,
+       0.33
+      ]
+     ],
+     "t": 0.15,
+     "dur": 0.25
+    },
+    {
+     "card": "scroll_map",
+     "pos": [
+      0.5,
+      0.5
+     ],
+     "w": 0.9,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.1,
+     29.9,
+     120
+    ],
+    [
+     40.15,
+     29.5,
+     175
+    ]
+   ],
+   "territory": {
+    "rum": 0.05
+   },
+   "items": [
+    {
+     "sprite": "castle",
+     "at": [
+      40.15,
+      29.98
+     ],
+     "size": 22,
+     "t": 0.2
+    },
+    {
+     "sprite": "village",
+     "at": [
+      40.43,
+      29.72
+     ],
+     "size": 18,
+     "t": 0.3
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.19,
+      29.06
+     ],
+     "size": 25,
+     "t": 0.4,
+     "id": "bursa_c"
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      39.95,
+      29.5
+     ],
+     "size": 9,
+     "t": 0.55,
+     "id": "c1"
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      39.88,
+      29.62
+     ],
+     "size": 8,
+     "t": 0.6,
+     "id": "c2"
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      40.0,
+      29.68
+     ],
+     "size": 8,
+     "t": 0.65,
+     "id": "c3"
+    },
+    {
+     "token": "p_tekfur",
+     "name": "TEKFUR",
+     "at": [
+      40.3,
+      29.98
+     ],
+     "t": 0.45,
+     "id": "tek"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.1,
+     29.8,
+     160
+    ],
+    [
+     40.03,
+     30.19,
+     34
+    ]
+   ],
+   "cam_end": 0.6,
+   "hide": [
+    "ert",
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "items": [
+    {
+     "token": "p_osman",
+     "name": "USMAN",
+     "at": [
+      39.95,
+      30.19
+     ],
+     "t": 0.55,
+     "id": "osm"
+    }
+   ]
+  },
+  {
+   "type": "throne",
+   "bg": "tent_interior",
+   "items": [
+    {
+     "token": "p_osman",
+     "pos": [
+      0.5,
+      0.82
+     ],
+     "t": 0.0,
+     "name": "USMAN",
+     "big": true
+    },
+    {
+     "card": "dream",
+     "pos": [
+      0.5,
+      0.42
+     ],
+     "w": 0.9,
+     "t": 0.25,
+     "aspect": 1.2
+    }
+   ]
+  },
+  {
+   "type": "throne",
+   "bg": "tent_interior",
+   "items": [
+    {
+     "token": "p_edebali",
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "t": 0.0,
+     "name": "SHEIKH EDEBALI",
+     "big": true
+    },
+    {
+     "token": "p_osman",
+     "pos": [
+      0.5,
+      0.8
+     ],
+     "t": 0.05,
+     "name": "USMAN"
+    },
+    {
+     "arrow": [
+      [
+       0.5,
+       0.32
+      ],
+      [
+       0.5,
+       0.68
+      ]
+     ],
+     "t": 0.2,
+     "dur": 0.3
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.2,
+      0.62
+     ],
+     "t": 0.55
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.8,
+      0.62
+     ],
+     "t": 0.6
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.25,
+      0.45
+     ],
+     "t": 0.65
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.75,
+      0.45
+     ],
+     "t": 0.7
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.0,
+     30.1,
+     95
+    ],
+    [
+     39.95,
+     30.0,
+     120
+    ]
+   ],
+   "items": [
+    {
+     "sprite": "castle",
+     "at": [
+      39.74,
+      30.53
+     ],
+     "size": 9,
+     "t": 0.05,
+     "id": "k0"
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.11,
+      29.78
+     ],
+     "size": 9,
+     "t": 0.13,
+     "id": "k1"
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.08,
+      29.51
+     ],
+     "size": 9,
+     "t": 0.21,
+     "id": "k2"
+    },
+    {
+     "path": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       39.900000000000006,
+       30.36
+      ],
+      [
+       39.74,
+       30.53
+      ]
+     ],
+     "t": 0.2,
+     "dur": 0.3
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       39.900000000000006,
+       30.36
+      ],
+      [
+       39.74,
+       30.53
+      ]
+     ],
+     "t": 0.2,
+     "dur": 0.3,
+     "id": "w0"
+    },
+    {
+     "path": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.105000000000004,
+       30.085
+      ],
+      [
+       40.15,
+       29.98
+      ]
+     ],
+     "t": 0.35,
+     "dur": 0.3
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.105000000000004,
+       30.085
+      ],
+      [
+       40.15,
+       29.98
+      ]
+     ],
+     "t": 0.35,
+     "dur": 0.3,
+     "id": "w1"
+    },
+    {
+     "path": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.085,
+       29.985
+      ],
+      [
+       40.11,
+       29.78
+      ]
+     ],
+     "t": 0.5,
+     "dur": 0.3
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.085,
+       29.985
+      ],
+      [
+       40.11,
+       29.78
+      ]
+     ],
+     "t": 0.5,
+     "dur": 0.3,
+     "id": "w2"
+    },
+    {
+     "path": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.07,
+       29.85
+      ],
+      [
+       40.08,
+       29.51
+      ]
+     ],
+     "t": 0.65,
+     "dur": 0.3
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.0,
+       30.19
+      ],
+      [
+       40.07,
+       29.85
+      ],
+      [
+       40.08,
+       29.51
+      ]
+     ],
+     "t": 0.65,
+     "dur": 0.3,
+     "id": "w3"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     39.95,
+     30.0,
+     120
+    ],
+    [
+     40.0,
+     29.95,
+     150
+    ]
+   ],
+   "territory": {
+    "osm1": 0.1
+   },
+   "hide": [
+    "w0",
+    "w1",
+    "w2",
+    "w3"
+   ],
+   "glow": [
+    40.02,
+    30.18
+   ],
+   "title": [
+    "1299",
+    "USMANI RIYASAT"
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.2,
+     29.95,
+     150
+    ],
+    [
+     40.62,
+     29.92,
+     80
+    ]
+   ],
+   "cam_end": 0.7,
+   "items": [
+    {
+     "sprite": "byz_army",
+     "at": [
+      40.78,
+      29.82
+     ],
+     "size": 8,
+     "t": 0.15,
+     "id": "ba"
+    },
+    {
+     "path": [
+      [
+       40.05,
+       30.1
+      ],
+      [
+       40.4,
+       30.1
+      ],
+      [
+       40.68,
+       29.98
+      ]
+     ],
+     "t": 0.2,
+     "dur": 0.35
+    },
+    {
+     "sprite": "army",
+     "at": [
+      40.66,
+      30.05
+     ],
+     "size": 8,
+     "t": 0.45,
+     "id": "oa"
+    },
+    {
+     "sprite": "swords",
+     "at": [
+      40.73,
+      29.93
+     ],
+     "size": 5,
+     "t": 0.65,
+     "id": "sw"
+    }
+   ],
+   "title": [
+    "BAFEUS",
+    "1302"
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.5,
+     29.7,
+     120
+    ],
+    [
+     40.19,
+     29.06,
+     48
+    ]
+   ],
+   "cam_end": 0.7,
+   "hide": [
+    "ba",
+    "oa",
+    "sw",
+    "bursa_c"
+   ],
+   "items": [
+    {
+     "sprite": "bursa_city",
+     "at": [
+      40.19,
+      29.06
+     ],
+     "size": 15,
+     "t": 0.45,
+     "id": "bursa"
+    },
+    {
+     "token": "p_tekfur",
+     "name": "BURSA TEKFUR",
+     "at": [
+      40.27,
+      29.06
+     ],
+     "t": 0.65,
+     "id": "tek2"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.19,
+     29.06,
+     48
+    ],
+    [
+     40.13,
+     29.3,
+     95
+    ]
+   ],
+   "territory": {
+    "osm2": 0.75
+   },
+   "hide": [
+    "tek2"
+   ],
+   "items": [
+    {
+     "path": [
+      [
+       40.02,
+       30.15
+      ],
+      [
+       40.05,
+       29.6
+      ],
+      [
+       40.15,
+       29.2
+      ]
+     ],
+     "t": 0.05,
+     "dur": 0.35
+    },
+    {
+     "token": "p_orhan",
+     "name": "ORHAN",
+     "move": [
+      [
+       40.02,
+       30.15
+      ],
+      [
+       40.05,
+       29.6
+      ],
+      [
+       40.13,
+       29.16
+      ]
+     ],
+     "t": 0.05,
+     "dur": 0.4,
+     "id": "orh"
+    },
+    {
+     "path": [
+      [
+       40.12,
+       28.95
+      ],
+      [
+       40.1,
+       29.06
+      ],
+      [
+       40.13,
+       29.16
+      ]
+     ],
+     "t": 0.4,
+     "dur": 0.2
+    },
+    {
+     "path": [
+      [
+       40.27,
+       28.98
+      ],
+      [
+       40.28,
+       29.1
+      ],
+      [
+       40.24,
+       29.18
+      ]
+     ],
+     "t": 0.45,
+     "dur": 0.2
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.15,
+     29.3,
+     95
+    ],
+    [
+     40.1,
+     29.6,
+     190
+    ]
+   ],
+   "hide": [
+    "osm"
+   ],
+   "glow": [
+    40.19,
+    29.06
+   ],
+   "title": [
+    "BURSA",
+    "DARUL HUKUMAT · 1326"
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.1,
+     29.6,
+     190
+    ],
+    [
+     39.7,
+     31.0,
+     500
+    ]
+   ],
+   "title": [
+    "DASTAN-E-SALTANAT",
+    "AGLI QIST: ORHAN GHAZI"
+   ]
+  }
+ ],
+ "description": "Ek chhota sa Kayi qabeela, sirf 400 khaime... aur us se bani Saltanat-e-Usmania. Ertugrul Ghazi, Usman Ghazi ka khwab, Sheikh Edebali, sarhadi qile, Bafeus ki jang (1302) aur Bursa ki fatah (1326), sab naqshe par.\n\nDastan-e-Saltanat: saltanaton ki asli kahaniyan, Urdu mein. Roz raat 8:07 (Pakistan) nayi qist.\n\nAgli qist: Orhan Ghazi aur Europe ki taraf pehla qadam.\n\nNote: Kuch waqiat (400 khaime, Usman ka khwab) riwayaat par mabni hain.\nMap imagery: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://s2maps.eu, CC BY 4.0, contains modified Copernicus Sentinel data 2016). Tasveerein aur awaz AI se banayi gayi hain.\n\n#UsmaniSaltanat #OttomanEmpire #ErtugrulGhazi #OsmanGhazi #UrduHistory #DastanESaltanat",
+ "tags": [
+  "Usmani Saltanat",
+  "Ottoman Empire in Urdu",
+  "Ertugrul Ghazi",
+  "Osman Ghazi",
+  "Usman Ghazi",
+  "Kayi qabeela",
+  "Saltanat e Usmania",
+  "Bursa 1326",
+  "Urdu history",
+  "Islamic history Urdu",
+  "Dastan e Saltanat",
+  "Ottoman history map"
+ ]
+}
