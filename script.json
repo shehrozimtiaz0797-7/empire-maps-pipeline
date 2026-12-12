@@ -1,0 +1,253 @@
+{
+  "topic": {
+    "id": "made_netherlands",
+    "label": "NETHERLANDS",
+    "name": "famous companies made in Netherlands",
+    "names": [
+      "Netherlands"
+    ]
+  },
+  "angle": "brands",
+  "years": [
+    2010,
+    2010,
+    2010,
+    2010,
+    2010,
+    2010
+  ],
+  "mode": "brands",
+  "lines": [
+    "You use these brands every day. Number one: Philips, headquartered in Amsterdam, pioneering global health technology.",
+    "Booking.com in Amsterdam powers travel booking, starting out originally as a tiny Dutch internet project.",
+    "ASML in Veldhoven builds lithography scanners, creating the machines that print the world's microchips.",
+    "KLM in Amstelveen operates global passenger flights as the world's oldest airline under its original name.",
+    "TomTom from Amsterdam produces digital mapping systems, popularizing standalone dashboard GPS navigation across the globe.",
+    "DAF in Eindhoven manufactures heavy transport trucks, famous for pioneering revolutionary continuously variable automatic transmissions.",
+    "Dutch engineering secretly powers the modern world. Which country's legendary brands should we map next?"
+  ],
+  "scenes": [
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876
+        }
+      ],
+      "arrow": null,
+      "brand": "Philips"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908
+        }
+      ],
+      "arrow": null,
+      "brand": "Booking.com"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172
+        }
+      ],
+      "arrow": null,
+      "brand": "ASML"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856
+        }
+      ],
+      "arrow": null,
+      "brand": "KLM"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914
+        }
+      ],
+      "arrow": null,
+      "brand": "TomTom"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914,
+          "old": true
+        },
+        {
+          "name": "DAF Trucks",
+          "lat": 51.4312,
+          "lon": 5.5015
+        }
+      ],
+      "arrow": null,
+      "brand": "DAF Trucks"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914,
+          "old": true
+        },
+        {
+          "name": "DAF Trucks",
+          "lat": 51.4312,
+          "lon": 5.5015,
+          "old": true
+        }
+      ],
+      "arrow": null,
+      "brand": ""
+    }
+  ],
+  "hook_text": "MADE IN NETHERLANDS",
+  "title": "6 Giant Global Brands Made in Netherlands 🇳🇱",
+  "description": "Discover 6 world-famous brands and innovations that originated in the Netherlands. From cutting-edge microchips to global aviation, Dutch innovation shapes our daily lives.\n\n#madeinnetherlands #brands #maps #shorts\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.",
+  "tags": [
+    "netherlands",
+    "dutch brands",
+    "made in netherlands",
+    "philips",
+    "asml",
+    "klm",
+    "booking com",
+    "tomtom",
+    "daf trucks",
+    "geography",
+    "animated map",
+    "empire maps"
+  ]
+}

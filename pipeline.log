@@ -1,0 +1,16 @@
+[2026-12-12 04:50:46] Topic: famous companies made in Netherlands (brands: 2010, 2010, 2010, 2010, 2010, 2010)
+[2026-12-12 04:53:25] Fact-check changed 1 line(s)
+[2026-12-12 04:53:39] Voice ready (Charon, 50.7s, line pauses found: 6/6, line 1: 7.3s)
+[2026-12-12 04:53:39] Drawing map video (54.5s)...
+[2026-12-12 04:56:38] Video ready: /home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-12_12-53_made-netherlands-brands/final.mp4
+[2026-12-12 04:56:40] Uploaded: https://youtube.com/shorts/oexhW9ze_uk (private, goes public 2026-12-12T16:30:00.000Z)
+[2026-12-12 04:56:40] Playlist add failed HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "errors": [
+      {
+        "message": "Insufficient Permission",
+        "domain": "global",
+    
+[2026-12-12 04:56:40] Done: "6 Giant Global Brands Made in Netherlands 🇳🇱" https://youtube.com/shorts/oexhW9ze_uk

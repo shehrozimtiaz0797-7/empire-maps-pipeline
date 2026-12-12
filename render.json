@@ -1,0 +1,257 @@
+{
+  "topic": {
+    "id": "made_netherlands",
+    "label": "NETHERLANDS",
+    "name": "famous companies made in Netherlands",
+    "names": [
+      "Netherlands"
+    ]
+  },
+  "topic2": null,
+  "scenes": [
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876
+        }
+      ],
+      "arrow": null,
+      "brand": "Philips"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908
+        }
+      ],
+      "arrow": null,
+      "brand": "Booking.com"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172
+        }
+      ],
+      "arrow": null,
+      "brand": "ASML"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856
+        }
+      ],
+      "arrow": null,
+      "brand": "KLM"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914
+        }
+      ],
+      "arrow": null,
+      "brand": "TomTom"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914,
+          "old": true
+        },
+        {
+          "name": "DAF Trucks",
+          "lat": 51.4312,
+          "lon": 5.5015
+        }
+      ],
+      "arrow": null,
+      "brand": "DAF Trucks"
+    },
+    {
+      "year": 2010,
+      "markers": [
+        {
+          "name": "Philips",
+          "lat": 52.3426,
+          "lon": 4.8876,
+          "old": true
+        },
+        {
+          "name": "Booking.com",
+          "lat": 52.3765,
+          "lon": 4.908,
+          "old": true
+        },
+        {
+          "name": "ASML",
+          "lat": 51.4036,
+          "lon": 5.4172,
+          "old": true
+        },
+        {
+          "name": "KLM",
+          "lat": 52.308,
+          "lon": 4.856,
+          "old": true
+        },
+        {
+          "name": "TomTom",
+          "lat": 52.378,
+          "lon": 4.914,
+          "old": true
+        },
+        {
+          "name": "DAF Trucks",
+          "lat": 51.4312,
+          "lon": 5.5015,
+          "old": true
+        }
+      ],
+      "arrow": null,
+      "brand": ""
+    }
+  ],
+  "lines": [
+    "You use these brands every day. Number one: Philips, headquartered in Amsterdam, pioneering global health technology.",
+    "Booking.com in Amsterdam powers travel booking, starting out originally as a tiny Dutch internet project.",
+    "ASML in Veldhoven builds lithography scanners, creating the machines that print the world's microchips.",
+    "KLM in Amstelveen operates global passenger flights as the world's oldest airline under its original name.",
+    "TomTom from Amsterdam produces digital mapping systems, popularizing standalone dashboard GPS navigation across the globe.",
+    "DAF in Eindhoven manufactures heavy transport trucks, famous for pioneering revolutionary continuously variable automatic transmissions.",
+    "Dutch engineering secretly powers the modern world. Which country's legendary brands should we map next?"
+  ],
+  "hook_text": "MADE IN NETHERLANDS",
+  "mode": "brands",
+  "line_starts": [
+    1.55,
+    10.243457999999999,
+    16.967187,
+    23.284625000000002,
+    30.345375,
+    37.964479000000004,
+    46.702313000000004
+  ],
+  "line_ends": [
+    8.947854,
+    16.338229000000002,
+    22.627979,
+    29.869583000000002,
+    37.374417,
+    46.156021,
+    52.336667
+  ],
+  "total": 54.536667,
+  "intro": 1.6,
+  "voice_end": 52.336667,
+  "font_serif": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Lora-Variable.ttf",
+  "font_bold": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Bold.ttf",
+  "font_medium": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Medium.ttf",
+  "data_dir": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/data",
+  "ffmpeg": "ffmpeg",
+  "out": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-12_12-53_made-netherlands-brands/silent.mp4",
+  "seed": 19147
+}
