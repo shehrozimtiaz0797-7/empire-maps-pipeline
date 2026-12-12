@@ -3,7 +3,8 @@
 Channel: Dastan-e-Saltanat (YouTube account alias `dastan-e-saltanat`, channel UCWOjZUVmgUDPGxUzHAV0LRw).
 One episode a day, **public at 8:07 PM Pakistan = 23:07 Malaysia = 15:07 UTC**. Urdu narration, 16:9, 3-4 min (~600-650 Urdu words).
 Plus 2 vertical Shorts from each episode: public at 9:07 PM and 10:07 PM Pakistan (00:07 and 01:07 Malaysia, next calendar day there).
-Owner: Shehroz (talk to him in Roman Urdu). Never use Empire Maps' upload or keys for this channel.
+Owner: Shehroz (talk to him in Roman Urdu). Voice: Charon + dastan-go note (owner picked sample B on 12 Dec; set in workflow VOICE_STYLE=dastango).
+Style model: the Facebook page Mapsnap (Ottoman series, 5-6 min episodes, big centre portrait pop-ups, sultan on the throne, siege rings of army tokens). Never use Empire Maps' upload or keys for this channel.
 
 ## Episodes (log: dastan/episodes_done.json)
 1. ✅ Saltanat-e-Usmania ki shuruaat: 400 khaime se saltanat tak (Ertugrul, Usman, Bafeus 1302, Bursa 1326)
