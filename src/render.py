@@ -25,7 +25,8 @@ VEND = float(spec["voice_end"])
 scenes = spec["scenes"]
 BRANDS = spec.get("mode") == "brands"
 VERSUS = spec.get("mode") == "versus" and bool(spec.get("topic2"))
-BIGGEST = spec.get("mode") == "biggest"  # countries today (blue) -> their biggest empire (red); scene "year" = step number
+WORLD = spec.get("mode") == "world"  # "where is X banned": countries light up in red group by group (reuses BIGGEST)
+BIGGEST = spec.get("mode") in ("biggest", "world")  # countries today (blue) -> their biggest empire (red); scene "year" = step number
 starts = spec["line_starts"]
 ends = spec["line_ends"]
 lines = spec["lines"]
@@ -131,6 +132,11 @@ for y in years:
         layers[y] = {"mask": m if red else empty, "glow": g if red else empty, "mask2": empty if red else m,
                      "glow2": empty if red else g, "borders": geo.borders(st_["real_year"]), "new": None,
                      "box": mask_box(m), "nb": geo.neighbours(st_["real_year"])}
+        if WORLD:
+            # the camera goes to the countries of this line, which flash brighter as they light up
+            nm = geo.empire(st_["real_year"], st_.get("new_names") or st_["names"])
+            layers[y]["new"] = nm.filter(ImageFilter.MinFilter(3))
+            layers[y]["box"] = mask_box(nm) or layers[y]["box"]
         continue
     m = geo.empire(y, names_a)
     new = None
@@ -207,7 +213,8 @@ for y in years:
         all_box = b if all_box is None else (min(all_box[0], b[0]), min(all_box[1], b[1]), max(all_box[2], b[2]), max(all_box[3], b[3]), 0, 0)
 if len(cams) > 1:
     x0, y0, x1, y1 = all_box[:4]
-    s = min((VIEW[2] - VIEW[0]) / ((x1 - x0) * 1.1), (VIEW[3] - VIEW[1]) / ((y1 - y0) * 1.1))
+    mg = 1.35 if WORLD else 1.1  # world maps: room around the whole set for the final look
+    s = min((VIEW[2] - VIEW[0]) / ((x1 - x0) * mg), (VIEW[3] - VIEW[1]) / ((y1 - y0) * mg))
     s = max(s, W / geo.W, H / geo.H)
     cams[-1] = [(x0 + x1) / 2, (y0 + y1) / 2, min(cams[-1][2], s)]
 wide = list(cams[0])
@@ -509,6 +516,17 @@ for fi in range(nframes):
         for k, ln in enumerate(wrap(hook, f_title, 960)[:3]):
             text_c(d, (W / 2, 150 + k * 84), ln, f_title, (255, 248, 230), stroke=6)
 
+    # world maps: a red legend pill under the title ("ROBLOX BLOCKED")
+    if WORLD and t >= INTRO and topic.get("legend"):
+        a_ = int(255 * ease((t - INTRO) / 0.5))
+        ly = 150 + len(wrap(hook, f_title, 960)[:3]) * 84 + 4
+        txt = topic["legend"]
+        fp = font(F_BOLD, 34)
+        tw = fp.getlength(txt)
+        d.rounded_rectangle((W / 2 - tw / 2 - 58, ly - 30, W / 2 + tw / 2 + 30, ly + 30), 30, fill=(20, 14, 10, int(a_ * 0.75)))
+        d.rounded_rectangle((W / 2 - tw / 2 - 44, ly - 13, W / 2 - tw / 2 - 18, ly + 13), 6, fill=EMPIRE + (a_,))
+        text_c(d, (W / 2 + 14, ly), txt, fp, (255, 255, 255, a_), stroke=0)
+
     # year counter + timeline
     if BRANDS and t >= INTRO - 0.2:
         nb_ = len(scenes) - 1
@@ -530,12 +548,14 @@ for fi in range(nframes):
     elif BIGGEST and t >= INTRO - 0.2:
         a_ = int(255 * ease((t - st - 0.15) / 0.45)) if (t >= INTRO and y_prev != y_now) else 255
         lab = steps[y_now]["label"]
-        sub = "TODAY" if steps[y_now]["kind"] == "country" else "AT ITS PEAK · " + year_text(steps[y_now]["real_year"])
+        if WORLD and i == len(scenes) - 1:  # closing line: the total
+            lab = topic.get("total_label") or "%d COUNTRIES" % len(steps[y_now]["names"])
+        sub = ("AS OF " + topic.get("as_of", "").upper()) if (WORLD and i == len(scenes) - 1) else steps[y_now].get("sub", "") if WORLD else ("TODAY" if steps[y_now]["kind"] == "country" else "AT ITS PEAK · " + year_text(steps[y_now]["real_year"]))
         for sz in (120, 104, 90, 78, 66, 56):
             fb = font(F_SERIF, sz, "Bold")
             if fb.getlength(lab) < 980:
                 break
-        colr = GOLD if steps[y_now]["kind"] == "empire" else (190, 215, 255)
+        colr = (255, 120, 110) if WORLD else (GOLD if steps[y_now]["kind"] == "empire" else (190, 215, 255))
         d.text((W / 2 + 4, 1392), lab, font=fb, fill=(0, 0, 0, int(160 * a_ / 255)), anchor="mm")
         text_c(d, (W / 2, 1386), lab, fb, colr + (a_,), stroke=3, sfill=(20, 14, 4, a_))
         text_c(d, (W / 2, 1468), sub, f_cap, (255, 255, 255, a_), stroke=4, sfill=(0, 0, 0, a_))
@@ -619,7 +639,7 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), ("WHICH WAS THE GREATEST?" if BIGGEST and all(sc.get("kind") == "empire" for sc in scenes) else "WHICH COUNTRY NEXT?") if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), "WHERE DO YOU LIVE?" if WORLD else ("WHICH WAS THE GREATEST?" if BIGGEST and all(sc.get("kind") == "empire" for sc in scenes) else "WHICH COUNTRY NEXT?") if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
         text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
         # 3 Dec Studio: 99.3% of viewers are new and subscribers are 0.7% of watch time, so ask for the follow
         a2 = int(255 * ease((t - VEND - 0.7) / 0.5))
