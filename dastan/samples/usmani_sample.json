@@ -1,0 +1,120 @@
+{
+ "topic": "ottoman",
+ "label": "SALTANAT-E-USMANIA",
+ "angle": "full",
+ "brand": "DASTAN-E-SALTANAT",
+ "years": [
+  1400,
+  1492,
+  1530,
+  1600
+ ],
+ "hook_text": "Ek Qabeela, Teen Bar-e-Azam",
+ "title": "Ek Chhota Sa Qabeela Teen Bar-e-Azamon Par Kaise Chha Gaya? | Usmani Saltanat | Dastan-e-Saltanat",
+ "description": "Usmani Saltanat ki kahani: Usman Ghazi ke chhote se qabeele se Sultan Mehmed Fateh aur Sultan Suleman tak.\n\n#UsmaniSaltanat #OttomanEmpire #UrduHistory #DastanESaltanat",
+ "tags": [
+  "usmani saltanat",
+  "ottoman empire urdu",
+  "ottoman history in urdu",
+  "usman ghazi",
+  "sultan mehmed fateh",
+  "sultan suleman",
+  "history in urdu",
+  "dastan e saltanat"
+ ],
+ "lines": [
+  "یہ ہے سلطنتِ عثمانیہ۔ صرف سو سال پہلے یہ ایک چھوٹا سا قبیلہ تھا، جس کے سردار تھے عثمان غازی۔",
+  "پھر چودہ سو ترپن میں سلطان محمد فاتح نے قسطنطنیہ فتح کیا، اور ہزار سالہ بازنطینی سلطنت ختم ہو گئی۔",
+  "سلطان سلیمان عالیشان کے دور میں سلطنت مصر سے ہنگری تک پھیل گئی، اور عثمانی فوج ویانا کے دروازوں تک جا پہنچی۔",
+  "تین براعظم، درجنوں قومیں، اور ایک سلطنت۔ مگر یہ سب ہوا کیسے؟",
+  "یہ ہے داستانِ سلطنت۔ روز رات آٹھ بج کر سات منٹ پر ایک نئی قسط۔ ابھی سبسکرائب کریں۔"
+ ],
+ "captions": [
+  "Ye hai Saltanat-e-Usmania. Sirf sau saal pehle ye ek chhota sa qabeela tha, jis ke sardar thay Usman Ghazi.",
+  "Phir 1453 mein Sultan Mehmed Fateh ne Qustuntunia fatah kiya, aur hazaar saala Bazantini Saltanat khatam ho gayi.",
+  "Sultan Suleman Alishan ke daur mein saltanat Misr se Hungary tak phail gayi, aur Usmani fauj Vienna ke darwazon tak ja pahunchi.",
+  "Teen bar-e-azam, darjanon qaumein, aur ek saltanat. Magar ye sab hua kaise?",
+  "Ye hai Dastan-e-Saltanat. Roz raat 8:07 par ek nayi qist. Abhi subscribe karein."
+ ],
+ "scenes": [
+  {
+   "markers": [
+    {
+     "name": "USMAN GHAZI",
+     "lat": 40.02,
+     "lon": 30.18,
+     "img": "dastan/out/portraits/usman.png",
+     "prompt": "Portrait of a young 13th-century Turkic Muslim leader around thirty, short dark beard, determined eyes, white turban wrapped around a red cap, red and gold kaftan, original character not resembling any actor"
+    }
+   ],
+   "arrow": null
+  },
+  {
+   "markers": [
+    {
+     "name": "SULTAN MEHMED FATEH",
+     "lat": 41.01,
+     "lon": 28.98,
+     "img": "dastan/out/portraits/mehmed.png",
+     "prompt": "Portrait of a 15th-century Ottoman sultan in his early twenties, neat dark beard, large white turban with a red top, rich red and gold kaftan with fur collar, proud calm gaze, the walls of Constantinople behind him, original character"
+    }
+   ],
+   "arrow": {
+    "from": {
+     "lat": 40.19,
+     "lon": 29.06
+    },
+    "to": {
+     "lat": 41.01,
+     "lon": 28.98
+    }
+   }
+  },
+  {
+   "markers": [
+    {
+     "name": "SULTAN SULEMAN",
+     "lat": 41.01,
+     "lon": 28.98,
+     "img": "dastan/out/portraits/suleman.png",
+     "prompt": "Portrait of a 16th-century Ottoman sultan in his forties, trimmed dark beard, very large white turban with a jewelled plume, white and gold kaftan, majestic expression, palace background, original character"
+    }
+   ],
+   "arrow": {
+    "from": {
+     "lat": 41.01,
+     "lon": 28.98
+    },
+    "to": {
+     "lat": 48.21,
+     "lon": 16.37
+    }
+   }
+  },
+  {
+   "markers": [
+    {
+     "name": "Qahira",
+     "lat": 30.04,
+     "lon": 31.24
+    },
+    {
+     "name": "Baghdad",
+     "lat": 33.31,
+     "lon": 44.36
+    },
+    {
+     "name": "Istanbul",
+     "lat": 41.01,
+     "lon": 28.98
+    }
+   ],
+   "arrow": null
+  }
+ ],
+ "outro": [
+  "AGLI DASTAN KAUN SI?",
+  "Comment mein batayein",
+  "ROZ RAAT 8:07 · NAYI QIST"
+ ]
+}
