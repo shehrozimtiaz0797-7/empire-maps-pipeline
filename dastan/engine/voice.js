@@ -21,10 +21,10 @@ const VSTART = 0.6;
   const spec = path.join(dir, 'music_spec.json');
   fs.writeFileSync(spec, JSON.stringify({ total, line_starts: starts, voice_end: VSTART + v.dur, seed: 11 }));
   const music = path.join(dir, 'music.wav');
-  execFileSync(process.env.PYTHON || 'python', [path.join(__dirname, '..', '..', 'src', 'music.py'), spec, music], { stdio: 'inherit' });
+  execFileSync(process.env.PYTHON || 'python', [path.join(__dirname, 'music2.py'), spec, music], { stdio: 'inherit' });
   const audio = path.join(dir, 'audio.m4a');
   const filter = `[1:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay=${Math.round(VSTART * 1000)}:all=1,apad,asplit=2[v1][v2];` +
-    `[0:a]volume=0.8[m];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[md];` +
+    `[0:a]volume=0.6[m];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[md];` +
     `[md][v1]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[aout]`;
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', music, '-i', v.file, '-filter_complex', filter, '-map', '[aout]',
     '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-t', total.toFixed(2), audio], { stdio: 'inherit' });
