@@ -1,0 +1,312 @@
+{
+  "_about": "World map Shorts ('Where in the world is X banned?'), added 12 Dec 2026 after the owner asked for the formats that go viral (Geo Map Animations: 'Where in the World is Roblox BANNED? (2026 Map)' 1.1M views, YouTube BANNED 724K). Every fact here was checked by hand on the date in as_of, from the sources listed; the narration may only use these facts. 'names' are the country names in data/world_2010.geojson (e.g. Byelarus, Korea, Democratic People's Republic of). Update or remove a topic when a ban changes.",
+  "topics": [
+    {
+      "id": "world_tiktok",
+      "subject": "TikTok",
+      "hook_text": "WHERE IS TIKTOK BANNED?",
+      "legend": "TIKTOK BLOCKED",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "INDIA",
+          "names": [
+            "India"
+          ],
+          "sub": "BANNED SINCE 2020",
+          "fact": "India banned TikTok in June 2020, together with dozens of other Chinese apps, citing national security; the ban is still in force."
+        },
+        {
+          "label": "CHINA & HONG KONG",
+          "names": [
+            "China",
+            "Hong Kong"
+          ],
+          "sub": "NOT AVAILABLE",
+          "fact": "The international TikTok app has never been available in mainland China, where people use the Chinese version, Douyin; it is not available in Hong Kong either."
+        },
+        {
+          "label": "AFGHANISTAN",
+          "names": [
+            "Afghanistan"
+          ],
+          "sub": "BANNED SINCE 2022",
+          "fact": "The Taliban government banned TikTok in 2022, saying it was misleading young people."
+        },
+        {
+          "label": "IRAN & NORTH KOREA",
+          "names": [
+            "Iran",
+            "Korea, Democratic People's Republic of"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Iran and North Korea block TikTok as part of their wide internet censorship."
+        },
+        {
+          "label": "UZBEKISTAN & KYRGYZSTAN",
+          "names": [
+            "Uzbekistan",
+            "Kyrgyzstan"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Uzbekistan has blocked TikTok since 2021 under its personal data law, and Kyrgyzstan banned it in 2024 over child safety."
+        }
+      ],
+      "closing_fact": "In the US, UK and EU, TikTok is only banned on government phones; Albania and Nepal lifted their bans.",
+      "sources": [
+        "https://thebitjoy.com/blogs/blog/tiktok-banned-countries-where-tiktok-is-blocked-restricted-or-limited",
+        "https://istiktokbanned.org/",
+        "https://usefulsocialmedia.com/tiktok-banned-countries/"
+      ]
+    },
+    {
+      "id": "world_roblox",
+      "subject": "Roblox",
+      "hook_text": "WHERE IS ROBLOX BANNED?",
+      "legend": "ROBLOX BLOCKED",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "CHINA & NORTH KOREA",
+          "names": [
+            "China",
+            "Korea, Democratic People's Republic of"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Roblox is blocked in China and North Korea as part of their wider internet censorship; China's local version, LuoBuLeSi, was shut down around 2021."
+        },
+        {
+          "label": "TURKEY",
+          "names": [
+            "Turkey"
+          ],
+          "sub": "BLOCKED SINCE 2024",
+          "fact": "Turkey has blocked Roblox since August 2024, citing child safety."
+        },
+        {
+          "label": "IRAQ, OMAN & QATAR",
+          "names": [
+            "Iraq",
+            "Oman",
+            "Qatar"
+          ],
+          "sub": "BLOCKED IN 2025",
+          "fact": "Iraq, Oman and Qatar all blocked Roblox during 2025 over child safety concerns."
+        },
+        {
+          "label": "EGYPT",
+          "names": [
+            "Egypt"
+          ],
+          "sub": "BLOCKED IN 2026",
+          "fact": "Egypt's media regulator banned Roblox in February 2026."
+        }
+      ],
+      "closing_fact": "Russia blocked Roblox in December 2025 but restored access in June 2026; Indonesia blocks it only for users under 16 since March 2026.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Censorship_of_Roblox",
+        "https://rblxdb.com/guides/is-roblox-getting-banned",
+        "https://vpnalert.com/tools/censorship-monitor/roblox/"
+      ]
+    },
+    {
+      "id": "world_youtube",
+      "subject": "YouTube",
+      "hook_text": "WHERE IS YOUTUBE BANNED?",
+      "legend": "YOUTUBE BLOCKED",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "CHINA",
+          "names": [
+            "China"
+          ],
+          "sub": "BLOCKED SINCE 2009",
+          "fact": "Mainland China has blocked YouTube since 2009; Hong Kong and Macau are not affected."
+        },
+        {
+          "label": "IRAN & NORTH KOREA",
+          "names": [
+            "Iran",
+            "Korea, Democratic People's Republic of"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Iran has blocked YouTube for years, since around 2006, and North Korea blocks it along with almost the whole internet."
+        },
+        {
+          "label": "TURKMENISTAN",
+          "names": [
+            "Turkmenistan"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Turkmenistan blocks YouTube, and people there try VPNs until those get blocked too."
+        },
+        {
+          "label": "RUSSIA",
+          "names": [
+            "Russia"
+          ],
+          "sub": "BLOCKED IN 2026",
+          "fact": "Russia slowed YouTube from August 2024 and fully blocked it on 12 February 2026."
+        }
+      ],
+      "closing_fact": "Other countries sometimes block YouTube for a few days during protests or elections.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blocking_of_YouTube_in_Russia",
+        "https://www.privacyaffairs.com/unblock-youtube/",
+        "https://vpnalert.com/tools/censorship-monitor/youtube/"
+      ]
+    },
+    {
+      "id": "world_x",
+      "subject": "X (Twitter)",
+      "hook_text": "WHERE IS X (TWITTER) BANNED?",
+      "legend": "X BLOCKED",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "CHINA",
+          "names": [
+            "China"
+          ],
+          "sub": "BLOCKED SINCE 2009",
+          "fact": "China has blocked Twitter, now called X, since 2009."
+        },
+        {
+          "label": "IRAN & NORTH KOREA",
+          "names": [
+            "Iran",
+            "Korea, Democratic People's Republic of"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Iran first blocked Twitter around its 2009 election, and North Korea blocks it with almost the whole internet."
+        },
+        {
+          "label": "MYANMAR",
+          "names": [
+            "Burma"
+          ],
+          "sub": "BLOCKED SINCE 2021",
+          "fact": "Myanmar has blocked X since the military takeover in 2021."
+        },
+        {
+          "label": "TURKMENISTAN & RUSSIA",
+          "names": [
+            "Turkmenistan",
+            "Russia"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Turkmenistan blocks X, and Russia has blocked it since 2022."
+        }
+      ],
+      "closing_fact": "Brazil blocked X for about five weeks in 2024 and then let it back.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Censorship_of_X",
+        "https://vpn-picker.com/blog/best-vpn-for-x-twitter-2026/",
+        "https://en.wikipedia.org/wiki/Blocking_of_X_in_Brazil"
+      ]
+    },
+    {
+      "id": "world_facebook",
+      "subject": "Facebook",
+      "hook_text": "WHERE IS FACEBOOK BANNED?",
+      "legend": "FACEBOOK BLOCKED",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "CHINA",
+          "names": [
+            "China"
+          ],
+          "sub": "BLOCKED SINCE 2009",
+          "fact": "China has blocked Facebook since 2009, after the Urumqi riots."
+        },
+        {
+          "label": "IRAN & NORTH KOREA",
+          "names": [
+            "Iran",
+            "Korea, Democratic People's Republic of"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Iran blocks Facebook around the clock, and in North Korea almost nobody can reach the outside internet at all."
+        },
+        {
+          "label": "RUSSIA",
+          "names": [
+            "Russia"
+          ],
+          "sub": "BLOCKED SINCE 2022",
+          "fact": "Russia has blocked Facebook and Instagram since 2022."
+        },
+        {
+          "label": "MYANMAR & TURKMENISTAN",
+          "names": [
+            "Burma",
+            "Turkmenistan"
+          ],
+          "sub": "BLOCKED",
+          "fact": "Myanmar and Turkmenistan also block Facebook, together with other big social networks."
+        }
+      ],
+      "closing_fact": "Some countries block Facebook for a few days or weeks during elections or protests.",
+      "sources": [
+        "https://shp.network/internet-restrictions-worldwide/blocked-social-media",
+        "https://unanswered.io/guide/countries-that-ban-or-restrict-social-media",
+        "https://vpnoverview.com/unblocking/censorship/access-facebook/"
+      ]
+    },
+    {
+      "id": "world_chatgpt",
+      "subject": "ChatGPT",
+      "hook_text": "WHERE IS CHATGPT NOT ALLOWED?",
+      "legend": "NO CHATGPT",
+      "as_of": "December 2026",
+      "groups": [
+        {
+          "label": "CHINA & HONG KONG",
+          "names": [
+            "China",
+            "Hong Kong"
+          ],
+          "sub": "NOT AVAILABLE",
+          "fact": "China's firewall blocks ChatGPT, and OpenAI does not offer it in mainland China, Hong Kong or Macau."
+        },
+        {
+          "label": "RUSSIA & BELARUS",
+          "names": [
+            "Russia",
+            "Byelarus"
+          ],
+          "sub": "NOT AVAILABLE",
+          "fact": "OpenAI does not offer ChatGPT in Russia or Belarus; Russian users are turned away by OpenAI itself."
+        },
+        {
+          "label": "IRAN, SYRIA, N. KOREA, CUBA",
+          "names": [
+            "Iran",
+            "Syria",
+            "Korea, Democratic People's Republic of",
+            "Cuba"
+          ],
+          "sub": "NOT AVAILABLE",
+          "fact": "Iran, Syria, North Korea and Cuba are not on OpenAI's list of supported countries, largely because of US sanctions."
+        },
+        {
+          "label": "VENEZUELA",
+          "names": [
+            "Venezuela"
+          ],
+          "sub": "NOT AVAILABLE",
+          "fact": "Venezuela is also missing from OpenAI's supported countries list."
+        }
+      ],
+      "closing_fact": "OpenAI supports about 208 countries and territories, so almost everyone else can use it.",
+      "sources": [
+        "https://whizi.io/resources/countries-where-chatgpt-is-not-available/",
+        "https://cleanip.io/en-US/openai",
+        "https://vpnalert.com/tools/censorship-monitor/chatgpt/"
+      ],
+      "total_label": "8 COUNTRIES + HONG KONG"
+    }
+  ]
+}
