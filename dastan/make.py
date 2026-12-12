@@ -9,7 +9,7 @@ import base64, json, math, os, random, subprocess, sys, time, urllib.request, wa
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
-from geo import polygons  # noqa: E402
+from geo import load_year, polygons  # noqa: E402
 
 EP = json.load(open(sys.argv[1], encoding="utf-8"))
 OUT = sys.argv[2]
@@ -161,7 +161,7 @@ def cover(img, w, h):
 
 # ---------- maps ----------
 def map_frame(sc):
-    data = json.load(open(os.path.join(ROOT, "data", f"world_{sc['year']}.geojson"), encoding="utf-8"))["features"]
+    data = load_year(sc["year"], os.path.join(ROOT, "data"))  # downloads the year on first use
     zoom = sc.get("zoom", 1.0)
     clon, clat = sc.get("center") or ((sc["marker"][0], sc["marker"][1]) if sc.get("marker") else (33.0, 39.5))
     span = 17.0 / zoom  # degrees of longitude across the screen
