@@ -29,7 +29,7 @@ jobs:
       VOICE_PITCH: "0.97"
       VOICE_PACE: "1.0"
       VOICE_STYLE: "off"
-      MAX_VOICE: "60"
+      MAX_VOICE: "400"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
