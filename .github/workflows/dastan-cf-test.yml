@@ -12,7 +12,7 @@ jobs:
       - name: Images
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_API_${{ secrets.GITHUB_TOKEN }}: ${{ secrets.CF_API_${{ secrets.GITHUB_TOKEN }} }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: python dastan/cf_test.py
       - name: Save
         if: always()
