@@ -50,6 +50,15 @@ function sampleScript() {
   });
 }
 
+// A ready-made script from a JSON file (Dastan-e-Saltanat, Urdu): {topic, label, angle, years, lines (spoken),
+// captions (shown), scenes, hook_text, title, description, tags, brand}. No Gemini text, no fact-check pass.
+function fileScript(file) {
+  const j = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const t = TOPICS.find(x => x.id === j.topic);
+  const out = finish({ topic: { ...t, label: j.label || t.label }, angle: j.angle || 'full', years: j.years }, j);
+  return { ...out, captions: j.captions || null, brand: j.brand || null, outro: j.outro || null, file: true };
+}
+
 function cleanup() {
   const keepDays = Number(env('KEEP_DAYS', '7'));
   const outRoot = path.join(ROOT, 'output');
@@ -60,7 +69,7 @@ function cleanup() {
 }
 
 (async () => {
-  const script = SAMPLE ? sampleScript() : await writeScript(arg('--topic'));
+  const script = SAMPLE ? sampleScript() : env('SCRIPT_FILE') ? fileScript(env('SCRIPT_FILE')) : await writeScript(arg('--topic'));
   const n = new Date(), p = v => String(v).padStart(2, '0');
   const dir = path.join(ROOT, 'output', `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}_${p(n.getHours())}-${p(n.getMinutes())}_${slugify(script.topic.id + '-' + script.angle)}`);
   fs.mkdirSync(dir, { recursive: true });
@@ -86,7 +95,7 @@ function cleanup() {
   if (NO_UPLOAD) log('Upload skipped (--no-upload). Video is in: ' + dir);
   else ({ id: videoId } = await withRetry('YouTube upload', () => upload(video.file, script), { tries: 3, waitMs: 45000, log }));
 
-  if (!SAMPLE && !NO_UPLOAD) addHistory({ topic: script.topic.id, angle: script.angle, years: script.years, title: script.title, date: new Date().toISOString(), videoId });
+  if (!SAMPLE && !NO_UPLOAD && !script.file) addHistory({ topic: script.topic.id, angle: script.angle, years: script.years, title: script.title, date: new Date().toISOString(), videoId });
   cleanup();
   log(`Done: "${script.title}" ${videoId ? 'https://youtube.com/shorts/' + videoId : ''}`);
 })().catch(e => { log('Failed: ' + (e.stack || e.message)); process.exit(1); });
