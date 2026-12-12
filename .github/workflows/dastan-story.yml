@@ -58,6 +58,10 @@ jobs:
             ~/.u2net
           key: dastan-cache-${{ github.run_id }}
           restore-keys: dastan-cache-
+      - name: Short story file (epNN_x_shortK is made from epNN_x)
+        run: |
+          if [ ! -f "$STORY" ]; then python dastan/engine/make_shorts.py "$(echo $STORY | sed -E 's/_short[0-9]+\.json$/.json/')"; fi
+          test -f "$STORY"
       - name: Satellite base map
         run: python dastan/engine/tiles.py $STORY $WORK
       - name: AI pictures (Cloudflare)
@@ -90,3 +94,4 @@ jobs:
           cd /tmp/out && git init -q && git checkout -q -b dastan-out && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "story ${{ inputs.story }}"
           git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} dastan-out
+          git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} dastan-out:out-${{ inputs.story }}
