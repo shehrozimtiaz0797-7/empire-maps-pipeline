@@ -369,7 +369,7 @@ class Story:
             b = starts[i + 1] if i + 1 < n else self.total
             self.spans.append((a, b))
         # map items persist across later map scenes: absolute times
-        self.map_items, self.terr, self.hide = [], {}, {}
+        self.map_items, self.terr, self.hide, self.terr_off = [], {}, {}, {}
         for i, sc in enumerate(story["scenes"]):
             a, b = self.spans[i]
             for hid in sc.get("hide", []):
@@ -383,6 +383,8 @@ class Story:
                 self.map_items.append(it)
             for k, t in sc.get("territory", {}).items():
                 self.terr.setdefault(k, a + t * (b - a))
+            for k, t in sc.get("territory_off", {}).items():
+                self.terr_off.setdefault(k, a + t * (b - a))
         self.shadows = {}
         self.prev_last = None
 
@@ -395,7 +397,8 @@ class Story:
     def camera(self, i, u):
         sc = self.st["scenes"][i]
         c0, c1 = sc["cam"][0], sc["cam"][-1]
-        k = ease(u / sc.get("cam_end", 1.0))  # cam_end < 1: arrive early, then hold
+        cs = sc.get("cam_start", 0.0)  # cam_start > 0: hold first, then fly
+        k = ease((u - cs) / max(0.05, sc.get("cam_end", 1.0) - cs))  # cam_end < 1: arrive early, then hold
         x0, y0 = merc(c0[1], c0[0], 10)
         x1, y1 = merc(c1[1], c1[0], 10)
         x, y = x0 + (x1 - x0) * k, y0 + (y1 - y0) * k
@@ -414,8 +417,10 @@ class Story:
         lat, lon, wkm = self.camera(i, u)
         masks = []
         for k, t0 in self.terr.items():
-            if T >= t0:
-                masks.append((k, ease((T - t0) / 1.2), self.st["territories"][k].get("color", [190, 30, 35])))
+            off = self.terr_off.get(k)
+            if T >= t0 and (off is None or T < off + 1.0):
+                al = ease((T - t0) / 1.2) * (1.0 if off is None else 1 - ease((T - off) / 1.0))
+                masks.append((k, al, self.st["territories"][k].get("color", [190, 30, 35])))
         fr, Tr, ms = self.base.view(lat, lon, wkm, masks)
         for m, a, col in ms:
             fr = apply_territory(fr, m, a, col)
