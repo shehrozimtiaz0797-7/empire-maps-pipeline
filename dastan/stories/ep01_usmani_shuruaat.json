@@ -1349,5 +1349,23 @@
   "badge": "EPISODE 1",
   "footer": "USMANI SALTANAT · DASTAN-E-SALTANAT",
   "frame_t": 2.5
- }
+ },
+ "shorts": [
+  {
+   "scenes": [
+    0,
+    1,
+    2
+   ],
+   "title": "400 Khaimon Se Saltanat Tak"
+  },
+  {
+   "scenes": [
+    6,
+    7,
+    8
+   ],
+   "title": "Usman Ghazi Ka Khwab"
+  }
+ ]
 }
