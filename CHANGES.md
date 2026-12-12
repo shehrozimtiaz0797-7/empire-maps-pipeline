@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-12 (11:50 MY) World maps: first one live, two a day while testing
+- "Where in the World is Roblox BANNED? (2026 Map)" uploaded 11:38 MY on the owner's request: https://youtube.com/shorts/NLdxxh6lsRU (also sent to TikTok).
+- Owner: post 3-4 of these, if they do well the channel follows this format. So world maps now take the 22:50 MY and
+  08:50 MY slots (TikTok tonight, then YouTube, X, Facebook, ChatGPT). Judge Roblox + the next 3 by views at the
+  same age vs Made-in; if better, add topics and slots.
+
 ## 2026-12-12 (11:50 MY) New format: "Where in the world is X banned?" world maps
 - Owner (12 Dec): check what goes viral on YouTube map channels and make that, design changes allowed.
 - Research: Geo Map Animations' outliers are world maps that colour countries: "Where in the World is Roblox BANNED?
