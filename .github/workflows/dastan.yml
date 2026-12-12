@@ -38,6 +38,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          DASTAN_GEMINI_KEY: ${{ secrets.DASTAN_GEMINI_KEY }}
           DASTAN_IMAGES: ${{ inputs.images }}
         run: python dastan/make.py dastan/episodes/${{ inputs.episode }}.json out
       - name: Put it on the dastan-out branch
