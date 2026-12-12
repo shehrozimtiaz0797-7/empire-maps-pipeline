@@ -1,0 +1,31 @@
+name: Dastan thumbnail
+
+# Makes thumb.jpg (1280x720) for the video on the dastan-out branch and adds it to that branch.
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "story file in dastan/stories (without .json)"
+        default: ep01_usmani_shuruaat
+
+permissions:
+  contents: write
+
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: dastan-out
+          path: out
+      - name: Make
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy opencv-python-headless
+          T=$(python -c "import json;print(json.load(open('dastan/stories/${{ inputs.story }}.json')).get('thumb',{}).get('frame_t',3))")
+          ffmpeg -y -v error -ss $T -i out/final.mp4 -frames:v 1 /tmp/frame.jpg
+          python dastan/engine/thumb.py dastan/stories/${{ inputs.story }}.json /tmp/frame.jpg out/assets out/thumb.jpg
+          cd out && git add thumb.jpg && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "thumbnail ${{ inputs.story }}" && git push -q origin HEAD:dastan-out
