@@ -1,0 +1,50 @@
+name: Dastan-e-Saltanat episode
+
+# Makes one Urdu history episode (dastan/episodes/epNN.json) and puts final.mp4 + thumb.jpg on the
+# dastan-out branch for checking. Uploading to YouTube is a separate step, after the owner's OK.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode file, e.g. ep01"
+        default: ep01
+      images:
+        description: "1 = AI pictures (needs Gemini billing), 0 = map + title cards only"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dastan
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy
+      - name: Map data
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: borders-v1
+      - name: Make the episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          DASTAN_IMAGES: ${{ inputs.images }}
+        run: python dastan/make.py dastan/episodes/${{ inputs.episode }}.json out
+      - name: Put it on the dastan-out branch
+        if: always()
+        run: |
+          mkdir -p pub && cp out/final.mp4 out/thumb.jpg out/report.json pub/ 2>/dev/null || true
+          cp out/work/still*.png pub/ 2>/dev/null || true
+          cp dastan/episodes/${{ inputs.episode }}.json pub/episode.json
+          cd pub && git init -q -b dastan-out && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm ${{ inputs.episode }}
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" dastan-out
