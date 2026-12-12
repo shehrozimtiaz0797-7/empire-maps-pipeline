@@ -91,6 +91,7 @@ jobs:
           mkdir -p /tmp/out/assets && cp final.mp4 /tmp/out/ && cp work/still_*.jpg /tmp/out/ && cp work/assets/*.png /tmp/out/assets/ || true
           cp work/timing.json /tmp/out/ || true
           cp work/thumb.jpg /tmp/out/ || true
+          cp "$STORY" /tmp/out/story.json
           cd /tmp/out && git init -q && git checkout -q -b dastan-out && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "story ${{ inputs.story }}"
           git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} dastan-out
