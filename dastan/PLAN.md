@@ -61,4 +61,10 @@ Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the o
 - Never upload to any other channel. Never change privacy of already published videos. Never delete videos.
 
 ## Notes from uploads
-(filled in after each upload)
+- 12 Dec 2026, Ep1 (09zTadyawfs): worked like this in the Composio workbench:
+  download final.mp4 from the out-<story> commit (GitHub git/trees + git/blobs via proxy_execute, base64),
+  `d, e = upload_local_file('/tmp/x.mp4')` -> d['s3key'];
+  `run_composio_tool('YOUTUBE_MULTIPART_UPLOAD_VIDEO', {title, description, tags, categoryId: '27', privacyStatus: 'public',
+  videoFile: {name: 'x.mp4', mimetype: 'video/mp4', s3key: d['s3key']}}, account='dastan-e-saltanat')` -> data.video.id.
+  Start the upload ~1 min before the target time (60 MB took about a minute). Thumbnail:
+  `run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL', {videoId, thumbnailUrl: raw.githubusercontent URL of thumb.jpg}, account='dastan-e-saltanat')`.
