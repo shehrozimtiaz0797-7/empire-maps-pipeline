@@ -29,6 +29,26 @@ async function main() {
   }
   const s = c.statistics;
   const out = { channel: 'Empire Maps', updated: new Date().toISOString(), subscribers: Number(s.subscriberCount), views: Number(s.viewCount), videos: Number(s.videoCount), likes, comments };
+  // Dastan-e-Saltanat (public numbers, read by channel id with the same login)
+  try {
+    const DASTAN = 'UCWOjZUVmgUDPGxUzHAV0LRw';
+    const dc = (await get('channels?part=statistics,contentDetails&id=' + DASTAN)).items[0];
+    const dids = (await get('playlistItems?part=contentDetails&maxResults=50&playlistId=' + dc.contentDetails.relatedPlaylists.uploads)).items.map(x => x.contentDetails.videoId);
+    let dl = 0, dcm = 0; const latest = [];
+    if (dids.length) {
+      const j = await get('videos?part=statistics,snippet,contentDetails&id=' + dids.join(','));
+      for (const v of j.items) {
+        const st = v.statistics;
+        dl += Number(st.likeCount || 0); dcm += Number(st.commentCount || 0);
+        const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(v.contentDetails.duration || '') || [];
+        const secs = (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0);
+        latest.push({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(st.viewCount || 0), likes: Number(st.likeCount || 0), short: secs <= 180 && /#shorts/i.test(v.snippet.title) });
+      }
+      latest.sort((x, y) => Date.parse(y.published) - Date.parse(x.published));
+    }
+    const ds = dc.statistics;
+    out.dastan = { channel: 'Dastan-e-Saltanat', subscribers: Number(ds.subscriberCount), views: Number(ds.viewCount), videos: Number(ds.videoCount), likes: dl, comments: dcm, latest: latest.slice(0, 15) };
+  } catch (e) { console.error('dastan stats: ' + e.message.slice(0, 200)); }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
   console.log(JSON.stringify(out));
