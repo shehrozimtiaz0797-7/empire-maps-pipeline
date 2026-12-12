@@ -1,0 +1,27 @@
+name: Dastan voice samples
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Make
+        env:
+          GEMINI_API_KEY: ${{ secrets.DASTAN_GEMINI_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          node dastan/engine/voice_samples.js
+          cd voices && git init -q -b voice-samples && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm samples
+          git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} voice-samples
