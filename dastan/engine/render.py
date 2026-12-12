@@ -494,16 +494,31 @@ class Story:
         bg = self.A.get(sc["bg"])[..., :3]
         h, w = bg.shape[:2]
         z = 1.0 + 0.07 * u
-        s = max(W / w, H / h) * z
-        M = np.float32([[s, 0, W / 2 - s * w / 2], [0, s, H / 2 - s * h / 2]])
-        fr = cv2.warpAffine(bg, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if W > H:  # landscape: the square picture in the middle (stage), blurred copy behind it
+            s = max(W / w, H / h) * z
+            M = np.float32([[s, 0, W / 2 - s * w / 2], [0, s, H / 2 - s * h / 2]])
+            fr = cv2.warpAffine(bg, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            fr = cv2.resize(cv2.GaussianBlur(cv2.resize(fr, (W // 8, H // 8)), (0, 0), 3), (W, H))
+            fr = (fr * 0.55).astype(np.uint8)
+            S = H
+            s2 = S / max(w, h) * z
+            st = cv2.resize(bg, (int(w * s2), int(h * s2)), interpolation=cv2.INTER_AREA)
+            crop = st[(st.shape[0] - S) // 2:(st.shape[0] - S) // 2 + S, (st.shape[1] - S) // 2:(st.shape[1] - S) // 2 + S]
+            x0 = (W - S) // 2
+            fr[:, x0:x0 + crop.shape[1]] = crop
+            SX, SY, OX = S, S, x0
+        else:
+            s = max(W / w, H / h) * z
+            M = np.float32([[s, 0, W / 2 - s * w / 2], [0, s, H / 2 - s * h / 2]])
+            fr = cv2.warpAffine(bg, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            SX, SY, OX = W, H, 0
         for it in sc.get("items", []):
             t0 = a + it.get("t", 0) * (b - a)
             if T < t0:
                 continue
             if "arrow" in it:
-                p0 = (it["arrow"][0][0] * W, it["arrow"][0][1] * H)
-                p1 = (it["arrow"][1][0] * W, it["arrow"][1][1] * H)
+                p0 = (OX + it["arrow"][0][0] * SX, it["arrow"][0][1] * SY)
+                p1 = (OX + it["arrow"][1][0] * SX, it["arrow"][1][1] * SY)
                 glow_arrow(fr, p0, p1, ease((T - t0) / max(0.2, it.get("dur", 0.3) * (b - a))))
             elif "card" in it:
                 im = self.A.get(it["card"])
@@ -512,7 +527,7 @@ class Story:
                 ch0 = int(iw / asp)
                 if ch0 < ih:
                     im = im[(ih - ch0) // 2:(ih - ch0) // 2 + ch0]
-                cw = int(it.get("w", 0.8) * W)
+                cw = int(it.get("w", 0.8) * SX)
                 pop = ease_out_back((T - t0) / 0.5)
                 card = scaled(im, cw / im.shape[1] * pop)
                 if card is None:
@@ -521,8 +536,8 @@ class Story:
                 ch, cww = card.shape[:2]
                 cv2.rectangle(card, (0, 0), (cww - 1, ch - 1), (40, 70, 110, 255), max(2, cww // 120))
                 sh, dy = shadow_for(card, blur=16, strength=0.6, dy=0.03)
-                paste(fr, sh, it["pos"][0] * W, it["pos"][1] * H + dy)
-                paste(fr, card, it["pos"][0] * W, it["pos"][1] * H)
+                paste(fr, sh, OX + it["pos"][0] * SX, it["pos"][1] * SY + dy)
+                paste(fr, card, OX + it["pos"][0] * SX, it["pos"][1] * SY)
             elif "token" in it:
                 d = 190 if it.get("big") else 150
                 pop = ease_out_back((T - t0) / 0.4)
@@ -530,8 +545,8 @@ class Story:
                 if tk is None:
                     continue
                 sh, dy = shadow_for(tk, blur=10, strength=0.6, dy=0.05)
-                paste(fr, sh, it["pos"][0] * W, it["pos"][1] * H + dy)
-                paste(fr, tk, it["pos"][0] * W, it["pos"][1] * H)
+                paste(fr, sh, OX + it["pos"][0] * SX, it["pos"][1] * SY + dy)
+                paste(fr, tk, OX + it["pos"][0] * SX, it["pos"][1] * SY)
         return fr
 
     def frame(self, T):
@@ -554,7 +569,10 @@ class Story:
 
 
 def main(story_path, work, timing_path, out, preview=None):
+    global W, H
     st = json.load(open(story_path))
+    if str(st.get("aspect", "9:16")) == "16:9":
+        W, H = 1920, 1080
     timing = json.load(open(timing_path))
     S = Story(st, work, timing)
     if preview:
