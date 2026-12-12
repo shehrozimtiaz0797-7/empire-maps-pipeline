@@ -79,10 +79,14 @@ jobs:
           subprocess.run(["python", "dastan/engine/render.py", "${{ env.STORY }}", "work", "work/timing.json", "x", "--preview", ",".join(map(str, pts))], check=True)
           PY
           ls -la final.mp4 work/still_*.jpg
+          T=$(python -c "import json;print(json.load(open('$STORY')).get('thumb',{}).get('frame_t',3))")
+          ffmpeg -y -v error -ss $T -i final.mp4 -frames:v 1 work/frame.jpg
+          python dastan/engine/thumb.py $STORY work/frame.jpg work/assets work/thumb.jpg || true
       - name: Put it on the dastan-out branch
         run: |
           mkdir -p /tmp/out/assets && cp final.mp4 /tmp/out/ && cp work/still_*.jpg /tmp/out/ && cp work/assets/*.png /tmp/out/assets/ || true
           cp work/timing.json /tmp/out/ || true
+          cp work/thumb.jpg /tmp/out/ || true
           cd /tmp/out && git init -q && git checkout -q -b dastan-out && git add -A
           git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "story ${{ inputs.story }}"
           git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} dastan-out
