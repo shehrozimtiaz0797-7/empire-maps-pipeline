@@ -154,8 +154,9 @@ function worldTurn() {
   const done = new Set(readHistory().map(h => h.topic));
   const left = WORLD.filter(w => !done.has(w.id));
   if (!left.length) return null;
-  const h = new Date().getUTCHours(); // one a day: the 08:50 MY slot (00:50 UTC, public 01:45 MY = US evening)
-  return process.env.FORCE_WORLD === '1' || h === 0 || h === 1 ? worldPick(left[0]) : null;
+  // owner 12 Dec: test 3-4 of these first, so two a day: 22:50 MY (public 05:00 MY) and 08:50 MY (public 01:45 MY)
+  const h = new Date().getUTCHours();
+  return process.env.FORCE_WORLD === '1' || [0, 1, 14, 15].includes(h) ? worldPick(left[0]) : null;
 }
 
 function pickTopic(wanted) {
