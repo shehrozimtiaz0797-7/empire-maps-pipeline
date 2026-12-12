@@ -393,7 +393,7 @@ class Story:
     def camera(self, i, u):
         sc = self.st["scenes"][i]
         c0, c1 = sc["cam"][0], sc["cam"][-1]
-        k = ease(u)
+        k = ease(u / sc.get("cam_end", 1.0))  # cam_end < 1: arrive early, then hold
         x0, y0 = merc(c0[1], c0[0], 10)
         x1, y1 = merc(c1[1], c1[0], 10)
         x, y = x0 + (x1 - x0) * k, y0 + (y1 - y0) * k
