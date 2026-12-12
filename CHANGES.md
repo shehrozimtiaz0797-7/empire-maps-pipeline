@@ -1,5 +1,11 @@
 # Changes
 
+## 12 Dec 2026 (evening): world maps 3 a day, Made-in out
+- Why: Roblox BANNED map 877 views in ~12 h; the Made-in Shorts got 49-190 (Sweden 190, Pakistan 84, UK 52, Switzerland 49). Owner: "Roblox wala he chalo, agr is par agy view na ay phr change kar ly gy".
+- What: the 12:50 MY slot also makes a world map (now 22:50, 08:50 and 12:50 MY), so Made-in stops while world topics are left.
+- Added 4 checked topics to world_maps.json: Telegram, WhatsApp, Netflix, Discord (sources in each topic). 9 topics left = 3 days.
+- Check: if world maps fall under ~300 views at the same age, go back to the mix.
+
 ## 2026-12-12 (11:50 MY) World maps: first one live, two a day while testing
 - "Where in the World is Roblox BANNED? (2026 Map)" uploaded 11:38 MY on the owner's request: https://youtube.com/shorts/NLdxxh6lsRU (also sent to TikTok).
 - Owner: post 3-4 of these, if they do well the channel follows this format. So world maps now take the 22:50 MY and
