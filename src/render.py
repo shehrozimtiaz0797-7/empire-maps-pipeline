@@ -302,6 +302,39 @@ hook = spec["hook_text"].upper()
 first_year, last_year = years[0], years[-1]
 
 
+PORTRAITS = {}
+
+
+def draw_portrait(frame, d, mx, my, m, ap, ts):
+    """Round portrait (gold ring, soft shadow) that pops in above a marker, with the name under it."""
+    R = 125
+    if m["img"] not in PORTRAITS:
+        try:
+            im = Image.open(m["img"]).convert("RGB")
+            s_ = min(im.size)
+            im = im.crop(((im.width - s_) // 2, int((im.height - s_) * 0.2), (im.width - s_) // 2 + s_, int((im.height - s_) * 0.2) + s_))
+            PORTRAITS[m["img"]] = im.resize((2 * R, 2 * R), Image.LANCZOS)
+        except Exception:
+            PORTRAITS[m["img"]] = None
+    im = PORTRAITS[m["img"]]
+    pop = min(1.0, ap * 1.15) if ap < 0.87 else 1.0 + 0.0 * ap
+    sc_ = 0.6 + 0.4 * ease(ap) + 0.06 * math.sin(min(ap, 1) * math.pi)
+    r = int(R * sc_)
+    cx, cy = int(min(max(mx, r + 30), W - r - 30)), int(max(my - r - 40, 420 + r))
+    a = int(255 * ap)
+    d.line((mx, my, cx, cy + r), fill=(255, 214, 90, a), width=4)
+    d.ellipse((mx - 10, my - 10, mx + 10, my + 10), fill=(255, 214, 90, a), outline=(30, 16, 6, a), width=4)
+    if im is not None and r > 4:
+        pic = im.resize((2 * r, 2 * r), Image.LANCZOS)
+        mask = Image.new("L", (2 * r, 2 * r), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=a)
+        d.ellipse((cx - r - 8, cy - r + 4, cx + r + 8, cy + r + 16), fill=(0, 0, 0, int(a * 0.45)))
+        frame.paste(pic, (cx - r, cy - r), mask)
+    d.ellipse((cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6), outline=(242, 193, 78, a), width=9)
+    name = str(m.get("name", ""))
+    d.text((cx, cy + r + 38), name, font=f_marker, fill=(255, 240, 200, a), stroke_width=6, stroke_fill=(20, 10, 4, a), anchor="mm")
+
+
 def text_c(d, xy, txt, f, fill, stroke=4, sfill=(0, 0, 0), anchor="mm", spacing=0):
     d.text(xy, txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=sfill, anchor=anchor)
 
@@ -475,6 +508,10 @@ for fi in range(nframes):
             ap = ease((t - st - 0.5 - 0.3 * k) / 0.4)
             if ap <= 0 or not (-50 < mx < W + 50 and 380 < my < 1300):
                 continue
+            if m.get("img"):
+                # Dastan-e-Saltanat: a ruler's portrait in a gold ring pops up over his city
+                draw_portrait(frame, d, mx, my, m, ap, t - st)
+                continue
             pulse = (t * 1.6 + k * 0.3) % 1.0
             r = 14 + 26 * pulse
             d.ellipse((mx - r, my - r, mx + r, my + r), outline=(255, 230, 140, int(200 * (1 - pulse) * ap)), width=4)
@@ -496,7 +533,7 @@ for fi in range(nframes):
     d = ImageDraw.Draw(frame, "RGBA")
 
     # brand
-    spaced(d, W / 2, 62, "EMPIRE MAPS", f_brand, (242, 193, 78, 230), 10)
+    spaced(d, W / 2, 62, spec.get("brand", "EMPIRE MAPS"), f_brand, (242, 193, 78, 230), 10)
 
     # title: big in the middle during the intro, then at the top
     if t < INTRO + 0.4:
@@ -639,12 +676,12 @@ for fi in range(nframes):
     # outro
     if t > VEND + 0.2:
         a = int(255 * ease((t - VEND - 0.2) / 0.5))
-        text_c(d, (W / 2, 1660), "WHERE DO YOU LIVE?" if WORLD else ("WHICH WAS THE GREATEST?" if BIGGEST and all(sc.get("kind") == "empire" for sc in scenes) else "WHICH COUNTRY NEXT?") if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
-        text_c(d, (W / 2, 1752), "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1660), spec["outro"][0] if spec.get("outro") else "WHERE DO YOU LIVE?" if WORLD else ("WHICH WAS THE GREATEST?" if BIGGEST and all(sc.get("kind") == "empire" for sc in scenes) else "WHICH COUNTRY NEXT?") if (BRANDS or BIGGEST) else ("WHICH RIVALS NEXT?" if VERSUS else "WHICH EMPIRE NEXT?"), f_title, (255, 248, 230, a), stroke=6, sfill=(0, 0, 0, a))
+        text_c(d, (W / 2, 1752), spec["outro"][1] if spec.get("outro") else "Tell me in the comments", f_cap, (242, 193, 78, a), stroke=5, sfill=(0, 0, 0, a))
         # 3 Dec Studio: 99.3% of viewers are new and subscribers are 0.7% of watch time, so ask for the follow
         a2 = int(255 * ease((t - VEND - 0.7) / 0.5))
         if a2 > 0:
-            txt = "FOLLOW FOR A NEW MAP EVERY DAY"
+            txt = spec["outro"][2] if spec.get("outro") else "FOLLOW FOR A NEW MAP EVERY DAY"
             fp = font(F_BOLD, 36)
             tw = fp.getlength(txt)
             d.rounded_rectangle((W / 2 - tw / 2 - 30, 1802, W / 2 + tw / 2 + 30, 1854), 26, fill=(204, 0, 0, int(a2 * 0.92)))
