@@ -1,0 +1,547 @@
+{
+ "title": "Ertugrul Ghazi: Ek Khaime Se Saltanat Tak | Dastan-e-Saltanat",
+ "brand": "DASTAN-E-SALTANAT",
+ "region": {
+  "west": 26.0,
+  "east": 34.5,
+  "south": 37.2,
+  "north": 42.6,
+  "zoom": 10
+ },
+ "territories": {
+  "rum": {
+   "color": [
+    190,
+    30,
+    35
+   ],
+   "poly": [
+    [
+     41.13,
+     30.62
+    ],
+    [
+     40.75,
+     30.45
+    ],
+    [
+     40.5,
+     30.3
+    ],
+    [
+     40.25,
+     30.1
+    ],
+    [
+     40.08,
+     30.06
+    ],
+    [
+     39.9,
+     29.95
+    ],
+    [
+     39.6,
+     29.55
+    ],
+    [
+     39.3,
+     28.8
+    ],
+    [
+     39.15,
+     27.8
+    ],
+    [
+     39.2,
+     26.5
+    ],
+    [
+     39.6,
+     25.9
+    ],
+    [
+     40.2,
+     25.8
+    ],
+    [
+     40.7,
+     26.0
+    ],
+    [
+     41.2,
+     26.2
+    ],
+    [
+     41.8,
+     27.6
+    ],
+    [
+     41.5,
+     28.8
+    ],
+    [
+     41.25,
+     29.3
+    ]
+   ]
+  }
+ },
+ "assets": {
+  "throne_room": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view of a grand Seljuk sultan's throne hall, golden throne on a raised dais at the top, long patterned carpet in the middle leading to it, ornate stone pillars, hanging oil lamps, red banners with gold eagle, warm candle light, highly detailed 3D game environment, Age of Empires style, no people"
+  },
+  "scroll_map": {
+   "kind": "scene",
+   "prompt": "Old parchment map card, hand-painted fantasy style map of a green valley with a small tent camp on the left and a stone fortress with red banners on the right, a river between them, ornate aged paper border, top-down, game UI illustration, no text"
+  },
+  "yurt": {
+   "kind": "sprite",
+   "prompt": "a single round nomad yurt tent, beige felt with brown wooden ribs and a small crown on top, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "sultan_tent": {
+   "kind": "sprite",
+   "prompt": "a single large royal round pavilion tent, bright golden yellow fabric with ornate blue and gold patterns, tassels, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "tree": {
+   "kind": "sprite",
+   "prompt": "a single big leafy green oak tree, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "castle": {
+   "kind": "sprite",
+   "prompt": "a single medieval Byzantine stone fortress with round towers, crenellated walls and small red banners, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "village": {
+   "kind": "sprite",
+   "prompt": "a small cluster of Byzantine village houses with red terracotta roofs, stone walls and a little church, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "coins": {
+   "kind": "sprite",
+   "prompt": "a single large ancient gold coin with an embossed emperor face, slightly tilted, 3D game icon, highly detailed, shiny"
+  },
+  "p_ertugrul": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Turkic tribal chieftain, about 50 years old, strong face, thick dark beard with grey streaks, white felt cap wrapped with cloth, dark leather and fur armour, noble and serious, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_sultan": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Seljuk sultan, middle aged, neat black beard, tall white turban with a jewel, rich dark brocade robe with gold trim, calm and powerful, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_warrior": {
+   "kind": "portrait",
+   "prompt": "Portrait of a medieval Turkic horseman warrior with a black cloth mask covering the lower face and a black hood, only intense eyes visible, head and shoulders, centered, painted realistic historical game art, plain light grey background"
+  },
+  "p_tekfur": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 13th century Byzantine fortress governor, short brown beard, gold and purple robe, small gold crown band, proud and cunning, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  }
+ },
+ "lines": [
+  "سن بارہ سو اسی... اناطولیہ کے ایک چھوٹے سے کونے میں، کائی قبیلہ اپنے خیمے گاڑ رہا تھا۔",
+  "سلجوقی سلطان نے ارطغرل غازی کو سوغوت کی زمین دی... بالکل رومی سرحد کے ساتھ۔",
+  "سامنے بازنطینی سلطنت تھی: مضبوط قلعے، امیر شہر، اور سونے کے سکے۔",
+  "ارطغرل کے سپاہی راتوں رات سرحدی قلعوں پر چھاپے مارتے، اور ہر بار قبیلہ بڑا ہوتا گیا۔",
+  "یہیں سے ایک ایسی سلطنت کی بنیاد پڑی جو چھ سو سال قائم رہی... سلطنتِ عثمانیہ۔"
+ ],
+ "scenes": [
+  {
+   "type": "map",
+   "cam": [
+    [
+     39.6,
+     31.0,
+     520
+    ],
+    [
+     40.03,
+     30.2,
+     25
+    ]
+   ],
+   "items": [
+    {
+     "sprite": "tree",
+     "at": [
+      40.08,
+      30.12
+     ],
+     "size": 2.6,
+     "t": 0.45
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.035,
+      30.215
+     ],
+     "size": 1.6,
+     "t": 0.5
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.01,
+      30.165
+     ],
+     "size": 1.6,
+     "t": 0.55
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.0,
+      30.23
+     ],
+     "size": 1.6,
+     "t": 0.6
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.05,
+      30.17
+     ],
+     "size": 1.6,
+     "t": 0.62
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.985,
+      30.19
+     ],
+     "size": 1.6,
+     "t": 0.66
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.055,
+      30.245
+     ],
+     "size": 1.6,
+     "t": 0.7
+    },
+    {
+     "sprite": "sultan_tent",
+     "at": [
+      40.025,
+      30.19
+     ],
+     "size": 3.4,
+     "t": 0.75
+    },
+    {
+     "token": "p_ertugrul",
+     "name": "ERTUGRUL",
+     "at": [
+      40.0,
+      30.19
+     ],
+     "t": 0.85,
+     "small": true
+    }
+   ]
+  },
+  {
+   "type": "throne",
+   "bg": "throne_room",
+   "items": [
+    {
+     "token": "p_sultan",
+     "pos": [
+      0.5,
+      0.2
+     ],
+     "t": 0.0,
+     "big": true,
+     "name": "SULTAN"
+    },
+    {
+     "token": "p_ertugrul",
+     "pos": [
+      0.5,
+      0.82
+     ],
+     "t": 0.05,
+     "name": "ERTUGRUL"
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.2,
+      0.7
+     ],
+     "t": 0.1
+    },
+    {
+     "token": "p_warrior",
+     "pos": [
+      0.8,
+      0.7
+     ],
+     "t": 0.12
+    },
+    {
+     "arrow": [
+      [
+       0.5,
+       0.74
+      ],
+      [
+       0.5,
+       0.33
+      ]
+     ],
+     "t": 0.15,
+     "dur": 0.25
+    },
+    {
+     "card": "scroll_map",
+     "pos": [
+      0.5,
+      0.52
+     ],
+     "w": 0.9,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.1,
+     29.9,
+     140
+    ],
+    [
+     40.15,
+     29.4,
+     260
+    ]
+   ],
+   "territory": {
+    "rum": 0.05
+   },
+   "items": [
+    {
+     "sprite": "castle",
+     "at": [
+      40.15,
+      29.98
+     ],
+     "size": 22,
+     "t": 0.2
+    },
+    {
+     "sprite": "village",
+     "at": [
+      40.43,
+      29.72
+     ],
+     "size": 18,
+     "t": 0.3
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.19,
+      29.06
+     ],
+     "size": 25.299999999999997,
+     "t": 0.4
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      39.95,
+      29.5
+     ],
+     "size": 9,
+     "t": 0.6
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      39.88,
+      29.62
+     ],
+     "size": 9,
+     "t": 0.66
+    },
+    {
+     "sprite": "coins",
+     "at": [
+      40.0,
+      29.68
+     ],
+     "size": 9,
+     "t": 0.72
+    },
+    {
+     "token": "p_tekfur",
+     "name": "TEKFUR",
+     "at": [
+      40.3,
+      29.98
+     ],
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.08,
+     30.1,
+     55
+    ],
+    [
+     40.08,
+     30.08,
+     42
+    ]
+   ],
+   "items": [
+    {
+     "path": [
+      [
+       40.02,
+       30.2
+      ],
+      [
+       40.1,
+       30.15
+      ],
+      [
+       40.14,
+       30.0
+      ]
+     ],
+     "style": "dash",
+     "t": 0.1,
+     "dur": 0.4
+    },
+    {
+     "path": [
+      [
+       40.02,
+       30.2
+      ],
+      [
+       40.0,
+       30.05
+      ],
+      [
+       40.12,
+       29.95
+      ]
+     ],
+     "style": "dash",
+     "t": 0.25,
+     "dur": 0.4
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.02,
+       30.2
+      ],
+      [
+       40.1,
+       30.15
+      ],
+      [
+       40.14,
+       30.0
+      ]
+     ],
+     "t": 0.15,
+     "dur": 0.5
+    },
+    {
+     "token": "p_warrior",
+     "move": [
+      [
+       40.02,
+       30.2
+      ],
+      [
+       40.0,
+       30.05
+      ],
+      [
+       40.12,
+       29.95
+      ]
+     ],
+     "t": 0.3,
+     "dur": 0.5
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.98,
+      30.29
+     ],
+     "size": 1.8,
+     "t": 0.6
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.07,
+      30.3
+     ],
+     "size": 1.8,
+     "t": 0.66
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      39.95,
+      30.15
+     ],
+     "size": 1.8,
+     "t": 0.72
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.06,
+      30.08
+     ],
+     "size": 1.8,
+     "t": 0.78
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.05,
+     30.1,
+     120
+    ],
+    [
+     39.8,
+     31.0,
+     900
+    ]
+   ],
+   "glow": [
+    40.02,
+    30.2
+   ],
+   "title": [
+    "SALTANAT-E-USMANIA",
+    "1299 – 1922"
+   ]
+  }
+ ]
+}
