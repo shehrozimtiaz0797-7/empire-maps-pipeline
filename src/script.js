@@ -155,8 +155,9 @@ function worldTurn() {
   const left = WORLD.filter(w => !done.has(w.id));
   if (!left.length) return null;
   // owner 12 Dec: test 3-4 of these first, so two a day: 22:50 MY (public 05:00 MY) and 08:50 MY (public 01:45 MY)
+  // owner 12 Dec evening: Roblox map 877 views in ~12 h vs Made-in 49-190, "Roblox wala he chalo": also the 12:50 MY slot
   const h = new Date().getUTCHours();
-  return process.env.FORCE_WORLD === '1' || [0, 1, 14, 15].includes(h) ? worldPick(left[0]) : null;
+  return process.env.FORCE_WORLD === '1' || [0, 1, 4, 5, 14, 15].includes(h) ? worldPick(left[0]) : null;
 }
 
 function pickTopic(wanted) {
