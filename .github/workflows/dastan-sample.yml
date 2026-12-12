@@ -1,0 +1,66 @@
+name: Dastan-e-Saltanat animated sample
+
+# Animated map (Empire Maps engine) + Urdu voice + AI ruler portraits, made from a ready script in dastan/samples/.
+# Never uploads: final.mp4 goes to the dastan-out branch for the owner to check.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "script file in dastan/samples (without .json)"
+        default: usmani_sample
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dastan
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TZ: Asia/Kuala_Lumpur
+      FFMPEG_PATH: ffmpeg
+      PYTHON: python
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+      GEMINI_TTS_VOICE: Charon
+      VOICE_PITCH: "0.97"
+      VOICE_PACE: "1.0"
+      VOICE_STYLE: "off"
+      MAX_VOICE: "60"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy
+      - name: Map data
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: borders-v1
+      - name: Portraits
+        env:
+          DASTAN_GEMINI_KEY: ${{ secrets.DASTAN_GEMINI_KEY }}
+        run: python dastan/portraits.py dastan/samples/${{ inputs.script }}.json
+      - name: Make the video (no upload)
+        env:
+          GEMINI_API_KEY: ${{ secrets.DASTAN_GEMINI_KEY }}
+          SCRIPT_FILE: dastan/samples/${{ inputs.script }}.json
+        run: node make-video.js --no-upload
+      - name: Put it on the dastan-out branch
+        if: always()
+        run: |
+          mkdir -p pub && f=$(ls -t output/*/final.mp4 2>/dev/null | head -1)
+          [ -n "$f" ] && cp "$f" pub/final.mp4 && cp "$(dirname "$f")/script.json" pub/ || true
+          cp dastan/out/portraits/*.png pub/ 2>/dev/null || true
+          cd pub && git init -q -b dastan-out && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm sample
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" dastan-out
