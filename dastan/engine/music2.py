@@ -73,10 +73,10 @@ for b in range(bars):
     ch = CHORDS[b % len(CHORDS)]
     add(pad([hz(c) for c in ch] + [hz(ch[0] + 12)], BAR + 1.5), t0, gain=0.55)
     add(pad([hz(-12)], BAR + 1.5), t0, gain=0.45)  # drone
-    intro = b < 2
+    intro = False  # drums from the first second (hook)
     if not intro:
         for k, (bt, low) in enumerate([(0, True), (1.5, False), (2, True), (3, False), (3.5, False)]):
-            add(drum(low), t0 + bt * BEAT, pan=0.15 if not low else 0, gain=0.35 if low else 0.18)
+            add(drum(low), t0 + bt * BEAT, pan=0.15 if not low else 0, gain=(0.5 if b < 3 else 0.35) if low else 0.18)
     if b >= 1:
         # melody: a short phrase every other bar, moving in the scale
         if b % 2 == 1:
