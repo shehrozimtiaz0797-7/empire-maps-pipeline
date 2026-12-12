@@ -1,0 +1,21 @@
+name: Dastan Cloudflare image test
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Images
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_${{ secrets.GITHUB_TOKEN }}: ${{ secrets.CF_API_${{ secrets.GITHUB_TOKEN }} }}
+        run: python dastan/cf_test.py
+      - name: Save
+        if: always()
+        run: |
+          cd out && git init -q -b dastan-cf && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm cf
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" dastan-cf
