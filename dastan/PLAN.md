@@ -1,0 +1,58 @@
+# Dastan-e-Saltanat: daily episode plan and how-to
+
+Channel: Dastan-e-Saltanat (YouTube account alias `dastan-e-saltanat`, channel UCWOjZUVmgUDPGxUzHAV0LRw).
+One episode a day, **public at 8:07 PM Pakistan = 23:07 Malaysia = 15:07 UTC**. Urdu narration, 16:9, ~3 min.
+Owner: Shehroz (talk to him in Roman Urdu). Never use Empire Maps' upload or keys for this channel.
+
+## Episodes (log: dastan/episodes_done.json)
+1. ✅ Saltanat-e-Usmania ki shuruaat: 400 khaime se saltanat tak (Ertugrul, Usman, Bafeus 1302, Bursa 1326)
+2. Orhan Ghazi: Iznik 1331, Izmit 1337, Europe mein pehla qadam (Cimpe/Gallipoli 1352-1354)
+3. Murad I: Edirne, Yeniceri (Janissary) fauj, Kosovo ki jang 1389
+4. Bayezid Yildirim: Nicopolis 1396 aur Ankara 1402 (Timur se takkar)
+5. Fetret ka daur (1402-1413): bhaiyon ki jang, Mehmed Celebi
+6. Murad II: Varna 1444
+7. Sultan Mehmed Fateh: Fatah-e-Qustuntunia 1453
+8. Yavuz Selim: Chaldiran 1514, Marj Dabiq 1516, Misr 1517 (khilafat)
+9. Suleman Alishan: Mohacs 1526, Vienna ka muhasra 1529
+10. Barbarossa aur Preveza 1538 (samundar ki saltanat)
+11. Lepanto 1571
+12. Vienna 1683: zawal ki shuruaat
+13. Russia ke saath jangein aur Kucuk Kaynarca 1774
+14. Tanzimat aur "Europe ka beemar aadmi"
+15. Sultan Abdul Hameed II
+16. Pehli jang-e-azeem aur Gallipoli 1915
+17. Saltanat ka khatma 1922
+Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the owner asks for a topic.
+
+## How to make an episode
+1. Write `dastan/stories/epNN_<slug>.json` (copy the shape of `ep01_usmani_shuruaat.json`):
+   - `aspect: "16:9"`, `title`, `description` (Roman Urdu, end with the map credit line and hashtags), `tags`.
+   - `region` {west, east, south, north, zoom}: must cover every camera view. Zoom 10 for ~12x9 degrees;
+     use zoom 9 for bigger areas (Balkans + Anatolia). Height of a view = width_km * 9/16.
+   - `lines`: Urdu script, one line per scene, ~500-550 words total (~3 min). Line 1 is the HOOK: the most
+     dramatic fact, said in the first 3 seconds (owner: "starting boring" is the worst problem).
+     Write years as Urdu words. Legends must be marked ("riwayat hai", "kaha jata hai").
+   - `scenes` (same count as lines): `map` (cam [[lat,lon,width_km],[lat,lon,width_km]], cam_start/cam_end,
+     items: sprite/token/path with t 0..1 and optional id, territory {key:t}, territory_off, hide [ids],
+     glow, title [line1,line2]) or `throne` (bg picture, tokens at stage positions, arrow, card).
+     Scene 1 must show things from t=0 (sprites popping), never an empty map.
+   - `territories`: {key: {year, names}} from historical-basemaps (data/world_YEAR.geojson NAME) or
+     {poly: [[lat,lon],...]} hand-drawn (cut to land). Red [190,30,35] = enemy, blue [40,90,210] = Usmani.
+   - `assets`: reuse names AND prompts from earlier stories when the same thing appears (cached, same look).
+     New pictures: kind sprite (3D game object), portrait (head and shoulders), scene (full picture).
+     Prompts: "no text, no letters" for scenes. Never a real actor's likeness.
+2. Commit it, then dispatch `.github/workflows/dastan-story.yml` with input `story=epNN_<slug>`.
+   It takes ~25 min. Output: branch `dastan-out` (final.mp4, still_*.jpg, timing.json, assets/).
+3. Check: fetch dastan-out (git fetch --depth 1 origin dastan-out) and look at the stills + a few frames
+   (first 15 s especially). Fix and rebuild if a scene is empty, text overlaps, or a token is off screen.
+4. Upload at 23:07 MY (see Upload below), then add the episode to dastan/episodes_done.json
+   and tell the owner the link in Roman Urdu.
+
+## Upload (Composio)
+- Download final.mp4 from the dastan-out commit into the Composio workbench.
+- YOUTUBE_MULTIPART_UPLOAD_VIDEO with account `dastan-e-saltanat`: title, description, tags from the story,
+  categoryId "27", privacyStatus "public", videoFile = the workbench file (see the notes left by the first upload below).
+- Never upload to any other channel. Never change privacy of already published videos. Never delete videos.
+
+## Notes from uploads
+(filled in after each upload)
