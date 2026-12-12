@@ -1,5 +1,20 @@
 # Changes
 
+## 2026-12-12 (11:50 MY) New format: "Where in the world is X banned?" world maps
+- Owner (12 Dec): check what goes viral on YouTube map channels and make that, design changes allowed.
+- Research: Geo Map Animations' outliers are world maps that colour countries: "Where in the World is Roblox BANNED?
+  (2026 Map)" 1.1M views (20x its median), YouTube BANNED 724K, Who LOVES and HATES Brazil 557K, Asia Battle Royale
+  746K. Our own data: Made-in and lesser-known topics are fading (channel +~290 views in 18 h on 11-12 Dec).
+- New mode "world" (src/script.js worldPick/worldTurn, src/render.py WORLD on top of BIGGEST): the countries light up in
+  red group by group, the camera flies to each group, a red legend pill under the title, the group name + "BLOCKED
+  SINCE 2024" at the bottom, and the total ("7 COUNTRIES, AS OF DECEMBER 2026") on the closing line.
+- Facts: world_maps.json, every list checked by hand on 12 Dec 2026 against 3 sources (listed in each video's
+  description); only countries most sources agree on. Gemini may only reword those facts; the usual fact-check pass
+  is skipped for this mode (the model's own knowledge is older than these bans).
+- Topics: TikTok, Roblox, YouTube, X, Facebook, ChatGPT. One a day in the 08:50 MY slot (public 01:45 MY, US
+  evening), before Made-in. Test run 12 Dec (world_roblox, upload off): OK, 37 s, 4/4 pauses.
+- Judge after 3-4 videos; if they beat Made-in, add more topics (ban maps or other colour maps) and more slots.
+
 ## 2026-12-11 (23:00 MY) Voice back to the old one
 - Owner listened to the trailer-style test and prefers the old voice. daily-shorts.yml: VOICE_STYLE "off" (only the
   words are sent, exactly as before) and VOICE_PACE back to 1.03. The Switzerland map fix stays.
