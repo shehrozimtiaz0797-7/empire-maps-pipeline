@@ -1,0 +1,199 @@
+{
+ "episode": 1,
+ "title": "Saltanat-e-Usmania Ka Aaghaz | Ertugrul Se Usman Ghazi Tak | Dastan-e-Saltanat Episode 1",
+ "title_card": "EPISODE 1",
+ "title_card_sub": "SALTANAT-E-USMANIA KA AAGHAZ",
+ "description": "Saat sau saal pehle Anatolia ki pahariyon mein ek chhota sa qabeela rehta tha. Kisi ko andaza nahi tha ke yahi qabeela ek din teen bar-e-azamon par hukoomat karega. Is pehli qist mein dekhiye Qayi qabeele, Ertugrul aur Usman Ghazi ki dastan, Usman ka khwab, Bapheus ki jang (1302) aur Bursa ki fatah (1326).\n\nAgli qist: Orhan Ghazi aur Usmaniyon ka Europe mein dakhla.\n\nNote: Ertugrul aur Usman ke ibtidai daur ke baare mein tareekh mein bahut kam pukhta maloomat hain; kuch baatein riwayat hain aur video mein unhein riwayat hi kaha gaya hai.\nNaqshe: historical-basemaps (A. Ourednik, GPL-3.0). Awaz: AI.\n\n#UsmaniSaltanat #OttomanEmpire #UrduHistory #DastanESaltanat",
+ "tags": [
+  "usmani saltanat",
+  "ottoman empire urdu",
+  "ottoman history in urdu",
+  "ertugrul ghazi",
+  "usman ghazi",
+  "sultan usman",
+  "kayi tribe",
+  "usmani saltanat ka aaghaz",
+  "osman i",
+  "battle of bapheus",
+  "bursa",
+  "islami tareekh",
+  "history in urdu",
+  "dastan e saltanat"
+ ],
+ "scenes": [
+  {
+   "kind": "image",
+   "label": "EPISODE 1",
+   "sub": "SALTANAT-E-USMANIA KA AAGHAZ",
+   "prompt": "Vast Anatolian highland valley at dawn in the 13th century, a small camp of round felt nomad tents (yurts), horses grazing, thin smoke rising, mist in the hills, epic cinematic wide shot, warm golden light",
+   "text": "سات سو سال پہلے، اناطولیہ کی پہاڑیوں میں چند سو خیموں کا ایک چھوٹا سا قبیلہ رہتا تھا۔ کسی کو اندازہ نہیں تھا کہ یہی قبیلہ ایک دن تین براعظموں پر حکومت کرے گا، اور اس کی سلطنت چھ سو سال سے زیادہ قائم رہے گی۔ یہ ہے سلطنتِ عثمانیہ کی داستان۔ آج کی پہلی قسط میں ہم دیکھیں گے کہ یہ سب کیسے شروع ہوا۔"
+  },
+  {
+   "kind": "image",
+   "label": "1200s",
+   "sub": "MONGOL HAMLA",
+   "prompt": "13th-century Mongol cavalry charging across a Central Asian steppe, dust and smoke, burning city walls in the distance, dramatic stormy sky, epic historical film still",
+   "text": "تیرہویں صدی میں منگول آندھی کی طرح وسطی ایشیا پر ٹوٹ پڑے۔ شہر کے شہر اجڑ گئے۔ ان کے خوف سے بہت سے ترک قبیلے اپنا وطن چھوڑ کر مغرب کی طرف نکل پڑے۔ انہی میں ایک قبیلہ تھا، قائی قبیلہ، جو اوغوز ترکوں کی ایک شاخ تھا۔"
+  },
+  {
+   "kind": "map",
+   "year": 1279,
+   "label": "ANATOLIA · 1279",
+   "sub": "TEEN TAQATEIN",
+   "regions": {
+    "Byzantine Empire": [
+     "#4a74b8",
+     "BAZANTINI SALTANAT"
+    ],
+    "Seljuk Caliphate": [
+     "#b84a4a",
+     "SALJUQ-E-ROOM"
+    ],
+    "Ilkhanate": [
+     "#7a5aa8",
+     "ILKHANI MONGOL"
+    ]
+   },
+   "text": "اس وقت اناطولیہ، یعنی آج کا ترکی، کئی طاقتوں میں بٹا ہوا تھا۔ مغرب میں بازنطینی سلطنت تھی، جس کا دارالحکومت قسطنطنیہ تھا۔ وسط میں سلجوقِ روم کی سلطنت تھی، جو اب کمزور ہو چکی تھی۔ اور مشرق سے منگولوں کی ایلخانی سلطنت ان پر حاوی تھی۔",
+   "center": [
+    33.0,
+    39.3
+   ]
+  },
+  {
+   "kind": "image",
+   "label": "ERTUGRUL",
+   "sub": "QAYI QABEELE KA SARDAR",
+   "portrait": true,
+   "prompt": "Portrait of a 13th-century Turkic tribal chief, about fifty years old, dark beard with grey streaks, wise stern eyes, fur-lined kaftan and simple felt cap, bow on his back, nomad tents behind him, original character not resembling any actor",
+   "text": "قائی قبیلے کے سردار کا نام تھا ارطغرل۔ تاریخ ہمیں ارطغرل کے بارے میں بہت کم بتاتی ہے۔ لیکن اتنا ضرور معلوم ہے کہ وہ عثمان کے والد تھے، کیونکہ عثمان کے دور کے ایک سکے پر لکھا ملا ہے: عثمان بن ارطغرل۔"
+  },
+  {
+   "kind": "image",
+   "label": "SÖĞÜT",
+   "sub": "SARHAD KI ZAMEEN",
+   "prompt": "A Seljuk sultan on a carved throne in a tiled 13th-century Anatolian palace hall, handing a sealed decree scroll to a kneeling Turkic tribal chief in a fur kaftan, courtiers watching, candle light, cinematic",
+   "text": "روایت کے مطابق سلجوق سلطان نے ارطغرل کی وفاداری کے بدلے انہیں بازنطینی سرحد کے قریب ایک چھوٹی سی زمین دی۔ اس جگہ کا نام تھا سوغوت۔ یہ سرحدی علاقہ تھا، جہاں آئے دن جھڑپیں ہوتی تھیں۔ یعنی یہ انعام بھی تھا، اور امتحان بھی۔"
+  },
+  {
+   "kind": "map",
+   "year": 1279,
+   "label": "SÖĞÜT · 1280",
+   "sub": "QAYI QABEELE KA GHAR",
+   "marker": [
+    30.18,
+    40.02,
+    "SÖĞÜT"
+   ],
+   "zoom": 1.5,
+   "regions": {
+    "Byzantine Empire": [
+     "#4a74b8",
+     "BAZANTINI"
+    ],
+    "Seljuk Caliphate": [
+     "#b84a4a",
+     "SALJUQ"
+    ]
+   },
+   "text": "سوغوت، بازنطینی شہروں بورصہ اور نیقیہ کے بہت قریب تھا۔ یہاں سے ارطغرل کا قبیلہ سرحد کی حفاظت بھی کرتا تھا، اور موقع ملنے پر آگے بھی بڑھتا تھا۔ تقریباً بارہ سو اسّی میں ارطغرل کا انتقال ہو گیا، اور قبیلے کی قیادت ان کے بیٹے عثمان کے ہاتھ آئی۔"
+  },
+  {
+   "kind": "image",
+   "label": "USMAN GHAZI",
+   "sub": "NAYA SARDAR",
+   "portrait": true,
+   "prompt": "Portrait of a young 13th-century Turkic Muslim leader around twenty-five, short dark beard, determined eyes, white turban wrapped around a red cap, red and gold kaftan, sword at his side, frontier fortress hills behind, original character not resembling any actor",
+   "text": "عثمان ایک بہادر اور سمجھدار سردار تھے۔ انہوں نے صرف تلوار پر بھروسہ نہیں کیا، بلکہ آس پاس کے لوگوں کو، چاہے وہ ترک ہوں یا یونانی، اپنے ساتھ ملایا۔ کئی بازنطینی سپاہی اور سردار بھی ان کے ساتھ آ ملے۔"
+  },
+  {
+   "kind": "image",
+   "label": "USMAN KA KHWAB",
+   "sub": "EK MASHHOOR RIWAYAT",
+   "prompt": "A young man asleep on cushions in a simple 13th-century Anatolian dervish lodge at night, above him a dreamlike glowing crescent moon and a giant luminous tree whose branches spread over mountains, rivers and distant cities, mystical cinematic painting",
+   "text": "اسی دور کی ایک مشہور روایت ہے، عثمان کا خواب۔ کہا جاتا ہے کہ عثمان ایک بزرگ، شیخ ادہ بالی کے ہاں ٹھہرے ہوئے تھے۔ رات کو انہوں نے خواب دیکھا کہ شیخ کے سینے سے ایک چاند نکلا اور ان کے اپنے سینے میں اتر گیا۔ پھر ان کے جسم سے ایک عظیم درخت اگا، جس کی شاخیں ساری دنیا پر چھا گئیں۔"
+  },
+  {
+   "kind": "image",
+   "label": "SHEIKH EDEBALI",
+   "sub": "KHWAB KI TABEER",
+   "portrait": true,
+   "prompt": "Portrait of an elderly 13th-century Anatolian Sufi sheikh with a long white beard, white turban and simple wool robe, kind wise face, oil lamp light in a modest lodge, original character",
+   "text": "شیخ ادہ بالی نے اس خواب کی تعبیر یہ بتائی کہ اللہ عثمان اور ان کی نسل کو حکومت عطا کرے گا۔ روایت ہے کہ شیخ نے اپنی بیٹی کا نکاح عثمان سے کر دیا۔ مؤرخین کہتے ہیں کہ یہ کہانی شاید بعد میں لکھی گئی، مگر عثمانیوں نے صدیوں تک اسے اپنی سلطنت کی بنیاد مانا۔"
+  },
+  {
+   "kind": "map",
+   "year": 1300,
+   "label": "1299",
+   "sub": "EK CHHOTI SI RIYASAT",
+   "marker": [
+    30.18,
+    40.02,
+    "USMAN"
+   ],
+   "zoom": 1.2,
+   "regions": {
+    "Byzantine Empire": [
+     "#4a74b8",
+     "BAZANTINI"
+    ],
+    "Seljuk Caliphate": [
+     "#9a5a4a",
+     "ANATOLIA KE BEYLIK"
+    ]
+   },
+   "text": "بارہ سو ننانوے کے آس پاس سلجوق سلطنت عملاً بکھر چکی تھی، اور اناطولیہ میں کئی چھوٹی ترک ریاستیں بن گئیں، جنہیں بیلک کہا جاتا ہے۔ عثمان کی ریاست ان میں چھوٹی تھی، لیکن اس کی سرحد سیدھی بازنطینی سلطنت سے ملتی تھی۔ اسی لیے اسے آگے بڑھنے کا سب سے زیادہ موقع ملا۔"
+  },
+  {
+   "kind": "image",
+   "label": "JANG-E-BAPHEUS",
+   "sub": "1302",
+   "prompt": "Battle of Bapheus 1302: Turkic horse archers in light armour charging Byzantine heavy infantry with shields and banners on a hilly plain near the sea, arrows in the air, dust, epic cinematic battle painting, no gore",
+   "text": "پھر آیا سن تیرہ سو دو۔ بازنطینی شہنشاہ نے عثمان کو روکنے کے لیے ایک فوج بھیجی۔ نیقومیدیہ کے قریب بافیوس کے مقام پر دونوں فوجیں آمنے سامنے آئیں، اور عثمان کے گھڑ سواروں نے بازنطینی فوج کو شکست دے دی۔"
+  },
+  {
+   "kind": "image",
+   "label": "GHAZI",
+   "sub": "LASHKAR BARHTA GAYA",
+   "prompt": "Hundreds of 13th-century Turkic warriors on horseback gathering on a hill at sunset under red banners, a young leader in a white turban at the front, epic wide cinematic shot",
+   "text": "یہ فتح بہت بڑی نہیں تھی، مگر اس کی خبر دور دور تک پھیل گئی۔ ہر طرف سے غازی اور جنگجو عثمان کے جھنڈے تلے جمع ہونے لگے۔ ایک چھوٹا سا قبیلہ اب ایک ابھرتی ہوئی ریاست بن چکا تھا۔"
+  },
+  {
+   "kind": "image",
+   "label": "BURSA",
+   "sub": "1326",
+   "prompt": "Medieval Byzantine city of Bursa with stone walls at the foot of a snowy mountain, a Turkic army camp with tents and banners in front of the walls, morning light, cinematic wide shot",
+   "text": "عثمان کا آخری خواب تھا بورصہ کا بڑا شہر۔ برسوں کے محاصرے کے بعد، تیرہ سو چھبیس میں ان کے بیٹے اورحان نے بورصہ فتح کر لیا۔ کہا جاتا ہے کہ یہ خبر عثمان کو ان کی زندگی کے آخری دنوں میں ملی۔ بورصہ عثمانیوں کا پہلا دارالحکومت بنا۔"
+  },
+  {
+   "kind": "map",
+   "year": 1400,
+   "label": "SALTANAT-E-USMANIA",
+   "sub": "1400 TAK",
+   "regions": {
+    "Ottoman Empire": [
+     "#c9a04a",
+     "USMANI SALTANAT"
+    ],
+    "Byzantine Empire": [
+     "#4a74b8",
+     "BAZANTINI"
+    ]
+   },
+   "text": "عثمان کے نام پر ہی اس سلطنت کا نام پڑا، سلطنتِ عثمانیہ۔ ایک سرحدی قبیلے سے شروع ہونے والی یہ ریاست آگے چل کر یورپ، ایشیا اور افریقہ تک پھیل گئی، اور انیس سو بائیس تک قائم رہی۔",
+   "center": [
+    28.5,
+    41.0
+   ],
+   "zoom": 0.75
+  },
+  {
+   "kind": "image",
+   "label": "AGLI QIST",
+   "sub": "ORHAN GHAZI",
+   "portrait": true,
+   "prompt": "Portrait of a 14th-century Ottoman ruler in his forties, full dark beard, large white turban, green and gold kaftan, standing before the walls of a captured city at sunrise, original character not resembling any actor",
+   "text": "اگلی قسط میں ہم دیکھیں گے کہ عثمان کے بیٹے اورحان نے اس چھوٹی ریاست کو ایک باقاعدہ سلطنت کیسے بنایا، اور عثمانی پہلی بار یورپ میں کیسے داخل ہوئے۔ اگر یہ داستان آپ کو اچھی لگی تو چینل کو سبسکرائب کریں، اور کمنٹ میں بتائیں کہ آپ کس سلطان کی کہانی سننا چاہتے ہیں۔"
+  }
+ ]
+}
