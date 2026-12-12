@@ -1339,5 +1339,15 @@
   "Dastan e Saltanat",
   "Ottoman history map"
  ],
- "aspect": "16:9"
+ "aspect": "16:9",
+ "thumb": {
+  "lines": [
+   "400 KHAIME",
+   "SE SALTANAT TAK"
+  ],
+  "portrait": "p_ertugrul",
+  "badge": "EPISODE 1",
+  "footer": "USMANI SALTANAT · DASTAN-E-SALTANAT",
+  "frame_t": 2.5
+ }
 }
