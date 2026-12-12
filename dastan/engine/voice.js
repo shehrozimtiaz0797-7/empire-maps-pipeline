@@ -9,6 +9,15 @@ const { makeVoice } = require('../../src/voice');
 
 const VSTART = 0.6;
 
+// Owner 12 Dec: picked sample "B_Charon_dastango" (Charon + this storyteller note) for Dastan.
+const DASTANGO = ['# AUDIO PROFILE: Dastan-go (Urdu history storyteller)',
+  'A deep, warm, captivating male storyteller narrating an epic history series in Urdu, like a Pakistani documentary dastangoi.',
+  '', "### DIRECTOR'S NOTES",
+  'Style: dramatic but natural, full of suspense and pride. Slow down and stress names, years and numbers. Short pauses before big reveals.',
+  'Pacing: steady storytelling pace, not rushed. Accent: clean Pakistani Urdu.',
+  'Speak ONLY the transcript below. Never read these notes aloud.', '', '#### TRANSCRIPT'].join('\n');
+if ((process.env.VOICE_STYLE || '') === 'dastango') process.env.VOICE_STYLE = DASTANGO;
+
 (async () => {
   const [storyFile, dir] = process.argv.slice(2);
   const st = JSON.parse(fs.readFileSync(storyFile, 'utf8'));
