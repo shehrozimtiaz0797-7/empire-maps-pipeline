@@ -36,6 +36,13 @@
    "text": "تیرہویں صدی میں منگول آندھی کی طرح وسطی ایشیا پر ٹوٹ پڑے۔ شہر کے شہر اجڑ گئے۔ ان کے خوف سے بہت سے ترک قبیلے اپنا وطن چھوڑ کر مغرب کی طرف نکل پڑے۔ انہی میں ایک قبیلہ تھا، قائی قبیلہ، جو اوغوز ترکوں کی ایک شاخ تھا۔"
   },
   {
+   "kind": "image",
+   "label": "QAYI QABEELA",
+   "sub": "MAGHRIB KI TARAF SAFAR",
+   "prompt": "A small 13th-century Turkic nomad caravan crossing a high mountain pass: horsemen with bows, families on horses, camels and sheep, felt tents packed on carts, snowy peaks, epic cinematic wide shot",
+   "text": "کہا جاتا ہے کہ یہ قبیلہ خراسان کی طرف سے چلا، اور پھر مشرقی اناطولیہ میں آ کر بسا۔ ان کے پاس کوئی بڑی فوج نہیں تھی، بس چند سو گھڑ سوار، ان کے خاندان، اور ان کے مویشی تھے۔"
+  },
+  {
    "kind": "map",
    "year": 1279,
    "label": "ANATOLIA · 1279",
@@ -100,6 +107,13 @@
   },
   {
    "kind": "image",
+   "label": "ERTUGRUL GHAZI KA MAZAR",
+   "sub": "SÖĞÜT",
+   "prompt": "A small old stone Ottoman-style tomb (türbe) with a lead dome among cypress trees on a green Anatolian hillside, soft evening light, peaceful, cinematic",
+   "text": "آج بھی سوغوت میں ارطغرل غازی سے منسوب ایک مزار موجود ہے، جہاں دور دور سے لوگ آتے ہیں۔ اور ہر سال یہاں ان کی یاد میں ایک میلہ بھی لگتا ہے۔"
+  },
+  {
+   "kind": "image",
    "label": "USMAN GHAZI",
    "sub": "NAYA SARDAR",
    "portrait": true,
@@ -146,6 +160,13 @@
   },
   {
    "kind": "image",
+   "label": "PEHLI FATOOHAT",
+   "sub": "BILECIK · YARHISAR · INEGÖL",
+   "prompt": "A small Byzantine hilltop fortress in green Anatolian hills at dawn, Turkic horsemen with red banners riding towards its gate, cinematic wide shot, no gore",
+   "text": "روایت کے مطابق عثمان نے آس پاس کے بازنطینی قلعے ایک ایک کر کے حاصل کیے، جیسے قراجہ حصار، بیلجک، یار حصار اور اینہ گول۔ ان فتوحات کے بعد یہ چھوٹا سا قبیلہ ایک باقاعدہ ریاست کی شکل اختیار کرنے لگا۔"
+  },
+  {
+   "kind": "image",
    "label": "JANG-E-BAPHEUS",
    "sub": "1302",
    "prompt": "Battle of Bapheus 1302: Turkic horse archers in light armour charging Byzantine heavy infantry with shields and banners on a hilly plain near the sea, arrows in the air, dust, epic cinematic battle painting, no gore",
@@ -157,6 +178,13 @@
    "sub": "LASHKAR BARHTA GAYA",
    "prompt": "Hundreds of 13th-century Turkic warriors on horseback gathering on a hill at sunset under red banners, a young leader in a white turban at the front, epic wide cinematic shot",
    "text": "یہ فتح بہت بڑی نہیں تھی، مگر اس کی خبر دور دور تک پھیل گئی۔ ہر طرف سے غازی اور جنگجو عثمان کے جھنڈے تلے جمع ہونے لگے۔ ایک چھوٹا سا قبیلہ اب ایک ابھرتی ہوئی ریاست بن چکا تھا۔"
+  },
+  {
+   "kind": "image",
+   "label": "USMAN KI WASIYAT",
+   "sub": "EK RIWAYAT",
+   "prompt": "An old 14th-century Turkic ruler with a white beard lying on cushions in a dim tent, holding the hand of his grown son in a white turban who kneels beside him, oil lamp light, emotional cinematic scene",
+   "text": "عثمانی روایات میں عثمان کی ایک وصیت بھی مشہور ہے، جو انہوں نے اپنے بیٹے اورحان کو کی۔ انہوں نے کہا کہ انصاف سے حکومت کرنا، علما کی قدر کرنا، اور رعایا پر ظلم نہ کرنا، کیونکہ یہی کسی سلطنت کی اصل طاقت ہے۔"
   },
   {
    "kind": "image",
