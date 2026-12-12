@@ -141,11 +141,29 @@ function biggestTurn() {
   return process.env.FORCE_BIGGEST === '1' || [0, 1, 4, 5].includes(h) ? biggestPick(left[0]) : null;
 }
 
+// "Where in the world is X banned?" world-map Shorts (12 Dec): the owner asked for the formats that go viral on map
+// channels; Geo Map Animations' "Where in the World is Roblox BANNED? (2026 Map)" has 1.1M views (20x its median),
+// YouTube BANNED 724K. Countries light up in red group by group, every fact is hand-checked in world_maps.json.
+const WORLD = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'world_maps.json'), 'utf8')).topics; } catch (_) { return []; } })();
+function worldPick(w) {
+  const steps = []; let acc = [];
+  for (const g of w.groups) { acc = [...acc, ...g.names.filter(n => !acc.includes(n))]; steps.push({ kind: 'empire', real_year: 2010, names: acc.slice(), new_names: g.names, label: g.label, sub: g.sub, fact: g.fact }); }
+  return { topic: { id: w.id, label: w.subject.toUpperCase(), name: `where ${w.subject} is banned`, names: [], world: w }, angle: 'world', years: steps.map((_, i) => i), steps };
+}
+function worldTurn() {
+  const done = new Set(readHistory().map(h => h.topic));
+  const left = WORLD.filter(w => !done.has(w.id));
+  if (!left.length) return null;
+  const h = new Date().getUTCHours(); // one a day: the 08:50 MY slot (00:50 UTC, public 01:45 MY = US evening)
+  return process.env.FORCE_WORLD === '1' || h === 0 || h === 1 ? worldPick(left[0]) : null;
+}
+
 function pickTopic(wanted) {
   if (wanted && /^(big|ext)_/.test(String(wanted).toLowerCase())) { const b = BIGGEST.find(x => x.id === String(wanted).toLowerCase()); if (b) return biggestPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
-  if (!wanted) { const b = biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
+  if (wanted && String(wanted).toLowerCase().startsWith('world_')) { const w = WORLD.find(x => x.id === String(wanted).toLowerCase()); if (w) return worldPick(w); }
+  if (!wanted) { const b = worldTurn() || biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
@@ -319,7 +337,30 @@ Write:
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
 }
 
+function worldPrompt(p) {
+  const w = p.topic.world, n = p.steps.length;
+  const list = p.steps.map((st, i) => `  map ${i + 1}: ${st.label} lights up in red. FACT: ${st.fact}`).join('\n');
+  return `You write narration for "Empire Maps", a YouTube Shorts channel of animated maps.
+This Short is "Where in the World is ${w.subject} BANNED? (${w.as_of.split(' ').pop()} Map)": a world map where the countries that block ${w.subject} light up in red, group by group:
+${list}
+Extra fact for the closing line: ${w.closing_fact}
+Write:
+- "lines": exactly ${n + 1} narration lines, one per map in order, plus one closing line.
+  * Line 1 is a strong hook AND the first group, e.g. "Millions use ${w.subject} every day, but in some countries it is banned. First, ..." (do not copy).
+  * Each line names its countries and tells ONLY the FACT given for that map, in your own vivid words. Do not add any other dates, numbers, reasons or countries.
+  * The closing line uses the extra fact, then asks viewers in which country they live and whether it works there.
+  * 9 to 17 words per line. ${Math.round((n + 1) * 11)} to ${Math.round((n + 1) * 15)} words in total. Simple, punchy English.
+  * Neutral tone: report the facts, never praise or insult any country or government.
+- "scenes": exactly ${n} objects: {"markers": [], "arrow": null}.
+- "hook_text": exactly "${w.hook_text}".
+- "title": YouTube title under 70 characters, e.g. "Where in the World is ${w.subject} BANNED? (${w.as_of.split(' ').pop()} Map) 🚫". Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences (the first one contains "where ${w.subject} is banned" naturally), then a blank line, then 4 hashtags (#${w.subject.replace(/[^A-Za-z]/g, '').toLowerCase()} #banned #maps #shorts).
+- "tags": 10 to 14 search tags, including "where is ${w.subject.toLowerCase()} banned", "${w.subject.toLowerCase()} banned countries", "countries that banned ${w.subject.toLowerCase()}", "${w.subject.toLowerCase()} ban map".
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
+}
+
 function prompt(p) {
+  if (p.angle === 'world') return worldPrompt(p);
   if (p.angle === 'brands') return brandPrompt(p);
   if (p.angle === 'biggest') return biggestPrompt(p);
   if (p.angle === 'versus') return versusPrompt(p);
@@ -393,7 +434,7 @@ function validate(p, s) {
 
 async function writeScript(wanted) {
   const p = pickTopic(wanted);
-  log(`Topic: ${p.topic.name} (${p.angle}: ${p.years.map(yearText).join(', ')})`);
+  log(`Topic: ${p.topic.name} (${p.angle}: ${p.angle === 'world' ? p.steps.map(st => st.label).join(' | ') : p.years.map(yearText).join(', ')})`);
   let last;
   // Gemini is sometimes overloaded for a few minutes (HTTP 503 on every model, 24 Nov 22:50 MY Short lost). Busy
   // errors get up to 6 tries with growing waits (about 12 minutes in all); a bad script still gets 3 tries.
@@ -401,7 +442,7 @@ async function writeScript(wanted) {
   for (let a = 1; a <= 6; a++) {
     try {
       const s = validate(p, await askJSON(prompt(p), { temperature: 0.8 }));
-      try {
+      if (p.angle !== 'world') try {
         const c = await askJSON(checkPrompt(p, s), { temperature: 0.2 });
         if (Array.isArray(c.lines) && c.lines.length === s.lines.length) {
           if (c.changed) log(`Fact-check changed ${c.changed} line(s)`);
@@ -426,17 +467,21 @@ function finish(p, s) {
     // scene "year" is the step number; the real map year, names and label travel with each step
     scenes = scenes.map(sc => { const st = p.steps[sc.year]; return { ...sc, arrow: null, real_year: st.real_year, names: st.names, label: st.label, kind: st.kind }; });
   }
+  if (p.angle === 'world') {
+    scenes = scenes.map(sc => { const st = p.steps[sc.year]; return { ...sc, markers: [], arrow: null, real_year: 2010, names: st.names, new_names: st.new_names, label: st.label, sub: st.sub, kind: 'empire' }; });
+  }
   if (p.angle === 'brands') {
     // every company stays on the map after its line; the current one pulses with a big label
     const cur = scenes.map(sc => (sc.markers || []).slice(0, 1));
     scenes = scenes.map((sc, i) => ({ ...sc, arrow: null, brand: (cur[i][0] || {}).name || '', markers: [...cur.slice(0, i).flat().map(m => ({ ...m, old: true })), ...cur[i]] }));
   }
-  const credit = 'Map borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.';
+  let credit = 'Map borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.';
+  if (p.angle === 'world') credit = `Status as of ${p.topic.world.as_of}. Sources: ${p.topic.world.sources.join(' ')}\n${credit}`;
   const vs = p.angle === 'versus';
   return {
-    topic: { id: p.topic.id, label: vs ? p.topic.a.label : p.topic.label, name: p.topic.name, names: vs ? p.topic.a.names : p.topic.names },
+    topic: { id: p.topic.id, label: vs ? p.topic.a.label : p.topic.label, name: p.topic.name, names: vs ? p.topic.a.names : p.topic.names, ...(p.angle === 'world' ? { legend: p.topic.world.legend, as_of: p.topic.world.as_of, total_label: p.topic.world.total_label || '' } : {}) },
     ...(vs ? { topic2: { id: p.topic.b.id, label: p.topic.b.label, names: p.topic.b.names } } : {}),
-    angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : p.angle === 'biggest' ? 'biggest' : 'map',
+    angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : p.angle === 'biggest' ? 'biggest' : p.angle === 'world' ? 'world' : 'map',
     lines: s.lines, scenes, hook_text: s.hook_text,
     title: s.title, description: `${s.description}\n\n${credit}`.trim(), tags: s.tags,
   };
