@@ -85,6 +85,10 @@ def land_mask(shape, z, x0, y0, year=2010):
 
 def style(img, land):
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV).astype(np.float32)
+    # dry orange/brown land -> lush green like the reference game maps (hue 0..180 in OpenCV)
+    h = hsv[..., 0]
+    dry = (h >= 4) & (h <= 34)
+    h[dry] = h[dry] + (40 - h[dry]) * 0.6
     hsv[..., 1] = np.clip(hsv[..., 1] * 1.45 + 12, 0, 255)
     hsv[..., 2] = np.clip((hsv[..., 2] / 255.0) ** 0.85 * 255 * 1.05, 0, 255)
     out = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
