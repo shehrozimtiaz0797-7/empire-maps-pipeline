@@ -1,7 +1,8 @@
 # Dastan-e-Saltanat: daily episode plan and how-to
 
 Channel: Dastan-e-Saltanat (YouTube account alias `dastan-e-saltanat`, channel UCWOjZUVmgUDPGxUzHAV0LRw).
-One episode a day, **public at 8:07 PM Pakistan = 23:07 Malaysia = 15:07 UTC**. Urdu narration, 16:9, ~3 min.
+One episode a day, **public at 8:07 PM Pakistan = 23:07 Malaysia = 15:07 UTC**. Urdu narration, 16:9, 3-4 min (~600-650 Urdu words).
+Plus 2 vertical Shorts from each episode: public at 9:07 PM and 10:07 PM Pakistan (00:07 and 01:07 Malaysia, next calendar day there).
 Owner: Shehroz (talk to him in Roman Urdu). Never use Empire Maps' upload or keys for this channel.
 
 ## Episodes (log: dastan/episodes_done.json)
@@ -29,7 +30,7 @@ Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the o
    - `aspect: "16:9"`, `title`, `description` (Roman Urdu, end with the map credit line and hashtags), `tags`.
    - `region` {west, east, south, north, zoom}: must cover every camera view. Zoom 10 for ~12x9 degrees;
      use zoom 9 for bigger areas (Balkans + Anatolia). Height of a view = width_km * 9/16.
-   - `lines`: Urdu script, one line per scene, ~500-550 words total (~3 min). Line 1 is the HOOK: the most
+   - `lines`: Urdu script, one line per scene, ~600-650 words total (3-4 min). Line 1 is the HOOK: the most
      dramatic fact, said in the first 3 seconds (owner: "starting boring" is the worst problem).
      Write years as Urdu words. Legends must be marked ("riwayat hai", "kaha jata hai").
    - `scenes` (same count as lines): `map` (cam [[lat,lon,width_km],[lat,lon,width_km]], cam_start/cam_end,
@@ -41,8 +42,12 @@ Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the o
    - `assets`: reuse names AND prompts from earlier stories when the same thing appears (cached, same look).
      New pictures: kind sprite (3D game object), portrait (head and shoulders), scene (full picture).
      Prompts: "no text, no letters" for scenes. Never a real actor's likeness.
+   - `shorts`: [{"scenes": [i, j, k], "title": "Roman Urdu title"}, {...}]: two strong 3-scene moments
+     (Short 1 usually the hook scenes 0-2). The workflow builds epNN_x_short1/2 from the episode by itself.
 2. Commit it, then dispatch `.github/workflows/dastan-story.yml` with input `story=epNN_<slug>`.
-   It takes ~25 min. Output: branch `dastan-out` (final.mp4, still_*.jpg, timing.json, assets/).
+   It takes ~25 min. Output: branch `out-epNN_x` (final.mp4, thumb.jpg, story.json, still_*.jpg, timing.json, assets/)
+   (also copied to `dastan-out` = latest run). Then dispatch the same workflow with story=epNN_x_short1 and
+   epNN_x_short2 (~8 min each; outputs on out-epNN_x_short1 / out-epNN_x_short2).
 3. Check: fetch dastan-out (git fetch --depth 1 origin dastan-out) and look at the stills + a few frames
    (first 15 s especially). Fix and rebuild if a scene is empty, text overlaps, or a token is off screen.
 4. Upload at 23:07 MY (see Upload below), then add the episode to dastan/episodes_done.json
