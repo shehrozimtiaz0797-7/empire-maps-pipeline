@@ -17,7 +17,10 @@ WORK = os.path.join(OUT, "work")
 os.makedirs(WORK, exist_ok=True)
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 W, H, FPS = 1080, 1920, 30
-KEYS = [k for k in (os.environ.get("GEMINI_API_KEY", ""), os.environ.get("GEMINI_API_KEY_2", "")) if k]
+# Own key (DASTAN_GEMINI_KEY, billing on) so Empire Maps' free voice quota is never used up by these long episodes;
+# the Empire keys are only a stop-gap until it exists.
+KEYS = [os.environ["DASTAN_GEMINI_KEY"]] if os.environ.get("DASTAN_GEMINI_KEY") else \
+    [k for k in (os.environ.get("GEMINI_API_KEY_2", ""), os.environ.get("GEMINI_API_KEY", "")) if k]
 B = "https://generativelanguage.googleapis.com/v1beta/models"
 GOLD = (232, 184, 92)
 F_SERIF = os.path.join(ROOT, "fonts", "Lora-Variable.ttf")
@@ -243,7 +246,7 @@ def overlay(sc, first=False):
 # ---------- build ----------
 scenes = EP["scenes"][: int(os.environ.get("DASTAN_ONLY", "999"))]
 clips, starts, t = [], [], 0.0
-GAP = 0.7
+GAP = 1.0
 for i, sc in enumerate(scenes):
     v = voice(i, sc["text"])
     vd = dur(v)
