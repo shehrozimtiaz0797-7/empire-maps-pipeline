@@ -1,0 +1,88 @@
+name: Dastan map story (satellite engine)
+
+# New "game map" style: satellite map + 3D sprites + round portrait tokens + dotted routes (dastan/engine).
+# Never uploads: final.mp4 + stills go to the dastan-out branch for the owner to check.
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "story file in dastan/stories (without .json)"
+        default: ertugrul_sample
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dastan
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      FFMPEG_PATH: ffmpeg
+      PYTHON: python
+      GEMINI_TTS_MODEL: gemini-3.8-flash-tts
+      GEMINI_TTS_VOICE: Charon
+      VOICE_PITCH: "0.97"
+      VOICE_PACE: "1.0"
+      VOICE_STYLE: "off"
+      STORY: dastan/stories/${{ inputs.story }}.json
+      WORK: work
+      TILE_CACHE: tile_cache
+      ASSET_CACHE: asset_cache
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy opencv-python-headless "rembg[cpu]" || pip install -q pillow numpy opencv-python-headless
+      - name: Map data
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: borders-v1
+      - name: Caches (tiles, AI pictures)
+        uses: actions/cache@v4
+        with:
+          path: |
+            tile_cache
+            asset_cache
+            ~/.u2net
+          key: dastan-cache-${{ github.run_id }}
+          restore-keys: dastan-cache-
+      - name: Satellite base map
+        run: python dastan/engine/tiles.py $STORY $WORK
+      - name: AI pictures (Cloudflare)
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python dastan/engine/assets.py $STORY $WORK/assets
+      - name: Voice + music
+        env:
+          GEMINI_API_KEY: ${{ secrets.DASTAN_GEMINI_KEY }}
+        run: node dastan/engine/voice.js $STORY $WORK
+      - name: Render
+        run: |
+          python dastan/engine/render.py $STORY $WORK $WORK/timing.json final.mp4
+          python - <<'PY'
+          import json, subprocess
+          t = json.load(open("work/timing.json"))
+          pts = [round(s + 1.5, 1) for s in t["line_starts"]]
+          subprocess.run(["python", "dastan/engine/render.py", "${{ env.STORY }}", "work", "work/timing.json", "x", "--preview", ",".join(map(str, pts))], check=True)
+          PY
+          ls -la final.mp4 work/still_*.jpg
+      - name: Put it on the dastan-out branch
+        run: |
+          mkdir -p /tmp/out/assets && cp final.mp4 /tmp/out/ && cp work/still_*.jpg /tmp/out/ && cp work/assets/*.png /tmp/out/assets/ || true
+          cp work/timing.json /tmp/out/ || true
+          cd /tmp/out && git init -q && git checkout -q -b dastan-out && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "story ${{ inputs.story }}"
+          git push -qf https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }} dastan-out
