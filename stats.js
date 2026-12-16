@@ -31,8 +31,8 @@ async function main() {
   const out = { channel: 'Empire Maps', updated: new Date().toISOString(), subscribers: Number(s.subscriberCount), views: Number(s.viewCount), videos: Number(s.videoCount), likes, comments };
   // Empire latest Shorts (newest first from the uploads playlist)
   try {
-    const j = await get('videos?part=statistics,snippet&id=' + ids.slice(0, 15).join(','));
-    out.latest = j.items.map(v => ({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0) }))
+    const j = await get('videos?part=statistics,snippet,status&id=' + ids.slice(0, 15).join(','));
+    out.latest = j.items.map(v => ({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), scheduled: v.status.privacyStatus !== 'public' ? (v.status.publishAt || 'private') : null }))
       .sort((x, y) => Date.parse(y.published) - Date.parse(x.published));
   } catch (e) { console.error('empire latest: ' + e.message.slice(0, 200)); }
   // Other channels of the owner (public numbers, read by channel id with the same login)
