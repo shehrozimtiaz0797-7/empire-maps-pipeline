@@ -8,7 +8,7 @@ Style model: the Facebook page Mapsnap (Ottoman series, 5-6 min episodes, big ce
 
 ## Episodes (log: dastan/episodes_done.json)
 1. ✅ Saltanat-e-Usmania ki shuruaat: 400 khaime se saltanat tak (Ertugrul, Usman, Bafeus 1302, Bursa 1326)
-2. Orhan Ghazi: Iznik 1331, Izmit 1337, Europe mein pehla qadam (Cimpe/Gallipoli 1352-1354)
+2. ✅ Orhan Ghazi: Iznik 1331, Izmit 1337, Europe mein pehla qadam (Cimpe/Gallipoli 1352-1354)
 3. Murad I: Edirne, Yeniceri (Janissary) fauj, Kosovo ki jang 1389
 4. Bayezid Yildirim: Nicopolis 1396 aur Ankara 1402 (Timur se takkar)
 5. Fetret ka daur (1402-1413): bhaiyon ki jang, Mehmed Celebi
@@ -68,3 +68,14 @@ Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the o
   videoFile: {name: 'x.mp4', mimetype: 'video/mp4', s3key: d['s3key']}}, account='dastan-e-saltanat')` -> data.video.id.
   Start the upload ~1 min before the target time (60 MB took about a minute). Thumbnail:
   `run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL', {videoId, thumbnailUrl: raw.githubusercontent URL of thumb.jpg}, account='dastan-e-saltanat')`.
+- 16 Dec 2026, Ep2 (j1sV8XL83GU, Shorts FmOBOE_N4ME / 5vbdC5TCFEg), scheduling notes:
+  * No Composio YouTube tool can set status.publishAt: YOUTUBE_MULTIPART_UPLOAD_VIDEO silently ignores an extra
+    "publishAt" (video stays plain private), YOUTUBE_UPDATE_VIDEO only has privacy_status. proxy_execute is not allowed
+    (default account = another channel). vidIQ's update tool has publishAt but vidIQ is not connected.
+    So: upload private in the afternoon, set the thumbnail at once (works on private videos), then send_later in the
+    same session at 23:06 / 00:06 / 01:06 MY -> YOUTUBE_UPDATE_VIDEO {video_id, privacy_status: public}, account dastan-e-saltanat.
+  * Final.mp4/story.json download: plain requests.get on raw.githubusercontent.com/<owner>/<repo>/<sha>/final.mp4 works
+    in the workbench (no need for git blobs/base64).
+  * Workflow concurrency group "dastan": only ONE run may wait. Dispatch short1 while the episode runs, and short2 only
+    after short1 has started, otherwise the waiting short1 gets cancelled (that is what happened on 12 Dec).
+  * git push / gh api writes are refused from the session shell; commit through Composio GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS.
