@@ -70,20 +70,29 @@ const RIVALS = [
   // 9 Dec: versus works only with famous pairs (Spain-Portugal 700, Ottoman-Spain 834 vs Mughal-Safavid 167, Qing-Russia 72).
   // Ottoman-Habsburg wars: both > 400,000 km2 in each of these years (checked in historical-basemaps on 9 Dec).
   ['ottoman', 'austria', [1700, 1783, 1815, 1914]],
-].map(([a, b, years]) => ({ id: `vs_${a}_${b}`, a, b, years }));
+  // 16 Dec: famous pair, checked in historical-basemaps on 16 Dec (km2, Rome / Persia): 100 BC 1.23M / 0.47M
+  // ('Parthia'), 1 BC 4.27M / 1.92M, AD 100 4.59M / 1.75M, AD 200 4.87M / 1.67M, AD 300 4.26M / 2.01M (the
+  // data splits Rome into the four tetrarchy shares in 300). The 4th value adds those data names for this Short only.
+  ['roman', 'persia', [-100, -1, 100, 200, 300], {
+    a: { names: ['Rome (Diocletianus)', 'Rome (Maximian)', 'Rome (Galerius)', 'Rome (Constantinus)'] },
+    b: { names: ['Parthia'], label: 'PERSIA', name: 'Persia (the Parthian, then the Sasanian Empire)' } }],
+].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
   const VS_LABEL = { russian: 'RUSSIAN EMPIRE', french: 'FRANCE' }; // short on-map names for the rivalry
-  const lab = t => ({ ...t, label: VS_LABEL[t.id] || t.label });
-  const A = lab(topicById(r.a)), B = lab(topicById(r.b));
+  const lab = (t, o = {}) => ({ ...t, label: o.label || VS_LABEL[t.id] || t.label, name: o.name || t.name, names: [...t.names, ...(o.names || [])] });
+  const A = lab(topicById(r.a), r.opt.a), B = lab(topicById(r.b), r.opt.b);
   return { topic: { id: r.id, label: A.label, name: `${A.name} and ${B.name}`, names: A.names, a: A, b: B }, angle: 'versus', years: r.years };
 }
 function versusTurn() {
   const done = new Set(readHistory().map(h => h.topic));
   const left = RIVALS.filter(r => !done.has(r.id) && topicById(r.a) && topicById(r.b));
   if (!left.length) return null;
-  const h = new Date().getUTCHours(); // the 22:50 MY slot runs at 14:50 UTC
-  return process.env.FORCE_VERSUS === '1' || h === 14 || h === 15 ? versusPick(left[0]) : null;
+  const h = new Date().getUTCHours(); // the 02:50 MY slot runs at 18:50 UTC
+  // 16 Dec: moved from the 22:50 MY slot (14:50 UTC) to 02:50 MY (18:50 UTC, public at once in the busiest US hours):
+  // the same format did ~4x better there (Made-in at 18:50 UTC: Spain 1,013, Taiwan 916, Pakistan 194, Turkey 172;
+  // at 04:50 / 14:50 UTC: 216, 131, 99, 847, 94, 124). Versus at 14:50 UTC had a median of 338.
+  return process.env.FORCE_VERSUS === '1' || h === 18 || h === 19 ? versusPick(left[0]) : null;
 }
 
 // "Countries and their biggest empire" (2 Dec): this exact phrase is a top YouTube search of the channel's viewers
@@ -105,6 +114,14 @@ const BIGGEST = [
   // Land checked in historical-basemaps on 9 Dec: Greece x23 (Byzantine 600), Syria x8.7 (Umayyad capital Damascus),
   // Hungary x6.8 (Austria-Hungary 1914), Ecuador x8.9 (Inca, northern capital Quito).
   ['big_7', [['Greece', 'byzantine'], ['Syria', 'caliphates'], ['Hungary', 'austria'], ['Ecuador', 'inca']]],
+  // 16 Dec: the 'countries' sets are still the best format (big_1-3, 5, 6: 850-1,002 views; ext_1914 900) and all were
+  // used up, so the channel ran mostly Made-in (median 193). New set, checked in historical-basemaps on 16 Dec (empire
+  // land / country land in 2010, same data): Egypt x1.8 (Fatimid Caliphate 1000, founded Cairo), Iraq x19 (Abbasid
+  // Caliphate 800, capital Baghdad), Afghanistan x1.8 (Durrani Empire 1783, data name 'Afghanistan', capital Kandahar
+  // then Kabul), Morocco x5.7 (Almoravid Empire 1100, capital Marrakesh). Left out: Egypt/ancient Egypt and Iraq/Assyria
+  // (the data draws them smaller than the country today), Denmark-Norway 1000 (the data adds Greenland), Bulgaria
+  // (the data's biggest First Bulgarian Empire is in 1000, not its real peak under Simeon).
+  ['big_8', [['Egypt', 'fatimid'], ['Iraq', 'abbasid'], ['Afghanistan', 'durrani'], ['Morocco', 'almoravid']]],
   // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
   // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
   ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],
