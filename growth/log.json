@@ -1,0 +1,77 @@
+[
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 60,
+   "total_views": 81270,
+   "median_views_by_format": {
+    "biggest_countries_sets": 922,
+    "biggest_all": 666,
+    "fall": 668,
+    "versus": 286,
+    "brands": 193,
+    "world": 76,
+    "rise": 82
+   },
+   "best_recent": {
+    "made_spain": 1013,
+    "world_roblox": 1027,
+    "made_taiwan": 916
+   },
+   "slot_effect_brands": {
+    "18:50UTC": [
+     194,
+     172,
+     1013,
+     916
+    ],
+    "04:50/14:50UTC": [
+     216,
+     131,
+     99,
+     847,
+     94,
+     124
+    ]
+   }
+  },
+  "decision": [
+   "add big_8 (Egypt/Fatimid, Iraq/Abbasid, Afghanistan/Durrani, Morocco/Almoravid)",
+   "add vs_roman_persia",
+   "versus slot 14:50 UTC -> 18:50 UTC"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "dastan-e-saltanat",
+  "numbers": {
+   "subs": 0,
+   "total_views": 9,
+   "ep1_views_4d": 9,
+   "ep2": "uploaded private, public flip scheduled 15:06 UTC by the daily episode task"
+  },
+  "decision": [
+   "PLAN order: Ep3 Mehmed Fateh 1453, Ep4 Suleman, Ep5 Selim, then Murad I",
+   "searchable title/thumbnail pattern"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "parts_uploaded": 3,
+   "part1_public": "2026-12-16T15:00Z",
+   "views": 0
+  },
+  "decision": [
+   "no change: series started today, judge after ~6 parts"
+  ],
+  "judge_on": "2026-12-18"
+ }
+]

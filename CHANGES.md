@@ -1,5 +1,29 @@
 # Changes
 
+## 2026-12-16 (23:30 MY) Growth task: new "biggest" set, Rome vs Persia, versus to the 02:50 MY slot, Dastan order
+- Data (views on 16 Dec 23:00 MY, 1-14 days old): "Countries and Their Biggest Empire" sets are still the best
+  format (big_1 922, big_2 972, big_3 998, big_5 1,002, big_6 850; ext_1914 900), famous falls 422-931, famous
+  versus 466-1,077 (lesser-known pairs 87-234), Made-in median 193 (Spain 1,013, Taiwan 916, India 554, but most
+  94-216), world ban maps after Roblox 1,027 / YouTube 574 / TikTok 483 fell to 8-138. All biggest/versus/world sets
+  were used up, so the channel ran on Made-in only.
+- 1) New set big_8 (src/script.js, 4 one-year topics added to topics.json; they have only their peak year, so the
+  rise/fall picker never uses them): Egypt -> Fatimid Caliphate 1000 (x1.8), Iraq -> Abbasid Caliphate 800 (x19),
+  Afghanistan -> Durrani Empire 1783 (x1.8, data name 'Afghanistan'), Morocco -> Almoravid Empire 1100 (x5.7).
+  Areas measured in historical-basemaps on 16 Dec; rejected pairs are listed in the script comment. Runs in the
+  08:50 MY slot (00:50 UTC) on 17 Dec.
+- 2) New rivalry vs_roman_persia (Roman Empire vs Persia: 100 BC, 1 BC, AD 100, 200, 300; both > 470,000 km2 each
+  year). RIVALS entries can now add data names for one Short (Rome's four tetrarchy shares in 300, 'Parthia' in 100 BC).
+- 3) Versus moved from 22:50 MY (14:50 UTC) to 02:50 MY (18:50 UTC, public at once in the busiest hours): Made-in did
+  ~4x better in that slot (Spain 1,013, Taiwan 916 vs 94-216 at 04:50/14:50 UTC). Rome vs Persia runs there on 17 Dec.
+- Test: branch big8-test, daily-shorts.yml with upload off: big_8 OK (51 s, 8/8 pauses, all 8 maps right). Rome vs Persia
+  first crashed in render.py ("box offset can't be negative": the very wide final pull-back hit the canvas edge by a
+  rounding hair); crop_box now clamps the zoom and offsets to the canvas. Re-test OK (45.5 s, 5/5 pauses).
+- Judge on 19 Dec: big_8 and Rome-Persia views at ~48 h vs Made-in median (~190). If big_8 > 500, add more country
+  sets (needs new verified pairs); if Rome-Persia > 500, add more famous pairs only.
+- Dastan-e-Saltanat (dastan/PLAN.md): episode order changed to most-searched first (Ep 3 Mehmed Fateh 1453, Ep 4
+  Suleman, Ep 5 Selim, then back to Murad I) and a searchable title / thumbnail pattern. Why: Ep1 9 views in 4 days;
+  the early sultans are rarely searched. Judge Ep 3 at 48 h vs Ep 1/2.
+
 ## 12 Dec 2026 (evening): world maps 3 a day, Made-in out
 - Why: Roblox BANNED map 877 views in ~12 h; the Made-in Shorts got 49-190 (Sweden 190, Pakistan 84, UK 52, Switzerland 49). Owner: "Roblox wala he chalo, agr is par agy view na ay phr change kar ly gy".
 - What: the 12:50 MY slot also makes a world map (now 22:50, 08:50 and 12:50 MY), so Made-in stops while world topics are left.

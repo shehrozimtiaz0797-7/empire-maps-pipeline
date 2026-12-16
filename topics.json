@@ -993,5 +993,53 @@
    900
   ],
   "peak": 800
+ },
+ {
+  "id": "abbasid",
+  "label": "ABBASID CALIPHATE",
+  "name": "the Abbasid Caliphate",
+  "names": [
+   "Abbasid Caliphate"
+  ],
+  "years": [
+   800
+  ],
+  "peak": 800
+ },
+ {
+  "id": "fatimid",
+  "label": "FATIMID CALIPHATE",
+  "name": "the Fatimid Caliphate",
+  "names": [
+   "Fatimid Caliphate"
+  ],
+  "years": [
+   1000
+  ],
+  "peak": 1000
+ },
+ {
+  "id": "durrani",
+  "label": "DURRANI EMPIRE",
+  "name": "the Durrani Empire",
+  "names": [
+   "Afghanistan"
+  ],
+  "years": [
+   1783
+  ],
+  "peak": 1783
+ },
+ {
+  "id": "almoravid",
+  "label": "ALMORAVID EMPIRE",
+  "name": "the Almoravid Empire",
+  "names": [
+   "Almoravid dynasty"
+  ],
+  "years": [
+   1100
+  ],
+  "peak": 1100
  }
 ]
