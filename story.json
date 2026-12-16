@@ -1,0 +1,736 @@
+{
+ "title": "Ek Zalzala Aur Europe Ka Darwaza | Dastan-e-Saltanat #shorts",
+ "brand": "DASTAN-E-SALTANAT",
+ "tail": 2.5,
+ "region": {
+  "west": 24.5,
+  "east": 37.0,
+  "south": 35.2,
+  "north": 44.0,
+  "zoom": 10
+ },
+ "territories": {
+  "osm2": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.45,
+     29.95
+    ],
+    [
+     40.38,
+     29.5
+    ],
+    [
+     40.32,
+     29.0
+    ],
+    [
+     40.15,
+     28.8
+    ],
+    [
+     39.95,
+     28.95
+    ],
+    [
+     39.8,
+     29.4
+    ],
+    [
+     39.65,
+     29.8
+    ],
+    [
+     39.68,
+     30.5
+    ],
+    [
+     39.95,
+     30.7
+    ],
+    [
+     40.25,
+     30.45
+    ],
+    [
+     40.45,
+     30.2
+    ]
+   ]
+  },
+  "osm3": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.95,
+     29.95
+    ],
+    [
+     40.85,
+     30.6
+    ],
+    [
+     40.5,
+     30.72
+    ],
+    [
+     40.0,
+     30.65
+    ],
+    [
+     39.65,
+     30.4
+    ],
+    [
+     39.7,
+     29.6
+    ],
+    [
+     39.9,
+     28.85
+    ],
+    [
+     40.2,
+     28.6
+    ],
+    [
+     40.4,
+     28.9
+    ],
+    [
+     40.45,
+     29.3
+    ],
+    [
+     40.7,
+     29.45
+    ],
+    [
+     40.78,
+     29.55
+    ],
+    [
+     40.95,
+     29.9
+    ]
+   ]
+  },
+  "karesi": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.45,
+     26.62
+    ],
+    [
+     40.4,
+     27.3
+    ],
+    [
+     40.38,
+     27.9
+    ],
+    [
+     40.3,
+     28.55
+    ],
+    [
+     39.9,
+     28.75
+    ],
+    [
+     39.4,
+     28.4
+    ],
+    [
+     39.2,
+     27.6
+    ],
+    [
+     39.3,
+     26.7
+    ],
+    [
+     39.6,
+     26.05
+    ],
+    [
+     40.0,
+     26.1
+    ]
+   ]
+  },
+  "thrace1": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.56,
+     26.68
+    ],
+    [
+     40.57,
+     26.86
+    ],
+    [
+     40.46,
+     26.88
+    ],
+    [
+     40.43,
+     26.72
+    ]
+   ]
+  },
+  "byz": {
+   "color": [
+    190,
+    30,
+    35
+   ],
+   "poly": [
+    [
+     40.63,
+     26.62
+    ],
+    [
+     41.0,
+     26.3
+    ],
+    [
+     41.7,
+     26.3
+    ],
+    [
+     42.0,
+     27.5
+    ],
+    [
+     41.6,
+     28.4
+    ],
+    [
+     41.3,
+     29.2
+    ],
+    [
+     41.0,
+     29.15
+    ],
+    [
+     40.95,
+     28.0
+    ],
+    [
+     40.63,
+     27.05
+    ]
+   ]
+  },
+  "thrace2": {
+   "color": [
+    40,
+    90,
+    210
+   ],
+   "poly": [
+    [
+     40.63,
+     26.62
+    ],
+    [
+     40.63,
+     27.05
+    ],
+    [
+     40.42,
+     26.92
+    ],
+    [
+     40.3,
+     26.62
+    ],
+    [
+     40.05,
+     26.18
+    ],
+    [
+     40.12,
+     26.08
+    ],
+    [
+     40.45,
+     26.42
+    ]
+   ]
+  }
+ },
+ "assets": {
+  "throne_room": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view of a grand Seljuk sultan's throne hall, golden throne on a raised dais at the top, long patterned carpet in the middle leading to it, ornate stone pillars, hanging oil lamps, red banners with gold eagle, warm candle light, highly detailed 3D game environment, Age of Empires style, no people"
+  },
+  "castle": {
+   "kind": "sprite",
+   "prompt": "a single medieval Byzantine stone fortress with round towers, crenellated walls and small red banners, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "village": {
+   "kind": "sprite",
+   "prompt": "a small cluster of Byzantine village houses with red terracotta roofs, stone walls and a little church, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "bursa_city": {
+   "kind": "sprite",
+   "prompt": "a large medieval walled city on a hill with stone walls, towers, a citadel and many red-roof houses, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "army": {
+   "kind": "sprite",
+   "prompt": "a group of medieval Turkic cavalry horsemen with round shields, spears and red banners charging, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "byz_army": {
+   "kind": "sprite",
+   "prompt": "a group of Byzantine soldiers in shining armour with tall rectangular shields, spears and purple banners, standing in formation, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "swords": {
+   "kind": "sprite",
+   "prompt": "two crossed medieval steel swords with golden hilts, 3D game icon, highly detailed, shiny"
+  },
+  "yurt": {
+   "kind": "sprite",
+   "prompt": "a single round nomad yurt tent, beige felt with brown wooden ribs and a small crown on top, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "p_orhan": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Ottoman prince about 40 years old, full dark beard, white turban, rich green kaftan with gold buttons, calm and wise, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_warrior": {
+   "kind": "portrait",
+   "prompt": "Portrait of a medieval Turkic horseman warrior with a black cloth mask covering the lower face and a black hood, only intense eyes visible, head and shoulders, centered, painted realistic historical game art, plain light grey background"
+  },
+  "tent_interior": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view inside a large Turkic nomad chieftain's felt tent, carpets and cushions on the floor, a low wooden table with a candle and an old book, warm firelight, hanging lanterns, highly detailed 3D game environment, Age of Empires style, no people"
+  },
+  "p_battuta": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Moroccan Muslim traveller and scholar about 28 years old, short dark beard, white turban and white woollen burnous cloak, curious intelligent eyes, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_emperor": {
+   "kind": "portrait",
+   "prompt": "Portrait of a young 14th century Byzantine emperor about 32 years old, short brown beard, tall jewelled golden crown with hanging pearls, purple and gold imperial robe, proud, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_kantak": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Byzantine nobleman and emperor about 55 years old, long grey beard, tall golden jewelled crown, dark red and gold brocade robe, shrewd tired eyes, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_theodora": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Byzantine princess, young woman, modest long white and purple veil with a thin gold diadem, pearl jewellery, calm dignified face, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "p_suleyman": {
+   "kind": "portrait",
+   "prompt": "Portrait of a 14th century Ottoman prince and commander about 35 years old, short black beard, white turban wrapped around a pointed red cap, chain mail under a dark blue kaftan, brave determined face, head and shoulders, centered, painted realistic historical game art, dark plain background"
+  },
+  "ruins": {
+   "kind": "sprite",
+   "prompt": "a collapsed medieval stone fortress after an earthquake, broken walls and fallen towers, piles of rubble and dust, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "raft": {
+   "kind": "sprite",
+   "prompt": "a small wooden raft made of logs tied with rope, with a few medieval Turkic warriors with spears standing on it, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "ship": {
+   "kind": "sprite",
+   "prompt": "a single medieval wooden galley ship with oars and one red sail, small red flags, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "medrese": {
+   "kind": "sprite",
+   "prompt": "a single small early Ottoman stone madrasa building with a courtyard, domed rooms and arched portico, red tile domes, isometric 3D game asset, Age of Empires style, highly detailed"
+  },
+  "akce_card": {
+   "kind": "scene",
+   "prompt": "Top-down view of a pile of small old silver medieval coins with abstract ornamental patterns on a dark wooden table next to an old leather pouch and a brass oil lamp, warm light, highly detailed painted game illustration"
+  },
+  "byz_hall": {
+   "kind": "scene",
+   "prompt": "Top-down high-angle view of a Byzantine imperial throne hall, golden throne on a raised marble dais at the top, purple drapes, gold mosaics on the walls, marble columns, candles and hanging lamps, highly detailed 3D game environment, Age of Empires style, no people"
+  }
+ },
+ "lines": [
+  "تیرہ سو باون میں اورخان کے بیٹے سلیمان پاشا نے چمپے کا چھوٹا سا قلعہ سنبھال لیا، یورپ کی زمین پر عثمانیوں کا پہلا ٹھکانہ۔ روایت ہے کہ سلیمان پاشا رات کے اندھیرے میں چند ساتھیوں کے ساتھ لکڑی کے بیڑوں پر آبنائے پار کر گئے تھے۔",
+  "پھر آیا تیرہ سو چوّن کا وہ زلزلہ۔ گیلی پولی کی دیواریں گر گئیں، اور شہر کے لوگ گھر چھوڑ کر بھاگ گئے۔ سلیمان پاشا نے فوراً شہر سنبھال لیا، اور اناطولیہ سے ترک خاندانوں کو لا کر یہاں بسایا۔",
+  "کانتاکوزینوس نے احتجاج کیا، اور شہر واپس خریدنے کی پیشکش بھی کی، مگر عثمانی واپس نہ گئے۔ اسی سال کے آخر میں کانتاکوزینوس کو خود تخت چھوڑنا پڑا۔ اب گیلی پولی عثمانیوں کا یورپی اڈہ تھا، اور یہیں سے بلقان کی طرف سفر شروع ہوا۔",
+  "یہ تو صرف ایک جھلک تھی... پوری داستان دیکھیے ہمارے چینل، داستانِ سلطنت پر۔"
+ ],
+ "scenes": [
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.3,
+     26.9,
+     95
+    ],
+    [
+     40.44,
+     26.74,
+     42
+    ]
+   ],
+   "cam_end": 0.55,
+   "hide": [
+    "sh1"
+   ],
+   "territory": {
+    "osm2": 0.0,
+    "osm3": 0.0,
+    "karesi": 0.0,
+    "thrace1": 0.8
+   },
+   "items": [
+    {
+     "sprite": "castle",
+     "at": [
+      40.41,
+      26.67
+     ],
+     "size": 5.5,
+     "t": 0.0,
+     "id": "gal_c"
+    },
+    {
+     "sprite": "village",
+     "at": [
+      40.43,
+      26.63
+     ],
+     "size": 3.2,
+     "t": 0.0,
+     "id": "v1"
+    },
+    {
+     "sprite": "village",
+     "at": [
+      40.39,
+      26.62
+     ],
+     "size": 3.2,
+     "t": 0.0,
+     "id": "v2"
+    },
+    {
+     "sprite": "bursa_city",
+     "at": [
+      40.19,
+      29.06
+     ],
+     "size": 11,
+     "t": 0.0,
+     "id": "bursa"
+    },
+    {
+     "sprite": "bursa_city",
+     "at": [
+      40.43,
+      29.72
+     ],
+     "size": 9,
+     "t": 0.0,
+     "id": "izn"
+    },
+    {
+     "sprite": "medrese",
+     "at": [
+      40.4,
+      29.77
+     ],
+     "size": 3.5,
+     "t": 0.0,
+     "id": "med"
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.77,
+      29.92
+     ],
+     "size": 6,
+     "t": 0.0,
+     "id": "izm"
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      39.65,
+      27.88
+     ],
+     "size": 12,
+     "t": 0.0,
+     "id": "kar"
+    },
+    {
+     "sprite": "ship",
+     "at": [
+      40.15,
+      26.4
+     ],
+     "size": 11,
+     "t": 0.0,
+     "id": "sh1"
+    },
+    {
+     "sprite": "castle",
+     "at": [
+      40.49,
+      26.77
+     ],
+     "size": 4,
+     "t": 0.1,
+     "id": "cim"
+    },
+    {
+     "sprite": "raft",
+     "at": [
+      40.4,
+      26.725
+     ],
+     "size": 2.6,
+     "t": 0.3,
+     "id": "raft"
+    },
+    {
+     "path": [
+      [
+       40.345,
+       26.69
+      ],
+      [
+       40.4,
+       26.725
+      ],
+      [
+       40.48,
+       26.765
+      ]
+     ],
+     "t": 0.4,
+     "dur": 0.35
+    },
+    {
+     "token": "p_suleyman",
+     "name": "SULEMAN PASHA",
+     "move": [
+      [
+       40.345,
+       26.69
+      ],
+      [
+       40.4,
+       26.725
+      ],
+      [
+       40.465,
+       26.765
+      ]
+     ],
+     "t": 0.4,
+     "dur": 0.4,
+     "id": "sul"
+    }
+   ],
+   "title": [
+    "CIMPE",
+    "1352"
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.44,
+     26.74,
+     42
+    ],
+    [
+     40.42,
+     26.68,
+     30
+    ]
+   ],
+   "hide": [
+    "raft",
+    "gal_c"
+   ],
+   "glow": [
+    40.41,
+    26.67
+   ],
+   "items": [
+    {
+     "sprite": "ruins",
+     "at": [
+      40.41,
+      26.67
+     ],
+     "size": 4.5,
+     "t": 0.15,
+     "id": "ruin"
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.45,
+      26.7
+     ],
+     "size": 1.6,
+     "t": 0.65,
+     "id": "y1"
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.44,
+      26.73
+     ],
+     "size": 1.6,
+     "t": 0.7,
+     "id": "y2"
+    },
+    {
+     "sprite": "yurt",
+     "at": [
+      40.46,
+      26.72
+     ],
+     "size": 1.6,
+     "t": 0.75,
+     "id": "y3"
+    }
+   ],
+   "title": [
+    "GALLIPOLI",
+    "1354"
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.42,
+     26.68,
+     30
+    ],
+    [
+     40.95,
+     27.5,
+     330
+    ]
+   ],
+   "cam_end": 0.6,
+   "hide": [
+    "sul"
+   ],
+   "territory": {
+    "byz": 0.05,
+    "thrace2": 0.3
+   },
+   "items": [
+    {
+     "token": "p_kantak",
+     "name": "KANTAKOUZENOS",
+     "at": [
+      41.01,
+      28.97
+     ],
+     "t": 0.15,
+     "id": "kan"
+    },
+    {
+     "path": [
+      [
+       40.5,
+       26.85
+      ],
+      [
+       40.9,
+       26.9
+      ],
+      [
+       41.3,
+       26.7
+      ]
+     ],
+     "t": 0.7,
+     "dur": 0.28
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "cam": [
+    [
+     40.95,
+     27.5,
+     330
+    ],
+    [
+     40.95,
+     27.5,
+     528.0
+    ]
+   ],
+   "title": [
+    "POORI DASTAN",
+    "DASTAN-E-SALTANAT PAR"
+   ],
+   "glow": [
+    40.95,
+    27.5
+   ]
+  }
+ ],
+ "description": "Ek Zalzala Aur Europe Ka Darwaza. Poori dastan (Episode) channel par dekhein.\n\nEk raat ka zalzala aur Europe ka darwaza khul gaya! Orhan Ghazi ki dastan: Bursa darul hukumat (1326), Pelekanon mein Byzantine shehanshah ki shikast (1329), Iznik (1331) aur Izmit (1337) ki fatah, pehla Usmani sikka akce, Karesi, Kantakouzenos se ittehad, Cimpe (1352) aur Gallipoli ka zalzala (1354), sab naqshe par.\n\nDastan-e-Saltanat: saltanaton ki asli kahaniyan, Urdu mein. Roz raat 8:07 (Pakistan) nayi qist.\n\nPichli qist: Saltanat-e-Usmania ki shuruaat. Agli qist: Sultan Murad I, Edirne, Yeniceri aur Kosovo ki jang.\n\nNote: Kuch waqiat (Suleman Pasha ka beron par darya paar karna, pehle akce ki tareekh) riwayaat par mabni hain.\nMap imagery: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://s2maps.eu, CC BY 4.0, contains modified Copernicus Sentinel data 2016). Tasveerein aur awaz AI se banayi gayi hain.\n\n#UsmaniSaltanat #OttomanEmpire #OrhanGhazi #Gallipoli #UrduHistory #DastanESaltanat",
+ "tags": [
+  "Usmani Saltanat",
+  "Ottoman Empire in Urdu",
+  "Orhan Ghazi",
+  "Orhan Gazi",
+  "Suleyman Pasha",
+  "Gallipoli 1354",
+  "Iznik 1331",
+  "Bursa",
+  "Saltanat e Usmania",
+  "Urdu history",
+  "Islamic history Urdu",
+  "Dastan e Saltanat",
+  "Ottoman history map",
+  "shorts",
+  "history shorts urdu"
+ ],
+ "aspect": "9:16",
+ "thumb": {
+  "lines": [
+   "EK ZALZALA",
+   "EUROPE KA DARWAZA"
+  ],
+  "portrait": "p_orhan",
+  "badge": "EPISODE 2",
+  "footer": "USMANI SALTANAT · DASTAN-E-SALTANAT",
+  "frame_t": 2.5
+ }
+}
