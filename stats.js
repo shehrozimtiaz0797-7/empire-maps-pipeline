@@ -29,26 +29,33 @@ async function main() {
   }
   const s = c.statistics;
   const out = { channel: 'Empire Maps', updated: new Date().toISOString(), subscribers: Number(s.subscriberCount), views: Number(s.viewCount), videos: Number(s.videoCount), likes, comments };
-  // Dastan-e-Saltanat (public numbers, read by channel id with the same login)
+  // Empire latest Shorts (newest first from the uploads playlist)
   try {
-    const DASTAN = 'UCWOjZUVmgUDPGxUzHAV0LRw';
-    const dc = (await get('channels?part=statistics,contentDetails&id=' + DASTAN)).items[0];
+    const j = await get('videos?part=statistics,snippet&id=' + ids.slice(0, 15).join(','));
+    out.latest = j.items.map(v => ({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0) }))
+      .sort((x, y) => Date.parse(y.published) - Date.parse(x.published));
+  } catch (e) { console.error('empire latest: ' + e.message.slice(0, 200)); }
+  // Other channels of the owner (public numbers, read by channel id with the same login)
+  async function other(id, name) {
+    const dc = (await get('channels?part=statistics,contentDetails&id=' + id)).items[0];
     const dids = (await get('playlistItems?part=contentDetails&maxResults=50&playlistId=' + dc.contentDetails.relatedPlaylists.uploads)).items.map(x => x.contentDetails.videoId);
     let dl = 0, dcm = 0; const latest = [];
     if (dids.length) {
-      const j = await get('videos?part=statistics,snippet,contentDetails&id=' + dids.join(','));
+      const j = await get('videos?part=statistics,snippet,contentDetails,status&id=' + dids.join(','));
       for (const v of j.items) {
         const st = v.statistics;
         dl += Number(st.likeCount || 0); dcm += Number(st.commentCount || 0);
         const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(v.contentDetails.duration || '') || [];
         const secs = (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0);
-        latest.push({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(st.viewCount || 0), likes: Number(st.likeCount || 0), short: secs <= 180 && /#shorts/i.test(v.snippet.title) });
+        latest.push({ id: v.id, title: v.snippet.title, published: v.snippet.publishedAt, views: Number(st.viewCount || 0), likes: Number(st.likeCount || 0), short: secs <= 180 });
       }
       latest.sort((x, y) => Date.parse(y.published) - Date.parse(x.published));
     }
     const ds = dc.statistics;
-    out.dastan = { channel: 'Dastan-e-Saltanat', subscribers: Number(ds.subscriberCount), views: Number(ds.viewCount), videos: Number(ds.videoCount), likes: dl, comments: dcm, latest: latest.slice(0, 15) };
-  } catch (e) { console.error('dastan stats: ' + e.message.slice(0, 200)); }
+    return { channel: name, subscribers: Number(ds.subscriberCount), views: Number(ds.viewCount), videos: Number(ds.videoCount), likes: dl, comments: dcm, latest: latest.slice(0, 15) };
+  }
+  try { out.dastan = await other('UCWOjZUVmgUDPGxUzHAV0LRw', 'Dastan-e-Saltanat'); } catch (e) { console.error('dastan stats: ' + e.message.slice(0, 200)); }
+  try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
   console.log(JSON.stringify(out));
