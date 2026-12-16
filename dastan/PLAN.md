@@ -7,15 +7,16 @@ Owner: Shehroz (talk to him in Roman Urdu). Voice: Charon + dastan-go note (owne
 Style model: the Facebook page Mapsnap (Ottoman series, 5-6 min episodes, big centre portrait pop-ups, sultan on the throne, siege rings of army tokens). Never use Empire Maps' upload or keys for this channel.
 
 ## Episodes (log: dastan/episodes_done.json)
+Growth order (16 Dec, see "Growth notes" below): the most-searched moments first, then the story goes back in order.
 1. ✅ Saltanat-e-Usmania ki shuruaat: 400 khaime se saltanat tak (Ertugrul, Usman, Bafeus 1302, Bursa 1326)
 2. ✅ Orhan Ghazi: Iznik 1331, Izmit 1337, Europe mein pehla qadam (Cimpe/Gallipoli 1352-1354)
-3. Murad I: Edirne, Yeniceri (Janissary) fauj, Kosovo ki jang 1389
-4. Bayezid Yildirim: Nicopolis 1396 aur Ankara 1402 (Timur se takkar)
-5. Fetret ka daur (1402-1413): bhaiyon ki jang, Mehmed Celebi
-6. Murad II: Varna 1444
-7. Sultan Mehmed Fateh: Fatah-e-Qustuntunia 1453
-8. Yavuz Selim: Chaldiran 1514, Marj Dabiq 1516, Misr 1517 (khilafat)
-9. Suleman Alishan: Mohacs 1526, Vienna ka muhasra 1529
+3. Sultan Mehmed Fateh: Fatah-e-Qustuntunia 1453 (21 saal ka sultan, Rumeli Hisar, khushki par kashtiyan, 29 May 1453)
+4. Suleman Alishan (Qanuni): Mohacs 1526, Vienna ka muhasra 1529
+5. Yavuz Selim: Chaldiran 1514, Marj Dabiq 1516, Misr 1517 (khilafat)
+6. Murad I: Edirne, Yeniceri (Janissary) fauj, Kosovo ki jang 1389 (opening line: "1453 se pehle ki kahani...")
+7. Bayezid Yildirim: Nicopolis 1396 aur Ankara 1402 (Timur se takkar)
+8. Fetret ka daur (1402-1413): bhaiyon ki jang, Mehmed Celebi
+9. Murad II: Varna 1444 (Fateh ke walid; bridge back to Ep 3)
 10. Barbarossa aur Preveza 1538 (samundar ki saltanat)
 11. Lepanto 1571
 12. Vienna 1683: zawal ki shuruaat
@@ -24,7 +25,23 @@ Style model: the Facebook page Mapsnap (Ottoman series, 5-6 min episodes, big ce
 15. Sultan Abdul Hameed II
 16. Pehli jang-e-azeem aur Gallipoli 1915
 17. Saltanat ka khatma 1922
-Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Keep the order unless the owner asks for a topic.
+Then Mughlia Saltanat (Babur, Panipat 1526 onwards). Follow this order unless the owner asks for a topic or a
+Growth note below changes it. Each episode stands on its own (no "pichli qist dekhein" needed to follow it).
+
+## Growth notes (daily growth task; newest first)
+- 16 Dec 2026: Ep1 has 9 views after 4 days; a new channel gets found through search, and the early sultans
+  (Usman, Orhan, Murad I) are rarely searched, while "Sultan Mehmed Fateh", "Qustuntunia ki fatah", "Suleman Alishan"
+  and "Ertugrul" are what Urdu/Hindi viewers know from the dubbed Turkish dramas (Kurulus Osman, Mehmed: Fetihler
+  Sultani) and already search for. So 1453 moves to Ep 3, Suleman to Ep 4, Selim to Ep 5; then back to Murad I.
+  Judge on 19-20 Dec: Ep 3 views at 48 h vs Ep 1/2 at 48 h.
+- Titles (from Ep 3): start with the famous name or event people type, then the hook, then the series name; keep under
+  ~90 characters. Pattern: "<Famous name>: <event + year> | <short hook> | Usmani Saltanat Ep N". Example:
+  "Sultan Mehmed Fateh: Qustuntunia Ki Fatah 1453 | 21 Saal Ka Sultan | Usmani Saltanat Ep 3". No claims the
+  episode does not show. Put "Ottoman Empire" plus the English name (e.g. "Mehmed the Conqueror", "Fall of
+  Constantinople 1453") in the tags and the first line of the description, since many viewers search in English.
+- Thumbnail `thumb.lines`: 2 short lines, the first is the famous name or year ("1453", "FATEH"), the second the
+  stake ("QUSTUNTUNIA KI FATAH"). Shorts titles: the most dramatic moment + the famous name, e.g. "Khushki Par
+  Chalti Kashtiyan | Sultan Mehmed Fateh 1453". Keep legends marked (riwayat hai / kaha jata hai).
 
 ## How to make an episode
 1. Write `dastan/stories/epNN_<slug>.json` (copy the shape of `ep01_usmani_shuruaat.json`):
