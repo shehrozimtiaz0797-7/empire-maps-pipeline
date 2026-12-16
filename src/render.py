@@ -186,11 +186,15 @@ def camera_for(year, extra=1.0):
 
 def crop_box(cam):
     cx, cy, s = cam
+    # 16 Dec: a very wide story (Rome vs Persia) pulls back to the smallest zoom; the eased camera can land a hair
+    # below it (float rounding), which gave a box wider than the canvas and a negative offset ("box offset can't be
+    # negative"). Never zoom out past the canvas and never start left/above it.
+    s = max(s, W / geo.W, H / geo.H) * (1 + 1e-9)
     left = cx - VCX / s
     top = cy - VCY / s
     w, h = W / s, H / s
-    left = min(max(0, left), geo.W - w)
-    top = min(max(0, top), geo.H - h)
+    left = max(0.0, min(left, geo.W - w))
+    top = max(0.0, min(top, geo.H - h))
     return (left, top, left + w, top + h)
 
 
