@@ -38,7 +38,8 @@ async function main() {
   // Other channels of the owner (public numbers, read by channel id with the same login)
   async function other(id, name) {
     const dc = (await get('channels?part=statistics,contentDetails&id=' + id)).items[0];
-    const dids = (await get('playlistItems?part=contentDetails&maxResults=50&playlistId=' + dc.contentDetails.relatedPlaylists.uploads)).items.map(x => x.contentDetails.videoId);
+    let dids = [];
+    try { dids = (await get('playlistItems?part=contentDetails&maxResults=50&playlistId=' + dc.contentDetails.relatedPlaylists.uploads)).items.map(x => x.contentDetails.videoId); } catch (_) { /* no public videos yet */ }
     let dl = 0, dcm = 0; const latest = [];
     if (dids.length) {
       const j = await get('videos?part=statistics,snippet,contentDetails,status&id=' + dids.join(','));
