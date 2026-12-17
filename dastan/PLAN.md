@@ -96,3 +96,7 @@ Growth note below changes it. Each episode stands on its own (no "pichli qist de
   * Workflow concurrency group "dastan": only ONE run may wait. Dispatch short1 while the episode runs, and short2 only
     after short1 has started, otherwise the waiting short1 gets cancelled (that is what happened on 12 Dec).
   * git push / gh api writes are refused from the session shell; commit through Composio GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS.
+  * 16 Dec result: episode went public 15:06 UTC fine, but at 16:06 and 17:06 UTC the Dastan YouTube quota was
+    already exhausted (quotaExceeded, even for reads), so both Shorts stayed private until the reset (08:00 UTC next day).
+    The night-time send_later fallback is NOT reliable: 3 uploads + thumbnail use almost the whole daily quota.
+    Better: make the Shorts public right away in the afternoon run, or ask the owner to schedule in YouTube Studio.
