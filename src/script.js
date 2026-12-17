@@ -131,6 +131,15 @@ const BIGGEST = [
   // 'Bengal'). Left out: Oman (the data draws Oman 1800/1815 smaller than today), Georgia 1200 (smaller), Burma (no
   // Taungoo empire in the data), Armenia (the data has only 1 BC, after Tigranes' peak), Nigeria/Sokoto (x1.1).
   ['big_9', [['Belgium', 'belgian'], ['Tajikistan', 'samanid'], ['Turkmenistan', 'seljuk'], ['Bangladesh', 'bengal']]],
+  // 18 Dec 02:30 MY, owner: "empire maps ke views bilkul khatam ho rahy". Why: every 1,000+ view Short was a FAMOUS empire
+  // (Rome 2,505, Mongol 1,604, Ottoman 1,566, Qing 1,516; biggest sets 850-1,000), and those sets ran out, so the
+  // channel ran on Made-in (median ~190) and lesser-known topics (15-76 views on 16-17 Dec). Viral map Shorts this week
+  // are "Empires Then vs Now" (700K / 198K / 185K). So the famous pairs come back in NEW groupings ("Then vs Now"),
+  // each pair already checked in historical-basemaps above (big_1-big_7 notes). The narration is written fresh each time.
+  ['big_10', [['Mongolia', 'mongol'], ['Turkey', 'ottoman'], ['Greece', 'byzantine'], ['Iran', 'persia']]],
+  ['big_11', [['Italy', 'roman'], ['Russia', 'russian'], ['China', 'qing'], ['India', 'mughal']]],
+  ['big_12', [['Netherlands', 'dutch'], ['Spain', 'spanish'], ['Portugal', 'portuguese'], ['France', 'french']]],
+  ['big_13', [['Japan', 'japan'], ['Uzbekistan', 'timurid'], ['Iraq', 'abbasid'], ['Austria', 'austria']]],
   // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
   // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
   ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],

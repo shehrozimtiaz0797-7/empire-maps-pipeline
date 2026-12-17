@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-18 (02:45 MY) Owner: "views bilkul khatam ho rahy" -> famous empires back (big_10-big_13)
+- Data: all 1,000+ view Shorts were famous empires (Rome 2,505, Mongol 1,604, Ottoman 1,566, Qing 1,516) or the
+  "countries & biggest empire" sets (850-1,000). Those ran out; the last days ran on Made-in and lesser-known topics
+  (16-17 Dec: Saudi 31, UAE 28, Rome vs Persia 40, Denmark 55 at ~1 day). Channel +~900 views/day vs earlier peaks.
+- New sets big_10-big_13 = famous, already-verified pairs in new groupings ("Then vs Now", the viral format this week):
+  Mongolia/Turkey/Greece/Iran, Italy/Russia/China/India, Netherlands/Spain/Portugal/France, Japan/Uzbekistan/Iraq/Austria.
+  They run in the 08:50 and 12:50 MY biggest slots after big_9 (18 Dec). Judge at 48 h vs big_1-7 (850-1,000).
+
 ## 2026-12-17 (21:30 MY) Empire Comedy test (map + stickman skit)
 - Owner saw the test video and approved ("hn ok"): 3 a week (Tue/Thu/Sat) in the 22:50 MY slot (public 05:00 MY),
   replacing that map Short, for 2 weeks; compare at 48 h with the map Shorts (~400 views median). No @handle watermark.
