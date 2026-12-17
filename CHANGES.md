@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-17 (18:30 MY) Dastan-e-Saltanat stopped
+- Owner: "dastan e saltanat band kar do stopped and remove kar do har jaga sy".
+- Disabled the Claude scheduled task "Dastan-e-Saltanat daily episode" and the three pending flips for Ep 3
+  (A5w8ewfBS6E, WugmfjlvKJU, ex6-A8-ZZ0I stay private; nothing deleted).
+- Removed Dastan from stats.js (live dashboard) and from the growth manager. dastan/ folder kept as an archive.
+
 ## 2026-12-16 (23:30 MY) Growth task: new "biggest" set, Rome vs Persia, versus to the 02:50 MY slot, Dastan order
 - Data (views on 16 Dec 23:00 MY, 1-14 days old): "Countries and Their Biggest Empire" sets are still the best
   format (big_1 922, big_2 972, big_3 998, big_5 1,002, big_6 850; ext_1914 900), famous falls 422-931, famous

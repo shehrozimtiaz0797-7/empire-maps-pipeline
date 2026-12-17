@@ -55,7 +55,7 @@ async function main() {
     const ds = dc.statistics;
     return { channel: name, subscribers: Number(ds.subscriberCount), views: Number(ds.viewCount), videos: Number(ds.videoCount), likes: dl, comments: dcm, latest: latest.slice(0, 15) };
   }
-  try { out.dastan = await other('UCWOjZUVmgUDPGxUzHAV0LRw', 'Dastan-e-Saltanat'); } catch (e) { console.error('dastan stats: ' + e.message.slice(0, 200)); }
+  // Dastan-e-Saltanat stopped by the owner on 17 Dec 2026
   try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
