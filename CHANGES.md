@@ -1,5 +1,25 @@
 # Changes
 
+## 2026-12-17 (19:45 MY) Growth task: big_9 set, "Then vs Now" titles, series follow line
+- Data (17 Dec 11:15 UTC): the last 2 days are weak: Saudi 26, UAE 15, Malaysia 76 (20 h), Denmark 46 (2 d), Rome vs
+  Persia 35 (16 h); older Made-in Finland 426, Taiwan 915, Spain 1,015. 82,056 views, 60 subs (0.07%). All biggest,
+  versus and world sets were used up after big_8 (public 17 Dec 17:45 UTC); only Made-in Austria and Brazil were left.
+- Trend research (YouTube search, Shorts since 10 Dec by views): "Then vs Now: The Fall of Great Empires" 700K,
+  "How Big Were They? Empires Then vs Now" 198K, "Empires Then vs Now" 185K, "I Blindly Ranked Countries and their
+  Biggest Empires" 207K, "Abbasid Caliphate" 400K. Same idea as our best format. Full list in growth/trends.json.
+- 1) New set big_9 (src/script.js + 4 one-year topics in topics.json): Belgium -> Belgian Congo 1914 (x77, first = the
+  hook), Tajikistan -> Samanid Empire 900 (x11), Turkmenistan -> Seljuk Empire 1100 (x4.3), Bangladesh -> Bengal
+  Sultanate 1500 (x3.4). Areas measured in historical-basemaps on 17 Dec; rejected pairs are in the script comment.
+  Runs in the 08:50 MY slot on 18 Dec.
+- 2) Biggest prompt: title example "Countries and Their Biggest Empire: Then vs Now (Part N)", line 1 is a surprising
+  hook about the first (most surprising) country, and the closing line says "Part N+1 comes tomorrow, follow" ONLY when
+  another countries set really exists (none after big_9 yet, so no promise is made). The part number is now set in code
+  (big_8 came out as "Part 1").
+- Test: branch big9-test, daily-shorts.yml with upload off (run 157): OK, 40.4 s voice, 8/8 pauses, fact-check changed 1
+  line, title "Countries and Their Biggest Empire: Then vs Now 🗺️ (Part 9)".
+- Judge on 19-20 Dec: big_8 and big_9 views at ~48 h vs the Made-in median (~190). If > 500, add big_10 (needs new
+  verified pairs) so the follow line can promise the next part.
+
 ## 2026-12-17 (18:30 MY) Dastan-e-Saltanat stopped
 - Owner: "dastan e saltanat band kar do stopped and remove kar do har jaga sy".
 - Disabled the Claude scheduled task "Dastan-e-Saltanat daily episode" and the three pending flips for Ep 3

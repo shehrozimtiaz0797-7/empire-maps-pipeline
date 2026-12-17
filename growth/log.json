@@ -73,5 +73,50 @@
    "no change: series started today, judge after ~6 parts"
   ],
   "judge_on": "2026-12-18"
+ },
+ {
+  "date": "2026-12-17",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 60,
+   "total_views": 82056,
+   "views_now": {
+    "made_finland_2d": 426,
+    "made_denmark_2d": 46,
+    "made_saudi_1.5d": 26,
+    "made_uae_1.3d": 15,
+    "made_malaysia_20h": 76,
+    "vs_roman_persia_16h": 35,
+    "world_whatsapp_3d": 142,
+    "world_netflix_2d": 63,
+    "world_discord_2d": 23,
+    "made_taiwan_3d": 915,
+    "made_spain_4d": 1015
+   },
+   "note": "last 2 days weak: 6 Shorts 15-76 views; big_8 and made_canada still private until 16:30/17:45 UTC"
+  },
+  "decision": [
+   "add big_9 (Belgium/Belgian Congo, Tajikistan/Samanid, Turkmenistan/Seljuk, Bangladesh/Bengal Sultanate)",
+   "biggest title 'Then vs Now', hook = most surprising country first, follow line 'Part N tomorrow' only when the next set exists, part number set in code"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-17",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 1,
+   "channel_views": 331,
+   "part1_20h": 353,
+   "part2_10h": 175,
+   "part3_6h": 109
+  },
+  "decision": [
+   "POV-style titles on parts 7-9 (test vs 4-6)",
+   "hand-written queue parts 14-15"
+  ],
+  "judge_on": "2026-12-19"
  }
 ]
