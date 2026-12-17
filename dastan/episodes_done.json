@@ -27,5 +27,25 @@
   "uploaded": "2026-12-16T09:02Z",
   "commit": "f670efe91ceb4cbec958f38adae15d624f41032d",
   "note": "Shorts late: YouTube quotaExceeded at 16:06/17:06 UTC on 16 Dec (afternoon uploads used the day's quota); made public after quota reset."
+ },
+ {
+  "ep": 3,
+  "story": "ep03_mehmed_fateh",
+  "date": "2026-12-17",
+  "video": "A5w8ewfBS6E",
+  "videoId": "A5w8ewfBS6E",
+  "short1": "WugmfjlvKJU",
+  "short2": "ex6-A8-ZZ0I",
+  "thumbnail": true,
+  "publishAt": null,
+  "public_at_planned": {
+   "episode": "2026-12-17T15:06Z",
+   "short1": "2026-12-17T16:06Z",
+   "short2": "2026-12-17T17:06Z"
+  },
+  "schedule": "fallback: uploaded private 10:0x UTC, thumbnail set at once; send_later in the daily-run session flips each to public at 15:06/16:06/17:06 UTC with 30-min retries on quotaExceeded (publishAt still not supported by Composio YouTube tools)",
+  "uploaded": "2026-12-17T10:05Z",
+  "commit": "93313ffefd7e9b15148feb69de6468ae9415934f",
+  "note": "Rebuilt twice: z11 region fell back to blurry GIBS z8 (EOX tiles fail ~12-16%); fixed tiles.py to fill only missing tiles; scene backgrounds renamed (old ones showed an 'Age of Empires' logo)."
  }
 ]
