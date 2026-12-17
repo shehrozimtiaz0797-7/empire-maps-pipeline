@@ -1,0 +1,364 @@
+{
+ "id": "comedy_rome_persia_roads",
+ "title": "All Roads Lead to Rome… Even From Persia? 🗺️😂 #shorts",
+ "description": "Rome vs Persia, but make it a comedy. In 200 AD the Roman Empire and the Parthian Empire (Persia) shared a long border, and Rome's famous roads really did connect its provinces to the capital. In late 197–198 AD the emperor Septimius Severus marched down the Euphrates and captured the Parthian capital Ctesiphon.\n\nMap: historical-basemaps (world, 200 AD). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #romanempire #persia #maps",
+ "tags": [
+  "roman empire",
+  "persian empire",
+  "parthian empire",
+  "rome vs persia",
+  "history comedy",
+  "history memes",
+  "map",
+  "all roads lead to rome",
+  "ctesiphon",
+  "septimius severus",
+  "shorts"
+ ],
+ "map": {
+  "year": 200,
+  "bbox": [
+   -11.0,
+   66.0,
+   17.0,
+   57.0
+  ],
+  "empires": [
+   {
+    "name": "Roman Empire",
+    "color": "#c42e26",
+    "label": "ROMAN EMPIRE",
+    "at": [
+     14.0,
+     47.5
+    ]
+   },
+   {
+    "name": "Parthian Empire",
+    "color": "#2660b0",
+    "label": "PARTHIAN EMPIRE",
+    "sub": "(PERSIA)",
+    "at": [
+     53.0,
+     36.0
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "Rome": [
+   12.48,
+   41.9
+  ],
+  "Londinium": [
+   -0.12,
+   51.51
+  ],
+  "Carthage": [
+   10.32,
+   36.85
+  ],
+  "Alexandria": [
+   29.92,
+   31.2
+  ],
+  "Antioch": [
+   36.16,
+   36.2
+  ],
+  "Byzantium": [
+   28.98,
+   41.01
+  ],
+  "Lugdunum": [
+   4.83,
+   45.76
+  ],
+  "Athens": [
+   23.73,
+   37.98
+  ],
+  "Ctesiphon": [
+   44.58,
+   33.09
+  ]
+ },
+ "segments": [
+  {
+   "type": "roads",
+   "top": "200 AD",
+   "title": [
+    [
+     "ROME",
+     "#eb463c"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "PERSIA",
+     "#5096f0"
+    ]
+   ],
+   "from": [
+    "Londinium",
+    "Lugdunum",
+    "Carthage",
+    "Athens",
+    "Byzantium",
+    "Alexandria",
+    "Antioch"
+   ],
+   "to": "Rome",
+   "extra": {
+    "city": "Ctesiphon",
+    "color": "#78beff"
+   },
+   "focus": [
+    24.0,
+    39.0
+   ],
+   "stamp": [
+    "ALL ROADS",
+    "LEAD TO ROME"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "rome": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-OliverNeural",
+       "rate": "+6%",
+       "pitch": "+6Hz"
+      },
+      "x": 300
+     },
+     "persia": {
+      "outfit": "casual",
+      "shirt": "#1f5fb0",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+10%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "persia",
+      "say": "Why do *all* roads go to Rome?!",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "rome": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "rome",
+      "say": "So nobody gets *lost.*",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "persia",
+      "say": "My people keep *arriving* there!",
+      "face": "angry",
+      "pose": "hips",
+      "shot": "close",
+      "mark": "anger"
+     },
+     {
+      "who": "rome",
+      "say": "Then they're *my* people now.",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "mark": "sparkle",
+      "react": {
+       "persia": {
+        "face": "shock",
+        "mark": "sweat"
+       }
+      }
+     },
+     {
+      "who": "persia",
+      "say": "...Is there a road *back?*",
+      "face": "scared",
+      "pose": "think",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "react": {
+       "rome": {
+        "face": "happy",
+        "pose": "hips"
+       }
+      },
+      "pause": 0.25
+     },
+     {
+      "who": "rome",
+      "say": "Yes! We use it to *visit* you.",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close",
+      "mark": "sparkle",
+      "after_sfx": "drum",
+      "react": {
+       "persia": {
+        "face": "shock",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "198 AD",
+   "title": "ROME MARCHES EAST",
+   "path": [
+    [
+     36.16,
+     36.2
+    ],
+    [
+     37.87,
+     37.06
+    ],
+    [
+     40.73,
+     34.75
+    ],
+    [
+     43.0,
+     33.9
+    ],
+    [
+     44.58,
+     33.09
+    ]
+   ],
+   "from_city": "Antioch",
+   "to_city": "Ctesiphon",
+   "focus": [
+    42.5,
+    35.0
+   ],
+   "zoom": 2.0,
+   "stamp": [
+    "PERSIA'S CAPITAL",
+    "CTESIPHON FALLS"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "end_shot": "wide",
+    "tail": 1.3,
+    "cast": {
+     "rome": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-OliverNeural",
+       "rate": "+6%",
+       "pitch": "+6Hz"
+      },
+      "x": 300
+     },
+     "persia": {
+      "outfit": "casual",
+      "shirt": "#1f5fb0",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+10%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "persia",
+      "say": "You *visited* my capital?!",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "rome": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "rome",
+      "say": "Nice place. *Very* shiny.",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "persia",
+      "say": "I'm closing *every* road!",
+      "face": "angry",
+      "pose": "hips",
+      "shot": "close",
+      "mark": "anger"
+     },
+     {
+      "who": "rome",
+      "say": "Then how will you *trade?*",
+      "face": "think",
+      "pose": "think",
+      "shot": "medium",
+      "mark": "?",
+      "react": {
+       "persia": {
+        "face": "think"
+       }
+      }
+     },
+     {
+      "who": "persia",
+      "say": "...Fine. But now I charge *tolls.*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "after_sfx": "drum",
+      "react": {
+       "rome": {
+        "face": "shock",
+        "pose": "up",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  }
+ ]
+}

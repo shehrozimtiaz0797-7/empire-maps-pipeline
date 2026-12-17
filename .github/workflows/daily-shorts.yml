@@ -16,6 +16,10 @@ on:
         description: "Upload to YouTube"
         type: boolean
         default: true
+      comedy:
+        description: "Make the next Empire Comedy Short (map + stickman skit) instead of a map Short"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -90,10 +94,26 @@ jobs:
         env:
           TOPIC: ${{ inputs.topic }}
           DO_UPLOAD: ${{ inputs.upload }}
+          COMEDY_FORCE: ${{ inputs.comedy }}
+          # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
+          COMEDY_DAYS: "Tue,Thu,Sat"
         run: |
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
           if [ "$DO_UPLOAD" = "false" ]; then set -- "$@" --no-upload; fi
+          SPEC=""
+          if [ -z "$TOPIC" ]; then SPEC=$(python comedy/next.py $([ "$COMEDY_FORCE" = "true" ] && echo force)); fi
+          if [ -n "$SPEC" ]; then
+            echo "Empire Comedy: $SPEC"
+            pip install -q edge-tts
+            mkdir -p output/comedy logs
+            if python comedy/make.py "$SPEC" output/comedy/final.mp4 > logs/pipeline.log 2>&1; then
+              tail -5 logs/pipeline.log
+              if [ "$DO_UPLOAD" = "false" ] || node comedy/upload.js "$SPEC" output/comedy/final.mp4; then exit 0; fi
+            fi
+            tail -30 logs/pipeline.log || true
+            echo "Comedy failed, making a normal map Short so the slot is not lost"
+          fi
           node make-video.js "$@"
       - name: Save history (so empires are not repeated)
         if: always()

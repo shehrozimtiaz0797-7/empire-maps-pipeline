@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-17 (21:30 MY) Empire Comedy test (map + stickman skit)
+- Owner saw the test video and approved ("hn ok"): 3 a week (Tue/Thu/Sat) in the 22:50 MY slot (public 05:00 MY),
+  replacing that map Short, for 2 weeks; compare at 48 h with the map Shorts (~400 views median). No @handle watermark.
+- New comedy/ (make.py, next.py, upload.js, engine/, queue/001_rome_persia_roads.json); daily-shorts.yml runs it in
+  that slot (input `comedy` forces one) and falls back to a normal map Short if it fails.
+
 ## 2026-12-17 (19:45 MY) Growth task: big_9 set, "Then vs Now" titles, series follow line
 - Data (17 Dec 11:15 UTC): the last 2 days are weak: Saudi 26, UAE 15, Malaysia 76 (20 h), Denmark 46 (2 d), Rome vs
   Persia 35 (16 h); older Made-in Finland 426, Taiwan 915, Spain 1,015. 82,056 views, 60 subs (0.07%). All biggest,
