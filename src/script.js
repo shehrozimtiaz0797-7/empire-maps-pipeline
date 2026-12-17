@@ -122,6 +122,15 @@ const BIGGEST = [
   // (the data draws them smaller than the country today), Denmark-Norway 1000 (the data adds Greenland), Bulgaria
   // (the data's biggest First Bulgarian Empire is in 1000, not its real peak under Simeon).
   ['big_8', [['Egypt', 'fatimid'], ['Iraq', 'abbasid'], ['Afghanistan', 'durrani'], ['Morocco', 'almoravid']]],
+  // 17 Dec: viral map Shorts of the last 7 days are 'Empires Then vs Now' (700K, 198K, 185K) and 'Countries and their
+  // Biggest Empires' (207K), the same idea as this format, and big_8 was the last set. New set, checked in
+  // historical-basemaps on 17 Dec (empire land / country land in 2010, same data): Belgium x77 (Belgian Congo 1914, data
+  // SUBJECTO 'Belgium'; first, as the most surprising map = the hook), Tajikistan x11 (Samanid Empire 900; the Samanids
+  // are Tajikistan's founding dynasty, its currency is the somoni), Turkmenistan x4.3 (Seljuk Empire 1100; founded by
+  // Oghuz Turkmens, Sultan Sanjar's capital Merv is in Turkmenistan), Bangladesh x3.4 (Bengal Sultanate 1500, data name
+  // 'Bengal'). Left out: Oman (the data draws Oman 1800/1815 smaller than today), Georgia 1200 (smaller), Burma (no
+  // Taungoo empire in the data), Armenia (the data has only 1 BC, after Tigranes' peak), Nigeria/Sokoto (x1.1).
+  ['big_9', [['Belgium', 'belgian'], ['Tajikistan', 'samanid'], ['Turkmenistan', 'seljuk'], ['Bangladesh', 'bengal']]],
   // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
   // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
   ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],
@@ -336,21 +345,25 @@ Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title":
 function biggestPrompt(p) {
   if (p.topic.region) return extentPrompt(p);
   const n = p.steps.length;
+  // 17 Dec: 82k views but 60 subs, so a series follow line names the next part, but only when that set really exists.
+  const doneIds = new Set(readHistory().map(h => h.topic));
+  const nextSet = BIGGEST.find(b => !b.region && b.id !== p.topic.id && !doneIds.has(b.id) && b.pairs.every(([, t]) => topicById(t)));
+  const nextPart = nextSet ? nextSet.id.split('_')[1] : null;
   const list = p.steps.map((s, i) => `  map ${i + 1}: ${s.kind === 'country' ? `${s.country} today (its borders in 2010, BLUE)` : `${s.empire} at its peak around ${yearText(s.real_year)} (RED) — the biggest empire tied to ${s.country}`}`).join('\n');
   return `You write narration for "Empire Maps", a YouTube Shorts channel of animated history maps.
 This Short is "Countries and Their Biggest Empire": for each of 4 countries the map first shows the country today, then grows into its biggest historical empire. The maps, in order:
 ${list}
 Write:
 - "lines": exactly ${n + 1} narration lines, one per map in order, plus one extra closing line.
-  * Line 1 opens with a short hook, then introduces the first country, e.g. "Every country had a golden age. This is Mongolia today." (do not copy).
+  * Line 1 is a surprising hook about the FIRST country (it comes first on purpose: its jump is the most surprising), then names it, e.g. "This small country once ruled land far bigger than itself. This is Belgium today." (do not copy).
   * A country line is short: it names the country as it is today, e.g. "Now look at Spain today, small corner of Europe."
   * The next empire line names the empire and says one vivid true fact about how big or far it reached at its peak, with a famous ruler or city when it helps. Never give area, population or other numbers except well-known years.
-  * The closing line asks which country's empire viewers want next.
+  * The closing line asks which country's empire viewers want next.${nextPart ? ` Then it says Part ${nextPart} comes tomorrow, so follow to see it.` : ''}
   * 7 to 14 words per line. ${Math.round((n + 1) * 10)} to ${Math.round((n + 1) * 13)} words in total. Simple, vivid English.
   * Neutral tone: no praise of conquest, no insults to any nation, religion or people.
 - "scenes": exactly ${n} objects in order: {"markers": [at most 1 famous capital or city of that map, {"name": "short name", "lat": number, "lon": number}], "arrow": null}.
 - "hook_text": the on-screen title, exactly "COUNTRIES & THEIR BIGGEST EMPIRE".
-- "title": YouTube title under 70 characters with 1 emoji at the end, starting with "Countries and Their Biggest Empire", e.g. "Countries and Their Biggest Empire 🗺️ (Part ${p.topic.id.split('_')[1]})". Do not copy these recent titles${recentTitles()}.
+- "title": YouTube title under 70 characters with 1 emoji at the end, starting with "Countries and Their Biggest Empire", e.g. "Countries and Their Biggest Empire: Then vs Now 🗺️ (Part ${p.topic.id.split('_')[1]})". Do not copy these recent titles${recentTitles()}.
 - "description": 2 short sentences naming the 4 countries and empires, using the phrases "countries and their biggest empire" and "at its greatest extent". Then a blank line, then 4 hashtags (#history #maps #shorts #empires).
 - "tags": 10 to 14 search tags, including "countries and their biggest empire", "biggest empires in history", "empire at its greatest extent", "history of empires", and each empire's name with "map".
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
@@ -442,9 +455,15 @@ function validate(p, s) {
   const norm = x => String(x).toLowerCase().replace(/[^a-z0-9 ]/g, '').trim();
   const old = pastOf(p.topic.id).map(norm);
   if (old.includes(norm(hook)) || old.includes(norm(s.title || ''))) throw new Error('title or hook repeats an earlier Short of this empire');
+  // 17 Dec: big_8 came out as "(Part 1)"; a series needs the right part number, so it is set here, not by the model.
+  let title = String(s.title || hook);
+  if (p.angle === 'biggest' && /^big_\d+$/.test(p.topic.id)) {
+    const part = `(Part ${p.topic.id.split('_')[1]})`;
+    title = /\(Part \d+\)/i.test(title) ? title.replace(/\(Part \d+\)/i, part) : `${title} ${part}`;
+  }
   return {
     lines, hook_text: hook,
-    title: String(s.title || hook).slice(0, 95),
+    title: title.slice(0, 95),
     description: String(s.description || '').trim(),
     tags: (Array.isArray(s.tags) ? s.tags : []).map(String).slice(0, 15),
     scenes: cleanScenes(s.scenes, n),

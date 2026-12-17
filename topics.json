@@ -1041,5 +1041,53 @@
    1100
   ],
   "peak": 1100
+ },
+ {
+  "id": "belgian",
+  "label": "BELGIAN CONGO",
+  "name": "the Belgian colonial empire (the Belgian Congo)",
+  "names": [
+   "Belgium"
+  ],
+  "years": [
+   1914
+  ],
+  "peak": 1914
+ },
+ {
+  "id": "samanid",
+  "label": "SAMANID EMPIRE",
+  "name": "the Samanid Empire",
+  "names": [
+   "Samanid Empire"
+  ],
+  "years": [
+   900
+  ],
+  "peak": 900
+ },
+ {
+  "id": "seljuk",
+  "label": "SELJUK EMPIRE",
+  "name": "the Great Seljuk Empire",
+  "names": [
+   "Seljuk Empire"
+  ],
+  "years": [
+   1100
+  ],
+  "peak": 1100
+ },
+ {
+  "id": "bengal",
+  "label": "BENGAL SULTANATE",
+  "name": "the Bengal Sultanate",
+  "names": [
+   "Bengal"
+  ],
+  "years": [
+   1500
+  ],
+  "peak": 1500
  }
 ]
