@@ -10,7 +10,7 @@ Style model: the Facebook page Mapsnap (Ottoman series, 5-6 min episodes, big ce
 Growth order (16 Dec, see "Growth notes" below): the most-searched moments first, then the story goes back in order.
 1. ✅ Saltanat-e-Usmania ki shuruaat: 400 khaime se saltanat tak (Ertugrul, Usman, Bafeus 1302, Bursa 1326)
 2. ✅ Orhan Ghazi: Iznik 1331, Izmit 1337, Europe mein pehla qadam (Cimpe/Gallipoli 1352-1354)
-3. Sultan Mehmed Fateh: Fatah-e-Qustuntunia 1453 (21 saal ka sultan, Rumeli Hisar, khushki par kashtiyan, 29 May 1453)
+3. ✅ Sultan Mehmed Fateh: Fatah-e-Qustuntunia 1453 (21 saal ka sultan, Rumeli Hisar, khushki par kashtiyan, 29 May 1453)
 4. Suleman Alishan (Qanuni): Mohacs 1526, Vienna ka muhasra 1529
 5. Yavuz Selim: Chaldiran 1514, Marj Dabiq 1516, Misr 1517 (khilafat)
 6. Murad I: Edirne, Yeniceri (Janissary) fauj, Kosovo ki jang 1389 (opening line: "1453 se pehle ki kahani...")
@@ -100,3 +100,17 @@ Growth note below changes it. Each episode stands on its own (no "pichli qist de
     already exhausted (quotaExceeded, even for reads), so both Shorts stayed private until the reset (08:00 UTC next day).
     The night-time send_later fallback is NOT reliable: 3 uploads + thumbnail use almost the whole daily quota.
     Better: make the Shorts public right away in the afternoon run, or ask the owner to schedule in YouTube Studio.
+- 17 Dec 2026, Ep3 (A5w8ewfBS6E, Shorts WugmfjlvKJU / ex6-A8-ZZ0I):
+  * Scheduling: re-checked, still no Composio YouTube tool with publishAt (YOUTUBE_UPDATE_VIDEO = title/description/tags/
+    category/privacy only; YOUTUBE_MULTIPART_UPLOAD_VIDEO has no status.publishAt; vidIQ/upload-post not connected). Used the
+    send_later fallback again, now with 30-min retries on quotaExceeded until the 08:00 UTC reset. Only real fix: connect vidIQ
+    (VIDIQ_MCP_VIDIQ_UPDATE_VIDEO has publishAt) for the Dastan channel, or the owner schedules in YouTube Studio.
+  * BASE MAP BUG (fixed in engine/tiles.py): EOX misses ~12-16% of tiles in our regions (z10 ep01/02 region 1023/1221,
+    z11 528/600, same every run), and tiles.py then threw away ALL EOX tiles and used GIBS z8 (8x upscaled = blurry green
+    blob; Ep1/Ep2 were probably built like that too). Now only the missing tiles are filled from GIBS ("eox+gibs" in the log).
+    Check the log line "base map ... from eox+gibs" (not "from gibs"). Keep zoom 10; close-up cameras >= ~15 km wide.
+  * The coastline is the coarse 2010 world polygon: narrow water (Golden Horn) is missing. Draw it as a territory
+    with color [14,40,74] (navy) - it shows as water with a white edge.
+  * Scene backgrounds whose prompt said "Age of Empires style" (tent_interior, byz_hall, dome_hall) came out with an
+    "AGE OF EMPIRES" logo in the corner. Use tent2 / byz_hall2 / dome_hall2 (prompt without the game name, plus
+    "no text, no letters, no logo, no watermark"). Never put a game/brand name into a scene prompt.
