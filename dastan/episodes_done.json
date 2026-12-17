@@ -20,11 +20,12 @@
   "publishAt": null,
   "public_at": {
    "episode": "2026-12-16T15:06Z",
-   "short1": "2026-12-16T16:06Z",
-   "short2": "2026-12-16T17:06Z"
+   "short1": "2026-12-17T08:06Z",
+   "short2": "2026-12-17T08:06Z"
   },
   "schedule": "fallback: uploaded private, send_later in the daily-run session flips each to public (publishAt not supported by Composio YouTube tools)",
   "uploaded": "2026-12-16T09:02Z",
-  "commit": "f670efe91ceb4cbec958f38adae15d624f41032d"
+  "commit": "f670efe91ceb4cbec958f38adae15d624f41032d",
+  "note": "Shorts late: YouTube quotaExceeded at 16:06/17:06 UTC on 16 Dec (afternoon uploads used the day's quota); made public after quota reset."
  }
 ]
