@@ -57,6 +57,7 @@ async function main() {
   }
   // Dastan-e-Saltanat stopped by the owner on 17 Dec 2026
   try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
+  try { out.stick = await other('UCs1lPyPxwIF3Kk9BGd4ShmA', 'Stick Happens'); } catch (e) { console.error('stick stats: ' + e.message.slice(0, 200)); }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
   console.log(JSON.stringify(out));
