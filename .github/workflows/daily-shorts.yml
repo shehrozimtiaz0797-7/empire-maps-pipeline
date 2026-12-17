@@ -95,8 +95,8 @@ jobs:
           TOPIC: ${{ inputs.topic }}
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
-          # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
-          COMEDY_DAYS: "Tue,Thu,Sat"
+          # Empire Comedy OFF on Empire Maps: owner 17 Dec 22:47 "empire par ni banana" (comedy goes to a new channel instead)
+          COMEDY_DAYS: ""
         run: |
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
