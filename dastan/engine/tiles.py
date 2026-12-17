@@ -51,6 +51,7 @@ def fetch(url, path):
 
 def mosaic(src, z, tx0, ty0, tx1, ty1):
     img = np.zeros(((ty1 - ty0 + 1) * 256, (tx1 - tx0 + 1) * 256, 3), np.uint8)
+    got = np.zeros((ty1 - ty0 + 1, tx1 - tx0 + 1), bool)
     jobs = {}
     with cf.ThreadPoolExecutor(16) as ex:
         for ty in range(ty0, ty1 + 1):
@@ -66,8 +67,9 @@ def mosaic(src, z, tx0, ty0, tx1, ty1):
                 if t is not None:
                     t = cv2.resize(t, (256, 256)) if t.shape[:2] != (256, 256) else t
                     img[(ty - ty0) * 256:(ty - ty0 + 1) * 256, (tx - tx0) * 256:(tx - tx0 + 1) * 256] = t
+                    got[ty - ty0, tx - tx0] = True
                     ok += 1
-    return img, ok, len(jobs)
+    return img, ok, len(jobs), got
 
 
 def land_mask(shape, z, x0, y0, year=2010):
@@ -117,18 +119,23 @@ def main(story_path, out_dir):
     xa, ya = merc(r["west"], r["north"], z)
     xb, yb = merc(r["east"], r["south"], z)
     tx0, ty0, tx1, ty1 = int(xa // 256), int(ya // 256), int(xb // 256), int(yb // 256)
-    img, ok, n = mosaic("eox", z, tx0, ty0, tx1, ty1)
+    img, ok, n, got = mosaic("eox", z, tx0, ty0, tx1, ty1)
     src = "eox"
     print(f"tiles: EOX z{z} {ok}/{n}")
-    if ok < n * 0.9:
+    if ok < n:
         zz = min(z, 8)
         f = 2 ** (z - zz)
-        g, ok2, n2 = mosaic("gibs", zz, tx0 // f, ty0 // f, tx1 // f, ty1 // f)
+        g, ok2, n2, _ = mosaic("gibs", zz, tx0 // f, ty0 // f, tx1 // f, ty1 // f)
         print(f"tiles: GIBS z{zz} {ok2}/{n2} (fallback)")
         g = cv2.resize(g, (g.shape[1] * f, g.shape[0] * f), interpolation=cv2.INTER_CUBIC)
         ox, oy = (tx0 - (tx0 // f) * f) * 256, (ty0 - (ty0 // f) * f) * 256
-        img = g[oy:oy + img.shape[0], ox:ox + img.shape[1]]
-        src = "gibs"
+        g = g[oy:oy + img.shape[0], ox:ox + img.shape[1]]
+        if ok < n * 0.5:
+            img, src = g, "gibs"
+        else:  # keep the sharp EOX tiles, fill only the missing ones (mostly open sea) from GIBS
+            for ty, tx in zip(*np.nonzero(~got)):
+                img[ty * 256:(ty + 1) * 256, tx * 256:(tx + 1) * 256] = g[ty * 256:(ty + 1) * 256, tx * 256:(tx + 1) * 256]
+            src = "eox+gibs"
     x0, y0 = tx0 * 256, ty0 * 256
     land = land_mask(img.shape, z, x0, y0)
     out = style(img, land)
