@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-18 (14:45 MY) New publish times (owner: "upload timing change kar ke dekho")
+- Empire Shorts public at 16:30-21:00 UTC (US midday) flat-lined: Biggest Part 1 60 views in 13 h, Austria 63, Canada 4,
+  comedy 26. Stick Happens (new channel!) at 00:00 / 03:00 UTC = 7 PM / 10 PM US Eastern: 882 / 727 views.
+- PUBLISH_SHIFT now "22=08:00,02=10:30,08=20:00,12=23:00" (MY): public 00:00 UTC, 02:30 UTC, 12:00 UTC, 15:00 UTC.
+  Two in US prime time, one India/Pakistan evening, one UK evening. Judge after 3 days vs the old times.
+  Already scheduled big_9 (17:45 UTC 18 Dec) and big_10 (16:30 UTC 18 Dec) keep their times.
+
 ## 2026-12-18 (02:45 MY) Owner: "views bilkul khatam ho rahy" -> famous empires back (big_10-big_13)
 - Data: all 1,000+ view Shorts were famous empires (Rome 2,505, Mongol 1,604, Ottoman 1,566, Qing 1,516) or the
   "countries & biggest empire" sets (850-1,000). Those ran out; the last days ran on Made-in and lesser-known topics
