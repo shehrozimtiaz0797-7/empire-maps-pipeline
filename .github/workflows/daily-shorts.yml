@@ -59,8 +59,9 @@ jobs:
       # 18 Dec 14:38 MY, owner: "upload timing change kar ke dekho". The 16:30-21:00 UTC (US midday) times flat-lined (Biggest
       # Part 1: 60 views in 13 h), while Stick Happens Shorts at 00:00 / 03:00 UTC (7 PM / 10 PM US Eastern) got 882 / 727.
       # New public times (MY): 22:50 run -> 08:00 (00:00 UTC, 7 PM ET), 02:50 run -> 10:30 (02:30 UTC, 9:30 PM ET),
-      # 08:50 run -> 20:00 (12:00 UTC, India/Pakistan evening, EU afternoon), 12:50 run -> 23:00 (15:00 UTC, UK evening, US morning).
-      PUBLISH_SHIFT: "22=08:00,02=10:30,08=20:00,12=23:00"
+      # 08:50 run -> 05:00 next day (21:00 UTC: the best recent slot, Finland 535 / Malaysia 286 / Ottoman-Spain 1,081 at 21:00 UTC),
+      # 12:50 run -> 23:00 (15:00 UTC, UK evening, US morning; 2 older Shorts there: median 690).
+      PUBLISH_SHIFT: "22=08:00,02=10:30,08=05:00,12=23:00"
       YT_CATEGORY: "27"
       GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_TTS_MODEL: gemini-3.8-flash-tts

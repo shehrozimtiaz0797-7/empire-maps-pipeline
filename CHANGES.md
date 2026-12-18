@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-18 (18:10 MY) Owner: "empire map par b focus karo, views ni aa rahy"
+- Data (87 public Shorts): Shorts that went public 00:00-05:00 UTC in late Nov had a median of ~500-650; 16:30 UTC median 185;
+  21:00 UTC is the best recent slot (Finland 535, Malaysia 286, Ottoman vs Spain 1,081). Everything else since 13 Dec: 5-78.
+- Cause: the strong formats are used up (every rise / fall / famous versus already made; the map data has no more).
+- PUBLISH_SHIFT 08 run now goes public 05:00 MY (21:00 UTC) instead of 20:00 MY. Public times: 05:00, 08:00, 10:30, 23:00 MY.
+- 2 new famous versus pairs (the format that does 700-1,081 when the names are famous): Prussia/Germany vs France, Britain vs France.
+
 ## 2026-12-18 (14:45 MY) New publish times (owner: "upload timing change kar ke dekho")
 - Empire Shorts public at 16:30-21:00 UTC (US midday) flat-lined: Biggest Part 1 60 views in 13 h, Austria 63, Canada 4,
   comedy 26. Stick Happens (new channel!) at 00:00 / 03:00 UTC = 7 PM / 10 PM US Eastern: 882 / 727 views.

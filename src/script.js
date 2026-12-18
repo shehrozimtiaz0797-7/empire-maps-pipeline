@@ -76,6 +76,10 @@ const RIVALS = [
   ['roman', 'persia', [-100, -1, 100, 200, 300], {
     a: { names: ['Rome (Diocletianus)', 'Rome (Maximian)', 'Rome (Galerius)', 'Rome (Constantinus)'] },
     b: { names: ['Parthia'], label: 'PERSIA', name: 'Persia (the Parthian, then the Sasanian Empire)' } }],
+  // 18 Dec: famous pairs are the only versus that work (Ottoman-Spain 1,081, Spain-Portugal 733) and the list was used up.
+  // Years = snapshots where BOTH topics already have maps in topics.json (so both exist in historical-basemaps then).
+  ['germany', 'french', [1700, 1783, 1815, 1914, 1938]],
+  ['british', 'french', [1783, 1815, 1878, 1914, 1960]],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
