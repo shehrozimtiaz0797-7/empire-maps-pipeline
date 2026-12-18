@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-12-18 (19:35 MY) Growth task: comedy queue refilled (002-004)
+- The queue had only 001 (already used 17 Dec), so Sat 19 Dec would have fallen back to a map Short.
+- 002 Napoleon vs Russia 1812 (Sat 19 Dec) first: Napoleon map Shorts are hot this week ("Napoleon Deleted 300 German
+  States" 521k, "THEY ERASED POLAND" 2.8M, YouTube search since 11 Dec) and the winter joke fits December.
+  003 Ottomans vs Byzantium 1453 (Tue 22 Dec), 004 Mongols vs Japan 1274/1281 (Thu 24 Dec).
+- Every empire name checked in historical-basemaps (France, Russian Empire @1800; Ottoman Empire, Byzantine Empire @1400;
+  Great Khanate, Shogun Japan (Kamakura) @1279), label points inside their polygons, stills rendered. Dates checked with
+  Wikipedia + worldhistory.org / history.com / napoleon.org.
+- Comedy 001 at ~14 h: 29 views (same-day map Shorts: Austria 66, Biggest Part 1 89, Canada 5). Judge at 24 h / 48 h.
+- No other Empire change this run (publish times, versus pairs, big_10-13 and TRUE SIZE all changed earlier today).
+
 ## 2026-12-18 (18:15 MY) New format: TRUE SIZE of countries (owner: "jo tumay sai lagta hai karo, views any chaye")
 - truesize/: drag a country across the Mercator map to its real size (Greenland vs Africa, Russia vs Africa...). Evergreen,
   very shareable map format that does not depend on the used-up empire data. One a day in the 12:50 MY run (replaces the

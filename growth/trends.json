@@ -88,5 +88,86 @@
   "channel": "none",
   "idea": "no honest fit (copyrighted franchises); watch for a horror-adjacent trend",
   "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Map Shorts 'Countries That Once Controlled France/Turkey/Poland 🗿' (Slaymin) 977k / 807k / 678k in <7 days",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "new format 'Countries that once controlled X' (needs new code + per-year checks) -> asked owner first",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Napoleon map Shorts: 'Napoleon Deleted 300 German States' 521k; 'THEY ERASED POLAND' 2.8M",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "comedy 002 Napoleon vs Russia 1812 moved to FRONT of the comedy queue (Sat 19 Dec); fits December/winter",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "'Then vs Now: The Fall of Great Empires' 777k; 'Countries Then and Now' 680k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "already in big_10-13 'Past vs Present' titles (queued today)",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "History comedy/countryballs Shorts: 'What if India becomes a Powerful EMPIRE?' 769k, 'Countries That Lost Their Empires Part 2' 146k, 'Mongol Empire vs China and India' meme 25k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='empire history comedy'",
+  "region": "IN/global",
+  "channel": "empire-maps",
+  "idea": "comedy 004 Mongols vs Japan; keep 'Part N' series wording",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "POV horror parts: 'POV: Ibu harus milih anaknya yang asli' 349k, 'HOME LOCKDOWN - Part 1 | Aap Kya Karoge?' 46k, '¿Qué Harías? (Parte 1)' 59k, 'AouB?' 16k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='pov horror part 1'",
+  "region": "ID/IN/ES/FR",
+  "channel": "nobody-leaves",
+  "idea": "'what would you do?' question in titles/last line = next title test after the POV test (parts 7-9) is judged",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Christmas horror: CaseOh 'Best Christmas Horror Game' 693k (US trending); Blumhouse 'PLAY HOUSE' trailer 4.3M",
+  "source": "YouTube mostPopular US/GB 18 Dec (Composio)",
+  "region": "US/GB",
+  "channel": "nobody-leaves",
+  "idea": "holiday-night horror for the next series after Room 214 (no copyrighted characters)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "YouTube trending IN/PK: SRK 'KING' trailer 100M, 'Love & War' trailer 129M, GTA 6 gameplay, Bhangarh Fort at night 5.2M",
+  "source": "YouTube mostPopular IN/PK 18 Dec (Composio)",
+  "region": "IN/PK",
+  "channel": "none",
+  "idea": "Bollywood/gaming, no honest map fit; Bhangarh (haunted fort) noted as horror mood only",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Google Year in Search 2026 India: gold rate, IPL, Gemini/Claude",
+  "source": "https://gadgets.beebom.com/news/india-year-in-search-2026",
+  "region": "IN",
+  "channel": "none",
+  "idea": "no map/horror fit",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "ID trending: Roblox/Minecraft horror (Siren Head anomaly 269k, 'Hantu Smiley' 151k)",
+  "source": "YouTube mostPopular ID 18 Dec (Composio)",
+  "region": "ID",
+  "channel": "nobody-leaves",
+  "idea": "'smiling thing at the door' style concept for a later series; not now",
+  "used": "no"
  }
 ]

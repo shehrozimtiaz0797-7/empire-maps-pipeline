@@ -1,0 +1,341 @@
+{
+ "id": "comedy_mongols_japan",
+ "title": "The Mongols Tried to Invade Japan… Twice 🌊😂 #shorts",
+ "description": "Mongols vs Japan, but make it a comedy. Kublai Khan's Mongol (Yuan) empire sent fleets from Korea against Japan in 1274 and 1281. After the first attack the Japanese built a stone wall along Hakata Bay, and in 1281 a typhoon wrecked much of the huge invasion fleet; the Japanese called it the divine wind.\n\nMap: historical-basemaps (world, 1279). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #mongolempire #japan #kublaikhan #maps",
+ "tags": [
+  "mongol empire",
+  "mongols vs japan",
+  "mongol invasion of japan",
+  "kublai khan",
+  "1281",
+  "typhoon",
+  "divine wind",
+  "history comedy",
+  "history memes",
+  "map",
+  "shorts"
+ ],
+ "map": {
+  "year": 1279,
+  "bbox": [
+   110.0,
+   146.0,
+   22.0,
+   46.0
+  ],
+  "empires": [
+   {
+    "name": "Great Khanate",
+    "color": "#c42e26",
+    "label": "MONGOL EMPIRE",
+    "sub": "(YUAN)",
+    "at": [
+     115.0,
+     34.0
+    ]
+   },
+   {
+    "name": "Shogun Japan (Kamakura)",
+    "color": "#e0e0e0",
+    "label": "JAPAN",
+    "at": [
+     139.5,
+     38.5
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "Dadu": [
+   116.4,
+   39.9
+  ],
+  "Happo": [
+   128.57,
+   35.2
+  ],
+  "Tsushima": [
+   129.3,
+   34.4
+  ],
+  "Hakata": [
+   130.4,
+   33.6
+  ],
+  "Kamakura": [
+   139.55,
+   35.32
+  ]
+ },
+ "segments": [
+  {
+   "type": "march",
+   "top": "1274",
+   "title": [
+    [
+     "MONGOLS",
+     "#eb463c"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "JAPAN",
+     "#ffffff"
+    ]
+   ],
+   "path": [
+    [
+     128.57,
+     35.2
+    ],
+    [
+     129.3,
+     34.4
+    ],
+    [
+     129.7,
+     33.8
+    ],
+    [
+     130.4,
+     33.6
+    ]
+   ],
+   "from_city": "Happo",
+   "to_city": "Hakata",
+   "focus": [
+    129.5,
+    34.4
+   ],
+   "zoom": 2.8,
+   "stamp": [
+    "THE MONGOLS",
+    "SAIL TO JAPAN"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "mongol": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+8%",
+       "pitch": "-6Hz"
+      },
+      "x": 300
+     },
+     "japan": {
+      "outfit": "casual",
+      "shirt": "#e8e8e8",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-AU-WilliamNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "mongol",
+      "say": "I conquered *everything* on horseback.",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "japan": {
+        "face": "think"
+       }
+      }
+     },
+     {
+      "who": "japan",
+      "say": "Cool. We're an *island.*",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "mongol",
+      "say": "...Horses can *swim,* right?",
+      "face": "think",
+      "pose": "think",
+      "shot": "close",
+      "mark": "?"
+     },
+     {
+      "who": "japan",
+      "say": "Not this far. *Sorry.*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "react": {
+       "mongol": {
+        "face": "angry",
+        "mark": "anger"
+       }
+      }
+     },
+     {
+      "who": "mongol",
+      "say": "Then I'll build *thousands* of boats!",
+      "face": "angry",
+      "pose": "point",
+      "shot": "close",
+      "shake": true,
+      "sfx": "boing"
+     },
+     {
+      "who": "japan",
+      "say": "Great. We'll build a *wall.*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close",
+      "after_sfx": "drum",
+      "react": {
+       "mongol": {
+        "face": "shock",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "1281",
+   "title": "THE SECOND INVASION",
+   "path": [
+    [
+     128.57,
+     35.2
+    ],
+    [
+     129.3,
+     34.4
+    ],
+    [
+     129.7,
+     33.8
+    ],
+    [
+     130.4,
+     33.6
+    ]
+   ],
+   "from_city": "Happo",
+   "to_city": "Hakata",
+   "focus": [
+    129.5,
+    34.4
+   ],
+   "zoom": 2.8,
+   "stamp": [
+    "A TYPHOON",
+    "HITS THE FLEET"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 1.3,
+    "cast": {
+     "mongol": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+8%",
+       "pitch": "-6Hz"
+      },
+      "x": 300
+     },
+     "japan": {
+      "outfit": "casual",
+      "shirt": "#e8e8e8",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-AU-WilliamNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "mongol",
+      "say": "Where did my *ships* go?!",
+      "face": "shock",
+      "pose": "up",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "japan": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "japan",
+      "say": "The wind took them.",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "mongol",
+      "say": "You have a *wind army?!*",
+      "face": "angry",
+      "pose": "point",
+      "shot": "close",
+      "mark": "anger"
+     },
+     {
+      "who": "japan",
+      "say": "We call it the *divine* wind.",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "mark": "sparkle",
+      "react": {
+       "mongol": {
+        "face": "scared",
+        "mark": "sweat"
+       }
+      }
+     },
+     {
+      "who": "mongol",
+      "say": "...I'm sticking to *horses.*",
+      "face": "scared",
+      "pose": "think",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "after_sfx": "drum",
+      "react": {
+       "japan": {
+        "face": "happy",
+        "pose": "hips"
+       }
+      }
+     }
+    ],
+    "lead": 0.15,
+    "end_shot": "wide"
+   }
+  }
+ ]
+}

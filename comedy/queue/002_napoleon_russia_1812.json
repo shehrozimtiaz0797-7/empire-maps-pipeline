@@ -1,0 +1,357 @@
+{
+ "id": "comedy_napoleon_russia_1812",
+ "title": "Napoleon vs Russia: What Could Go Wrong? 🥶😂 #shorts",
+ "description": "Napoleon vs Russia, but make it a comedy. On 24 June 1812 Napoleon's Grande Armée crossed the Neman river at Kovno (Kaunas) into the Russian Empire. On 14 September 1812 he entered Moscow and found the city largely deserted; he waited for a delegation with the keys of the city that never came. He left Moscow on 19 October 1812 and the retreat ran into the Russian winter.\n\nMap: historical-basemaps (world, 1800 borders). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #napoleon #russia #maps",
+ "tags": [
+  "napoleon",
+  "napoleon vs russia",
+  "1812",
+  "french invasion of russia",
+  "moscow",
+  "history comedy",
+  "history memes",
+  "map",
+  "russian winter",
+  "grande armee",
+  "shorts"
+ ],
+ "map": {
+  "year": 1800,
+  "bbox": [
+   -6.0,
+   46.0,
+   40.0,
+   62.0
+  ],
+  "empires": [
+   {
+    "name": "France",
+    "color": "#2c5fb3",
+    "label": "FRANCE",
+    "at": [
+     2.2,
+     46.8
+    ]
+   },
+   {
+    "name": "Russian Empire",
+    "color": "#2f8a45",
+    "label": "RUSSIAN EMPIRE",
+    "at": [
+     32.0,
+     57.3
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "Paris": [
+   2.35,
+   48.86
+  ],
+  "Kovno": [
+   23.9,
+   54.9
+  ],
+  "Vitebsk": [
+   30.2,
+   55.19
+  ],
+  "Smolensk": [
+   32.05,
+   54.78
+  ],
+  "Moscow": [
+   37.62,
+   55.75
+  ]
+ },
+ "segments": [
+  {
+   "type": "march",
+   "top": "JUNE 1812",
+   "title": [
+    [
+     "NAPOLEON",
+     "#5096f0"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "RUSSIA",
+     "#4cc46a"
+    ]
+   ],
+   "path": [
+    [
+     23.9,
+     54.9
+    ],
+    [
+     25.28,
+     54.69
+    ],
+    [
+     30.2,
+     55.19
+    ],
+    [
+     32.05,
+     54.78
+    ],
+    [
+     35.82,
+     55.52
+    ],
+    [
+     37.62,
+     55.75
+    ]
+   ],
+   "from_city": "Kovno",
+   "to_city": "Moscow",
+   "focus": [
+    30.5,
+    55.3
+   ],
+   "zoom": 2.0,
+   "color": "#5096f0",
+   "stamp": [
+    "THE GRANDE ARMEE",
+    "INVADES RUSSIA"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "napoleon": {
+      "outfit": "casual",
+      "shirt": "#2350a8",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-RyanNeural",
+       "rate": "+8%"
+      },
+      "x": 300
+     },
+     "russia": {
+      "outfit": "casual",
+      "shirt": "#2f8a45",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+6%",
+       "pitch": "-4Hz"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "napoleon",
+      "say": "Moscow in three weeks. *Easy.*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "russia": {
+        "face": "happy"
+       }
+      }
+     },
+     {
+      "who": "russia",
+      "say": "Sure! Come *right* in.",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close"
+     },
+     {
+      "who": "napoleon",
+      "say": "Why do you keep *walking away?*",
+      "face": "think",
+      "pose": "think",
+      "shot": "close",
+      "mark": "?"
+     },
+     {
+      "who": "russia",
+      "say": "Just showing you *more* Russia.",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "medium",
+      "react": {
+       "napoleon": {
+        "face": "shock",
+        "mark": "sweat"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "How *big* is this country?!",
+      "face": "shock",
+      "pose": "up",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "pause": 0.25
+     },
+     {
+      "who": "russia",
+      "say": "Big enough. *Keep walking.*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close",
+      "mark": "sparkle",
+      "after_sfx": "drum",
+      "react": {
+       "napoleon": {
+        "face": "scared",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "14 SEPTEMBER 1812",
+   "title": "NAPOLEON REACHES MOSCOW",
+   "path": [
+    [
+     32.05,
+     54.78
+    ],
+    [
+     35.82,
+     55.52
+    ],
+    [
+     37.62,
+     55.75
+    ]
+   ],
+   "from_city": "Smolensk",
+   "to_city": "Moscow",
+   "focus": [
+    35.5,
+    55.4
+   ],
+   "zoom": 2.6,
+   "color": "#5096f0",
+   "stamp": [
+    "MOSCOW TAKEN...",
+    "BUT IT'S DESERTED"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 1.3,
+    "cast": {
+     "napoleon": {
+      "outfit": "casual",
+      "shirt": "#2350a8",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-RyanNeural",
+       "rate": "+8%"
+      },
+      "x": 300
+     },
+     "russia": {
+      "outfit": "casual",
+      "shirt": "#2f8a45",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+6%",
+       "pitch": "-4Hz"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "napoleon",
+      "say": "Moscow is mine! Bring me the *keys!*",
+      "face": "happy",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "russia": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "russia",
+      "say": "Nobody's home. *Sorry.*",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "napoleon",
+      "say": "Then I'll wait for *your surrender.*",
+      "face": "angry",
+      "pose": "hips",
+      "shot": "close",
+      "mark": "anger"
+     },
+     {
+      "who": "russia",
+      "say": "Stay a while. *December* is lovely.",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "mark": "sparkle",
+      "react": {
+       "napoleon": {
+        "face": "think"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "...How cold is *December?*",
+      "face": "scared",
+      "pose": "think",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "pause": 0.25
+     },
+     {
+      "who": "russia",
+      "say": "Bring a *very* big coat.",
+      "face": "happy",
+      "pose": "hips",
+      "shot": "close",
+      "after_sfx": "drum",
+      "react": {
+       "napoleon": {
+        "face": "shock",
+        "pose": "up",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15,
+    "end_shot": "wide"
+   }
+  }
+ ]
+}

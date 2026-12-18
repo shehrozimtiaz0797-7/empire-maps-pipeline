@@ -118,5 +118,58 @@
    "hand-written queue parts 14-15"
   ],
   "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-18",
+  "time_utc": "11:30",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 63,
+   "subs_yday": 60,
+   "total_views": 82743,
+   "total_views_yday": 82056,
+   "views_day": 687,
+   "views_now": {
+    "comedy_rome_persia_14h": 29,
+    "made_austria_16h": 66,
+    "big_8_part1_17h": 89,
+    "made_canada_19h": 5,
+    "made_malaysia_38h": 286,
+    "vs_roman_persia_40h": 48,
+    "made_finland_62h": 535,
+    "world_whatsapp_86h": 142
+   },
+   "note": "big_9/big_10 still private until 17:45/16:30 UTC; TRUE SIZE + new publish times added earlier today with the owner"
+  },
+  "decision": [
+   "no new Empire config change this run: owner and other sessions already changed publish times, versus pairs, big_10-13 and TRUE SIZE today; measure first",
+   "comedy queue refilled: 002 Napoleon vs Russia 1812 (Sat 19 Dec), 003 Constantinople 1453 (Tue 22), 004 Mongols vs Japan 1274/1281 (Thu 24)",
+   "comedy 001 at ~14 h: 29 views vs same-day map Shorts 66 / 89 / 5 -> judge at 24 h/48 h next runs"
+  ],
+  "judge_on": "2026-12-20"
+ },
+ {
+  "date": "2026-12-18",
+  "time_utc": "11:30",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 2,
+   "subs_yday": 1,
+   "channel_views": 851,
+   "channel_views_yday": 331,
+   "views_now": {
+    "part1_44h": 356,
+    "part2_34h": 193,
+    "part3_30h": 102,
+    "part4_20h": 304,
+    "part5_10h": 171,
+    "part6_6h": 76
+   },
+   "note": "part 4-6 at same age as part 1-3: 304/171/76 vs 353/175/109 -> holding, slight dip on the 05:00 UTC slot (part 3 and 6 both weakest)"
+  },
+  "decision": [
+   "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
+  ],
+  "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
  }
 ]

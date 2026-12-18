@@ -1,0 +1,329 @@
+{
+ "id": "comedy_constantinople_1453",
+ "title": "Ottomans vs Byzantium: Ships Can't Walk… Right? 🚢😂 #shorts",
+ "description": "Ottomans vs Byzantium, but make it a comedy. In April 1453 Sultan Mehmed II besieged Constantinople, whose land walls had stood for about a thousand years. A great chain blocked the Golden Horn harbor, so on 22 April 1453 the Ottomans dragged ships overland on wooden tracks behind Galata into the harbor. The city fell on 29 May 1453; Mistra, capital of the last Byzantine lands in the Morea, surrendered in 1460.\n\nMap: historical-basemaps (world, 1400 borders). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #ottomanempire #byzantine #constantinople #maps",
+ "tags": [
+  "ottoman empire",
+  "byzantine empire",
+  "constantinople",
+  "1453",
+  "fall of constantinople",
+  "mehmed ii",
+  "history comedy",
+  "history memes",
+  "map",
+  "istanbul",
+  "shorts"
+ ],
+ "map": {
+  "year": 1400,
+  "bbox": [
+   18.0,
+   36.0,
+   34.0,
+   45.5
+  ],
+  "empires": [
+   {
+    "name": "Ottoman Empire",
+    "color": "#c42e26",
+    "label": "OTTOMANS",
+    "at": [
+     26.3,
+     42.4
+    ]
+   },
+   {
+    "name": "Byzantine Empire",
+    "color": "#7a3fb0",
+    "label": "BYZANTIUM",
+    "at": [
+     22.6,
+     39.0
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "Edirne": [
+   26.56,
+   41.68
+  ],
+  "Constantinople": [
+   28.98,
+   41.01
+  ],
+  "Bursa": [
+   29.06,
+   40.19
+  ],
+  "Athens": [
+   23.73,
+   37.98
+  ],
+  "Mistra": [
+   22.37,
+   37.07
+  ]
+ },
+ "segments": [
+  {
+   "type": "march",
+   "top": "APRIL 1453",
+   "title": [
+    [
+     "OTTOMANS",
+     "#eb463c"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "BYZANTIUM",
+     "#b07cf0"
+    ]
+   ],
+   "path": [
+    [
+     26.56,
+     41.68
+    ],
+    [
+     27.3,
+     41.4
+    ],
+    [
+     28.2,
+     41.15
+    ],
+    [
+     28.98,
+     41.01
+    ]
+   ],
+   "from_city": "Edirne",
+   "to_city": "Constantinople",
+   "focus": [
+    27.8,
+    41.2
+   ],
+   "zoom": 2.4,
+   "stamp": [
+    "THE SIEGE OF",
+    "CONSTANTINOPLE"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "byzantium": {
+      "outfit": "casual",
+      "shirt": "#6a2fa0",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-OliverNeural",
+       "rate": "+6%",
+       "pitch": "+4Hz"
+      },
+      "x": 300
+     },
+     "ottoman": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-EricNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "byzantium",
+      "say": "My walls stood a *thousand years!*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "ottoman": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "ottoman",
+      "say": "Cool. I brought a *very* big cannon.",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "byzantium",
+      "say": "My harbor has a *giant chain!*",
+      "face": "happy",
+      "pose": "point",
+      "shot": "close",
+      "mark": "sparkle"
+     },
+     {
+      "who": "ottoman",
+      "say": "Then my ships will *walk.*",
+      "face": "think",
+      "pose": "think",
+      "shot": "medium",
+      "mark": "?",
+      "react": {
+       "byzantium": {
+        "face": "happy"
+       }
+      }
+     },
+     {
+      "who": "byzantium",
+      "say": "Ships can't *walk,* genius.",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close",
+      "pause": 0.25
+     },
+     {
+      "who": "ottoman",
+      "say": "Look behind you.",
+      "face": "happy",
+      "pose": "point",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "after_sfx": "drum",
+      "react": {
+       "byzantium": {
+        "face": "shock",
+        "pose": "up",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "1453 - 1460",
+   "title": "THE LAST BYZANTINE LANDS",
+   "path": [
+    [
+     28.98,
+     41.01
+    ],
+    [
+     26.0,
+     39.6
+    ],
+    [
+     23.73,
+     37.98
+    ],
+    [
+     22.37,
+     37.07
+    ]
+   ],
+   "from_city": "Constantinople",
+   "to_city": "Mistra",
+   "focus": [
+    24.6,
+    38.7
+   ],
+   "zoom": 2.0,
+   "stamp": [
+    "CONSTANTINOPLE 1453",
+    "MISTRA 1460"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 1.3,
+    "cast": {
+     "byzantium": {
+      "outfit": "casual",
+      "shirt": "#6a2fa0",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-OliverNeural",
+       "rate": "+6%",
+       "pitch": "+4Hz"
+      },
+      "x": 300
+     },
+     "ottoman": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-EricNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "byzantium",
+      "say": "You took my *capital?!*",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "ottoman": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "ottoman",
+      "say": "And the rest. *Sorry.*",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "close"
+     },
+     {
+      "who": "byzantium",
+      "say": "History will remember *me* though!",
+      "face": "angry",
+      "pose": "hips",
+      "shot": "close",
+      "mark": "anger"
+     },
+     {
+      "who": "ottoman",
+      "say": "Yes. As the guy with the *chain.*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close",
+      "shake": true,
+      "flash": true,
+      "sfx": "boing",
+      "after_sfx": "drum",
+      "react": {
+       "byzantium": {
+        "face": "shock",
+        "mark": "sweat"
+       }
+      }
+     }
+    ],
+    "lead": 0.15,
+    "end_shot": "wide"
+   }
+  }
+ ]
+}
