@@ -16,6 +16,10 @@ on:
         description: "Upload to YouTube"
         type: boolean
         default: true
+      truesize:
+        description: "true = make the next TRUE SIZE Short now (test)"
+        required: false
+        default: "false"
       comedy:
         description: "Make the next Empire Comedy Short (map + stickman skit) instead of a map Short"
         type: boolean
@@ -60,8 +64,8 @@ jobs:
       # Part 1: 60 views in 13 h), while Stick Happens Shorts at 00:00 / 03:00 UTC (7 PM / 10 PM US Eastern) got 882 / 727.
       # New public times (MY): 22:50 run -> 08:00 (00:00 UTC, 7 PM ET), 02:50 run -> 10:30 (02:30 UTC, 9:30 PM ET),
       # 08:50 run -> 05:00 next day (21:00 UTC: the best recent slot, Finland 535 / Malaysia 286 / Ottoman-Spain 1,081 at 21:00 UTC),
-      # 12:50 run -> 23:00 (15:00 UTC, UK evening, US morning; 2 older Shorts there: median 690).
-      PUBLISH_SHIFT: "22=08:00,02=10:30,08=05:00,12=23:00"
+      # 12:50 run (TRUE SIZE from 18 Dec) goes public at once, ~05:10 UTC (late Nov at ~05:00 UTC: 486-879 views).
+      PUBLISH_SHIFT: "22=08:00,02=10:30,08=05:00"
       YT_CATEGORY: "27"
       GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_TTS_MODEL: gemini-3.8-flash-tts
@@ -100,6 +104,7 @@ jobs:
           TOPIC: ${{ inputs.topic }}
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
+          TRUESIZE_FORCE: ${{ inputs.truesize }}
           # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
           # (22:49 he confirmed: comedy stays on Empire; the NEW channel gets different, non-empire content)
           COMEDY_DAYS: "Tue,Thu,Sat"
@@ -107,6 +112,21 @@ jobs:
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
           if [ "$DO_UPLOAD" = "false" ]; then set -- "$@" --no-upload; fi
+          # 18 Dec (owner: "jo tumay sai lagta hai karo, views any chaye"): new TRUE SIZE format, one a day in the 12:50 MY run
+          TS=""
+          if [ -z "$TOPIC" ]; then TS=$(python truesize/next.py $([ "$TRUESIZE_FORCE" = "true" ] && echo force)); fi
+          if [ -n "$TS" ]; then
+            echo "True Size: $TS"
+            pip install -q edge-tts
+            mkdir -p output/truesize logs
+            if python truesize/make.py "$TS" output/truesize/final.mp4 > logs/pipeline.log 2>&1; then
+              tail -3 logs/pipeline.log
+              if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
+              if node truesize/upload.js "$TS" output/truesize/final.mp4; then exit 0; fi
+            fi
+            tail -30 logs/pipeline.log || true
+            echo "True Size failed, making a normal map Short so the slot is not lost"
+          fi
           SPEC=""
           if [ -z "$TOPIC" ]; then SPEC=$(python comedy/next.py $([ "$COMEDY_FORCE" = "true" ] && echo force)); fi
           if [ -n "$SPEC" ]; then

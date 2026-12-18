@@ -1,0 +1,116 @@
+{
+ "id": "truesize_1",
+ "title": "The TRUE Size of Countries 🌍 Maps Lie! (Part 1) #shorts",
+ "description": "Every world map you grew up with uses the Mercator projection, which stretches countries near the poles. Drag them to the equator and see their real size.\n\nAreas: Africa 30.4M km², Russia 17.1M km², Canada 9.98M km², Brazil 8.51M km², DR Congo 2.34M km², Greenland 2.17M km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "map lies",
+  "greenland vs africa",
+  "russia vs africa",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "part_label": "PART 1",
+ "voice": "en-US-ChristopherNeural",
+ "intro": "The map you learned in school has been lying to you.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "items": [
+  {
+   "a": "Greenland",
+   "a_label": "GREENLAND",
+   "a_area": "2.17M km²",
+   "b": "@africa",
+   "b_label": "AFRICA",
+   "b_area": "30.4M km²",
+   "to": [
+    20,
+    4
+   ],
+   "view": [
+    -12,
+    32,
+    1.45
+   ],
+   "result": "14× BIGGER",
+   "lines": [
+    "On the map, Greenland looks as big as Africa.",
+    "Now slide it down to the equator.",
+    "Africa is actually fourteen times bigger."
+   ]
+  },
+  {
+   "a": "Russia",
+   "a_label": "RUSSIA",
+   "a_area": "17.1M km²",
+   "b": "@africa",
+   "b_label": "AFRICA",
+   "b_area": "30.4M km²",
+   "to": [
+    22,
+    2
+   ],
+   "view": [
+    50,
+    38,
+    1.45
+   ],
+   "result": "1.8× BIGGER",
+   "lines": [
+    "Russia looks even bigger than all of Africa.",
+    "Drag it south and drop it on Africa.",
+    "Africa is almost twice the size of Russia."
+   ]
+  },
+  {
+   "a": "Canada",
+   "a_label": "CANADA",
+   "a_area": "9.98M km²",
+   "b": "Brazil",
+   "b_label": "BRAZIL",
+   "b_area": "8.51M km²",
+   "to": [
+    -53,
+    -10
+   ],
+   "view": [
+    -72,
+    22,
+    1.9
+   ],
+   "result": "ONLY 17% BIGGER",
+   "lines": [
+    "Canada looks twice as big as Brazil.",
+    "Move it south, right on top of Brazil.",
+    "Canada is only seventeen percent bigger."
+   ]
+  },
+  {
+   "a": "Zaire",
+   "a_label": "DR CONGO",
+   "a_area": "2.34M km²",
+   "b": "Greenland",
+   "b_label": "GREENLAND",
+   "b_area": "2.17M km²",
+   "to": [
+    -25,
+    62
+   ],
+   "view": [
+    -20,
+    50,
+    1.9
+   ],
+   "result": "CONGO IS BIGGER!",
+   "lines": [
+    "And DR Congo looks tiny next to Greenland.",
+    "Watch what happens when we move it north.",
+    "Congo is actually bigger than Greenland."
+   ]
+  }
+ ]
+}

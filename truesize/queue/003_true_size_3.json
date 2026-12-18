@@ -1,0 +1,116 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "intro": "Part three. These ones will shock you.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "id": "truesize_3",
+ "title": "The TRUE Size of Countries 🌍 Maps Lie! (Part 3) #shorts",
+ "part_label": "PART 3",
+ "description": "Countries near the equator look small on the Mercator map, countries near the poles look huge. Here are their real sizes.\n\nAreas: Russia 17.1M km², Australia 7.69M km², Algeria 2.38M km², Greenland 2.17M km², India 3.29M km², Argentina 2.78M km², Kazakhstan 2.72M km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "australia vs russia",
+  "greenland size",
+  "algeria",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "items": [
+  {
+   "a": "Australia",
+   "a_label": "AUSTRALIA",
+   "a_area": "7.69M km²",
+   "b": "Russia",
+   "b_label": "RUSSIA",
+   "b_area": "17.1M km²",
+   "to": [
+    100,
+    62
+   ],
+   "view": [
+    120,
+    25,
+    1.15
+   ],
+   "result": "ONLY 2.2× BIGGER",
+   "lines": [
+    "Russia looks five times bigger than Australia.",
+    "Move Australia up into Russia.",
+    "Russia is only about twice as big."
+   ]
+  },
+  {
+   "a": "Algeria",
+   "a_label": "ALGERIA",
+   "a_area": "2.38M km²",
+   "b": "Greenland",
+   "b_label": "GREENLAND",
+   "b_area": "2.17M km²",
+   "to": [
+    -40,
+    72
+   ],
+   "view": [
+    -15,
+    52,
+    1.6
+   ],
+   "result": "ALGERIA IS BIGGER",
+   "lines": [
+    "Greenland looks like a giant next to Algeria.",
+    "Send Algeria up to the Arctic.",
+    "Algeria is actually bigger than Greenland."
+   ]
+  },
+  {
+   "a": "Argentina",
+   "a_label": "ARGENTINA",
+   "a_area": "2.78M km²",
+   "b": "India",
+   "b_label": "INDIA",
+   "b_area": "3.29M km²",
+   "to": [
+    79,
+    22
+   ],
+   "view": [
+    15,
+    0,
+    1.0
+   ],
+   "result": "ONLY 18% BIGGER",
+   "lines": [
+    "India looks way bigger than Argentina.",
+    "Fly Argentina across the world to India.",
+    "India is only eighteen percent bigger."
+   ]
+  },
+  {
+   "a": "Kazakhstan",
+   "a_label": "KAZAKHSTAN",
+   "a_area": "2.72M km²",
+   "b": "Greenland",
+   "b_label": "GREENLAND",
+   "b_area": "2.17M km²",
+   "to": [
+    -40,
+    72
+   ],
+   "view": [
+    10,
+    55,
+    1.25
+   ],
+   "result": "KAZAKHSTAN WINS",
+   "lines": [
+    "Last one. Kazakhstan versus Greenland.",
+    "Move Kazakhstan north.",
+    "Kazakhstan is a quarter bigger than Greenland."
+   ]
+  }
+ ]
+}

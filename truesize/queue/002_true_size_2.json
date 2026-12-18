@@ -1,0 +1,116 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "intro": "Your map is still lying to you. Part two.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "id": "truesize_2",
+ "title": "The TRUE Size of Countries 🌍 Maps Lie! (Part 2) #shorts",
+ "part_label": "PART 2",
+ "description": "The Mercator map stretches everything near the poles and shrinks the tropics. Here is how big these countries really are.\n\nAreas: Russia 17.1M km², India 3.29M km², Madagascar 587K km², United Kingdom 244K km², Japan 378K km², Germany 358K km². Indonesia is about 5,100 km wide, about as wide as the United States.\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "indonesia size",
+  "japan vs germany",
+  "india vs russia",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "items": [
+  {
+   "a": "Indonesia",
+   "a_label": "INDONESIA",
+   "a_area": "5,100 km wide",
+   "b": "United States",
+   "b_label": "USA",
+   "b_area": "4,500 km wide",
+   "to": [
+    -97,
+    39
+   ],
+   "view": [
+    170,
+    20,
+    1.15
+   ],
+   "result": "AS WIDE AS THE USA",
+   "lines": [
+    "Indonesia looks small on the map.",
+    "Now lay it across the United States.",
+    "Indonesia is about as wide as the whole USA."
+   ]
+  },
+  {
+   "a": "Japan",
+   "a_label": "JAPAN",
+   "a_area": "378K km²",
+   "b": "Germany",
+   "b_label": "GERMANY",
+   "b_area": "358K km²",
+   "to": [
+    10,
+    51
+   ],
+   "view": [
+    75,
+    42,
+    1.6
+   ],
+   "result": "JAPAN IS BIGGER",
+   "lines": [
+    "Japan looks much smaller than Germany.",
+    "Let's drop Japan right on Germany.",
+    "Japan is actually bigger than Germany."
+   ]
+  },
+  {
+   "a": "Madagascar",
+   "a_label": "MADAGASCAR",
+   "a_area": "587K km²",
+   "b": "United Kingdom",
+   "b_label": "UK",
+   "b_area": "244K km²",
+   "to": [
+    -3,
+    54
+   ],
+   "view": [
+    22,
+    18,
+    1.5
+   ],
+   "result": "2.4× BIGGER",
+   "lines": [
+    "Madagascar looks like a small island.",
+    "Move it up next to Britain.",
+    "Madagascar is two point four times bigger than the UK."
+   ]
+  },
+  {
+   "a": "India",
+   "a_label": "INDIA",
+   "a_area": "3.29M km²",
+   "b": "Russia",
+   "b_label": "RUSSIA",
+   "b_area": "17.1M km²",
+   "to": [
+    95,
+    62
+   ],
+   "view": [
+    85,
+    45,
+    1.5
+   ],
+   "result": "RUSSIA 5× BIGGER",
+   "lines": [
+    "And India next to Russia looks tiny.",
+    "Move India north into Siberia.",
+    "Russia is only about five times bigger."
+   ]
+  }
+ ]
+}

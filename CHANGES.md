@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-18 (18:15 MY) New format: TRUE SIZE of countries (owner: "jo tumay sai lagta hai karo, views any chaye")
+- truesize/: drag a country across the Mercator map to its real size (Greenland vs Africa, Russia vs Africa...). Evergreen,
+  very shareable map format that does not depend on the used-up empire data. One a day in the 12:50 MY run (replaces the
+  Made-in Short there, which did 5-66 lately), public at once (~05:10 UTC). Parts 1-3 queued; numbers checked by hand.
+- If it fails, the run falls back to a normal map Short.
+
 ## 2026-12-18 (18:10 MY) Owner: "empire map par b focus karo, views ni aa rahy"
 - Data (87 public Shorts): Shorts that went public 00:00-05:00 UTC in late Nov had a median of ~500-650; 16:30 UTC median 185;
   21:00 UTC is the best recent slot (Finland 535, Malaysia 286, Ottoman vs Spain 1,081). Everything else since 13 Dec: 5-78.
