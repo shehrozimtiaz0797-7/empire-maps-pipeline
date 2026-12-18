@@ -141,6 +141,10 @@ jobs:
             echo "Comedy failed, making a normal map Short so the slot is not lost"
           fi
           node make-video.js "$@"
+      - name: Keep the TRUE SIZE video for checking
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: truesize, path: output/truesize/final.mp4, if-no-files-found: ignore, retention-days: 3 }
       - name: Save history (so empires are not repeated)
         if: always()
         run: |
