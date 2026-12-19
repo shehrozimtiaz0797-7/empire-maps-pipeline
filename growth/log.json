@@ -171,5 +171,58 @@
    "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
   ],
   "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
+ },
+ {
+  "date": "2026-12-19",
+  "time_utc": "11:35",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 64,
+   "subs_yday": 63,
+   "total_views": 84258,
+   "total_views_yday": 82743,
+   "views_day": 1515,
+   "views_now": {
+    "vs_germany_french_12h": 392,
+    "big_9_17h": 223,
+    "big_10_19h": 141,
+    "big_11_8h": 56,
+    "made_brazil_19h": 9,
+    "comedy_rome_persia_38h": 50,
+    "big_1_41h": 268,
+    "truesize_1_0h": 0
+   }
+  },
+  "decision": [
+   "RIVALS + vs_austria_germany (1783/1815/1880/1914, checked in historical-basemaps)",
+   "biggest titles name the 4 countries (viral pattern)",
+   "TRUE SIZE 002/003 question titles (spec edit)",
+   "comedy: weak so far (50 at 38 h), keep test to 31 Dec; queue 002-004 = 3 unused"
+  ],
+  "judge_on": "2026-12-20 (TRUE SIZE Part 1 at 24 h, comedy 002 Napoleon)"
+ },
+ {
+  "date": "2026-12-19",
+  "time_utc": "11:35",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 3,
+   "subs_yday": 2,
+   "channel_views": 1466,
+   "channel_views_yday": 851,
+   "views_now": {
+    "part1": 364,
+    "part2": 199,
+    "part3": 108,
+    "part4": 729,
+    "part5": 209,
+    "part6": 157
+   }
+  },
+  "decision": [
+   "dispatched nlh-daily by hand (schedule late, no Short for 30 h): Parts 7-10 uploaded for 13:00/23:00/01:00/03:00 UTC",
+   "hwriter THEMES + 4 trend themes"
+  ],
+  "judge_on": "2026-12-20 (Parts 7-10 at ~24 h vs 4-6)"
  }
 ]
