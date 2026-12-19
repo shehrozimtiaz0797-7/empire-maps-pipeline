@@ -1,0 +1,22 @@
+Skit: 01.mp4 | voice: free
+  voice 1/6: Moscow in three weeks. Easy.
+  voice 2/6: Sure! Come right in.
+  voice 3/6: Why do you keep walking away?
+  voice 4/6: Just showing you more Russia.
+  voice 5/6: How big is this country?!
+  voice 6/6: Big enough. Keep walking.
+Rendering 362 frames (12.1s at 30 fps)...
+   0.0s   1.0s   2.0s   3.0s   4.0s   5.0s   6.0s   7.0s   8.0s   9.0s  10.0s  11.0s  12.0s
+Done: /home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/comedy/parts/01.mp4
+Skit: 03.mp4 | voice: free
+  voice 1/6: Moscow is mine! Bring me the keys!
+  voice 2/6: Nobody's home. Sorry.
+  voice 3/6: Then I'll wait for your surrender.
+  voice 4/6: Stay a while. December is lovely.
+  voice 5/6: ...How cold is December?
+  voice 6/6: Bring a very big coat.
+Rendering 416 frames (13.9s at 30 fps)...
+   0.0s   1.0s   2.0s   3.0s   4.0s   5.0s   6.0s   7.0s   8.0s   9.0s  10.0s  11.0s  12.0s  13.0s
+Done: /home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/comedy/parts/03.mp4
+Done: output/comedy/final.mp4
+[2026-12-19 14:53:07] Uploaded: https://youtube.com/shorts/KAdENgnSMK0 (private, goes public 2026-12-19T16:00:00.000Z)
