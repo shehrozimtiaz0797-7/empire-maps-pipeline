@@ -80,6 +80,11 @@ const RIVALS = [
   // Years = snapshots where BOTH topics already have maps in topics.json (so both exist in historical-basemaps then).
   ['germany', 'french', [1700, 1783, 1815, 1914, 1938]],
   ['british', 'french', [1783, 1815, 1878, 1914, 1960]],
+  // 19 Dec: Germany vs France got 392 views in 12 h (best Short of the week) and only British-French was left. Famous
+  // rivalry (Austro-Prussian War 1866). Land checked in historical-basemaps on 19 Dec (km2, Habsburg Austria / Prussia-
+  // Germany, same name lists as topics.json): 1783 0.66M / 0.18M, 1815 0.67M / 0.26M, 1880 0.60M / 0.51M, 1914 0.65M /
+  // 3.25M (German Empire with its colonies). 1700 left out (Prussia 0.04M), 1920 left out (Austria 0.08M).
+  ['austria', 'germany', [1783, 1815, 1880, 1914]],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
@@ -376,7 +381,7 @@ Write:
   * Neutral tone: no praise of conquest, no insults to any nation, religion or people.
 - "scenes": exactly ${n} objects in order: {"markers": [at most 1 famous capital or city of that map, {"name": "short name", "lat": number, "lon": number}], "arrow": null}.
 - "hook_text": the on-screen title, exactly "COUNTRIES & THEIR BIGGEST EMPIRE".
-- "title": YouTube title under 70 characters with 1 emoji at the end, starting with "Countries and Their Biggest Empire", e.g. "Countries and Their Biggest Empire: Then vs Now 🗺️ (Part ${p.topic.id.split('_')[1]})". Do not copy these recent titles${recentTitles()}.
+- "title": YouTube title under 70 characters with 1 emoji at the end that NAMES THE 4 COUNTRIES in map order, e.g. "Then vs Now: Belgium, Tajikistan, Turkmenistan & Bangladesh 🗺️" (19 Dec: viral map Shorts this week name the countries: "Portugal vs Brazil, Belgium vs DR Congo & Italy vs Libya: Empires" 110K, "Empires Then vs Now" 220K, while our "Countries and Their Biggest Empire (Part N)" titles got 56-268). If all 4 names do not fit, use "How Big Were <Country1>, <Country2> & More at Their Peak? 🗺️". Do not copy these recent titles${recentTitles()}.
 - "description": 2 short sentences naming the 4 countries and empires, using the phrases "countries and their biggest empire" and "at its greatest extent". Then a blank line, then 4 hashtags (#history #maps #shorts #empires).
 - "tags": 10 to 14 search tags, including "countries and their biggest empire", "biggest empires in history", "empire at its greatest extent", "history of empires", and each empire's name with "map".
 Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
