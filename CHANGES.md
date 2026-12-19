@@ -1,5 +1,22 @@
 # Changes
 
+## 2026-12-19 (19:35 MY) Growth task: Austria vs Germany versus pair, country names in Biggest titles, True Size question titles
+- Numbers (stats 11:09 UTC): 84,258 views (+1,515 in a day, was +687), 64 subs (+1). Germany vs French Empire 392 views in 12 h
+  (best Short of the week); Biggest Part 9 223 / Part 10 141 at ~18 h, Part 11 56 at 8 h; Made in Brazil 9 at 19 h; comedy
+  Rome-Persia 50 at 38 h. TRUE SIZE Part 1 went public 11:00 UTC today, judge at 24 / 48 h.
+- Trend research (YouTube search, last 7 days, by views): "How Many Countries Fit in the Pacific? (True Size)" 2.97M,
+  "...Atlantic? (True Size)" 2.07M, "...Inside Texas? (True Size)" 1.76M (Map Contest); "Empires Then vs Now" 221K,
+  "I Blindly Ranked Countries and their Biggest Empires" 226K, "How Big Was Your Country at Its Peak?" 122K,
+  "Portugal vs Brazil, Belgium vs DR Congo & Italy vs Libya: Empires" 110K.
+- 1) RIVALS: + Austria vs Germany (1783, 1815, 1880, 1914). Only British-French was left (tonight), so from 21 Dec the 02:50 MY
+  slot would have fallen back to Made-in (5-112 views). Land checked in historical-basemaps today (see the comment in script.js).
+  Other famous pairs were checked and left out: British-USA and Ottoman-British (the data undercounts Britain before 1815),
+  Rome-Carthage (Rome only 7,000 km2 in 400 BC).
+- 2) Biggest titles now name the 4 countries ("Then vs Now: Netherlands, Spain, Portugal & France 🗺️"), like the viral ones,
+  instead of "Countries and Their Biggest Empire (Part N)". big_12 / big_13 are left.
+- TRUE SIZE 002 / 003 (spec edits): question titles like the 1-3M view ones: "Is Japan Bigger Than Germany? 🌍 (True Size Part 2)",
+  "Is Algeria Bigger Than Greenland? 🌍 (True Size Part 3)". Both claims are in the Shorts (378K vs 358K km2, 2.38M vs 2.17M km2).
+
 ## 2026-12-18 (19:35 MY) Growth task: comedy queue refilled (002-004)
 - The queue had only 001 (already used 17 Dec), so Sat 19 Dec would have fallen back to a map Short.
 - 002 Napoleon vs Russia 1812 (Sat 19 Dec) first: Napoleon map Shorts are hot this week ("Napoleon Deleted 300 German
