@@ -1,0 +1,32 @@
+name: Backup brain (trends, watchdog report, comments)
+
+# Owner 19 Dec 2026: a backup for the Claude "thinking" tasks. Daily 10:37 MY. Trends + watchdog always;
+# comment replies and playlist sync only when Claude is off (growth/log.json older than 36 h).
+# The report arrives as a GitHub issue (e-mail). To switch off: repo Variables -> BACKUP_OFF = true.
+on:
+  schedule:
+    - cron: "37 2 * * *"
+  workflow_dispatch:
+    inputs:
+      pretend_off: { description: "test: act as if Claude is off", type: boolean, default: false }
+      dry: { description: "test: do not post replies or start playlist sync", type: boolean, default: true }
+permissions:
+  contents: write
+  issues: write
+  actions: write
+jobs:
+  brain:
+    if: vars.BACKUP_OFF != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Think
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PRETEND_OFF: ${{ inputs.pretend_off }}
+          DRY: ${{ inputs.dry }}
+          PYTHONUNBUFFERED: "1"
+        run: python ops/brain.py
