@@ -202,13 +202,15 @@ Return JSON: {{"replies": [{{"id": "...", "reply": "..."}}]}}""", temp=0.6) or {
     for r in out.get("replies", []):
         txt = (r.get("reply") or "").strip()
         if not txt or "http" in txt or len(txt) > 220: continue
+        if os.environ.get("DRY") == "true":
+            note("  would reply:", txt[:120]); continue
         res = run("YOUTUBE_CREATE_COMMENT_REPLY", None, {"parentId": r["id"], "textOriginal": txt})
         done += bool(res.get("successful"))
     note(f"comments: {done} replies"); return [f"- Comments: {done} naye comments ka jawab diya (Gemini)."]
 
 
 if __name__ == "__main__":
-    alive = claude_alive(); note("Claude on:", alive)
+    alive = claude_alive() and os.environ.get("PRETEND_OFF") != "true"; note("Claude on:", alive)
     tr = None
     try: tr = trends()
     except Exception as e: note("trends error", e)
@@ -216,7 +218,7 @@ if __name__ == "__main__":
     if not alive:
         try: extra += comments()
         except Exception as e: note("comments error", e); extra.append(f"- Comments error: {e}")
-        if gh("POST", f"/repos/{REPO}/actions/workflows/playlist-sync.yml/dispatches", {"ref": "main"}) is not None:
+        if os.environ.get("DRY") != "true" and gh("POST", f"/repos/{REPO}/actions/workflows/playlist-sync.yml/dispatches", {"ref": "main"}) is not None:
             extra.append("- Playlist sync chala diya.")
     problems, lines = watchdog()
     for l in lines + problems: note(l)
