@@ -169,5 +169,50 @@
   "channel": "nobody-leaves",
   "idea": "'smiling thing at the door' style concept for a later series; not now",
   "used": "no"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "'How Many Countries Fit in X? (True Size)' question titles: Pacific 2.97M, Atlantic 2.07M, Texas 1.76M, South America 1.31M, 'Can Africa Hold Russia and Canada?' 939K (Map Contest, last 7 days)",
+  "source": "YouTube search (since 12 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "question titles on TRUE SIZE 002/003; later specs: 'How many countries fit in X' if the engine can drop several countries",
+  "status": "done (titles)"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Countries named in empire titles: 'Portugal vs Brazil, Belgium vs DR Congo & Italy vs Libya' 110K, 'Empires Then vs Now' 221K, 'How Big Was Your Country at Its Peak?' 122K, 'I Blindly Ranked Countries and their Biggest Empires' 226K",
+  "source": "YouTube search (since 12 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "Biggest titles name the 4 countries",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Famous versus still works on our channel: Germany vs French Empire 392 in 12 h",
+  "source": "own stats",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "vs_austria_germany added (only pair that passes the data check)",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Animated horror: 'Hat Man, the Mimic & Baba Yaga vs the Sandman' 491K; Malayalam 'Don't answer even if Mom calls' 608K; Hindi bhoot cartoons 600-735K",
+  "source": "YouTube search 'scary story animation #shorts' (since 12 Dec, by views)",
+  "region": "IN/global",
+  "channel": "nobody-leaves",
+  "idea": "THEMES: sleep-paralysis hat man, Mom-voice mimic, winter storm, Christmas Eve",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Google Trends: football dominates (BR: Bayern-Werder, Lecce-Inter; Year in Search 2026: World Cup); no map/history topic usable honestly; US/UK/IN/PK/ID/PH/TR pages not reachable this run",
+  "source": "Google Trends BR daily, Year in Search news",
+  "region": "multi",
+  "channel": "both",
+  "idea": "none (sports/politics/people = no honest map or horror angle)",
+  "status": "skipped"
  }
 ]
