@@ -1,0 +1,116 @@
+{
+ "id": "truesize_4",
+ "title": "Is Brazil Bigger Than the Mainland USA? 🌍 (True Size Part 4) #shorts",
+ "description": "Countries near the equator look small on the Mercator map, countries near the poles look huge. Here are their real sizes.\n\nAreas: Brazil 8.51M km², mainland USA (lower 48 states) 8.08M km², Mexico 1.96M km², Greenland 2.17M km², Philippines 300,000 km², United Kingdom 244,000 km², Nigeria 924,000 km², Sweden 450,000 km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "brazil vs usa",
+  "brazil size",
+  "philippines vs uk",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "part_label": "PART 4",
+ "voice": "en-US-ChristopherNeural",
+ "intro": "Part four. The map is lying again.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "items": [
+  {
+   "a": "Brazil",
+   "a_label": "BRAZIL",
+   "a_area": "8.51M km²",
+   "b": "United States",
+   "b_label": "USA (LOWER 48)",
+   "b_area": "8.08M km²",
+   "to": [
+    -98,
+    39
+   ],
+   "view": [
+    -79.8,
+    12.8,
+    3.16
+   ],
+   "result": "BRAZIL IS BIGGER",
+   "lines": [
+    "Brazil looks way smaller than the USA.",
+    "Move Brazil up onto the United States.",
+    "Brazil is bigger than the lower forty eight states."
+   ]
+  },
+  {
+   "a": "Mexico",
+   "a_label": "MEXICO",
+   "a_area": "1.96M km²",
+   "b": "Greenland",
+   "b_label": "GREENLAND",
+   "b_area": "2.17M km²",
+   "to": [
+    -41,
+    72
+   ],
+   "view": [
+    -54.4,
+    66.5,
+    2.06
+   ],
+   "result": "ALMOST THE SAME",
+   "lines": [
+    "Greenland looks huge next to Mexico.",
+    "Slide Mexico up to the Arctic.",
+    "Mexico is almost as big as Greenland."
+   ]
+  },
+  {
+   "a": "Philippines",
+   "a_label": "PHILIPPINES",
+   "a_area": "300K km²",
+   "b": "United Kingdom",
+   "b_label": "UK",
+   "b_area": "244K km²",
+   "to": [
+    -3.7,
+    54.2
+   ],
+   "view": [
+    56.9,
+    38.2,
+    2.31
+   ],
+   "result": "PHILIPPINES WINS",
+   "lines": [
+    "The UK looks bigger than the Philippines.",
+    "Fly the Philippines up to Britain.",
+    "The Philippines is actually bigger."
+   ]
+  },
+  {
+   "a": "Nigeria",
+   "a_label": "NIGERIA",
+   "a_area": "924K km²",
+   "b": "Sweden",
+   "b_label": "SWEDEN",
+   "b_area": "450K km²",
+   "to": [
+    16.8,
+    61.6
+   ],
+   "view": [
+    16.2,
+    44.9,
+    3.36
+   ],
+   "result": "TWICE AS BIG",
+   "lines": [
+    "Sweden looks as big as Nigeria.",
+    "Drag Nigeria north to Sweden.",
+    "Nigeria is twice the size of Sweden."
+   ]
+  }
+ ]
+}
