@@ -149,6 +149,13 @@ const BIGGEST = [
   ['big_11', [['Italy', 'roman'], ['Russia', 'russian'], ['China', 'qing'], ['India', 'mughal']]],
   ['big_12', [['Netherlands', 'dutch'], ['Spain', 'spanish'], ['Portugal', 'portuguese'], ['France', 'french']]],
   ['big_13', [['Japan', 'japan'], ['Uzbekistan', 'timurid'], ['Iraq', 'abbasid'], ['Austria', 'austria']]],
+  // 20 Dec: Then vs Now sets are still strong (big_11 760 at 32 h, big_12 766 at 8 h, named-country titles) and big_13 is
+  // the last one, so from 22 Dec the 08:50 MY slot would fall back to Made-in (14-128 views this week). Same method as
+  // big_10-13: new groupings of pairs already checked in historical-basemaps above (big_4-big_8 notes), country names
+  // in the title. Famous countries first.
+  ['big_14', [['Germany', 'holy_roman'], ['Sweden', 'swedish'], ['Poland', 'poland'], ['Saudi Arabia', 'caliphates']]],
+  ['big_15', [['Egypt', 'fatimid'], ['Thailand', 'siam'], ['Cambodia', 'khmer'], ['Peru', 'inca']]],
+  ['big_16', [['Hungary', 'austria'], ['Morocco', 'almoravid'], ['Afghanistan', 'durrani'], ['Mali', 'mali']]],
   // 4 Dec: "<region> empires at their greatest extent" (top searches: european countries at their greatest extent,
   // asian empires history map, history of european empires). 7 empires each at its peak, no country step.
   ['ext_europe', [[null, 'roman'], [null, 'spanish'], [null, 'french'], [null, 'holy_roman'], [null, 'austria'], [null, 'swedish'], [null, 'russian']], 'European'],
