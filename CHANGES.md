@@ -1,5 +1,23 @@
 # Changes
 
+## 2026-12-20 (19:30 MY) Growth task: 3 new Then vs Now sets (big_14-16), TRUE SIZE queue 004-007
+- Numbers (stats 11:11 UTC): 88,854 views (+4,596 in a day, was +1,515), 66 subs (+2). TRUE SIZE Part 1 844 at 24 h (best
+  24 h number of the week; Biggest Part 9 / 10 needed ~3 days for 814 / 806). Comedy 002 Napoleon vs Russia 783 at 19 h
+  (Rome-Persia 108 at 62 h). British vs French Empire 739 at 12 h, Peak Empires Part 12 766 at 8 h, Made in Brazil 48.
+- 1) BIGGEST: + big_14 (Germany/HRE, Sweden, Poland, Saudi Arabia/Caliphates), big_15 (Egypt/Fatimid, Thailand/Siam,
+  Cambodia/Khmer, Peru/Inca), big_16 (Hungary/Austria, Morocco/Almoravid, Afghanistan/Durrani, Mali). big_13 is the last
+  set (21 Dec), after it the 08:50 MY slot would fall back to Made-in (14-128 views). Same method as big_10-13: pairs
+  already checked in historical-basemaps (big_4-big_8 notes).
+- TRUE SIZE specs 004-007 (queue, 5 unused with 003). Question titles like the 0.4-3M view Map Contest Shorts this week
+  ("Is Australia Bigger Than the Mainland USA?" 446K, "Can Africa Hold Russia, China and India?" 549K):
+  004 Is Brazil Bigger Than the Mainland USA? (Brazil 8.51M vs lower 48 8.08M; Mexico/Greenland; Philippines/UK;
+  Nigeria/Sweden), 005 Is Turkey Bigger Than Germany? (+ Madagascar/Spain, Egypt/Poland, Mongolia/Greenland),
+  006 Is Indonesia Bigger Than Mongolia? (+ South Africa/Germany, Libya/Sweden, Angola/Spain), 007 Is Saudi Arabia As Big
+  As Greenland? (+ Brazil/Russia, Ethiopia/Poland, Peru/Sweden). Areas: CIA World Factbook and the Wikipedia/UN list
+  (contiguous US 3,119,885 sq mi = 8,080,464 km2, US Census). Every name exists in hb_world_2010; stills checked offline.
+- Not done (asked the owner first): TRUE SIZE 2 a day. Versus has only Austria-Germany left (tonight); famous pairs with
+  data left were checked and dropped: Russia-Sweden / Russia-Poland are one-sided (Russia 2-16M km2 vs 0.5-0.9M).
+
 ## 2026-12-19 (19:35 MY) Growth task: Austria vs Germany versus pair, country names in Biggest titles, True Size question titles
 - Numbers (stats 11:09 UTC): 84,258 views (+1,515 in a day, was +687), 64 subs (+1). Germany vs French Empire 392 views in 12 h
   (best Short of the week); Biggest Part 9 223 / Part 10 141 at ~18 h, Part 11 56 at 8 h; Made in Brazil 9 at 19 h; comedy
