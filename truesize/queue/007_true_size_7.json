@@ -1,0 +1,116 @@
+{
+ "id": "truesize_7",
+ "title": "Is Saudi Arabia As Big As Greenland? 🌍 (True Size Part 7) #shorts",
+ "description": "Countries near the equator look small on the Mercator map, countries near the poles look huge. Here are their real sizes.\n\nAreas: Saudi Arabia 2.15M km², Greenland 2.17M km², Brazil 8.51M km², Russia 17.1M km², Ethiopia 1.10M km², Poland 313,000 km², Peru 1.29M km², Sweden 450,000 km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "saudi arabia vs greenland",
+  "brazil vs russia",
+  "greenland size",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "part_label": "PART 7",
+ "voice": "en-US-ChristopherNeural",
+ "intro": "Part seven. Number two is crazy.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "items": [
+  {
+   "a": "Saudi Arabia",
+   "a_label": "SAUDI ARABIA",
+   "a_area": "2.15M km²",
+   "b": "Greenland",
+   "b_label": "GREENLAND",
+   "b_area": "2.17M km²",
+   "to": [
+    -41,
+    72
+   ],
+   "view": [
+    -8.3,
+    66.6,
+    2.07
+   ],
+   "result": "SAME SIZE!",
+   "lines": [
+    "Greenland looks much bigger than Saudi Arabia.",
+    "Move Saudi Arabia up to the Arctic.",
+    "They are almost exactly the same size."
+   ]
+  },
+  {
+   "a": "Brazil",
+   "a_label": "BRAZIL",
+   "a_area": "8.51M km²",
+   "b": "Russia",
+   "b_label": "RUSSIA",
+   "b_area": "17.1M km²",
+   "to": [
+    95,
+    62
+   ],
+   "view": [
+    58.0,
+    41.4,
+    1.22
+   ],
+   "result": "ONLY 2× BIGGER",
+   "lines": [
+    "Russia looks like a giant next to Brazil.",
+    "Send Brazil up into Russia.",
+    "Russia is only twice as big."
+   ]
+  },
+  {
+   "a": "Ethiopia",
+   "a_label": "ETHIOPIA",
+   "a_area": "1.10M km²",
+   "b": "Poland",
+   "b_label": "POLAND",
+   "b_area": "313K km²",
+   "to": [
+    18.5,
+    51.8
+   ],
+   "view": [
+    28.5,
+    34.4,
+    4.0
+   ],
+   "result": "3.5× BIGGER",
+   "lines": [
+    "Poland looks about as big as Ethiopia.",
+    "Bring Ethiopia up to Poland.",
+    "Ethiopia is three and a half times bigger."
+   ]
+  },
+  {
+   "a": "Peru",
+   "a_label": "PERU",
+   "a_area": "1.29M km²",
+   "b": "Sweden",
+   "b_label": "SWEDEN",
+   "b_area": "450K km²",
+   "to": [
+    16.8,
+    61.6
+   ],
+   "view": [
+    -27.5,
+    37.1,
+    2.64
+   ],
+   "result": "ALMOST 3× BIGGER",
+   "lines": [
+    "Sweden looks like a big country.",
+    "Fly Peru across the ocean to Sweden.",
+    "Peru is almost three times bigger."
+   ]
+  }
+ ]
+}
