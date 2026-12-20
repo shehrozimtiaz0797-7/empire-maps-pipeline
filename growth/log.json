@@ -1,228 +1,284 @@
 [
- {
-  "date": "2026-12-16",
-  "time_utc": "15:15",
-  "channel": "empire-maps",
-  "numbers": {
-   "subs": 60,
-   "total_views": 81270,
-   "median_views_by_format": {
-    "biggest_countries_sets": 922,
-    "biggest_all": 666,
-    "fall": 668,
-    "versus": 286,
-    "brands": 193,
-    "world": 76,
-    "rise": 82
-   },
-   "best_recent": {
-    "made_spain": 1013,
-    "world_roblox": 1027,
-    "made_taiwan": 916
-   },
-   "slot_effect_brands": {
-    "18:50UTC": [
-     194,
-     172,
-     1013,
-     916
+  {
+    "date": "2026-12-16",
+    "time_utc": "15:15",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 60,
+      "total_views": 81270,
+      "median_views_by_format": {
+        "biggest_countries_sets": 922,
+        "biggest_all": 666,
+        "fall": 668,
+        "versus": 286,
+        "brands": 193,
+        "world": 76,
+        "rise": 82
+      },
+      "best_recent": {
+        "made_spain": 1013,
+        "world_roblox": 1027,
+        "made_taiwan": 916
+      },
+      "slot_effect_brands": {
+        "18:50UTC": [
+          194,
+          172,
+          1013,
+          916
+        ],
+        "04:50/14:50UTC": [
+          216,
+          131,
+          99,
+          847,
+          94,
+          124
+        ]
+      }
+    },
+    "decision": [
+      "add big_8 (Egypt/Fatimid, Iraq/Abbasid, Afghanistan/Durrani, Morocco/Almoravid)",
+      "add vs_roman_persia",
+      "versus slot 14:50 UTC -> 18:50 UTC"
     ],
-    "04:50/14:50UTC": [
-     216,
-     131,
-     99,
-     847,
-     94,
-     124
-    ]
-   }
+    "judge_on": "2026-12-19"
   },
-  "decision": [
-   "add big_8 (Egypt/Fatimid, Iraq/Abbasid, Afghanistan/Durrani, Morocco/Almoravid)",
-   "add vs_roman_persia",
-   "versus slot 14:50 UTC -> 18:50 UTC"
-  ],
-  "judge_on": "2026-12-19"
- },
- {
-  "date": "2026-12-16",
-  "time_utc": "15:15",
-  "channel": "dastan-e-saltanat",
-  "numbers": {
-   "subs": 0,
-   "total_views": 9,
-   "ep1_views_4d": 9,
-   "ep2": "uploaded private, public flip scheduled 15:06 UTC by the daily episode task"
+  {
+    "date": "2026-12-16",
+    "time_utc": "15:15",
+    "channel": "dastan-e-saltanat",
+    "numbers": {
+      "subs": 0,
+      "total_views": 9,
+      "ep1_views_4d": 9,
+      "ep2": "uploaded private, public flip scheduled 15:06 UTC by the daily episode task"
+    },
+    "decision": [
+      "PLAN order: Ep3 Mehmed Fateh 1453, Ep4 Suleman, Ep5 Selim, then Murad I",
+      "searchable title/thumbnail pattern"
+    ],
+    "judge_on": "2026-12-19"
   },
-  "decision": [
-   "PLAN order: Ep3 Mehmed Fateh 1453, Ep4 Suleman, Ep5 Selim, then Murad I",
-   "searchable title/thumbnail pattern"
-  ],
-  "judge_on": "2026-12-19"
- },
- {
-  "date": "2026-12-16",
-  "time_utc": "15:15",
-  "channel": "nobody-leaves",
-  "numbers": {
-   "parts_uploaded": 3,
-   "part1_public": "2026-12-16T15:00Z",
-   "views": 0
+  {
+    "date": "2026-12-16",
+    "time_utc": "15:15",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "parts_uploaded": 3,
+      "part1_public": "2026-12-16T15:00Z",
+      "views": 0
+    },
+    "decision": [
+      "no change: series started today, judge after ~6 parts"
+    ],
+    "judge_on": "2026-12-18"
   },
-  "decision": [
-   "no change: series started today, judge after ~6 parts"
-  ],
-  "judge_on": "2026-12-18"
- },
- {
-  "date": "2026-12-17",
-  "time_utc": "11:40",
-  "channel": "empire-maps",
-  "numbers": {
-   "subs": 60,
-   "total_views": 82056,
-   "views_now": {
-    "made_finland_2d": 426,
-    "made_denmark_2d": 46,
-    "made_saudi_1.5d": 26,
-    "made_uae_1.3d": 15,
-    "made_malaysia_20h": 76,
-    "vs_roman_persia_16h": 35,
-    "world_whatsapp_3d": 142,
-    "world_netflix_2d": 63,
-    "world_discord_2d": 23,
-    "made_taiwan_3d": 915,
-    "made_spain_4d": 1015
-   },
-   "note": "last 2 days weak: 6 Shorts 15-76 views; big_8 and made_canada still private until 16:30/17:45 UTC"
+  {
+    "date": "2026-12-17",
+    "time_utc": "11:40",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 60,
+      "total_views": 82056,
+      "views_now": {
+        "made_finland_2d": 426,
+        "made_denmark_2d": 46,
+        "made_saudi_1.5d": 26,
+        "made_uae_1.3d": 15,
+        "made_malaysia_20h": 76,
+        "vs_roman_persia_16h": 35,
+        "world_whatsapp_3d": 142,
+        "world_netflix_2d": 63,
+        "world_discord_2d": 23,
+        "made_taiwan_3d": 915,
+        "made_spain_4d": 1015
+      },
+      "note": "last 2 days weak: 6 Shorts 15-76 views; big_8 and made_canada still private until 16:30/17:45 UTC"
+    },
+    "decision": [
+      "add big_9 (Belgium/Belgian Congo, Tajikistan/Samanid, Turkmenistan/Seljuk, Bangladesh/Bengal Sultanate)",
+      "biggest title 'Then vs Now', hook = most surprising country first, follow line 'Part N tomorrow' only when the next set exists, part number set in code"
+    ],
+    "judge_on": "2026-12-19"
   },
-  "decision": [
-   "add big_9 (Belgium/Belgian Congo, Tajikistan/Samanid, Turkmenistan/Seljuk, Bangladesh/Bengal Sultanate)",
-   "biggest title 'Then vs Now', hook = most surprising country first, follow line 'Part N tomorrow' only when the next set exists, part number set in code"
-  ],
-  "judge_on": "2026-12-19"
- },
- {
-  "date": "2026-12-17",
-  "time_utc": "11:40",
-  "channel": "nobody-leaves",
-  "numbers": {
-   "subs": 1,
-   "channel_views": 331,
-   "part1_20h": 353,
-   "part2_10h": 175,
-   "part3_6h": 109
+  {
+    "date": "2026-12-17",
+    "time_utc": "11:40",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 1,
+      "channel_views": 331,
+      "part1_20h": 353,
+      "part2_10h": 175,
+      "part3_6h": 109
+    },
+    "decision": [
+      "POV-style titles on parts 7-9 (test vs 4-6)",
+      "hand-written queue parts 14-15"
+    ],
+    "judge_on": "2026-12-19"
   },
-  "decision": [
-   "POV-style titles on parts 7-9 (test vs 4-6)",
-   "hand-written queue parts 14-15"
-  ],
-  "judge_on": "2026-12-19"
- },
- {
-  "date": "2026-12-18",
-  "time_utc": "11:30",
-  "channel": "empire-maps",
-  "numbers": {
-   "subs": 63,
-   "subs_yday": 60,
-   "total_views": 82743,
-   "total_views_yday": 82056,
-   "views_day": 687,
-   "views_now": {
-    "comedy_rome_persia_14h": 29,
-    "made_austria_16h": 66,
-    "big_8_part1_17h": 89,
-    "made_canada_19h": 5,
-    "made_malaysia_38h": 286,
-    "vs_roman_persia_40h": 48,
-    "made_finland_62h": 535,
-    "world_whatsapp_86h": 142
-   },
-   "note": "big_9/big_10 still private until 17:45/16:30 UTC; TRUE SIZE + new publish times added earlier today with the owner"
+  {
+    "date": "2026-12-18",
+    "time_utc": "11:30",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 63,
+      "subs_yday": 60,
+      "total_views": 82743,
+      "total_views_yday": 82056,
+      "views_day": 687,
+      "views_now": {
+        "comedy_rome_persia_14h": 29,
+        "made_austria_16h": 66,
+        "big_8_part1_17h": 89,
+        "made_canada_19h": 5,
+        "made_malaysia_38h": 286,
+        "vs_roman_persia_40h": 48,
+        "made_finland_62h": 535,
+        "world_whatsapp_86h": 142
+      },
+      "note": "big_9/big_10 still private until 17:45/16:30 UTC; TRUE SIZE + new publish times added earlier today with the owner"
+    },
+    "decision": [
+      "no new Empire config change this run: owner and other sessions already changed publish times, versus pairs, big_10-13 and TRUE SIZE today; measure first",
+      "comedy queue refilled: 002 Napoleon vs Russia 1812 (Sat 19 Dec), 003 Constantinople 1453 (Tue 22), 004 Mongols vs Japan 1274/1281 (Thu 24)",
+      "comedy 001 at ~14 h: 29 views vs same-day map Shorts 66 / 89 / 5 -> judge at 24 h/48 h next runs"
+    ],
+    "judge_on": "2026-12-20"
   },
-  "decision": [
-   "no new Empire config change this run: owner and other sessions already changed publish times, versus pairs, big_10-13 and TRUE SIZE today; measure first",
-   "comedy queue refilled: 002 Napoleon vs Russia 1812 (Sat 19 Dec), 003 Constantinople 1453 (Tue 22), 004 Mongols vs Japan 1274/1281 (Thu 24)",
-   "comedy 001 at ~14 h: 29 views vs same-day map Shorts 66 / 89 / 5 -> judge at 24 h/48 h next runs"
-  ],
-  "judge_on": "2026-12-20"
- },
- {
-  "date": "2026-12-18",
-  "time_utc": "11:30",
-  "channel": "nobody-leaves",
-  "numbers": {
-   "subs": 2,
-   "subs_yday": 1,
-   "channel_views": 851,
-   "channel_views_yday": 331,
-   "views_now": {
-    "part1_44h": 356,
-    "part2_34h": 193,
-    "part3_30h": 102,
-    "part4_20h": 304,
-    "part5_10h": 171,
-    "part6_6h": 76
-   },
-   "note": "part 4-6 at same age as part 1-3: 304/171/76 vs 353/175/109 -> holding, slight dip on the 05:00 UTC slot (part 3 and 6 both weakest)"
+  {
+    "date": "2026-12-18",
+    "time_utc": "11:30",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 2,
+      "subs_yday": 1,
+      "channel_views": 851,
+      "channel_views_yday": 331,
+      "views_now": {
+        "part1_44h": 356,
+        "part2_34h": 193,
+        "part3_30h": 102,
+        "part4_20h": 304,
+        "part5_10h": 171,
+        "part6_6h": 76
+      },
+      "note": "part 4-6 at same age as part 1-3: 304/171/76 vs 353/175/109 -> holding, slight dip on the 05:00 UTC slot (part 3 and 6 both weakest)"
+    },
+    "decision": [
+      "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
+    ],
+    "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
   },
-  "decision": [
-   "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
-  ],
-  "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
- },
- {
-  "date": "2026-12-19",
-  "time_utc": "11:35",
-  "channel": "empire-maps",
-  "numbers": {
-   "subs": 64,
-   "subs_yday": 63,
-   "total_views": 84258,
-   "total_views_yday": 82743,
-   "views_day": 1515,
-   "views_now": {
-    "vs_germany_french_12h": 392,
-    "big_9_17h": 223,
-    "big_10_19h": 141,
-    "big_11_8h": 56,
-    "made_brazil_19h": 9,
-    "comedy_rome_persia_38h": 50,
-    "big_1_41h": 268,
-    "truesize_1_0h": 0
-   }
+  {
+    "date": "2026-12-19",
+    "time_utc": "11:35",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 64,
+      "subs_yday": 63,
+      "total_views": 84258,
+      "total_views_yday": 82743,
+      "views_day": 1515,
+      "views_now": {
+        "vs_germany_french_12h": 392,
+        "big_9_17h": 223,
+        "big_10_19h": 141,
+        "big_11_8h": 56,
+        "made_brazil_19h": 9,
+        "comedy_rome_persia_38h": 50,
+        "big_1_41h": 268,
+        "truesize_1_0h": 0
+      }
+    },
+    "decision": [
+      "RIVALS + vs_austria_germany (1783/1815/1880/1914, checked in historical-basemaps)",
+      "biggest titles name the 4 countries (viral pattern)",
+      "TRUE SIZE 002/003 question titles (spec edit)",
+      "comedy: weak so far (50 at 38 h), keep test to 31 Dec; queue 002-004 = 3 unused"
+    ],
+    "judge_on": "2026-12-20 (TRUE SIZE Part 1 at 24 h, comedy 002 Napoleon)"
   },
-  "decision": [
-   "RIVALS + vs_austria_germany (1783/1815/1880/1914, checked in historical-basemaps)",
-   "biggest titles name the 4 countries (viral pattern)",
-   "TRUE SIZE 002/003 question titles (spec edit)",
-   "comedy: weak so far (50 at 38 h), keep test to 31 Dec; queue 002-004 = 3 unused"
-  ],
-  "judge_on": "2026-12-20 (TRUE SIZE Part 1 at 24 h, comedy 002 Napoleon)"
- },
- {
-  "date": "2026-12-19",
-  "time_utc": "11:35",
-  "channel": "nobody-leaves",
-  "numbers": {
-   "subs": 3,
-   "subs_yday": 2,
-   "channel_views": 1466,
-   "channel_views_yday": 851,
-   "views_now": {
-    "part1": 364,
-    "part2": 199,
-    "part3": 108,
-    "part4": 729,
-    "part5": 209,
-    "part6": 157
-   }
+  {
+    "date": "2026-12-19",
+    "time_utc": "11:35",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 3,
+      "subs_yday": 2,
+      "channel_views": 1466,
+      "channel_views_yday": 851,
+      "views_now": {
+        "part1": 364,
+        "part2": 199,
+        "part3": 108,
+        "part4": 729,
+        "part5": 209,
+        "part6": 157
+      }
+    },
+    "decision": [
+      "dispatched nlh-daily by hand (schedule late, no Short for 30 h): Parts 7-10 uploaded for 13:00/23:00/01:00/03:00 UTC",
+      "hwriter THEMES + 4 trend themes"
+    ],
+    "judge_on": "2026-12-20 (Parts 7-10 at ~24 h vs 4-6)"
   },
-  "decision": [
-   "dispatched nlh-daily by hand (schedule late, no Short for 30 h): Parts 7-10 uploaded for 13:00/23:00/01:00/03:00 UTC",
-   "hwriter THEMES + 4 trend themes"
-  ],
-  "judge_on": "2026-12-20 (Parts 7-10 at ~24 h vs 4-6)"
- }
+  {
+    "date": "2026-12-20",
+    "time_utc": "11:30",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 66,
+      "subs_yday": 64,
+      "total_views": 88854,
+      "total_views_yday": 84258,
+      "views_day": 4596,
+      "views_now": {
+        "truesize_1_24h": 844,
+        "truesize_2_0h": 2,
+        "comedy_napoleon_19h": 783,
+        "vs_british_french_12h": 739,
+        "big_12_8h": 766,
+        "big_11_32h": 760,
+        "vs_germany_french_36h": 787,
+        "big_9_66h": 814,
+        "big_10_67h": 806,
+        "made_brazil_67h": 48,
+        "comedy_rome_persia_62h": 108
+      }
+    },
+    "decision": [
+      "TRUE SIZE judged at 24 h: 844 = best 24 h of the week -> queue 004-007 written (5 unused), ask owner about 2 a day",
+      "BIGGEST + big_14/15/16 (big_13 is the last set)",
+      "comedy: Napoleon 783 at 19 h (Rome-Persia 108) -> test continues, queue 003-004 unused (write 005 by 22 Dec)"
+    ],
+    "judge_on": "2026-12-21 (TRUE SIZE 1 at 48 h, TRUE SIZE 2 at 24 h, Napoleon at 48 h)"
+  },
+  {
+    "date": "2026-12-20",
+    "time_utc": "11:30",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 4,
+      "subs_yday": 3,
+      "channel_views": 1865,
+      "channel_views_yday": 1466,
+      "views_now": {
+        "part7_22h": 246,
+        "part8_12h": 301,
+        "part9_10h": 650,
+        "part10_8h": 141,
+        "part4": 930,
+        "part6": 781
+      }
+    },
+    "decision": [
+      "nlh-daily dispatched by hand 11:27 UTC (GitHub ran the schedule 5-6 h late yesterday, after the 13:00 slot)",
+      "crons moved to 05:07 / 06:41 UTC",
+      "hwriter: 4 trend themes (family-member double, car on empty road, brother's room) + A/B choice ending in stories 2 and 4"
+    ],
+    "judge_on": "2026-12-21 (Parts 11-14 at ~24 h, choice endings vs twist-only)"
+  }
 ]
