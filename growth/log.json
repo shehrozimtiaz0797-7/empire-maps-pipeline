@@ -280,5 +280,66 @@
       "hwriter: 4 trend themes (family-member double, car on empty road, brother's room) + A/B choice ending in stories 2 and 4"
     ],
     "judge_on": "2026-12-21 (Parts 11-14 at ~24 h, choice endings vs twist-only)"
+  },
+  {
+    "date": "2026-12-21",
+    "time_utc": "11:40",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 66,
+      "subs_yday": 66,
+      "total_views": 92177,
+      "total_views_yday": 88854,
+      "views_day": 3323,
+      "views_now": {
+        "truesize_1_48h": 866,
+        "truesize_2_24h": 797,
+        "truesize_3_0h": 0,
+        "comedy_napoleon_43h": 793,
+        "comedy_rome_persia_86h": 109,
+        "vs_british_french_36h": 815,
+        "vs_austria_prussia_12h": 516,
+        "big_12_32h": 827,
+        "big_13_8h": 344,
+        "roman_superpower_19h": 162,
+        "made_brazil_91h": 68
+      }
+    },
+    "decision": [
+      "TRUE SIZE holds ~800 at 24 h (= best formats) -> 008 queued (5 unused); 2-a-day still waits for owner OK",
+      "comedy Napoleon 793 at 43 h -> test continues, 005 Hannibal queued (004/005 unused after Tue)",
+      "no code change: plateau ~800 per Short, look at hooks next"
+    ],
+    "judge_on": "2026-12-22 (TRUE SIZE 3 at 24 h, Austria-Prussia at 36 h, comedy 003 Constantinople at 24 h)"
+  },
+  {
+    "date": "2026-12-21",
+    "time_utc": "11:40",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 6,
+      "subs_yday": 4,
+      "channel_views": 4687,
+      "channel_views_yday": 1865,
+      "views_day": 2822,
+      "views_now": {
+        "part14_mom_cooking_8h": 709,
+        "part13_hotel_10h": 364,
+        "part12_winter_storm_12h": 91,
+        "part11_apartment_22h": 277,
+        "part10_babysitting_32h": 317,
+        "part9_front_door_34h": 855,
+        "part8_3am_call_36h": 634,
+        "part7_ward_b_46h": 182,
+        "part4_message": 934,
+        "part6_bell": 818
+      }
+    },
+    "decision": [
+      "no scheduled nlh-daily run fired today -> dispatched by hand 11:14 UTC, Parts 15-18 uploaded (13:00, 23:00, 01:00, 03:00 UTC)",
+      "nlh-daily: + 2 backup crons 08:19 / 09:47 UTC",
+      "hwriter: 2 of 4 stories from HOT themes (home / family double / phone / door) + 5 trend themes"
+    ],
+    "judge_on": "2026-12-22 (Parts 15-18, family-double vs other themes)"
   }
 ]
