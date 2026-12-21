@@ -1,0 +1,352 @@
+{
+ "id": "comedy_hannibal_alps",
+ "title": "Hannibal Took Elephants Over the Alps 🐘😂 #shorts",
+ "description": "Rome vs Carthage, but make it a comedy. In 218 BC Hannibal marched from New Carthage in Spain over the Pyrenees and the Alps into Italy with about 37 war elephants. He beat Rome at the Trebia (218 BC), Lake Trasimene (217 BC) and Cannae (216 BC), but Rome refused to make peace and raised new legions, and won the war at Zama in 202 BC.\n\nMap: historical-basemaps (world, 300 BC borders). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #hannibal #romanempire #carthage #maps",
+ "tags": [
+  "hannibal",
+  "hannibal barca",
+  "elephants",
+  "alps",
+  "rome vs carthage",
+  "punic wars",
+  "218 bc",
+  "cannae",
+  "history comedy",
+  "history memes",
+  "map",
+  "shorts"
+ ],
+ "map": {
+  "year": "bc300",
+  "bbox": [
+   -4.0,
+   18.0,
+   35.0,
+   48.0
+  ],
+  "empires": [
+   {
+    "name": "Roman Republic",
+    "color": "#c42e26",
+    "label": "ROME",
+    "at": [
+     12.8,
+     42.6
+    ]
+   },
+   {
+    "name": "Carthaginian Empire",
+    "color": "#7a3fb0",
+    "label": "CARTHAGE",
+    "at": [
+     9.5,
+     34.0
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "New Carthage": [
+   -0.98,
+   37.6
+  ],
+  "Rome": [
+   12.5,
+   41.9
+  ],
+  "Turin": [
+   7.68,
+   45.07
+  ],
+  "Cannae": [
+   16.13,
+   41.3
+  ]
+ },
+ "segments": [
+  {
+   "type": "march",
+   "top": "218 BC",
+   "title": [
+    [
+     "HANNIBAL",
+     "#b07cf0"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "ROME",
+     "#eb463c"
+    ]
+   ],
+   "path": [
+    [
+     -0.98,
+     37.6
+    ],
+    [
+     0.9,
+     40.0
+    ],
+    [
+     2.5,
+     42.4
+    ],
+    [
+     4.7,
+     43.9
+    ],
+    [
+     6.4,
+     44.9
+    ],
+    [
+     7.68,
+     45.07
+    ]
+   ],
+   "from_city": "New Carthage",
+   "to_city": "Turin",
+   "focus": [
+    3.5,
+    42.0
+   ],
+   "zoom": 1.6,
+   "stamp": [
+    "OVER THE ALPS",
+    "WITH ELEPHANTS"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "rome": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+8%",
+       "pitch": "-6Hz"
+      },
+      "x": 300
+     },
+     "hannibal": {
+      "outfit": "casual",
+      "shirt": "#7a3fb0",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-AU-WilliamNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "rome",
+      "say": "The Alps protect us. *Nobody* crosses those.",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "hannibal": {
+        "face": "think"
+       }
+      }
+     },
+     {
+      "who": "hannibal",
+      "say": "Challenge *accepted.*",
+      "face": "smug",
+      "pose": "point",
+      "shot": "close"
+     },
+     {
+      "who": "rome",
+      "say": "With what, an army of *goats?*",
+      "face": "think",
+      "pose": "shrug",
+      "shot": "close",
+      "mark": "?"
+     },
+     {
+      "who": "hannibal",
+      "say": "No. *Elephants.*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "react": {
+       "rome": {
+        "face": "shock",
+        "mark": "!"
+       }
+      }
+     },
+     {
+      "who": "rome",
+      "say": "Elephants... in the *snow?!*",
+      "face": "shock",
+      "pose": "up",
+      "shot": "close",
+      "shake": true,
+      "sfx": "boing"
+     },
+     {
+      "who": "hannibal",
+      "say": "They wanted to see the *view.*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close",
+      "after_sfx": "drum",
+      "react": {
+       "rome": {
+        "face": "angry",
+        "mark": "anger"
+       }
+      }
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "218-216 BC",
+   "title": "THREE BIG WINS",
+   "path": [
+    [
+     7.68,
+     45.07
+    ],
+    [
+     9.6,
+     45.0
+    ],
+    [
+     11.2,
+     44.0
+    ],
+    [
+     12.1,
+     43.2
+    ],
+    [
+     13.8,
+     42.4
+    ],
+    [
+     16.13,
+     41.3
+    ]
+   ],
+   "from_city": "Turin",
+   "to_city": "Cannae",
+   "focus": [
+    12.0,
+    43.2
+   ],
+   "zoom": 2.0,
+   "stamp": [
+    "TREBIA, TRASIMENE",
+    "AND CANNAE"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 1.3,
+    "cast": {
+     "rome": {
+      "outfit": "casual",
+      "shirt": "#b3261e",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+8%",
+       "pitch": "-6Hz"
+      },
+      "x": 300
+     },
+     "hannibal": {
+      "outfit": "casual",
+      "shirt": "#7a3fb0",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-AU-WilliamNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "rome",
+      "say": "Okay, you won *three* battles.",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "hannibal": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "hannibal",
+      "say": "So... can I come in *now?*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close"
+     },
+     {
+      "who": "rome",
+      "say": "No. We'll just make *more* soldiers.",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close",
+      "mark": "sparkle",
+      "react": {
+       "hannibal": {
+        "face": "shock",
+        "mark": "!"
+       }
+      }
+     },
+     {
+      "who": "hannibal",
+      "say": "How many do you *have?!*",
+      "face": "shock",
+      "pose": "up",
+      "shot": "close",
+      "shake": true,
+      "sfx": "boing"
+     },
+     {
+      "who": "rome",
+      "say": "*Yes.*",
+      "face": "smug",
+      "pose": "shrug",
+      "shot": "medium",
+      "flash": true,
+      "after_sfx": "drum",
+      "react": {
+       "hannibal": {
+        "face": "scared",
+        "mark": "sweat"
+       }
+      }
+     }
+    ],
+    "lead": 0.15,
+    "end_shot": "wide"
+   }
+  }
+ ]
+}
