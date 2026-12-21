@@ -1,5 +1,26 @@
 # Changes
 
+## 2026-12-21 (19:45 MY) Growth task: TRUE SIZE 008 and comedy 005 queued (no code change)
+- Numbers (stats 11:11 UTC): 92,177 views (+3,323 in a day, was +4,596), 66 subs (+0). TRUE SIZE Part 1 866 at 48 h,
+  Part 2 797 at 24 h (Part 1 was 844 at 24 h): steady ~800 at 24 h, as good as the best Peak Empires / versus Shorts
+  (Part 12 827 at 32 h, British-French 815 at 36 h, Germany-French 790). Napoleon comedy 793 at 43 h (Rome-Persia 109),
+  Austria-Prussia 516 at 12 h, Peak Empires 13 344 at 8 h. Almost every good Short stops near 800: the next step is
+  the hook / first 2 s, not more of the same.
+- Trend research (YouTube search, Shorts since 14 Dec, by views): "How Many Countries Fit in the Pacific? (True Size)" 3.37M,
+  "...Inside South America?" 1.37M, "...Inside the Soviet Union?" 803K, "How Many Times Does Brazil Fit Inside Africa?" 586K,
+  "Brazil Is So Huge That 15 Countries Can Fit Inside It!" 2.09M, "Canada Can Fit 6 European Countries Inside It!" 757K,
+  "Afghanistan vs Mexico: Who Is Bigger?" 441K; history: "Countries that Once Controlled Turkey" 996K, Mongols 733K (RU),
+  "Napoleon Deleted 300 German States" 626K.
+- TRUE SIZE 008 "Is Congo Bigger Than Greenland?" (+ Kazakhstan/Argentina, Nigeria/Turkey, Iran/Mongolia). Areas from the
+  Wikipedia total-area list (UN) and the CIA Factbook area ranking (mirror): DR Congo 2,344,858, Greenland 2,166,086,
+  Kazakhstan 2,724,900 (WP 2,724,910), Argentina 2,780,400, Nigeria 923,768, Turkey 783,562, Iran 1,648,195,
+  Mongolia 1,564,116 km2. Names exist in hb_world_2010 (Zaire = DR Congo); stills checked offline. Queue: 004-008 unused.
+- COMEDY 005 Hannibal over the Alps (Sat 26 Dec): map world_bc300 (Roman Republic, Carthaginian Empire both exist; New
+  Carthage inside Carthage, Rome label inside the Roman polygon), 218 BC march New Carthage -> Turin, then Trebia /
+  Trasimene / Cannae (218-216 BC); punchline = Rome refused peace after Cannae and raised new legions (won at Zama 202 BC).
+  Full render offline 30.6 s (silent stand-in voice). Queue after Tue: 004, 005.
+- Owner question still open: TRUE SIZE 2 a day (needs his OK, it changes the 4/day mix).
+
 ## 2026-12-20 (19:30 MY) Growth task: 3 new Then vs Now sets (big_14-16), TRUE SIZE queue 004-007
 - Numbers (stats 11:11 UTC): 88,854 views (+4,596 in a day, was +1,515), 66 subs (+2). TRUE SIZE Part 1 844 at 24 h (best
   24 h number of the week; Biggest Part 9 / 10 needed ~3 days for 814 / 806). Comedy 002 Napoleon vs Russia 783 at 19 h
