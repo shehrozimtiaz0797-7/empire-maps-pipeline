@@ -1,0 +1,95 @@
+name: Empire Maps - upload one long compilation (scheduled)
+
+# Owner 23 Dec 2026: upload the joined long videos with their thumbnails at the times he chose.
+# Uploads as private with publishAt (YouTube makes it public then). Refuses any channel but Empire Maps.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: compile-long.yml run that made the video
+        required: true
+      group:
+        description: group id (artifact long-<group>)
+        required: true
+      publish_at:
+        description: publish time ISO UTC, e.g. 2026-12-23T06:00:00Z
+        required: true
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: empire-long-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: long-${{ inputs.group }}
+          path: out
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Upload to YouTube + thumbnail
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GROUP: ${{ inputs.group }}
+          AT: ${{ inputs.publish_at }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, sys, time, urllib.parse, urllib.request, urllib.error
+          EMPIRE = "UCVdXw8lLp-Ap4OQR_S2LmRA"
+          LEDGER = "long-compilations.json"
+          gid, at = os.environ["GROUP"], os.environ["AT"]
+          R = "https://api.github.com/repos/${{ github.repository }}/contents/" + LEDGER
+          GH = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"}
+          def ledger():
+              try:
+                  r = json.load(urllib.request.urlopen(urllib.request.Request(R + "?ref=main", headers=GH)))
+                  return json.loads(base64.b64decode(r["content"])), r["sha"]
+              except urllib.error.HTTPError:
+                  return [], None
+          led, _ = ledger()
+          if any(x.get("group") == gid and x.get("videoId") for x in led):
+              print("already uploaded:", gid); sys.exit(0)
+          d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+               "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+          tok = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", d)))["access_token"]
+          H = {"Authorization": "Bearer " + tok}
+          me = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true", headers=H)))
+          if not me.get("items") or me["items"][0]["id"] != EMPIRE:
+              sys.exit("REFUSING: token is not Empire Maps")
+          m = json.load(open("out/meta.json"))
+          meta = {"snippet": {"title": m["title"], "description": m["description"], "tags": m["tags"], "categoryId": "27",
+                              "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                  "status": {"privacyStatus": "private", "publishAt": at, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+          size = os.path.getsize("out/long.mp4")
+          h = dict(H, **{"Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+          r = urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                                                            json.dumps(meta).encode(), h, method="POST"))
+          loc = r.headers["Location"]
+          with open("out/long.mp4", "rb") as f:
+              res = json.load(urllib.request.urlopen(urllib.request.Request(loc, f.read(), dict(H, **{"Content-Type": "video/mp4"}), method="PUT"), timeout=1800))
+          vid = res["id"]; print("uploaded", vid, res["status"].get("privacyStatus"), res["status"].get("publishAt"))
+          try:
+              with open("out/thumb.jpg", "rb") as f:
+                  urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=" + vid,
+                                                                f.read(), dict(H, **{"Content-Type": "image/jpeg"}), method="POST"))
+              print("thumbnail set")
+          except urllib.error.HTTPError as e:
+              print("thumbnail failed", e.code, e.read()[:300])
+          for i in range(6):
+              led, sha = ledger()
+              led.append({"group": gid, "videoId": vid, "title": m["title"], "publishAt": at})
+              body = {"message": "long compilation: " + gid, "branch": "main",
+                      "content": base64.b64encode(json.dumps(led, indent=1, ensure_ascii=False).encode()).decode()}
+              if sha: body["sha"] = sha
+              try:
+                  urllib.request.urlopen(urllib.request.Request(R, json.dumps(body).encode(), GH, method="PUT")); print("saved"); break
+              except urllib.error.HTTPError as e:
+                  print("retry", e.code); time.sleep(4 + 4 * i)
+          PY
