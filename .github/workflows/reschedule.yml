@@ -1,0 +1,38 @@
+name: Reschedule one scheduled Short (owner request only)
+# Owner 23 Dec 03:26 MY: move today's 7 AM Empire Maps Short to 5 AM. Only changes publishAt of a video that is still
+# private AND scheduled; refuses anything already public. Never changes privacy.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        required: true
+      publish_at:
+        description: new publish time ISO UTC, e.g. 2026-12-22T21:00:00Z
+        required: true
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VID: ${{ inputs.video_id }}
+          AT: ${{ inputs.publish_at }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+          d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+               "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+          tok = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", d)))["access_token"]
+          H = {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}
+          v = json.load(urllib.request.urlopen(urllib.request.Request(
+              "https://www.googleapis.com/youtube/v3/videos?part=status,snippet&id=" + os.environ["VID"], headers=H)))["items"][0]
+          st = v["status"]; print(v["snippet"]["title"], st.get("privacyStatus"), st.get("publishAt"))
+          if st.get("privacyStatus") != "private" or not st.get("publishAt"):
+              sys.exit("REFUSING: video is not a private scheduled video")
+          st["publishAt"] = os.environ["AT"]
+          body = json.dumps({"id": v["id"], "status": {k: st[k] for k in ("privacyStatus", "publishAt", "selfDeclaredMadeForKids", "embeddable", "license", "publicStatsViewable") if k in st}}).encode()
+          r = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=status", body, H, method="PUT")))
+          print("now:", r["status"].get("privacyStatus"), r["status"].get("publishAt"))
+          PY
