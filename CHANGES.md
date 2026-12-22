@@ -1,5 +1,25 @@
 # Changes
 
+## 2026-12-22 (19:30 MY) Growth task: multi-country TRUE SIZE spec moved to the front (no code change)
+- Numbers (stats 11:12 UTC): 94,377 views (+2,200 in a day, was +3,323), 121 subs (log said 66 yesterday). TRUE SIZE
+  Part 1 915 / 72 h, Part 2 796 / 48 h, but Part 3 "Is Algeria Bigger Than Greenland?" only 79 at 24 h (Parts 1-2 had ~800
+  at 24 h). Peak Empires 12 968 / 56 h, 13 673 / 32 h, 14 28 / 8 h (13 had 344 at 8 h). Versus: Austria-Prussia 892 / 36 h,
+  British-French 822 / 60 h. Napoleon comedy 793. Rise fillers stay weak: Roman 219 / 43 h, Ottoman 130 / 19 h, Aksum 12 / 12 h.
+- Trend research (YouTube search, Shorts since 15 Dec, by views): "How Many Countries Fit in the Pacific? (True Size)" 3.41M,
+  "...in the Atlantic?" 1.18M, "Canada Can Fit 6 European Countries Inside It!" 761K, "5 Countries That Can Fit Inside the
+  USA!" 511K, "Afghanistan vs Mexico: Who Is Bigger?" 443K, "...Inside Asia?" 393K, "...Inside Algeria?" 307K. The winning
+  pattern this week is MANY countries against one, not one pair.
+- New spec truesize/queue/004z_true_size_eu1.json (sorts before 005, so it is tomorrow's Part 5): "Is India Bigger Than 6
+  European Countries Combined?" - France (in Europe) + Germany + Italy + UK + Poland + Ukraine (2.37M km2) dragged onto India
+  (3.29M); Mexico (1.96M) onto France+Germany+Italy+UK+Poland (1.77M); Colombia (1.14M) onto France+Germany+UK (1.15M, almost
+  the same); Greenland (2.17M) onto the six (2.37M). Uses make.py's existing list support for "a"/"b" (no code change).
+  Areas: Wikipedia list of countries by area and the CIA Factbook ranking (mirror): France metro 551,500, Germany 357,581
+  (CIA 357,022), Italy 302,068 (CIA 301,340), UK 244,376 (CIA 243,610), Poland 312,685, Ukraine 603,550, India 3,287,263,
+  Mexico 1,964,375, Colombia 1,138,910, Greenland 2,166,086; every result holds with both sets. Spain left out (its shape
+  carries the Canary Islands). All 4 stills rendered offline and checked. Queue 005-008 renumbered to Parts 6-9.
+- Next: judge Part 4 (Brazil vs USA) and eu1 at 24 h; if the group format wins, more group specs. Owner question still open:
+  TRUE SIZE 2 a day.
+
 ## 2026-12-21 (19:45 MY) Growth task: TRUE SIZE 008 and comedy 005 queued (no code change)
 - Numbers (stats 11:11 UTC): 92,177 views (+3,323 in a day, was +4,596), 66 subs (+0). TRUE SIZE Part 1 866 at 48 h,
   Part 2 797 at 24 h (Part 1 was 844 at 24 h): steady ~800 at 24 h, as good as the best Peak Empires / versus Shorts
