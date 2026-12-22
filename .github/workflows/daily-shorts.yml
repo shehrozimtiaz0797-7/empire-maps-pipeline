@@ -66,7 +66,9 @@ jobs:
       # 08:50 run -> 05:00 next day (21:00 UTC: the best recent slot, Finland 535 / Malaysia 286 / Ottoman-Spain 1,081 at 21:00 UTC),
       # 12:50 run (TRUE SIZE from 18 Dec) goes public at once, ~05:10 UTC (late Nov at ~05:00 UTC: 486-879 views).
       # owner 18 Dec 18:23 MY: "timing 7am, 11am, 7pm, 12am kar do malysia time"
-      PUBLISH_SHIFT: "02=07:00,08=11:00,12=19:00,22=00:00"
+      # owner 23 Dec 03:17 MY (Studio "When your viewers are on YouTube", last 28 days): busiest 00:00-02:00 MY, good 21:00-06:00,
+      # weakest 13:00-20:00. "record ke hisab sy sabse zada wala jo hai wo set karo" -> public at 9 PM, 11 PM, 1 AM, 5 AM MY.
+      PUBLISH_SHIFT: "02=05:00,08=21:00,12=23:00,22=01:00"
       YT_CATEGORY: "27"
       GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_TTS_MODEL: gemini-3.8-flash-tts
