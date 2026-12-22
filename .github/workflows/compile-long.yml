@@ -29,10 +29,10 @@ jobs:
   make:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 1   # owner 23 Dec: one by one, videos close to their upload time go first
       matrix:
         group: ${{ fromJSON(needs.plan.outputs.groups) }}
     env:
