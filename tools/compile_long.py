@@ -78,30 +78,14 @@ sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{out}/pa
    f"{out}/long.mp4")
 total = dur(f"{out}/long.mp4")
 
-# ---- thumbnail 1280x720: three map frames side by side + big title
-th = Image.new("RGB", (1280, 720), (10, 10, 16))
-picks = [clips[k] for k in (0, len(clips) // 2, len(clips) - 1)]
-for k, c in enumerate(picks):
+# ---- thumbnail 1280x720: three map frames side by side + big title (tools/thumb_long.py)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from thumb_long import make_thumb
+ims = []
+for k, c in enumerate([clips[k] for k in (0, len(clips) // 2, len(clips) - 1)]):
     frame(c["file"], dur(c["file"]) * 0.62, f"{out}/t{k}.png")
-    im = Image.open(f"{out}/t{k}.png").convert("RGB")
-    w = 1280 // 3
-    big = int(w * 1.3)  # zoom in a little so the Short's own title band at the top is cut off
-    im = im.resize((big, int(im.height * big / im.width)))
-    y0 = min(int(im.height * 0.2), im.height - 720)
-    th.paste(im.crop(((big - w) // 2, y0, (big - w) // 2 + w, y0 + 720)), (k * w, 0))
-shade = Image.new("RGBA", (1280, 720), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
-for y in range(720):
-    a = int(200 * max(0, 1 - y / 330)) if y < 330 else int(150 * max(0, (y - 520) / 200))
-    sd.line([(0, y), (1280, y)], fill=(0, 0, 0, a))
-th = Image.alpha_composite(th.convert("RGBA"), shade).convert("RGB")
-d = ImageDraw.Draw(th)
-lines = G["thumb"]
-for k, (txt, col) in enumerate(zip(lines, [(255, 255, 255), (255, 205, 60)])):
-    f = F(104 if k == 0 else 92)
-    while d.textlength(txt, font=f) > 1220:
-        f = F(f.size - 4)
-    d.text((640, 95 + k * 115), txt, font=f, fill=col, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
-th.save(f"{out}/thumb.jpg", quality=90)
+    ims.append(Image.open(f"{out}/t{k}.png"))
+make_thumb(ims, G["thumb"], f"{out}/thumb.jpg")
 
 
 def ts(x):
