@@ -1,0 +1,94 @@
+name: Empire Maps long compilation (old map Shorts joined, no upload)
+
+# Owner 23 Dec 2026: "old shorts ko mila kar videos bana lo, thumbnails b laga dyna sab par".
+# Re-renders the map Shorts of each group (free Microsoft voice, so the daily Shorts keep their Gemini voice limit),
+# joins them into one 16:9 video with chapters, makes a thumbnail. Uploading is a separate step (publish-long.yml).
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: comma list of group ids from tools/compilations.json (empty = all)
+        default: ''
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.g.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: g
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          want = [x.strip() for x in "${{ inputs.groups }}".split(",") if x.strip()]
+          ids = [g["id"] for g in json.load(open("tools/compilations.json"))]
+          print("groups=" + json.dumps([i for i in ids if not want or i in want]))
+          PY
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: ${{ fromJSON(needs.plan.outputs.groups) }}
+    env:
+      TZ: Asia/Kuala_Lumpur
+      FFMPEG_PATH: ffmpeg
+      PYTHON: python
+      VOICE_ENGINE: edge
+      EDGE_VOICE: en-US-ChristopherNeural
+      KEEP_DAYS: "30"
+      GEMINI_TEXT_MODEL: gemini-3.8-flash
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install tools
+        run: |
+          for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow numpy edge-tts
+      - name: Keep the border maps between runs
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: borders-v1
+      - name: Render the Shorts of this group (no upload)
+        run: |
+          mkdir -p work fonts logs
+          curl -sSL -o fonts/Poppins-ExtraBold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-ExtraBold.ttf
+          n=0
+          for T in $(python3 -c "import json;print(' '.join(next(g for g in json.load(open('tools/compilations.json')) if g['id']=='${{ matrix.group }}')['topics']))"); do
+            n=$((n+1)); D=work/$(printf %02d $n)
+            if node make-video.js --topic "$T" --no-upload > logs/$T.log 2>&1; then
+              F=$(ls -td output/*/ | head -1)
+              mkdir -p $D && cp "$F/final.mp4" "$F/script.json" $D/ && echo "ok $T" && tail -2 logs/$T.log
+            else
+              echo "FAILED $T"; tail -15 logs/$T.log
+            fi
+          done
+      - name: Join into one long video + thumbnail
+        run: python tools/compile_long.py "${{ matrix.group }}" work out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: long-${{ matrix.group }}
+          path: |
+            out/long.mp4
+            out/thumb.jpg
+            out/meta.json
+          retention-days: 10
+      - name: Save the thumbnail + text for checking (branch comp/<group>)
+        run: |
+          mkdir -p pub && cp out/thumb.jpg out/meta.json pub/
+          ffmpeg -v error -y -i out/long.mp4 -vf "fps=1/30,scale=480:-2,tile=4x4" -frames:v 1 pub/sheet.jpg || true
+          cd pub && git init -q -b "comp/${{ matrix.group }}" && git config user.name "empire-maps-bot" && git config user.email "empire-maps-bot@users.noreply.github.com"
+          git add -A && git commit -qm "compilation ${{ matrix.group }}" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "comp/${{ matrix.group }}"
