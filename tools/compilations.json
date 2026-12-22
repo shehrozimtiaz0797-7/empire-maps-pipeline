@@ -8,15 +8,18 @@
    "ottoman",
    "persia",
    "alexander",
-   "spanish"
+   "spanish",
+   "china",
+   "inca",
+   "russian"
   ],
-  "title": "The 7 Greatest Empires in History, Animated on the Map 🗺️",
+  "title": "The 10 Greatest Empires in History, Animated on the Map 🗺️",
   "tagline": "Rome, the Mongols, Britain, the Ottomans and more",
   "thumb": [
-   "THE 7 GREATEST",
+   "THE 10 GREATEST",
    "EMPIRES EVER"
   ],
-  "desc": "Seven of the biggest empires the world has ever seen, from Rome to the British Empire, animated year by year on the map.",
+  "desc": "Ten of the biggest empires the world has ever seen, from Rome and the Mongols to the British Empire, animated year by year on the map.",
   "tags": [
    "empire maps",
    "history",
@@ -35,9 +38,14 @@
    "abbasid",
    "fatimid",
    "seljuk",
+   "samanid",
+   "almoravid",
+   "mamluk",
+   "delhi",
    "safavid",
    "mughal",
-   "mamluk"
+   "bengal",
+   "durrani"
   ],
   "title": "The Rise of the Islamic Empires, Animated on the Map 🗺️",
   "tagline": "From the Caliphates to the Mughals",
@@ -45,7 +53,7 @@
    "ISLAMIC EMPIRES",
    "ON THE MAP"
   ],
-  "desc": "How the great Islamic empires grew, from the first Caliphates to the Abbasids, Seljuks, Safavids and Mughals.",
+  "desc": "How the great Islamic empires grew, from the first Caliphates to the Abbasids, Fatimids, Seljuks, Mamluks, Safavids and Mughals.",
   "tags": [
    "empire maps",
    "history",
@@ -60,13 +68,17 @@
  {
   "id": "asia",
   "topics": [
-   "qing",
-   "japan",
-   "khmer",
    "maurya",
    "chola",
+   "srivijaya",
+   "khmer",
+   "vijayanagara",
    "timurid",
-   "srivijaya"
+   "siam",
+   "maratha",
+   "qing",
+   "japan",
+   "india"
   ],
   "title": "The Great Empires of Asia, Animated on the Map 🗺️",
   "tagline": "China, Japan, India and Southeast Asia",
@@ -89,21 +101,24 @@
  {
   "id": "africa",
   "topics": [
+   "egypt_ancient",
+   "hittite",
+   "assyria",
+   "carthage",
+   "axum",
+   "ghana_empire",
    "mali",
    "songhai",
-   "ghana_empire",
-   "axum",
-   "egypt_ancient",
-   "carthage",
-   "ethiopia"
+   "ethiopia",
+   "saudi"
   ],
-  "title": "Africa's Forgotten Empires, Animated on the Map 🗺️",
-  "tagline": "Mali, Songhai, Aksum, Egypt and more",
+  "title": "Forgotten Empires of Africa and the Ancient World 🗺️",
+  "tagline": "Egypt, Assyria, Carthage, Mali, Songhai and more",
   "thumb": [
-   "AFRICA'S LOST",
+   "FORGOTTEN",
    "EMPIRES"
   ],
-  "desc": "The great empires of Africa most people never learn about: Mali, Songhai, Ghana, Aksum, Ancient Egypt, Carthage and Ethiopia.",
+  "desc": "Empires most people never learn about: Ancient Egypt, the Hittites, Assyria, Carthage, Aksum, Ghana, Mali, Songhai, Ethiopia and the Saudi state, animated on the map.",
   "tags": [
    "empire maps",
    "history",
@@ -122,17 +137,20 @@
    "dutch",
    "french",
    "belgian",
-   "russian",
+   "swedish",
    "usa",
-   "swedish"
+   "brazil",
+   "chile",
+   "italy",
+   "germany"
   ],
-  "title": "How 7 Countries Built Empires Across the World 🗺️",
-  "tagline": "Portugal, the Dutch, France, Russia and more",
+  "title": "How 10 Countries Built Their Borders, Animated on the Map 🗺️",
+  "tagline": "Portugal, the Dutch, France, the USA, Germany and more",
   "thumb": [
-   "EMPIRES ACROSS",
-   "THE WORLD"
+   "HOW COUNTRIES",
+   "GOT THEIR BORDERS"
   ],
-  "desc": "How Portugal, the Netherlands, France, Belgium, Russia, the USA and Sweden spread their borders across the world, on the map.",
+  "desc": "How Portugal, the Netherlands, France, Belgium, Sweden, the USA, Brazil, Chile, Italy and Germany grew and shrank on the map.",
   "tags": [
    "empire maps",
    "history",
@@ -147,13 +165,16 @@
  {
   "id": "europe",
   "topics": [
+   "carolingian",
    "holy_roman",
    "byzantine",
-   "austria",
-   "poland",
+   "byz_ott",
+   "kievan_rus",
+   "khazar",
+   "golden_horde",
    "venice",
-   "carolingian",
-   "kievan_rus"
+   "poland",
+   "austria"
   ],
   "title": "Europe's Lost Empires, Animated on the Map 🗺️",
   "tagline": "Byzantium, the Holy Roman Empire, Venice and more",
@@ -161,7 +182,7 @@
    "EUROPE'S LOST",
    "EMPIRES"
   ],
-  "desc": "Empires that once ruled Europe and then vanished: the Holy Roman Empire, Byzantium, Austria, Poland-Lithuania, Venice, the Carolingians and Kievan Rus.",
+  "desc": "Empires that once ruled Europe and then vanished: the Carolingians, the Holy Roman Empire, Byzantium, Kievan Rus, the Khazars, the Golden Horde, Venice, Poland-Lithuania and Habsburg Austria.",
   "tags": [
    "empire maps",
    "history",
