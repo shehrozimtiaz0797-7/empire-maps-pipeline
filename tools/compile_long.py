@@ -85,8 +85,10 @@ for k, c in enumerate(picks):
     frame(c["file"], dur(c["file"]) * 0.62, f"{out}/t{k}.png")
     im = Image.open(f"{out}/t{k}.png").convert("RGB")
     w = 1280 // 3
-    im = im.resize((w, int(im.height * w / im.width)))
-    th.paste(im.crop((0, (im.height - 720) // 2, w, (im.height - 720) // 2 + 720)), (k * w, 0))
+    big = int(w * 1.3)  # zoom in a little so the Short's own title band at the top is cut off
+    im = im.resize((big, int(im.height * big / im.width)))
+    y0 = min(int(im.height * 0.2), im.height - 720)
+    th.paste(im.crop(((big - w) // 2, y0, (big - w) // 2 + w, y0 + 720)), (k * w, 0))
 shade = Image.new("RGBA", (1280, 720), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
 for y in range(720):
     a = int(200 * max(0, 1 - y / 330)) if y < 330 else int(150 * max(0, (y - 520) / 200))
@@ -114,3 +116,5 @@ desc = (f"{G['desc']}\n\n" + "\n".join(f"{ts(a)} {n}" for a, n in chapters) +
 json.dump({"title": G["title"][:100], "description": desc, "tags": G["tags"], "duration": round(total, 1),
            "chapters": chapters}, open(f"{out}/meta.json", "w"), indent=1, ensure_ascii=False)
 print("long video", round(total, 1), "s,", len(clips), "maps")
+if total < 300:
+    print("WARNING: shorter than 5 minutes")
