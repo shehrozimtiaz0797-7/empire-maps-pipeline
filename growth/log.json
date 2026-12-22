@@ -341,5 +341,64 @@
       "hwriter: 2 of 4 stories from HOT themes (home / family double / phone / door) + 5 trend themes"
     ],
     "judge_on": "2026-12-22 (Parts 15-18, family-double vs other themes)"
+  },
+  {
+    "date": "2026-12-22",
+    "time_utc": "11:25",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 121,
+      "subs_yday": 66,
+      "total_views": 94377,
+      "total_views_yday": 92177,
+      "views_day": 2200,
+      "views_now": {
+        "truesize_1_72h": 915,
+        "truesize_2_48h": 796,
+        "truesize_3_24h": 79,
+        "truesize_4_0h": 0,
+        "comedy_napoleon_67h": 793,
+        "vs_austria_prussia_36h": 892,
+        "vs_british_french_60h": 822,
+        "big_12_56h": 968,
+        "big_13_32h": 673,
+        "big_14_8h": 28,
+        "roman_rise_43h": 219,
+        "ottoman_rise_19h": 130,
+        "aksum_rise_12h": 12
+      }
+    },
+    "decision": [
+      "TRUE SIZE 3 flopped at 24 h (79) while 1-2 held ~800: trend this week is many-countries-vs-one ('How many countries fit', 300K-3.4M) -> group spec eu1 (India vs 6 European countries) moved to the front as Part 5, 005-008 renumbered",
+      "comedy 003 Constantinople tonight; 004/005 unused after it",
+      "rise fillers weak (12-219): next test is replacing them"
+    ],
+    "judge_on": "2026-12-23 (TRUE SIZE 4 at 24 h, Peak Empires 14 at 32 h, comedy 003 at 24 h); 2026-12-24 (eu1 at 24 h)"
+  },
+  {
+    "date": "2026-12-22",
+    "time_utc": "11:25",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 10,
+      "subs_yday": 6,
+      "channel_views": 6749,
+      "channel_views_yday": 4687,
+      "views_day": 2062,
+      "views_now": {
+        "part14_mom_cooking_32h": 735,
+        "part15_mom_kitchen_22h": 642,
+        "part16_mom_window_12h": 620,
+        "part13_hotel_34h": 440,
+        "part17_holding_hands_10h": 210,
+        "part18_neighbor_8h": 211
+      }
+    },
+    "decision": [
+      "no scheduled nlh-daily run today again -> dispatched by hand 11:14 UTC (Parts 19-22)",
+      "hwriter: 4 trend themes (2 Mom doubles into HOT)",
+      "Christmas week 23-26 Dec: 1 of 4 stories is a Christmas story"
+    ],
+    "judge_on": "2026-12-23 (Parts 19-22, Mom-double vs other)"
   }
 ]
