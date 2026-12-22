@@ -64,8 +64,38 @@ const STYLE = [
   '#### TRANSCRIPT',
 ].join('\n');
 
+// 23 Dec (owner: Empire long compilations): VOICE_ENGINE=edge uses the free Microsoft voice (edge-tts), line by line,
+// so the long-video renders never touch the Gemini TTS daily limit that the daily Shorts need.
+async function edgeVoice(script, dir) {
+  const v = env('EDGE_VOICE', 'en-US-ChristopherNeural'), rate = env('EDGE_RATE', '+4%');
+  const parts = [], segs = []; let t = 0; const gap = 0.35;
+  for (let i = 0; i < script.lines.length; i++) {
+    const text = script.lines[i].replace(/\*/g, '').trim();
+    const mp3 = path.join(dir, `line${i}.mp3`), wav = path.join(dir, `line${i}.wav`);
+    await withRetry('Edge voice', () => run('edge-tts', ['--voice', v, `--rate=${rate}`, '--text', text, '--write-media', mp3]), { tries: 4, waitMs: 8000, log });
+    await run(FFMPEG(), ['-y', '-loglevel', 'error', '-i', mp3, '-af', TRIM, '-ar', '48000', '-ac', '1', wav]);
+    const d = await duration(wav);
+    segs.push({ start: t, end: t + d }); t += d + gap; parts.push(wav);
+  }
+  const list = path.join(dir, 'lines.txt');
+  const sil = path.join(dir, 'gap.wav');
+  await run(FFMPEG(), ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', `anullsrc=r=48000:cl=mono`, '-t', String(gap), sil]);
+  fs.writeFileSync(list, parts.map((p, i) => `file '${p}'` + (i < parts.length - 1 ? `\nfile '${sil}'` : '')).join('\n') + '\n');
+  const raw = path.join(dir, 'voice_raw.wav'), wav = path.join(dir, 'voice.wav');
+  await run(FFMPEG(), ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', raw]);
+  await run(FFMPEG(), ['-y', '-loglevel', 'error', '-i', raw, '-af',
+    'highpass=f=70,equalizer=f=120:t=q:w=1:g=3,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=0.12:ratio=3:attack=5:release=90,loudnorm=I=-15:TP=-1.5',
+    '-ar', '48000', wav]);
+  const dur = await duration(wav);
+  log(`Voice ready (edge ${v}, ${dur.toFixed(1)}s, ${segs.length} lines)`);
+  return { file: wav, dur, segments: segs };
+}
+
 let turn = 0;
 async function makeVoice(script, dir, n) {
+  if (env('VOICE_ENGINE', '') === 'edge') {
+    try { return await edgeVoice(script, dir); } catch (e) { log(`Edge voice failed: ${String(e.message).slice(0, 200)}`); return null; }
+  }
   if (!env('GEMINI_API_KEY') || env('VOICE', 'on') === 'off') return null;
   const voices = env('GEMINI_TTS_VOICE', 'Charon,Orus').split(',').map(s => s.trim()).filter(Boolean);
   const voice = voices[(n + turn++) % voices.length];
