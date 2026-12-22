@@ -286,5 +286,50 @@
     "channel": "empire-maps",
     "idea": "none today",
     "status": "skip"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "'How Many Countries Fit in/Inside X? (True Size)' Shorts: Pacific 3.41M, Atlantic 1.18M, Titan 554K, Asia 393K, Algeria 307K; 'Canada Can Fit 6 European Countries' 761K; '5 Countries That Can Fit Inside the USA' 511K",
+    "source": "YouTube search, Shorts since 15 Dec, by views",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "TRUE SIZE with country groups: India vs 6 European countries combined (eu1)",
+    "status": "queued as next TRUE SIZE (23 Dec, 7 PM MY)"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "Indian history map Shorts: 'What If Shivaji Maharaj Returned...' 1.35M, 'Maratha vs Mughal Empire' 623K, '5 Greatest Indian Warrior Kings' 1.10M; 'Top 4 Biggest Empires in Real History' 562K; Dutch Empire countryball 508K",
+    "source": "YouTube search",
+    "region": "India, global",
+    "channel": "empire-maps",
+    "idea": "Maratha vs Mughal peak-borders versus (needs both polities checked in historical-basemaps first)",
+    "status": "idea, check data next run"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "Viral geography: 'If your flag has GREEN it disappears' 1.58M, 'What If Brazil Moved to India?' 1.16M, 'Chile reached Russia...' 964K",
+    "source": "YouTube search",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "moving-a-country already = TRUE SIZE engine; Chile/Brazil moves can go into later group specs",
+    "status": "idea"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "Horror POV: 'Your Mom Only Moves When You Blink' 5K, Hindi '2 AM Mummy at door and on phone' 3.3K/1 day, 'same man in every photo' 3.9K, 'entire classroom freezes except you' 32K, '6 Rules to Survive Krampus' 37K (Christmas)",
+    "source": "YouTube search",
+    "region": "US, India",
+    "channel": "nobody-leaves",
+    "idea": "4 themes + Christmas story 23-26 Dec in hwriter.py",
+    "status": "done"
+  },
+  {
+    "date": "2026-12-22",
+    "trend": "Google Trends / news: year-end 'Year in Search 2026' lists (World Cup, GTA VI, Dolly Parton, Bad Bunny); no country-in-the-news story a map Short can use honestly",
+    "source": "web search",
+    "region": "US, UK, global",
+    "channel": "both",
+    "idea": "none",
+    "status": "skip"
   }
 ]
