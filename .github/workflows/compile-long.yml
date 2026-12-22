@@ -42,7 +42,6 @@ jobs:
       VOICE_ENGINE: edge
       EDGE_VOICE: en-US-ChristopherNeural
       KEEP_DAYS: "30"
-      GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
     steps:
