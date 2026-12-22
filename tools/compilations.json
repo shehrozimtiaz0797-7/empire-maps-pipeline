@@ -45,7 +45,9 @@
    "safavid",
    "mughal",
    "bengal",
-   "durrani"
+   "durrani",
+   "ottoman",
+   "golden_horde"
   ],
   "title": "The Rise of the Islamic Empires, Animated on the Map 🗺️",
   "tagline": "From the Caliphates to the Mughals",
@@ -171,7 +173,6 @@
    "byz_ott",
    "kievan_rus",
    "khazar",
-   "golden_horde",
    "venice",
    "poland",
    "austria"
@@ -182,7 +183,7 @@
    "EUROPE'S LOST",
    "EMPIRES"
   ],
-  "desc": "Empires that once ruled Europe and then vanished: the Carolingians, the Holy Roman Empire, Byzantium, Kievan Rus, the Khazars, the Golden Horde, Venice, Poland-Lithuania and Habsburg Austria.",
+  "desc": "Empires that once ruled Europe and then vanished: the Carolingians, the Holy Roman Empire, Byzantium, Kievan Rus, the Khazars, Venice, Poland-Lithuania and Habsburg Austria.",
   "tags": [
    "empire maps",
    "history",
