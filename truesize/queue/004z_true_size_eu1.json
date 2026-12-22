@@ -1,0 +1,141 @@
+{
+ "id": "truesize_eu1",
+ "title": "Is India Bigger Than 6 European Countries Combined? 🌍 (True Size Part 5) #shorts",
+ "description": "On the Mercator map, Europe looks huge and the tropics look small. Here are the real sizes.\n\nAreas: India 3.29M km²; France (in Europe) 551,500 + Germany 357,581 + Italy 302,068 + United Kingdom 244,376 + Poland 312,685 + Ukraine 603,550 = 2.37M km²; Mexico 1.96M km²; Colombia 1.14M km²; Greenland 2.17M km². Sources: UN / Wikipedia list of countries by area, CIA World Factbook.\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "india vs europe",
+  "india size",
+  "mexico vs europe",
+  "how many countries fit",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "part_label": "PART 5",
+ "voice": "en-US-ChristopherNeural",
+ "intro": "Part five. Europe against the world.",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "items": [
+  {
+   "a": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "a_label": "6 COUNTRIES",
+   "a_area": "2.37M km²",
+   "b": "India",
+   "b_label": "INDIA",
+   "b_area": "3.29M km²",
+   "to": [
+    79.0,
+    23.0
+   ],
+   "view": [
+    41.0,
+    38.0,
+    2.8
+   ],
+   "result": "INDIA IS BIGGER",
+   "lines": [
+    "France, Germany, Italy, the UK, Poland and Ukraine look huge next to India.",
+    "Drag all six of them onto India.",
+    "India is still bigger than all six together."
+   ]
+  },
+  {
+   "a": "Mexico",
+   "a_label": "MEXICO",
+   "a_area": "1.96M km²",
+   "b": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland"
+   ],
+   "b_label": "5 COUNTRIES",
+   "b_area": "1.77M km²",
+   "to": [
+    10.0,
+    49.0
+   ],
+   "view": [
+    -46.0,
+    38.0,
+    2.4
+   ],
+   "result": "MEXICO IS BIGGER",
+   "lines": [
+    "Mexico looks smaller than western Europe.",
+    "Move Mexico up to Europe.",
+    "It is bigger than France, Germany, Italy, the UK and Poland combined."
+   ]
+  },
+  {
+   "a": "Colombia",
+   "a_label": "COLOMBIA",
+   "a_area": "1.14M km²",
+   "b": [
+    "France",
+    "Germany",
+    "United Kingdom"
+   ],
+   "b_label": "3 COUNTRIES",
+   "b_area": "1.15M km²",
+   "to": [
+    3.0,
+    50.0
+   ],
+   "view": [
+    -35.0,
+    32.0,
+    2.9
+   ],
+   "result": "ALMOST THE SAME",
+   "lines": [
+    "Colombia looks tiny on the map.",
+    "Bring it up to France, Germany and the UK.",
+    "It is almost as big as all three together."
+   ]
+  },
+  {
+   "a": "Greenland",
+   "a_label": "GREENLAND",
+   "a_area": "2.17M km²",
+   "b": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "b_label": "6 COUNTRIES",
+   "b_area": "2.37M km²",
+   "to": [
+    16.0,
+    50.0
+   ],
+   "view": [
+    -15.0,
+    66.0,
+    2.7
+   ],
+   "result": "GREENLAND IS SMALLER",
+   "lines": [
+    "Greenland looks bigger than half of Europe.",
+    "Pull Greenland down onto these six countries.",
+    "It is smaller than the six of them together."
+   ]
+  }
+ ]
+}
