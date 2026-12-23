@@ -1,5 +1,22 @@
 # Changes
 
+## 2026-12-23 (19:40 MY) Growth task: TRUE SIZE group spec eu2 to the front (no code change)
+- Numbers (stats 11:12 UTC): 94,971 views (+594 in a day, was +2,200), 191 subs (121 yesterday). Channel-wide drop: every
+  Short public after 21 Dec 03:00 UTC sits at 25-260 (TRUE SIZE 3 Algeria 90 / 48 h, TRUE SIZE 4 Brazil-USA 50 / 24 h, Peak
+  Empires 14 122 / 32 h, Ottomans-Byzantium comedy 41 / 19 h, Ottoman rise 259, Aksum 25, Mongol long 67 / 14 h), while the
+  Shorts from 19-21 Dec hold 720-970. It hits every format at once, so it is not one format failing.
+- Trend research (YouTube search, Shorts since 16 Dec, by views): "How Many Countries Fit in the Atlantic? (True Size)" 1.24M,
+  "How many COUNTRIES fit in CHINA?" 992K, "...Inside the Soviet Union?" 860K, "Canada Can Fit 6 European Countries Inside
+  It!" 766K, "...Inside Russia?" 507K, "Can Africa Hold China, the USA and Canada?" 498K. Group-vs-one keeps winning.
+- New spec truesize/queue/004zz_true_size_eu2.json (sorts after eu1, so it is tomorrow's Part 6): "Russia Is 7 Times Bigger
+  Than These 6 European Countries!" - the eu1 group (France in Europe + Germany + Italy + UK + Poland + Ukraine, 2.37M km2,
+  checked 22 Dec with 2 sources) dropped onto Australia 7.69M (3.2x; CIA 7.74M = 3.3x), Brazil 8.51M (3.6x), Canada 9.98M
+  (4.2x), Russia 17.1M (7.2x). Those 4 areas are the ones already checked for Parts 1-4 / 7-8. Every ratio holds with both
+  sources. Views set so Europe and the target are on screen at the start; all 8 stills rendered offline and checked.
+  Queue 005-008 renumbered to Parts 7-10 (title, part_label, intro).
+- Next: judge eu1 (Part 5) at 24 h tomorrow; write comedy 006 (only 004/005 left). Owner questions still open: TRUE SIZE 2 a
+  day; the sudden sub jump with almost no views.
+
 ## 2026-12-22 (19:30 MY) Growth task: multi-country TRUE SIZE spec moved to the front (no code change)
 - Numbers (stats 11:12 UTC): 94,377 views (+2,200 in a day, was +3,323), 121 subs (log said 66 yesterday). TRUE SIZE
   Part 1 915 / 72 h, Part 2 796 / 48 h, but Part 3 "Is Algeria Bigger Than Greenland?" only 79 at 24 h (Parts 1-2 had ~800

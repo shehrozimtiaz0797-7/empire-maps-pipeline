@@ -400,5 +400,61 @@
       "Christmas week 23-26 Dec: 1 of 4 stories is a Christmas story"
     ],
     "judge_on": "2026-12-23 (Parts 19-22, Mom-double vs other)"
+  },
+  {
+    "date": "2026-12-23",
+    "time_utc": "11:40",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 191,
+      "subs_yday": 121,
+      "total_views": 94971,
+      "total_views_yday": 94377,
+      "views_day": 594,
+      "views_now": {
+        "truesize_4_brazil_usa_24h": 50,
+        "truesize_3_algeria_48h": 90,
+        "truesize_2_72h": 798,
+        "peak_empires_14_32h": 122,
+        "peak_empires_13_56h": 721,
+        "comedy_003_constantinople_19h": 41,
+        "mongol_long_14h": 67,
+        "ottoman_rise_43h": 259,
+        "aksum_rise_36h": 25,
+        "vs_austria_prussia_60h": 913
+      }
+    },
+    "decision": [
+      "channel-wide drop since 21 Dec: every Short after 21 Dec 03:00 UTC is 25-260 (before ~800); not one format",
+      "TRUE SIZE single pairs Part 3/4 flopped (90/50) -> trend-backed group spec eu2 (Russia/Canada/Brazil/Australia vs the 6-country group) moved to the front as Part 6; 005-008 renumbered to Parts 7-10",
+      "comedy 003 41 at 19 h (Napoleon 793): weak again; 004 Thu, 005 Sat queued; 006 needed tomorrow"
+    ],
+    "judge_on": "2026-12-24 (eu1 Part 5 at 24 h, Peak Empires 15, comedy 003 at 48 h); 2026-12-25 (eu2 Part 6 at 24 h)"
+  },
+  {
+    "date": "2026-12-23",
+    "time_utc": "11:40",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 10,
+      "subs_yday": 10,
+      "channel_views": 8778,
+      "channel_views_yday": 6749,
+      "views_day": 2029,
+      "views_now": {
+        "part19_brother_22h": 317,
+        "part20_photo_mom_12h": 327,
+        "part21_mom_door_10h": 239,
+        "part22_mom_blink_8h": 78,
+        "part14_mom_cooking_56h": 944,
+        "part15_kitchen_46h": 680,
+        "part16_window_36h": 628
+      }
+    },
+    "decision": [
+      "no nlh-daily run yet today by 11:14 UTC (yesterday GitHub ran the crons at 12:36+ UTC) -> dispatched by hand 11:14 UTC for Parts 23-26",
+      "hwriter: +4 trend Christmas themes; 24-25 Dec 1 HOT + 2 Christmas + 1 other"
+    ],
+    "judge_on": "2026-12-24 (Parts 23-26, first Christmas story)"
   }
 ]

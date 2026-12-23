@@ -331,5 +331,50 @@
     "channel": "both",
     "idea": "none",
     "status": "skip"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "'How Many Countries Fit Inside X? (True Size)' dominates geography Shorts since 16 Dec: Atlantic 1.24M, 'How many countries fit in China?' 992K, Soviet Union 860K, 'Canada Can Fit 6 European Countries Inside It!' 766K, Antarctica 575K, Russia 507K, 'Can Africa Hold China, the USA and Canada?' 498K",
+    "source": "YouTube search (Shorts since 16 Dec, by views)",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "TRUE SIZE Part 6 'Russia Is 7 Times Bigger Than These 6 European Countries!' (same 6-country group onto Australia, Brazil, Canada, Russia)",
+    "status": "queued 004zz (makes 24 Dec 04:50 UTC)"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "'COUNTRIES REAL SIZE MAP' countryballs 2.70M / 1.07M",
+    "source": "YouTube search",
+    "region": "TR/global",
+    "channel": "empire-maps",
+    "idea": "confirms true-size demand; countryballs characters not used (other creators' style)",
+    "status": "note"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "Christmas horror Shorts: 'Don't get on Santa's nice list' 40K, Krampus survival rules 40K, 'Never show up early to church at Christmas' 30K, 'If your Christmas tree ever moves... don't open the last present' 26K, 'Mom is inside the snowman' 20K (in 1 day)",
+    "source": "YouTube search (Shorts since 16 Dec)",
+    "region": "US/global",
+    "channel": "nobody-leaves",
+    "idea": "4 original Christmas themes in hwriter XMAS; 24-25 Dec 2 of 4 stories Christmas",
+    "status": "done"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "POV family-double still running: Indonesian 'POV ... pendopo hantu jam 12 malam' 1.29M, 'Your Mom Only Moves When You Blink' 5.3K, Hindi 'Raat 2 baje darwaze pe Mummy... aur phone pe bhi' 5.5K",
+    "source": "YouTube search",
+    "region": "ID/IN/US",
+    "channel": "nobody-leaves",
+    "idea": "keep HOT Mom-double themes (already in)",
+    "status": "keep"
+  },
+  {
+    "date": "2026-12-23",
+    "trend": "Google Trends / news: year-end lists and Christmas; no country-in-the-news story usable honestly for a map Short",
+    "source": "web search",
+    "region": "US, UK, IN, PK, ID, BR, PH, TR",
+    "channel": "both",
+    "idea": "none",
+    "status": "skip"
   }
 ]

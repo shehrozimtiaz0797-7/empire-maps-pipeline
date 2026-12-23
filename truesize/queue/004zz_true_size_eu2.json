@@ -1,0 +1,145 @@
+{
+ "id": "truesize_eu2",
+ "title": "Russia Is 7 Times Bigger Than These 6 European Countries! 🌍 (True Size Part 6) #shorts",
+ "description": "On the Mercator map, everything near the poles looks huge. Here is how 6 big European countries really compare with the 4 largest countries they are dragged onto.\n\nAreas: France (in Europe) 551,500 + Germany 357,581 + Italy 302,068 + United Kingdom 244,376 + Poland 312,685 + Ukraine 603,550 = 2.37M km²; Australia 7.69M km² (3.2x); Brazil 8.51M km² (3.6x); Canada 9.98M km² (4.2x); Russia 17.1M km² (7.2x). Sources: UN / Wikipedia list of countries by area, CIA World Factbook.\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "tags": [
+  "true size of countries",
+  "maps",
+  "geography",
+  "mercator projection",
+  "how many countries fit",
+  "russia size",
+  "canada size",
+  "europe vs russia",
+  "world map",
+  "the true size",
+  "geography facts"
+ ],
+ "hook": "THE TRUE SIZE OF COUNTRIES",
+ "part_label": "PART 6",
+ "voice": "en-US-GuyNeural",
+ "intro": "Part six. How many times does this fit?",
+ "outro": "Which one surprised you the most? Tell me in the comments.",
+ "items": [
+  {
+   "a": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "a_label": "6 COUNTRIES",
+   "a_area": "2.37M km²",
+   "b": "Australia",
+   "b_label": "AUSTRALIA",
+   "b_area": "7.69M km²",
+   "to": [
+    134.0,
+    -25.0
+   ],
+   "view": [
+    78.0,
+    14.0,
+    1.35
+   ],
+   "result": "OVER 3 TIMES",
+   "lines": [
+    "France, Germany, Italy, the UK, Poland and Ukraine together.",
+    "Drop all six onto Australia.",
+    "Australia is more than three times bigger."
+   ]
+  },
+  {
+   "a": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "a_label": "6 COUNTRIES",
+   "a_area": "2.37M km²",
+   "b": "Brazil",
+   "b_label": "BRAZIL",
+   "b_area": "8.51M km²",
+   "to": [
+    -53.0,
+    -10.0
+   ],
+   "view": [
+    -15.0,
+    22.0,
+    1.7
+   ],
+   "result": "3.5 TIMES",
+   "lines": [
+    "Now take the same six countries to Brazil.",
+    "Brazil swallows all of them.",
+    "It is three and a half times bigger."
+   ]
+  },
+  {
+   "a": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "a_label": "6 COUNTRIES",
+   "a_area": "2.37M km²",
+   "b": "Canada",
+   "b_label": "CANADA",
+   "b_area": "9.98M km²",
+   "to": [
+    -100.0,
+    58.0
+   ],
+   "view": [
+    -42.0,
+    55.0,
+    1.55
+   ],
+   "result": "OVER 4 TIMES",
+   "lines": [
+    "Canada is next.",
+    "Look how much room is left.",
+    "Canada is more than four times bigger."
+   ]
+  },
+  {
+   "a": [
+    "France",
+    "Germany",
+    "Italy",
+    "United Kingdom",
+    "Poland",
+    "Ukraine"
+   ],
+   "a_label": "6 COUNTRIES",
+   "a_area": "2.37M km²",
+   "b": "Russia",
+   "b_label": "RUSSIA",
+   "b_area": "17.1M km²",
+   "to": [
+    95.0,
+    62.0
+   ],
+   "view": [
+    95.0,
+    62.0,
+    1.5
+   ],
+   "result": "OVER 7 TIMES",
+   "lines": [
+    "And finally, Russia.",
+    "Six of Europe's biggest countries, gone inside it.",
+    "Russia is more than seven times bigger than all six."
+   ]
+  }
+ ]
+}
