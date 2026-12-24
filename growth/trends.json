@@ -376,5 +376,41 @@
     "channel": "both",
     "idea": "none",
     "status": "skip"
+  },
+  {
+    "date": "2026-12-24",
+    "trend": "Google Trends daily RSS (US, UK, IN, PK, ID, BR, PH, TR): Christmas Eve, weather, sports, lotteries, phones (santa tracker PH, frases de feliz natal BR, soğuk TR); no country-in-the-news story usable honestly for a map Short",
+    "source": "trends.google.com/trending/rss",
+    "region": "US, UK, IN, PK, ID, BR, PH, TR",
+    "channel": "both",
+    "idea": "none",
+    "status": "skip"
+  },
+  {
+    "date": "2026-12-24",
+    "trend": "Map Shorts since 17 Dec by views: 'Berapa Negara Asia Tenggara Muat di India?' (Indonesian) 4.72M, 'How many countries fit on the Moon?' 2.11M, 'How Many Countries Fit in the Atlantic? (True Size)' 1.31M, 'What If Brazil Moved to India?' 1.17M, 'How many COUNTRIES fit in CHINA?' 1.12M, '...Inside the Soviet Union? (True Size)' 903K",
+    "source": "YouTube search (empire-maps account, order=viewCount, short)",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "TRUE SIZE: Indonesian audience is the biggest single map-Shorts audience this week -> Indonesia vs Mongolia spec moved to the front (Part 7, 25 Dec)",
+    "status": "used"
+  },
+  {
+    "date": "2026-12-24",
+    "trend": "History map Shorts since 17 Dec: 'They Erased Poland From the Map' (countryballs) 4.12M, '5 Greatest Indian Warrior Kings Battle Royale' 1.54M, 'Maratha Empire vs Mughal Empire: Kaun Jeeta?' 902K, Indonesian 'Gimana Kalau Kekaisaran Kembali dalam SEHARI?' 694K, 'What If Every Empire Came Back for One Day?' 239K, 'Greece vs Egypt... Empires Then vs Now' 173K",
+    "source": "YouTube search",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "comedy 006: Napoleon's return from Elba 1815 (the Napoleon comedy is our best comedy, 793); 'every empire back for one day' = possible future format (needs code); Maratha/Mughal skipped (communal sensitivity)",
+    "status": "used (006) / backlog"
+  },
+  {
+    "date": "2026-12-24",
+    "trend": "Animated horror Shorts since 17 Dec by views: Indonesian 'POV: Kamu Diajak Nabuh di Pendopo Hantu Jam 12 Malam', Hindi bhoot rickshaw, 'Never Look Under His Bed...', 'POV: When the music stops, don't move', 'FLIGHT 66 Part 2', 'If Your Bed Ever Follows You To The Bathroom... GO BACK TO SLEEP', 'Never Let Your Daughter Inside...'; Christmas: 'Christmas ki raat... darwaza mat kholna', 'Follow the rules (Santa)', 'Never Let Him Read Your Name (Krampus)'",
+    "source": "YouTube search (order=viewCount; view counts not read, YouTube quota ran out)",
+    "region": "global",
+    "channel": "nobody-leaves",
+    "idea": "rule-warning titles ('Never...' / 'If your X ever... DON'T...') for 2 of 4 stories (A/B vs POV titles) + 3 original rule themes in HOT",
+    "status": "used"
   }
 ]

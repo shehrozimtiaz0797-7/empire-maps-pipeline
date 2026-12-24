@@ -456,5 +456,64 @@
       "hwriter: +4 trend Christmas themes; 24-25 Dec 1 HOT + 2 Christmas + 1 other"
     ],
     "judge_on": "2026-12-24 (Parts 23-26, first Christmas story)"
+  },
+  {
+    "date": "2026-12-24",
+    "time_utc": "11:45",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 234,
+      "subs_yday": 191,
+      "total_views": 95581,
+      "total_views_yday": 94971,
+      "views_day": 610,
+      "views_now": {
+        "truesize_5_india_vs_6eu_20h": 54,
+        "truesize_4_brazil_usa_48h": 54,
+        "truesize_3_algeria_72h": 91,
+        "peak_empires_15_22h": 61,
+        "peak_empires_14_56h": 151,
+        "peak_empires_13_80h": 720,
+        "comedy_003_ottomans_byzantium_43h": 206,
+        "ottoman_rise_67h": 288,
+        "mongol_long_38h": 130,
+        "khazar_14h": 95,
+        "british_18h": 4
+      }
+    },
+    "decision": [
+      "drop since 21 Dec continues on every format (TRUE SIZE Part 5 group-vs-one 54 at 20 h, Peak Empires 15 61 at 22 h); TRUE SIZE is NOT beating the other formats now -> no 2-a-day suggestion, keep 1 a day",
+      "TRUE SIZE queue: Indonesia vs Mongolia moved to Part 7 (25 Dec), Turkey vs Germany to Part 8 (Indonesian map Shorts are the biggest this week, 4.7M); 4 unused specs remain",
+      "comedy 006 Napoleon returns from Elba 1815 written (Napoleon 1812 = best comedy 793); 004 Mongols-Japan tonight, 005 Sat, 006 next Tue",
+      "Empire Shorts since 23 Dec go public 13:00 / 15:00 UTC (21:00 / 23:00 MY) although PUBLISH_SHIFT says 11:00 / 19:00 MY -> asked the owner, nothing changed"
+    ],
+    "judge_on": "2026-12-25 (TRUE SIZE 6 eu2 at 24 h, comedy 004 at 24 h); 2026-12-26 (TRUE SIZE 7 Indonesia at 24 h)"
+  },
+  {
+    "date": "2026-12-24",
+    "time_utc": "11:45",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 11,
+      "subs_yday": 10,
+      "channel_views": 9786,
+      "channel_views_yday": 8778,
+      "views_day": 1008,
+      "views_now": {
+        "part23_car_forest_22h": 197,
+        "part24_mom_kitchen_12h": 33,
+        "part25_christmas_eve_10h": 64,
+        "part26_basement_8h": 89,
+        "part19_brother_46h": 353,
+        "part20_photo_mom_36h": 303,
+        "part14_mom_cooking_80h": 941
+      }
+    },
+    "decision": [
+      "no nlh-daily schedule fired today (05:07/06:41/08:19/09:47 UTC) -> dispatched by hand 11:15 UTC for Parts 27-30",
+      "views per day halved (+1,008 vs +2,029); new Parts 30-200: hwriter A/B test - stories 1 and 3 get rule-warning titles ('Never...' / 'If your X ever... DON'T...'), 2 and 4 keep POV",
+      "hwriter HOT + 3 original rule themes (closet note, babysitting rules, TV at 3 AM)"
+    ],
+    "judge_on": "2026-12-26 (first rule-title batch, 25 Dec run) vs POV titles at 24 h"
   }
 ]

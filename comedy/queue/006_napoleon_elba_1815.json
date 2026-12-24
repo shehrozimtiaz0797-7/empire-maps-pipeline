@@ -1,0 +1,350 @@
+{
+ "id": "comedy_napoleon_elba_1815",
+ "title": "Napoleon Escaped Exile and Took Paris in 3 Weeks 🏝️😂 #shorts",
+ "description": "Napoleon's comeback, but make it a comedy. Exiled to the island of Elba, Napoleon left on 26 February 1815 and landed at Golfe-Juan on 1 March 1815 with about a thousand men. At Laffrey, south of Grenoble, on 7 March the royal troops sent to stop him went over to him instead. Marshal Ney, who had promised King Louis XVIII to bring Napoleon back in an iron cage, joined him on 14 March. The King left Paris in the night of 19-20 March and Napoleon entered Paris on 20 March 1815. The Hundred Days ended at Waterloo on 18 June 1815.\n\nMap: historical-basemaps (world, 1815 borders). Stickman skit is a joke, the map and dates are real.\n\n#shorts #history #napoleon #elba #hundreddays #maps",
+ "tags": [
+  "napoleon",
+  "napoleon elba",
+  "hundred days",
+  "1815",
+  "napoleon returns",
+  "route napoleon",
+  "marshal ney",
+  "waterloo",
+  "history comedy",
+  "history memes",
+  "map",
+  "shorts"
+ ],
+ "map": {
+  "year": 1815,
+  "bbox": [
+   -2.0,
+   13.0,
+   40.5,
+   50.5
+  ],
+  "empires": [
+   {
+    "name": "France",
+    "color": "#2c5fb3",
+    "label": "FRANCE",
+    "at": [
+     2.4,
+     46.6
+    ]
+   }
+  ]
+ },
+ "cities": {
+  "Elba": [
+   10.33,
+   42.81
+  ],
+  "Golfe-Juan": [
+   7.08,
+   43.57
+  ],
+  "Grenoble": [
+   5.72,
+   45.19
+  ],
+  "Lyon": [
+   4.84,
+   45.76
+  ],
+  "Paris": [
+   2.35,
+   48.86
+  ]
+ },
+ "segments": [
+  {
+   "type": "march",
+   "top": "1 MARCH 1815",
+   "title": [
+    [
+     "NAPOLEON",
+     "#5096f0"
+    ],
+    [
+     " vs ",
+     "#ffffff"
+    ],
+    [
+     "THE KING",
+     "#f0f0f0"
+    ]
+   ],
+   "path": [
+    [
+     10.33,
+     42.81
+    ],
+    [
+     8.9,
+     43.2
+    ],
+    [
+     7.08,
+     43.57
+    ],
+    [
+     6.92,
+     43.66
+    ],
+    [
+     6.24,
+     44.09
+    ],
+    [
+     6.08,
+     44.56
+    ],
+    [
+     5.77,
+     45.03
+    ],
+    [
+     5.72,
+     45.19
+    ]
+   ],
+   "from_city": "Elba",
+   "to_city": "Grenoble",
+   "focus": [
+    7.6,
+    44.1
+   ],
+   "zoom": 2.0,
+   "color": "#5096f0",
+   "stamp": [
+    "ESCAPED FROM ELBA",
+    "LANDS IN FRANCE"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 0.5,
+    "cast": {
+     "napoleon": {
+      "outfit": "casual",
+      "shirt": "#2350a8",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-RyanNeural",
+       "rate": "+8%"
+      },
+      "x": 300
+     },
+     "soldier": {
+      "outfit": "casual",
+      "shirt": "#e8e4d8",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-US-GuyNeural",
+       "rate": "+6%",
+       "pitch": "-4Hz"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "soldier",
+      "say": "Halt! The King sent us to *stop* you.",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "napoleon": {
+        "face": "think"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "Go on then. Shoot your *Emperor.*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close"
+     },
+     {
+      "who": "soldier",
+      "say": "Uh...",
+      "face": "think",
+      "pose": "shrug",
+      "shot": "close",
+      "mark": "sweat",
+      "pause": 0.3
+     },
+     {
+      "who": "soldier",
+      "say": "Long live the *Emperor!*",
+      "face": "happy",
+      "pose": "up",
+      "shot": "medium",
+      "shake": true,
+      "sfx": "boing",
+      "react": {
+       "napoleon": {
+        "face": "happy",
+        "mark": "sparkle"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "Wow. That was *easy.*",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "close",
+      "after_sfx": "drum"
+     }
+    ],
+    "lead": 0.15
+   }
+  },
+  {
+   "type": "march",
+   "top": "20 MARCH 1815",
+   "title": "NAPOLEON IS BACK",
+   "path": [
+    [
+     5.72,
+     45.19
+    ],
+    [
+     4.84,
+     45.76
+    ],
+    [
+     4.7,
+     46.6
+    ],
+    [
+     3.57,
+     47.8
+    ],
+    [
+     2.95,
+     48.4
+    ],
+    [
+     2.35,
+     48.86
+    ]
+   ],
+   "from_city": "Grenoble",
+   "to_city": "Paris",
+   "focus": [
+    4.0,
+    47.0
+   ],
+   "zoom": 2.0,
+   "color": "#5096f0",
+   "stamp": [
+    "THE KING FLEES",
+    "PARIS IS HIS AGAIN"
+   ]
+  },
+  {
+   "type": "skit",
+   "skit": {
+    "tail": 1.3,
+    "cast": {
+     "napoleon": {
+      "outfit": "casual",
+      "shirt": "#2350a8",
+      "pants": "#3a2b2b",
+      "voice": {
+       "free": "en-GB-RyanNeural",
+       "rate": "+8%"
+      },
+      "x": 300
+     },
+     "ney": {
+      "outfit": "casual",
+      "shirt": "#8a2b2b",
+      "pants": "#2b2b3a",
+      "voice": {
+       "free": "en-AU-WilliamNeural",
+       "rate": "+8%"
+      },
+      "x": 780
+     }
+    },
+    "lines": [
+     {
+      "who": "ney",
+      "say": "I told the King I'd bring you back in an *iron cage.*",
+      "face": "angry",
+      "pose": "point",
+      "shot": "wide",
+      "sfx": "boom",
+      "react": {
+       "napoleon": {
+        "face": "smug"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "And where is the *cage?*",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close"
+     },
+     {
+      "who": "ney",
+      "say": "...I *forgot* the cage.",
+      "face": "think",
+      "pose": "shrug",
+      "shot": "close",
+      "mark": "?"
+     },
+     {
+      "who": "ney",
+      "say": "Want to go to *Paris* instead?",
+      "face": "happy",
+      "pose": "wave",
+      "shot": "medium",
+      "mark": "sparkle",
+      "react": {
+       "napoleon": {
+        "face": "happy"
+       }
+      }
+     },
+     {
+      "who": "napoleon",
+      "say": "Is the King *home?*",
+      "face": "think",
+      "pose": "think",
+      "shot": "close"
+     },
+     {
+      "who": "ney",
+      "say": "He just *left.* Very fast.",
+      "face": "smug",
+      "pose": "hips",
+      "shot": "close",
+      "flash": true,
+      "after_sfx": "drum",
+      "react": {
+       "napoleon": {
+        "face": "shock",
+        "pose": "up",
+        "mark": "!"
+       }
+      }
+     }
+    ],
+    "lead": 0.15,
+    "end_shot": "wide"
+   }
+  }
+ ]
+}

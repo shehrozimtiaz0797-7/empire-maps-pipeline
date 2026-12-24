@@ -1,5 +1,24 @@
 # Changes
 
+## 2026-12-24 (19:45 MY) Growth task: TRUE SIZE Indonesia to the front, comedy 006 Napoleon-Elba (no code change)
+- Numbers (stats 11:10 UTC): 95,581 views (+610 in a day), 234 subs (191 yesterday). The drop since 21 Dec goes on in every
+  format: TRUE SIZE Part 5 "Is India Bigger Than 6 European Countries Combined?" 54 / 20 h (group-vs-one did not fix it),
+  Part 4 54 / 48 h, Part 3 91 / 72 h; Peak Empires 15 61 / 22 h (13 had 720); Ottomans-Byzantium comedy 206 / 43 h; Ottoman
+  rise 288; Khazar 95 / 14 h; British 4 / 18 h. TRUE SIZE is not beating the other formats now: stays 1 a day, no 2-a-day.
+- Trend research (YouTube search, Shorts since 17 Dec, by views): "Berapa Negara Asia Tenggara Muat di India?" (Indonesian)
+  4.72M, "How many countries fit on the Moon?" 2.11M, "How Many Countries Fit in the Atlantic? (True Size)" 1.31M, "How many
+  COUNTRIES fit in CHINA?" 1.12M; history: "They Erased Poland From the Map" 4.12M, "Maratha vs Mughal: Kaun Jeeta?" 902K,
+  Indonesian "Gimana Kalau Kekaisaran Kembali dalam SEHARI?" 694K. Google Trends (8 countries): Christmas, weather, sport;
+  nothing usable honestly for a map Short.
+- Queue: truesize 005 <-> 006 swapped, so "Is Indonesia Bigger Than Mongolia?" is Part 7 (25 Dec) and Turkey-Germany Part 8
+  (ids, titles, part_label, intro renumbered; figures unchanged, checked 18-19 Dec). 4 unused TRUE SIZE specs remain.
+- New comedy/queue/006_napoleon_elba_1815.json (Napoleon 1812 is our best comedy, 793): Elba -> Golfe-Juan 1 Mar 1815 ->
+  Grenoble (Laffrey 7 Mar, the royal troops join him) -> Paris 20 Mar 1815; Ney's "iron cage" promise. Map world_1815
+  ("France" exists by NAME), stills of all 4 segments rendered and checked. Dates: napoleon.org (Route Napoleon,
+  Cent-Jours chronology) + worldhistory.org Hundred Days. Comedy left after tonight's 004: 005, 006.
+- Seen, not changed: Empire Shorts since 23 Dec are scheduled 13:00 / 15:00 UTC (21:00 / 23:00 MY) although the workflow's
+  PUBLISH_SHIFT gives 11:00 / 19:00 MY; asked the owner.
+
 ## 2026-12-23 (19:40 MY) Growth task: TRUE SIZE group spec eu2 to the front (no code change)
 - Numbers (stats 11:12 UTC): 94,971 views (+594 in a day, was +2,200), 191 subs (121 yesterday). Channel-wide drop: every
   Short public after 21 Dec 03:00 UTC sits at 25-260 (TRUE SIZE 3 Algeria 90 / 48 h, TRUE SIZE 4 Brazil-USA 50 / 24 h, Peak

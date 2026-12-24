@@ -1,15 +1,15 @@
 {
  "id": "truesize_5",
- "title": "Is Turkey Bigger Than Germany? 🌍 (True Size Part 7) #shorts",
- "description": "Countries near the equator look small on the Mercator map, countries near the poles look huge. Here are their real sizes.\n\nAreas: Turkey 784,000 km², Germany 358,000 km², Madagascar 587,000 km², Spain 505,000 km², Egypt 1.00M km², Poland 313,000 km², Mongolia 1.56M km², Greenland 2.17M km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
+ "title": "Is Indonesia Bigger Than Mongolia? 🌍 (True Size Part 7) #shorts",
+ "description": "Countries near the equator look small on the Mercator map, countries near the poles look huge. Here are their real sizes.\n\nAreas: Indonesia 1.90M km², Mongolia 1.56M km², South Africa 1.22M km², Germany 358,000 km², Libya 1.76M km², Sweden 450,000 km², Angola 1.25M km², Spain 505,000 km².\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#maps #geography #truesize #mercator #shorts",
  "tags": [
   "true size of countries",
   "maps",
   "geography",
   "mercator projection",
-  "turkey vs germany",
-  "turkey size",
-  "egypt vs poland",
+  "indonesia vs mongolia",
+  "indonesia size",
+  "south africa vs germany",
   "world map",
   "the true size",
   "geography facts"
@@ -17,13 +17,36 @@
  "hook": "THE TRUE SIZE OF COUNTRIES",
  "part_label": "PART 7",
  "voice": "en-US-ChristopherNeural",
- "intro": "Part seven. You won't believe the first one.",
+ "intro": "Part seven. Maps lie, here is the proof.",
  "outro": "Which one surprised you the most? Tell me in the comments.",
  "items": [
   {
-   "a": "Turkey",
-   "a_label": "TURKEY",
-   "a_area": "784K km²",
+   "a": "Indonesia",
+   "a_label": "INDONESIA",
+   "a_area": "1.90M km²",
+   "b": "Mongolia",
+   "b_label": "MONGOLIA",
+   "b_area": "1.56M km²",
+   "to": [
+    104.7,
+    47.2
+   ],
+   "view": [
+    105.7,
+    27.0,
+    4.0
+   ],
+   "result": "INDONESIA WINS",
+   "lines": [
+    "Mongolia looks bigger than Indonesia.",
+    "Move Indonesia up to Mongolia.",
+    "Indonesia is about a fifth bigger."
+   ]
+  },
+  {
+   "a": "South Africa",
+   "a_label": "SOUTH AFRICA",
+   "a_area": "1.22M km²",
    "b": "Germany",
    "b_label": "GERMANY",
    "b_area": "358K km²",
@@ -32,21 +55,44 @@
     48.8
    ],
    "view": [
-    22.7,
-    46.2,
-    4.0
+    14.6,
+    14.2,
+    2.99
    ],
-   "result": "2.2× BIGGER",
+   "result": "3.4× BIGGER",
    "lines": [
-    "On the map, Germany does not look much smaller than Turkey.",
-    "Drag Turkey north onto Germany.",
-    "Turkey is more than twice as big."
+    "Germany looks big on the map.",
+    "Move South Africa north onto Germany.",
+    "South Africa is three times bigger."
    ]
   },
   {
-   "a": "Madagascar",
-   "a_label": "MADAGASCAR",
-   "a_area": "587K km²",
+   "a": "Libya",
+   "a_label": "LIBYA",
+   "a_area": "1.76M km²",
+   "b": "Sweden",
+   "b_label": "SWEDEN",
+   "b_area": "450K km²",
+   "to": [
+    16.8,
+    61.6
+   ],
+   "view": [
+    16.7,
+    50.2,
+    4.0
+   ],
+   "result": "3.9× BIGGER",
+   "lines": [
+    "Sweden looks almost as long as Libya is wide.",
+    "Drag Libya up to Sweden.",
+    "Libya is almost four times bigger."
+   ]
+  },
+  {
+   "a": "Angola",
+   "a_label": "ANGOLA",
+   "a_area": "1.25M km²",
    "b": "Spain",
    "b_label": "SPAIN",
    "b_area": "505K km²",
@@ -55,61 +101,15 @@
     39.4
    ],
    "view": [
-    16.6,
-    11.7,
+    3.4,
+    16.2,
     4.0
    ],
-   "result": "16% BIGGER",
+   "result": "2.5× BIGGER",
    "lines": [
-    "Madagascar looks like a small island.",
-    "Move it up to Spain.",
-    "Madagascar is bigger than Spain."
-   ]
-  },
-  {
-   "a": "Egypt",
-   "a_label": "EGYPT",
-   "a_area": "1.00M km²",
-   "b": "Poland",
-   "b_label": "POLAND",
-   "b_area": "313K km²",
-   "to": [
-    18.5,
-    51.8
-   ],
-   "view": [
-    23.2,
-    40.6,
-    4.0
-   ],
-   "result": "3.2× BIGGER",
-   "lines": [
-    "Poland looks like a big country.",
-    "Bring Egypt up to Poland.",
-    "Egypt is three times bigger."
-   ]
-  },
-  {
-   "a": "Mongolia",
-   "a_label": "MONGOLIA",
-   "a_area": "1.56M km²",
-   "b": "Greenland",
-   "b_label": "GREENLAND",
-   "b_area": "2.17M km²",
-   "to": [
-    -41,
-    72
-   ],
-   "view": [
-    20.9,
-    72.0,
-    1.62
-   ],
-   "result": "ONLY 38% BIGGER",
-   "lines": [
-    "Greenland looks much bigger than Mongolia.",
-    "Send Mongolia to the Arctic.",
-    "Greenland is only a third bigger."
+    "Last one. Angola versus Spain.",
+    "Move Angola up to Spain.",
+    "Angola is two and a half times bigger."
    ]
   }
  ]
