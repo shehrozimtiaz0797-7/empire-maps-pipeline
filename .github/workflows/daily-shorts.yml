@@ -68,7 +68,8 @@ jobs:
       # owner 18 Dec 18:23 MY: "timing 7am, 11am, 7pm, 12am kar do malysia time"
       # owner 23 Dec 03:17 MY (Studio "When your viewers are on YouTube", last 28 days): busiest 00:00-02:00 MY, good 21:00-06:00,
       # weakest 13:00-20:00. "record ke hisab sy sabse zada wala jo hai wo set karo" -> public at 9 PM, 11 PM, 1 AM, 5 AM MY.
-      PUBLISH_SHIFT: "02=05:00,08=21:00,12=23:00,22=01:00"
+      # owner 24 Dec 17:06 MY: "empire map ki jo purani timing thi wohi kar do" -> back to 7 AM, 11 AM, 7 PM, 12 AM MY
+      PUBLISH_SHIFT: "02=07:00,08=11:00,12=19:00,22=00:00"
       YT_CATEGORY: "27"
       GEMINI_TEXT_MODEL: gemini-3.8-flash
       GEMINI_TTS_MODEL: gemini-3.8-flash-tts
