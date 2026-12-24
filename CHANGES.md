@@ -16,8 +16,8 @@
   Grenoble (Laffrey 7 Mar, the royal troops join him) -> Paris 20 Mar 1815; Ney's "iron cage" promise. Map world_1815
   ("France" exists by NAME), stills of all 4 segments rendered and checked. Dates: napoleon.org (Route Napoleon,
   Cent-Jours chronology) + worldhistory.org Hundred Days. Comedy left after tonight's 004: 005, 006.
-- Seen, not changed: Empire Shorts since 23 Dec are scheduled 13:00 / 15:00 UTC (21:00 / 23:00 MY) although the workflow's
-  PUBLISH_SHIFT gives 11:00 / 19:00 MY; asked the owner.
+- Today's two Shorts are scheduled 13:00 / 15:00 UTC (21:00 / 23:00 MY): they were uploaded before the owner's 09:06 UTC
+  change back to 7 AM / 11 AM / 7 PM / 12 AM MY; the next uploads use the restored times. Nothing changed by this task.
 
 ## 2026-12-23 (19:40 MY) Growth task: TRUE SIZE group spec eu2 to the front (no code change)
 - Numbers (stats 11:12 UTC): 94,971 views (+594 in a day, was +2,200), 191 subs (121 yesterday). Channel-wide drop: every
