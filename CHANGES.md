@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-25 (10:35 MY) Two slots a day are now famous "vs" matchups
+- Review the owner asked for on 23 Dec ("agr ni chalta tm khud koi or viral topics par bana lyna"): 95,797 views, 251 subs, but Shorts
+  of 23-24 Dec stay weak (views / hours): Khazar 112/30, British 8/34, True Size 5 78/36, Peak Empires 15 114/38, Mongol 173/54;
+  best was the Ottoman-Byzantium comedy 271/59. Not recovered, so the topics change.
+- src/script.js: 7 new famous pairs (USA-Spain, Rome-Carthage, France-Russia, Japan-Russia, France-Spain, USA-Russia,
+  Austria-Russia); versus now runs in the 02:50 and the 08:50 MY slots (public 7 AM and 11 AM). No "Part N" in these titles.
+- 12:50 stays ENGRAVING, 22:50 stays comedy / normal. Timings and 4 a day unchanged. Compare at 24/48 h.
+
 ## 2026-12-25 (10:20 MY) New format ENGRAVING, one a day in the 12:50 MY run (public 7 PM MY)
 - Owner approved the Poland sample ("perfect yar ye bhot achi hai ye use karo ab sy aj sy he"). Old copperplate map that engraves
   itself, borders cut with a burin, washes of colour. Folder engraving/ (README there). It takes the TRUE SIZE slot; TRUE SIZE stays

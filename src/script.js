@@ -85,6 +85,18 @@ const RIVALS = [
   // Germany, same name lists as topics.json): 1783 0.66M / 0.18M, 1815 0.67M / 0.26M, 1880 0.60M / 0.51M, 1914 0.65M /
   // 3.25M (German Empire with its colonies). 1700 left out (Prussia 0.04M), 1920 left out (Austria 0.08M).
   ['austria', 'germany', [1783, 1815, 1880, 1914]],
+  // 25 Dec: everything else is under 300 views a day after upload (rises 8-112, Peak Empires 114-151, True Size 54-90) and
+  // the versus list was used up, so the picker went back to little-known rises. New FAMOUS pairs, land checked in
+  // historical-basemaps on 25 Dec (million km2, A / B): USA-Spain 1.98/12.3 -> 9.26/0.62, Rome-Carthage 0.01/0.63 -> 0.52/0.09,
+  // France-Russia 0.56/13.3 -> 11.2/21.5, Japan-Russia 0.36/16.4 -> 0.67/21.5, France-Spain 0.46/2.08 -> 11.2/0.84, USA-Russia
+  // 1.98/16.4 -> 9.27/21.5, Austria-Russia 0.52/13.3 -> 0.65/21.5. British pairs left out: the data undercounts Britain before 1914.
+  ['usa', 'spanish', [1783, 1800, 1815, 1878]],
+  ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
+  ['french', 'russian', [1700, 1783, 1815, 1914]],
+  ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' } }],
+  ['french', 'spanish', [1530, 1600, 1700, 1783, 1815, 1914]],
+  ['usa', 'russian', [1800, 1815, 1878, 1900, 1914]],
+  ['austria', 'russian', [1700, 1783, 1815, 1880, 1914]],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
@@ -101,7 +113,7 @@ function versusTurn() {
   // 16 Dec: moved from the 22:50 MY slot (14:50 UTC) to 02:50 MY (18:50 UTC, public at once in the busiest US hours):
   // the same format did ~4x better there (Made-in at 18:50 UTC: Spain 1,013, Taiwan 916, Pakistan 194, Turkey 172;
   // at 04:50 / 14:50 UTC: 216, 131, 99, 847, 94, 124). Versus at 14:50 UTC had a median of 338.
-  return process.env.FORCE_VERSUS === '1' || h === 18 || h === 19 ? versusPick(left[0]) : null;
+  return process.env.FORCE_VERSUS === '1' || [18, 19, 0, 1].includes(h) ? /* 25 Dec: also the 08:50 MY slot, its Peak Empires sets are used up */ versusPick(left[0]) : null;
 }
 
 // "Countries and their biggest empire" (2 Dec): this exact phrase is a top YouTube search of the channel's viewers
