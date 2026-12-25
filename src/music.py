@@ -188,6 +188,28 @@ tt_ = np.arange(nt) / SR
 chord = sum(np.sin(2 * np.pi * f * tt_) for f in (D, D * 1.1892, D * 1.4983, D * 2))
 put((lp(chord.astype(np.float32), 1200) * np.minimum(1, tt_ / 0.8) * 0.06).astype(np.float32), last)
 
+# 26 Dec (owner): "har video ma different music use karo". music/tunes.py has 8 own tunes, one per video in turn; the year-change hits stay.
+# If the tune cannot be made, everything above is used as before.
+DRIVE = 3.2
+try:
+    import os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "music"))
+    import tunes
+    tunes.make(TOTAL, OUT + ".tune.wav", drop=mid, hit=last, start2=starts[1] if len(starts) > 1 else None)
+    tw = np.frombuffer(wave.open(OUT + ".tune.wav").readframes(10 ** 9), np.int16).reshape(-1, 2) / 32768.0
+    os.remove(OUT + ".tune.wav")
+    L[:] = 0
+    R[:] = 0
+    for s in starts[1:]:
+        put(riser(0.9), s - 0.9, 0.30)
+        put(hit(), s, 0.42)
+    m = min(N, len(tw))
+    DRIVE = 1.2
+    L[:m] += (tw[:m, 0] * 1.5).astype(np.float32)
+    R[:m] += (tw[:m, 1] * 1.5).astype(np.float32)
+except Exception as e:
+    print("old music:", str(e)[:200])
+
 # ---------- room + finish ----------
 ir_n = int(2.2 * SR)
 ir = nrng.uniform(-1, 1, ir_n).astype(np.float32) * np.exp(-np.arange(ir_n) / SR * 2.8)
@@ -209,7 +231,7 @@ L2 *= fade
 R2 *= fade
 peak = max(np.abs(L2).max(), np.abs(R2).max(), 1e-6)
 st = np.stack([L2, R2], 1) / peak
-st = np.tanh(3.2 * st) / np.tanh(3.2) * 0.9  # soft limiter: big hits stay big, the tense bed comes up
+st = np.tanh(DRIVE * st) / np.tanh(DRIVE) * 0.9  # soft limiter: big hits stay big, the tense bed comes up
 st = st[: int(TOTAL * SR)]
 with wave.open(OUT, "wb") as w:
     w.setnchannels(2)
