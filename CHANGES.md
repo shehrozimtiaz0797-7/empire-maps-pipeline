@@ -1,5 +1,15 @@
 # Changes
 
+## 2026-12-26 (05:20 MY) The 7 AM world question is made in the new COLLAGE style (replaces the WORLD QUESTION part of the growth manager's instructions)
+- Owner, on seeing the old-style test: "ye to old style par banai tm ny lekin hum ny to new style sy start karna aj sy". From now on no
+  new old-style map Shorts when a collage or engraving story is ready.
+- collage/world/ = questions about today's world for the 02:50 run (public 7 AM): 001 no rivers, 002 McDonald's left, 003 monarchies.
+  history.json angle is "collage", ids are world_... . collage/next.py: 02 MY world/, 08 MY queue/, 22 MY without comedy = the folder with
+  4 or more left. Only when these are empty: the old "world" / "versus" map Short.
+- DAILY JOB for the growth manager: keep at least 5 unused stories in collage/world AND at least 5 in collage/queue (facts from 2 sources,
+  look at the stills). Next two for world/: "drive on the left" (picture `car` is ready) and "US dollar" (coins, bank): checked facts are in
+  world_maps.json. Test without upload: force=true, upload=false, collage="world" or "true".
+
 ## 2026-12-26 (05:05 MY) 7 AM Short (02:50 MY run) is now a "where in the world" question, not "Empire vs Empire"
 - Owner said ok after his Studio numbers (Roblox map 46.5% stayed, British vs French 27.4%). First one public 27 Dec 7 AM.
 - world_maps.json: 5 new topics with a "q" (no rivers, McDonald's left, drive on the left, US dollar, monarchies), facts checked with 2
