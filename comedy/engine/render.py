@@ -105,8 +105,9 @@ def build_audio(sk):
 def mix_audio(sk, music=None):
     n = int(sk['_total'] * RATE) + RATE // 2
     mix = np.zeros(n, dtype=np.float32)
+    say = np.zeros(n, dtype=np.float32)   # 26 Dec (owner): the voice clearly over music and effects
 
-    def put(sig, t, vol=1.0):
+    def put(sig, t, vol=1.0, mix=mix):
         if sig is None:
             return
         i = int(t * RATE)
@@ -115,7 +116,7 @@ def mix_audio(sk, music=None):
 
     prev = None
     for ln in sk['lines']:
-        put(ln['_pcm'], ln['_t0'])
+        put(ln['_pcm'], ln['_t0'], 1.0, say)
         shot = ln.get('shot', 'wide')
         if prev is not None and shot != prev and shot in ('close', 'medium'):
             put(sfx.get('whoosh'), max(0, ln['_t0'] - 0.18), 0.22)
@@ -132,6 +133,8 @@ def mix_audio(sk, music=None):
         if len(bed):
             reps = int(math.ceil(n / len(bed)))
             mix += np.tile(bed, reps)[:n] * 0.12
+    import voicefirst as VF
+    mix = (say + VF.under(say, mix, RATE, *VF.FX, win=.15)).astype(np.float32)
     peak = float(np.max(np.abs(mix))) or 1.0
     mix = mix / peak * 0.95 if peak > 0.95 else mix
     return mix
@@ -392,7 +395,7 @@ def main():
     ff = subprocess.Popen([voice.ffmpeg_bin(), '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
                            '-s', f'{W}x{H}', '-r', str(fps), '-i', '-', '-i', wav, '-c:v', 'libx264',
                            '-preset', 'veryfast' if a.fast else 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out],
+                           '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out],
                           stdin=subprocess.PIPE)
     for i in range(n):
         ff.stdin.write(r.frame(i / fps).tobytes())
