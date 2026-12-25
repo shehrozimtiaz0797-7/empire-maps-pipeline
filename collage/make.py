@@ -23,10 +23,10 @@ class Story:
         for i, b in enumerate(s.B):
             l = s.L[i]
             if b.get('sheet', prev) != prev or b.get('cut') or not s.sheets:
-                prev = b.get('sheet', prev); s.sheets.append(dict(t=0 if not i else l['t0'] - .15, name=prev, cams=[], items=[], state=b.get('state', 0), paint=None))
+                prev = b.get('sheet', prev); s.sheets.append(dict(t=0 if not i else l['t0'] - .15, name=prev, cams=[], items=[], state=b.get('state', 0), paint=[]))
             S = s.sheets[-1]
             for c in b.get('cam', []): S['cams'].append((s.when(i, c.get('at', 'start')), c.get('dur', 1.4), *c['to']))
-            if b.get('paint'): p = b['paint']; S['paint'] = dict(p, t=s.when(i, p['at']) - .3)
+            for p in b['paint'] if isinstance(b.get('paint'), list) else [b['paint']] if b.get('paint') else []: S['paint'].append(dict(p, t=s.when(i, p['at']) - .3))   # several on one sheet: one after the other
             for it in b.get('items', []):
                 it = dict(it); it['a'] = s.when(i, it.get('at', 'start')) - (.08 if it.get('at', 'start') != 'start' else -.12); it['a'] = -1 if not i and it.get('at', 'start') in (0, 'start') else it['a']; hold = it.get('hold', 0); j = min(i + hold, len(s.B) - 1)
                 it['b'] = s.when(i, it['until']) - .05 if it.get('until') else (s.L[j + 1]['t0'] - .12 if j + 1 < len(s.B) else 1e9); it['id'] = (i, len(S['items'])); S['items'].append(it)
@@ -59,7 +59,7 @@ def load_maps(st):
 def view(m, X, Y, z):
     i = 0
     while z * 2 ** i < .62 and i < 3: i += 1
-    q = z * 2 ** i; return cv2.warpAffine(m[i], np.float32([[q, 0, W / 2 - X / 2 ** i * q], [0, q, FY - Y / 2 ** i * q]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    q = z * 2 ** i; return cv2.warpAffine(m[i], np.float32([[q, 0, W / 2 - X / 2 ** i * q], [0, q, FY - Y / 2 ** i * q]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(74, 98, 128))   # outside the sheet: the desk
 
 
 def camera(S, sh, t):
@@ -76,12 +76,10 @@ NOI = cv2.resize(np.random.default_rng(5).normal(size=(60, 34)).astype(np.float3
 
 
 def ground(S, t):
-    sh, L = MAP[S['name']]; X, Y, z = camera(S, sh, t); P = lambda lo, la: (lambda q: (W / 2 + (float(q[0]) - X) * z, FY + (float(q[1]) - Y) * z))(sh(lo, la)); im = view(L[S['state']], X, Y, z); p = S['paint']
-    if p and t > p['t']:   # colour spreading over the map like wet paint
-        r = io((t - p['t']) / p.get('dur', 2.4)); b = view(L[p['to']], X, Y, z)
-        if r >= 1: im = b
-        else:
-            px, py = P(*p['from']); d = np.sqrt((XX - px) ** 2 + (YY - py) ** 2) + NOI * 38 + 14 * np.sin((XX * .8 + YY) * .09); m = np.clip((r * p.get('reach', 1500) - d) / 7 + .5, 0, 1); m = cv2.merge([(m * 255).astype(np.uint8)] * 3); im = cv2.add(cv2.multiply(im, 255 - m, scale=1 / 255), cv2.multiply(b, m, scale=1 / 255))
+    sh, L = MAP[S['name']]; X, Y, z = camera(S, sh, t); P = lambda lo, la: (lambda q: (W / 2 + (float(q[0]) - X) * z, FY + (float(q[1]) - Y) * z))(sh(lo, la)); base = ([S['state']] + [p['to'] for p in S['paint'] if t >= p['t'] + p.get('dur', 2.4)])[-1]; im = view(L[base], X, Y, z)
+    for p in S['paint']:   # colour spreading over the map like wet paint
+        if p['t'] < t < p['t'] + p.get('dur', 2.4):
+            r = io((t - p['t']) / p.get('dur', 2.4)); b = view(L[p['to']], X, Y, z); px, py = P(*p['from']); d = np.sqrt((XX - px) ** 2 + (YY - py) ** 2) + NOI * 38 + 14 * np.sin((XX * .8 + YY) * .09); m = np.clip((r * p.get('reach', 1500) - d) / 7 + .5, 0, 1); m = cv2.merge([(m * 255).astype(np.uint8)] * 3); im = cv2.add(cv2.multiply(im, 255 - m, scale=1 / 255), cv2.multiply(b, m, scale=1 / 255))
     return im, P
 
 
@@ -147,7 +145,7 @@ def draw(c, it, t, P):
     elif t > b: return
     elif y == 'ring': rx, ry = it.get('r', [160, 100]); marker(c, [(x + rx * (1 + .03 * k) * math.cos(-2 + k * 6.9), v + ry * (1 + .05 * k) * math.sin(-2 + k * 6.9)) for k in np.linspace(0, 1, 50)], (t - a) / .5)
     elif y == 'cross': w, h = it.get('r', [190, 90]); marker(c, [(x - w, v - h), (x + w, v + h)], (t - a) / .25, 20); marker(c, [(x + w, v - h), (x - w, v + h)], (t - a - .22) / .25, 20)
-    elif y == 'line': marker(c, [P(*z) for z in it['pts']], (t - a) / it.get('dur', .7), it.get('w', 11))
+    elif y == 'line': marker(c, [P(*z) for z in it['pts']], (t - a) / it.get('dur', .7), it.get('w', 11), (.13, .42, .72) if it.get('blue') else RED)
     elif y == 'arrow':
         (x0, y0), (x1, y1) = [P(*z) for z in it['pts']]; p = (t - a) / it.get('dur', .7); nx, ny = -(y1 - y0), x1 - x0; bend = it.get('bend', .2); A = [(x0 + (x1 - x0) * k + nx * 4 * k * (1 - k) * bend, y0 + (y1 - y0) * k + ny * 4 * k * (1 - k) * bend) for k in np.linspace(0, 1, 30)]; marker(c, A, p / .75, 14)
         if p > .75: g = math.atan2(A[-1][1] - A[-4][1], A[-1][0] - A[-4][0]); [marker(c, [(x1, y1), (x1 + 52 * math.cos(g + h), y1 + 52 * math.sin(g + h))], (p - .75) * 4, 14) for h in (2.6, -2.6)]
@@ -212,7 +210,7 @@ def sound(st, path, work):
     def scr(a, d=.45): x = e(d); add(a, .07 * np.diff(rng.normal(size=len(x) + 1)) * (.5 + .5 * np.sin(2 * np.pi * 13 * x)) * np.sin(np.pi * x / d) ** .5)
     for S in st.sheets:
         if S['t'] > 0: swish(S['t'] - .05)
-        if S['paint']: swish(S['paint']['t'], 2.2, .09)
+        for p in S['paint']: swish(p['t'], 2.2, .09)
         for it in S['items']:
             a, y = it['a'], it['type']
             if y == 'tiles': m = len(it['text'].replace(' ', '')); [hit(a + q * it.get('step', min(.1, .55 / m)) + .05, 1 if m < 5 else .55) for q in range(m)]
