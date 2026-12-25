@@ -25,7 +25,7 @@ on:
         required: false
         default: "false"
       collage:
-        description: "true = make the next COLLAGE Short now (test)"
+        description: "true = make the next COLLAGE story now, world = the next world question (test)"
         required: false
         default: "false"
       comedy:
@@ -133,7 +133,7 @@ jobs:
           # 26 Dec (owner, after the Napoleon sample: "ye style and music aj sy upload hony chaye"): COLLAGE format (cut paper on an old map),
           # one a day in the 08:50 MY run (public 11 AM MY). If it fails, the slot goes on with a normal map Short.
           CO=""
-          if [ -z "$TOPIC" ] && [ "$TRUESIZE_FORCE" != "true" ] && [ "$COMEDY_FORCE" != "true" ] && [ "$ENGRAVING_FORCE" != "true" ]; then CO=$(python collage/next.py $([ "$COLLAGE_FORCE" = "true" ] && echo force)) || CO=""; fi
+          if [ -z "$TOPIC" ] && [ "$TRUESIZE_FORCE" != "true" ] && [ "$COMEDY_FORCE" != "true" ] && [ "$ENGRAVING_FORCE" != "true" ]; then CO=$(python collage/next.py $(case "$COLLAGE_FORCE" in true) echo force;; world) echo force world;; esac)) || CO=""; fi
           if [ -n "$CO" ]; then
             echo "Collage: $CO"
             mkdir -p output/collage logs ~/.fonts
