@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-26 (07:30 MY) Competitor watcher
+- Owner: "competitor watcher b skill add karo nazar rakha karo". competitors/ (README there): 21 channels, 4 looks a day without quota,
+  report on branch "competitors", daily ideas in competitors/ideas.md. GROWTH MANAGER: read ideas.md and the report before choosing topics.
+
 ## 2026-12-26 (05:20 MY) The 7 AM world question is made in the new COLLAGE style (replaces the WORLD QUESTION part of the growth manager's instructions)
 - Owner, on seeing the old-style test: "ye to old style par banai tm ny lekin hum ny to new style sy start karna aj sy". From now on no
   new old-style map Shorts when a collage or engraving story is ready.
