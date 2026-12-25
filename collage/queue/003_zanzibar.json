@@ -1,0 +1,605 @@
+{
+ "id": "collage_zanzibar",
+ "title": "The War That Lasted Only 38 Minutes ⏱️ #shorts",
+ "years": [
+  1896
+ ],
+ "description": "On 27 August 1896 Britain and the Sultanate of Zanzibar fought the shortest war in recorded history: about 38 minutes, from 9:02 to 9:40 in the morning.\n\nSome sources say up to 45 minutes. Sources: History Today, The Historical Association, South African History Online.\nSubscribe for a new map story every day.\n\n#history #maps #zanzibar #africa #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "history facts",
+  "map animation",
+  "empire",
+  "did you know",
+  "world history",
+  "shorts",
+  "zanzibar",
+  "shortest war",
+  "british empire",
+  "africa history"
+ ],
+ "sheets": {
+  "ea": {
+   "ext": [
+    28,
+    -15,
+    52,
+    4
+   ],
+   "labels": [
+    [
+     45.5,
+     -6.5,
+     "INDIAN OCEAN",
+     110,
+     24,
+     0
+    ],
+    [
+     34.6,
+     -6.2,
+     "GERMAN EAST AFRICA",
+     74,
+     8,
+     0
+    ],
+    [
+     37.6,
+     0,
+     "BRITISH EAST AFRICA",
+     70,
+     8,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Republic of Tanzania"
+       ],
+       "clip": [
+        39.14,
+        -6.5,
+        39.66,
+        -5.7
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "United Republic of Tanzania"
+       ],
+       "clip": [
+        39.58,
+        -5.55,
+        40,
+        -4.8
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "The shortest war in history lasted thirty-eight minutes.",
+   "sheet": "ea",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      40.6,
+      -5.9,
+      0.62
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.5,
+     "to": [
+      40.2,
+      -6,
+      0.78
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": 0,
+     "y": 560,
+     "s": 0.72,
+     "move": "shake"
+    },
+    {
+     "type": "tiles",
+     "text": "38 MINUTES",
+     "at": "thirtyeight",
+     "x": 540,
+     "y": 1120,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": "It's 1896, on the island of Zanzibar.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      39.6,
+      -6.1,
+      1.7
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "1896",
+     "at": "1896",
+     "x": 540,
+     "y": 330,
+     "size": 200
+    },
+    {
+     "type": "ring",
+     "at": "island",
+     "ll": [
+      39.35,
+      -6.1
+     ],
+     "r": [
+      210,
+      300
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Zanzibar",
+     "at": "zanzibar",
+     "ll": [
+      39.35,
+      -6.1
+     ],
+     "dx": 120,
+     "dy": 330,
+     "size": 92,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "The old sultan suddenly dies. His cousin takes the palace, without asking Britain.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "sultan",
+     "y": 430,
+     "s": 0.6,
+     "rot": -0.04
+    },
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": "palace",
+     "y": 880,
+     "s": 0.84,
+     "rot": 0.02
+    },
+    {
+     "type": "card",
+     "text": "Khalid",
+     "at": "cousin",
+     "x": 280,
+     "y": 620,
+     "size": 84,
+     "rot": -0.05
+    }
+   ]
+  },
+  {
+   "say": "Britain sends one message: leave by nine o'clock, or we open fire.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      39.4,
+      -6.15,
+      1.5
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "treaty",
+     "at": "message",
+     "y": 560,
+     "s": 0.62,
+     "rot": 0.03,
+     "words": [
+      "Leave.",
+      "by 9 o’clock"
+     ]
+    },
+    {
+     "type": "tiles",
+     "text": "9:00",
+     "at": "nine",
+     "x": 540,
+     "y": 1110,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "say": "He stays. He has almost three thousand men, and one armed yacht.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": 0.1,
+     "y": 520,
+     "s": 0.8
+    },
+    {
+     "type": "tiles",
+     "text": "STAYS",
+     "at": "stays",
+     "x": 540,
+     "y": 230,
+     "size": 130
+    },
+    {
+     "type": "card",
+     "text": "2,800 men",
+     "at": "three",
+     "x": 330,
+     "y": 900,
+     "size": 84,
+     "style": "yellow",
+     "rot": -0.04
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "yacht",
+     "x": 700,
+     "y": 1090,
+     "s": 0.42,
+     "move": "sail"
+    }
+   ]
+  },
+  {
+   "say": "Outside, five British warships are waiting.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      39.1,
+      -6.15,
+      1.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pin",
+     "at": 0,
+     "ll": [
+      39.19,
+      -6.16
+     ]
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "five",
+     "x": 180,
+     "y": 520,
+     "s": 0.36,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "five",
+     "x": 470,
+     "y": 410,
+     "s": 0.36,
+     "move": "sail",
+     "dir": 1
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "five",
+     "x": 800,
+     "y": 540,
+     "s": 0.36,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "warships",
+     "x": 300,
+     "y": 890,
+     "s": 0.36,
+     "move": "sail",
+     "dir": 1
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "warships",
+     "x": 690,
+     "y": 930,
+     "s": 0.36,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "tiles",
+     "text": "5",
+     "at": "five",
+     "x": 540,
+     "y": 1230,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "At two minutes past nine, they open fire.",
+   "drop": "open",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": 0,
+     "x": 300,
+     "y": 430,
+     "s": 0.42
+    },
+    {
+     "type": "tiles",
+     "text": "9:02",
+     "at": "two",
+     "x": 700,
+     "y": 400,
+     "size": 170
+    },
+    {
+     "type": "pic",
+     "pic": "cannon",
+     "at": "open",
+     "y": 860,
+     "s": 0.92,
+     "move": "shake"
+    },
+    {
+     "type": "tiles",
+     "text": "FIRE",
+     "at": "fire",
+     "x": 540,
+     "y": 1240,
+     "size": 200,
+     "boom": true
+    }
+   ]
+  },
+  {
+   "say": "The palace burns. The yacht sinks.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": 0.05,
+     "y": 480,
+     "s": 0.8,
+     "move": "shake"
+    },
+    {
+     "type": "cross",
+     "at": "burns",
+     "y": 480,
+     "r": [
+      330,
+      190
+     ],
+     "boom": true
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "yacht",
+     "y": 1020,
+     "s": 0.52,
+     "rot": 0.45,
+     "move": "shake"
+    },
+    {
+     "type": "cross",
+     "at": "sinks",
+     "y": 1020,
+     "r": [
+      220,
+      170
+     ],
+     "boom": true
+    }
+   ]
+  },
+  {
+   "say": "At nine forty, the flag comes down. It's over.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.5,
+     "to": [
+      39.6,
+      -6.1,
+      1.2
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "9:40",
+     "at": "nine",
+     "x": 540,
+     "y": 330,
+     "size": 210
+    },
+    {
+     "type": "card",
+     "text": "IT'S OVER",
+     "at": "over",
+     "y": 980,
+     "size": 120,
+     "style": "black",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "About five hundred people were killed or wounded. Almost all on one side.",
+   "quiet": true,
+   "gap": 0.5,
+   "items": [
+    {
+     "type": "card",
+     "text": "about 500",
+     "at": "five",
+     "y": 560,
+     "size": 130,
+     "rot": -0.02
+    },
+    {
+     "type": "card",
+     "text": "1 British sailor hurt",
+     "at": "almost",
+     "y": 1010,
+     "size": 70,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "The new sultan escaped to the German consulate.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      39.35,
+      -6.05,
+      1.9
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "sultan",
+     "ll": [
+      39.19,
+      -6.16
+     ],
+     "dx": -190,
+     "dy": -150,
+     "s": 0.42,
+     "rot": -0.06
+    },
+    {
+     "type": "pin",
+     "at": "sultan",
+     "ll": [
+      39.19,
+      -6.16
+     ]
+    },
+    {
+     "type": "arrow",
+     "at": "escaped",
+     "pts": [
+      [
+       39.05,
+       -5.98
+      ],
+      [
+       39.17,
+       -6.19
+      ]
+     ],
+     "bend": -0.3
+    },
+    {
+     "type": "card",
+     "text": "German consulate",
+     "at": "german",
+     "ll": [
+      39.19,
+      -6.16
+     ],
+     "dx": 60,
+     "dy": 330,
+     "size": 76,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "Your lunch break is longer than this war.",
+   "hit": "war",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.5,
+     "to": [
+      40.2,
+      -6,
+      0.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": 0,
+     "y": 580,
+     "s": 0.72
+    },
+    {
+     "type": "tiles",
+     "text": "38 MIN",
+     "at": "longer",
+     "x": 540,
+     "y": 1130,
+     "size": 170
+    }
+   ]
+  }
+ ]
+}
