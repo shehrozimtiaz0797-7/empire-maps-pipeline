@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-26 (05:05 MY) 7 AM Short (02:50 MY run) is now a "where in the world" question, not "Empire vs Empire"
+- Owner said ok after his Studio numbers (Roblox map 46.5% stayed, British vs French 27.4%). First one public 27 Dec 7 AM.
+- world_maps.json: 5 new topics with a "q" (no rivers, McDonald's left, drive on the left, US dollar, monarchies), facts checked with 2
+  sources each. src/script.js: worldPrompt handles any question; WORLD runs only in the 02:50 run. When the list is empty, versus comes back.
+- Keep at least 5 unused topics. Compare after 5: views at 24/48 h with the versus Shorts, and ask the owner for a new "Stayed to watch" screenshot.
+
 ## 2026-12-26 (04:55 MY) Owner's Studio numbers: "Stayed to watch", last 28 days (use this when choosing topics)
 - Whole channel 33.6% stayed, 66.4% swiped away (about 45% around 22 Nov, 31-36% since 1 Dec).
 - Brands Made in Spain 54.6%, Where is Roblox Banned 46.5%, Austria vs Prussia 38.2%, Countries and Their Biggest Empire 28.8%,
