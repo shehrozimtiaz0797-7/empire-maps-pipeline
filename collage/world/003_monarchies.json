@@ -1,0 +1,868 @@
+{
+ "id": "world_monarchies",
+ "title": "Which Countries Still Have a King? 👑 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "43 countries still have a monarch, and one king is head of state in 15 of them at the same time.\n\nSources: Wikipedia (List of current monarchies), The New Times (Aug 2026).\n\nSubscribe for a new map story every day.\n\n#geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries with a king",
+  "monarchies today",
+  "king charles",
+  "emperor of japan",
+  "kings and queens"
+ ],
+ "sheets": {
+  "w": {
+   "ext": [
+    -172,
+    -52,
+    180,
+    74
+   ],
+   "par": [
+    -42,
+    42
+   ],
+   "labels": [
+    [
+     -150,
+     6,
+     "PACIFIC OCEAN",
+     120,
+     30,
+     0
+    ],
+    [
+     -35,
+     18,
+     "ATLANTIC",
+     90,
+     20,
+     0
+    ],
+    [
+     80,
+     -22,
+     "INDIAN OCEAN",
+     90,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Canada",
+        "Australia",
+        "New Zealand",
+        "Papua New Guinea",
+        "Jamaica",
+        "The Bahamas",
+        "Belize",
+        "Solomon Islands"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Canada",
+        "Australia",
+        "New Zealand",
+        "Papua New Guinea",
+        "Jamaica",
+        "The Bahamas",
+        "Belize",
+        "Solomon Islands",
+        "Spain",
+        "Belgium",
+        "Netherlands",
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Morocco",
+        "Lesotho",
+        "eSwatini",
+        "Saudi Arabia",
+        "Jordan",
+        "Kuwait",
+        "Qatar",
+        "Bahrain",
+        "Oman",
+        "United Arab Emirates",
+        "Japan",
+        "Thailand",
+        "Cambodia",
+        "Malaysia",
+        "Brunei",
+        "Bhutan"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "e": {
+   "ext": [
+    -22,
+    -37,
+    64,
+    72
+   ],
+   "par": [
+    -10,
+    52
+   ],
+   "center": [
+    20,
+    18
+   ],
+   "labels": [
+    [
+     20,
+     12,
+     "AFRICA",
+     170,
+     50,
+     0
+    ],
+    [
+     -14,
+     48,
+     "ATLANTIC",
+     90,
+     18,
+     1.2
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain",
+        "Belgium",
+        "Netherlands",
+        "Denmark",
+        "Norway",
+        "Sweden"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain",
+        "Belgium",
+        "Netherlands",
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Morocco",
+        "Lesotho",
+        "eSwatini"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain",
+        "Belgium",
+        "Netherlands",
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Morocco",
+        "Lesotho",
+        "eSwatini",
+        "Saudi Arabia",
+        "Jordan",
+        "Kuwait",
+        "Qatar",
+        "Bahrain",
+        "Oman",
+        "United Arab Emirates"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "a": {
+   "ext": [
+    84,
+    -12,
+    152,
+    50
+   ],
+   "labels": [
+    [
+     105,
+     34,
+     "CHINA",
+     170,
+     50,
+     0
+    ],
+    [
+     144,
+     24,
+     "PACIFIC OCEAN",
+     90,
+     20,
+     1.2
+    ],
+    [
+     88.5,
+     16,
+     "BAY OF BENGAL",
+     64,
+     10,
+     0.9
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Japan"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Japan",
+        "Thailand",
+        "Cambodia",
+        "Malaysia",
+        "Brunei",
+        "Bhutan"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "This one man is king of fifteen countries. At the same time.",
+   "sheet": "w",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      8,
+      14,
+      0.17
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      8,
+      14,
+      0.19
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": 0,
+     "y": 440,
+     "s": 0.8,
+     "rot": -0.04,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "15",
+     "at": "fifteen",
+     "x": 540,
+     "y": 1090,
+     "size": 320,
+     "step": 0.12
+    }
+   ]
+  },
+  {
+   "say": "King Charles is the king of Britain, Canada, Australia, New Zealand and more.",
+   "cam": [
+    {
+     "at": "britain",
+     "dur": 0.9,
+     "to": [
+      -2,
+      54,
+      1.0
+     ]
+    },
+    {
+     "at": "canada",
+     "dur": 1.0,
+     "to": [
+      -98,
+      56,
+      0.52
+     ]
+    },
+    {
+     "at": "australia",
+     "dur": 1.2,
+     "to": [
+      140,
+      -28,
+      0.62
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "Britain",
+     "at": "britain",
+     "ll": [
+      -2,
+      54
+     ],
+     "size": 84,
+     "dy": -150,
+     "rot": -0.04,
+     "until": "canada"
+    },
+    {
+     "type": "card",
+     "text": "Canada",
+     "at": "canada",
+     "ll": [
+      -104,
+      58
+     ],
+     "size": 110,
+     "rot": 0.04,
+     "until": "australia"
+    },
+    {
+     "type": "card",
+     "text": "Australia",
+     "at": "australia",
+     "ll": [
+      134,
+      -25
+     ],
+     "size": 100,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "New Zealand",
+     "at": "new",
+     "ll": [
+      172,
+      -42
+     ],
+     "dx": -60,
+     "dy": 130,
+     "size": 78,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "But he is not alone. Europe has six more kings.",
+   "sheet": "e",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      8,
+      48,
+      0.42
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 2.4,
+     "to": [
+      7,
+      51,
+      0.58
+     ]
+    }
+   ],
+   "paint": {
+    "at": "europe",
+    "to": 1,
+    "dur": 2.2,
+    "reach": 1500,
+    "from": [
+     5,
+     50
+    ]
+   },
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "alone",
+     "y": 360,
+     "s": 0.45
+    },
+    {
+     "type": "tiles",
+     "text": "6 KINGS",
+     "at": "six",
+     "x": 540,
+     "y": 1190,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "From Spain, all the way up to Norway.",
+   "items": [
+    {
+     "type": "arrow",
+     "at": "from",
+     "pts": [
+      [
+       -3.5,
+       41
+      ],
+      [
+       9.5,
+       61
+      ]
+     ],
+     "bend": -0.2,
+     "dur": 1.3
+    },
+    {
+     "type": "card",
+     "text": "Spain",
+     "at": "spain",
+     "ll": [
+      -3.6,
+      40
+     ],
+     "dy": 60,
+     "size": 88,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "Norway",
+     "at": "norway",
+     "ll": [
+      9.5,
+      61.6
+     ],
+     "dx": 40,
+     "dy": -110,
+     "size": 88,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "Africa has only three. Morocco, Lesotho and Eswatini.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      14,
+      2,
+      0.245
+     ]
+    }
+   ],
+   "paint": {
+    "at": "africa",
+    "to": 2,
+    "dur": 1.8,
+    "reach": 1700,
+    "from": [
+     18,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "3",
+     "at": "three",
+     "x": 540,
+     "y": 330,
+     "size": 240
+    },
+    {
+     "type": "card",
+     "text": "Morocco",
+     "at": "morocco",
+     "ll": [
+      -6.5,
+      31.8
+     ],
+     "dx": 60,
+     "dy": -90,
+     "size": 84,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "Lesotho",
+     "at": "lesotho",
+     "ll": [
+      28.2,
+      -29.6
+     ],
+     "dx": -190,
+     "dy": 70,
+     "size": 78,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Eswatini",
+     "at": "eswatini",
+     "ll": [
+      31.5,
+      -26.5
+     ],
+     "dx": 170,
+     "dy": -80,
+     "size": 78,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "In Saudi Arabia, the king is not just a symbol. He runs the country.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      46,
+      23.6,
+      0.7
+     ]
+    }
+   ],
+   "paint": {
+    "at": "saudi",
+    "to": 3,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     45,
+     24
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Saudi Arabia",
+     "at": "saudi",
+     "ll": [
+      45,
+      24
+     ],
+     "dy": 120,
+     "size": 92,
+     "rot": 0.03
+    },
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": "symbol",
+     "y": 500,
+     "s": 0.72,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "And only one country in the world still has something bigger than a king.",
+   "sheet": "a",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      122,
+      24,
+      0.5
+     ]
+    },
+    {
+     "at": "only",
+     "dur": 2.4,
+     "to": [
+      134,
+      35.5,
+      0.95
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "bigger",
+     "y": 470,
+     "s": 0.7,
+     "move": "shake"
+    },
+    {
+     "type": "card",
+     "text": "?",
+     "at": "king",
+     "x": 850,
+     "y": 760,
+     "size": 190,
+     "style": "yellow",
+     "rot": 0.08
+    }
+   ]
+  },
+  {
+   "say": "An emperor. In Japan.",
+   "drop": "emperor",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.2,
+     "to": [
+      137.5,
+      36.6,
+      1.25
+     ]
+    }
+   ],
+   "paint": {
+    "at": "emperor",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     139,
+     36
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "EMPEROR",
+     "at": "emperor",
+     "x": 540,
+     "y": 360,
+     "size": 170,
+     "style": "yellow"
+    },
+    {
+     "type": "card",
+     "text": "Japan",
+     "at": "japan",
+     "ll": [
+      138.4,
+      36.3
+     ],
+     "dx": 60,
+     "dy": 220,
+     "size": 120,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "Thailand, Cambodia, Malaysia and Bhutan have kings too.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      103,
+      14.5,
+      0.4
+     ]
+    }
+   ],
+   "paint": {
+    "at": "thailand",
+    "to": 2,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     101,
+     15
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Thailand",
+     "at": "thailand",
+     "ll": [
+      101,
+      16.4
+     ],
+     "dx": -150,
+     "dy": -30,
+     "size": 78,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "Cambodia",
+     "at": "cambodia",
+     "ll": [
+      105,
+      12.6
+     ],
+     "dx": 180,
+     "dy": 20,
+     "size": 78,
+     "rot": 0.04
+    },
+    {
+     "type": "card",
+     "text": "Malaysia",
+     "at": "malaysia",
+     "ll": [
+      102,
+      3.8
+     ],
+     "dx": 20,
+     "dy": 70,
+     "size": 78,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Bhutan",
+     "at": "bhutan",
+     "ll": [
+      90.4,
+      27.5
+     ],
+     "dx": 60,
+     "dy": -100,
+     "size": 78,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "In total, 43 countries still have a monarch. That is more than one in five.",
+   "sheet": "w",
+   "state": 1,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      20,
+      14,
+      0.17
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 5,
+     "to": [
+      20,
+      14,
+      0.19
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "43",
+     "at": "43",
+     "x": 540,
+     "y": 370,
+     "size": 330,
+     "step": 0.12
+    },
+    {
+     "type": "card",
+     "text": "1 in 5 countries",
+     "at": "five",
+     "y": 1130,
+     "size": 96,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "Does your country have one?",
+   "hit": "country",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": 0.05,
+     "y": 420,
+     "s": 0.7
+    },
+    {
+     "type": "tiles",
+     "text": "YOURS?",
+     "at": "country",
+     "x": 540,
+     "y": 1100,
+     "size": 200
+    }
+   ]
+  }
+ ]
+}
