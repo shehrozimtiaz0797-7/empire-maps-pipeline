@@ -20,6 +20,10 @@ on:
         description: "true = make the next TRUE SIZE Short now (test)"
         required: false
         default: "false"
+      engraving:
+        description: "true = make the next ENGRAVING Short now (test)"
+        required: false
+        default: "false"
       comedy:
         description: "Make the next Empire Comedy Short (map + stickman skit) instead of a map Short"
         type: boolean
@@ -109,6 +113,7 @@ jobs:
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
           TRUESIZE_FORCE: ${{ inputs.truesize }}
+          ENGRAVING_FORCE: ${{ inputs.engraving }}
           # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
           # (22:49 he confirmed: comedy stays on Empire; the NEW channel gets different, non-empire content)
           COMEDY_DAYS: "Tue,Thu,Sat"
@@ -116,6 +121,23 @@ jobs:
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
           if [ "$DO_UPLOAD" = "false" ]; then set -- "$@" --no-upload; fi
+          # 25 Dec (owner, after the Poland sample: "perfect yar ye bhot achi hai ye use karo ab sy aj sy he"): ENGRAVING format,
+          # one a day in the 12:50 MY run (public 7 PM MY). If it fails, the slot goes on with TRUE SIZE / a normal map Short.
+          EN=""
+          if [ -z "$TOPIC" ] && [ "$TRUESIZE_FORCE" != "true" ] && [ "$COMEDY_FORCE" != "true" ]; then EN=$(python engraving/next.py $([ "$ENGRAVING_FORCE" = "true" ] && echo force)) || EN=""; fi
+          if [ -n "$EN" ]; then
+            echo "Engraving: $EN"
+            mkdir -p output/engraving logs
+            if pip install -q edge-tts scipy shapely pyproj && (cd engraving && npm i --silent --no-audit --no-fund) && timeout 1200 python engraving/make.py "$EN" output/engraving/final.mp4 > logs/pipeline.log 2>&1; then
+              tail -3 logs/pipeline.log
+              rm -rf output/engraving/work
+              if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
+              if node engraving/upload.js "$EN" output/engraving/final.mp4 >> logs/pipeline.log 2>&1; then tail -3 logs/pipeline.log; exit 0; fi
+            fi
+            tail -30 logs/pipeline.log || true
+            rm -rf output/engraving
+            echo "Engraving failed, making another Short so the slot is not lost"
+          fi
           # 18 Dec (owner: "jo tumay sai lagta hai karo, views any chaye"): new TRUE SIZE format, one a day in the 12:50 MY run
           TS=""
           if [ -z "$TOPIC" ]; then TS=$(python truesize/next.py $([ "$TRUESIZE_FORCE" = "true" ] && echo force)); fi
@@ -161,7 +183,7 @@ jobs:
             git push || echo "Could not save history"
           fi
       - name: Save a preview for checking (qa branch, newest video only)
-        if: always()
+        if: always() && inputs.upload != false   # 25 Dec: a test without upload must not reach the Facebook/Instagram reels
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

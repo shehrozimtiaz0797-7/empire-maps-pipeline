@@ -1,0 +1,101 @@
+{
+ "id": "engraving_carthage",
+ "title": "The Empire Rome Wiped Off the Map 🔥 #shorts",
+ "description": "Carthage once ruled the western Mediterranean. Rome fought it three times. After 201 BC it lost Spain and its fleet, and in 146 BC Rome destroyed the city. About a century later, Rome refounded it as a Roman city.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0), approximate for early periods. Narration: AI voice.\n\n#history #carthage #rome #hannibal #shorts",
+ "tags": [
+  "carthage",
+  "punic wars",
+  "rome",
+  "hannibal",
+  "ancient history",
+  "roman republic",
+  "history maps",
+  "cato",
+  "mediterranean",
+  "animated map"
+ ],
+ "hero": {
+  "label": "CARTHAGE",
+  "names": [
+   "Carthaginian Empire",
+   "Carthage"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": -300,
+ "names_show": {
+  "Roman Republic": "ROME",
+  "Rome": "ROME",
+  "Ptolemaic Kingdom": "EGYPT",
+  "Greek city-states": "GREECE"
+ },
+ "beats": [
+  {
+   "say": "Rome didn't just beat this empire. Rome erased it.",
+   "erase": "Rome"
+  },
+  {
+   "say": "This is Carthage. Around 300 BC, it ruled the western Mediterranean.",
+   "map": -300,
+   "year": "300 BC",
+   "sub": "MASTER OF THE SEA",
+   "cities": [
+    {
+     "n": "Carthage",
+     "lon": 10.32,
+     "lat": 36.85
+    }
+   ]
+  },
+  {
+   "say": "Then Rome wanted Sicily. After 23 years of war, Rome got it.",
+   "year": "241 BC",
+   "sub": "THE FIRST WAR",
+   "notes": [
+    {
+     "text": "Sicily",
+     "lon": 14.2,
+     "lat": 37.5,
+     "word": "Sicily"
+    }
+   ]
+  },
+  {
+   "say": "So Hannibal marched elephants over the Alps, straight into Italy.",
+   "year": "218 BC",
+   "sub": "HANNIBAL ATTACKS",
+   "notes": [
+    {
+     "text": "Hannibal",
+     "lon": 4.6,
+     "lat": 43.6,
+     "word": "Hannibal"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "say": "But he lost in the end. Carthage gave up Spain, its fleet, almost everything.",
+   "map": -200,
+   "hit": "Spain",
+   "year": "201 BC",
+   "sub": "THE SECOND WAR",
+   "mood": "tense"
+  },
+  {
+   "say": "One Roman senator kept saying it: Carthage must be destroyed.",
+   "strike": "destroyed",
+   "year": "150 BC",
+   "sub": "CATO'S WARNING"
+  },
+  {
+   "say": "In 146 BC, Rome burned the city, and its empire was gone.",
+   "erase": "burned",
+   "year": "146 BC",
+   "sub": "THE END"
+  },
+  {
+   "say": "Which lost empire should we bring back next?"
+  }
+ ]
+}

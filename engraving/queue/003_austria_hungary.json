@@ -1,0 +1,116 @@
+{
+ "id": "engraving_austria_hungary",
+ "title": "The Empire That Vanished in a Few Weeks 😳 #shorts",
+ "description": "In 1914 Austria-Hungary had about 50 million people. In October and November 1918 it fell apart. Its lands ended up in seven countries: Austria, Hungary, Czechoslovakia, Poland, Romania, Italy and Yugoslavia.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0), approximate for 1920. Narration: AI voice.\n\n#history #austriahungary #ww1 #europe #shorts",
+ "tags": [
+  "austria hungary",
+  "habsburg",
+  "world war 1",
+  "1918",
+  "european history",
+  "history maps",
+  "lost empires",
+  "vienna",
+  "budapest",
+  "animated map"
+ ],
+ "hero": {
+  "label": "AUSTRIA-HUNGARY",
+  "names": [
+   "Austro-Hungarian Empire",
+   "Austria Hungary",
+   "Austria"
+  ],
+  "labels": {
+   "1920": "AUSTRIA"
+  }
+ },
+ "hook": "erase",
+ "hook_map": 1914,
+ "zoom_max": 1.12,
+ "names_show": {
+  "German Empire": "GERMANY",
+  "Russian Empire": "RUSSIA",
+  "Kingdom of Italy": "ITALY",
+  "Romania": "ROMANIA",
+  "Serbia": "SERBIA",
+  "Hungary": "HUNGARY",
+  "Czechoslovakia": "CZECHOSLOVAKIA",
+  "Poland": "POLAND",
+  "Yugoslavia": "YUGOSLAVIA",
+  "Italy": "ITALY"
+ },
+ "beats": [
+  {
+   "say": "This giant empire vanished from Europe in just a few weeks.",
+   "erase": "vanished"
+  },
+  {
+   "say": "In 1914, Austria-Hungary had about 50 million people, and one emperor.",
+   "map": 1914,
+   "year": "1914",
+   "sub": "AT ITS HEIGHT",
+   "cities": [
+    {
+     "n": "Vienna",
+     "lon": 16.37,
+     "lat": 48.21
+    },
+    {
+     "n": "Budapest",
+     "lon": 19.04,
+     "lat": 47.5
+    },
+    {
+     "n": "Prague",
+     "lon": 14.42,
+     "lat": 50.09
+    }
+   ]
+  },
+  {
+   "say": "That June, the heir to the throne was shot in Sarajevo.",
+   "year": "1914",
+   "sub": "28 JUNE",
+   "cities": [
+    {
+     "n": "Sarajevo",
+     "lon": 18.41,
+     "lat": 43.86,
+     "word": "Sarajevo"
+    }
+   ]
+  },
+  {
+   "say": "One month later, the empire declared war on Serbia, and Europe exploded.",
+   "year": "1914",
+   "sub": "28 JULY",
+   "sheet": {
+    "title": "DECLARATION OF WAR",
+    "date": "28 July 1914"
+   },
+   "mood": "tense"
+  },
+  {
+   "say": "By October 1918, the war was lost, and its peoples walked away, one by one.",
+   "year": "1918",
+   "sub": "FALLING APART"
+  },
+  {
+   "say": "In the end, its land was split between seven countries.",
+   "map": 1920,
+   "hit": "split",
+   "year": "1918",
+   "sub": "SEVEN COUNTRIES"
+  },
+  {
+   "say": "The emperor's own country? This small.",
+   "year": "1918",
+   "sub": "WHAT WAS LEFT"
+  },
+  {
+   "say": "Which lost empire should we bring back next?"
+  }
+ ],
+ "note": "borders settled by the early 1920s"
+}

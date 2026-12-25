@@ -1,0 +1,86 @@
+{
+ "id": "engraving_inca",
+ "title": "168 Men vs the Biggest Empire in the Americas 😱 #shorts",
+ "description": "The Inca Empire was the largest empire in the Americas before Europeans arrived. In 1532, after an epidemic and a civil war, Francisco Pizarro's 168 men captured the ruler Atahualpa at Cajamarca. The last Inca stronghold, Vilcabamba, fell in 1572.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0), approximate for early periods. Narration: AI voice.\n\n#history #inca #peru #southamerica #shorts",
+ "tags": [
+  "inca empire",
+  "pizarro",
+  "atahualpa",
+  "peru history",
+  "south america",
+  "cusco",
+  "history maps",
+  "lost empires",
+  "machu picchu",
+  "animated map"
+ ],
+ "hero": {
+  "label": "INCA",
+  "names": [
+   "Inca Empire"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": 1530,
+ "names_show": {},
+ "beats": [
+  {
+   "say": "Just 168 men brought down the biggest empire in the Americas.",
+   "erase": "down"
+  },
+  {
+   "say": "This is the Inca Empire. From Cusco, it grew in less than 100 years.",
+   "map": 1530,
+   "year": "1520s",
+   "sub": "THE LARGEST IN THE AMERICAS",
+   "cities": [
+    {
+     "n": "Cusco",
+     "lon": -71.97,
+     "lat": -13.53,
+     "word": "Cusco"
+    },
+    {
+     "n": "Quito",
+     "lon": -78.47,
+     "lat": -0.18
+    }
+   ]
+  },
+  {
+   "say": "Then a new disease arrived, faster than any army. It probably killed the emperor.",
+   "year": "1528",
+   "sub": "THE EPIDEMIC",
+   "mood": "tense"
+  },
+  {
+   "say": "His two sons fought a civil war for the throne.",
+   "year": "1532",
+   "sub": "BROTHER VS BROTHER"
+  },
+  {
+   "say": "That is when Pizarro walked in. At Cajamarca, he captured the winner, Atahualpa.",
+   "year": "1532",
+   "sub": "THE AMBUSH",
+   "cities": [
+    {
+     "n": "Cajamarca",
+     "lon": -78.5,
+     "lat": -7.16,
+     "word": "Cajamarca"
+    }
+   ],
+   "strike": "captured"
+  },
+  {
+   "say": "The Inca fought on for 40 years. In 1572, their last stronghold fell.",
+   "year": "1572",
+   "sub": "THE LAST STAND",
+   "erase": "fell",
+   "gap": 1.0
+  },
+  {
+   "say": "Which lost empire should we bring back next?"
+  }
+ ]
+}

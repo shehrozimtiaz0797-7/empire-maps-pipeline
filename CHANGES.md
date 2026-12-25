@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-25 (10:20 MY) New format ENGRAVING, one a day in the 12:50 MY run (public 7 PM MY)
+- Owner approved the Poland sample ("perfect yar ye bhot achi hai ye use karo ab sy aj sy he"). Old copperplate map that engraves
+  itself, borders cut with a burin, washes of colour. Folder engraving/ (README there). It takes the TRUE SIZE slot; TRUE SIZE stays
+  as the fallback if an engraving fails. Upload times and the 4 a day are unchanged.
+- Queue: 001 Poland, 002 Carthage, 003 Austria-Hungary, 004 Byzantine, 005 Inca, 006 Ottomans (facts checked with 2 sources each).
+- daily-shorts.yml: test runs without upload no longer replace the qa branch (it feeds the Facebook/Instagram reels).
+
 ## 2026-12-24 (19:45 MY) Growth task: TRUE SIZE Indonesia to the front, comedy 006 Napoleon-Elba (no code change)
 - Numbers (stats 11:10 UTC): 95,581 views (+610 in a day), 234 subs (191 yesterday). The drop since 21 Dec goes on in every
   format: TRUE SIZE Part 5 "Is India Bigger Than 6 European Countries Combined?" 54 / 20 h (group-vs-one did not fix it),

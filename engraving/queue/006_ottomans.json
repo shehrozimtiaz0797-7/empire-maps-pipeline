@@ -1,0 +1,100 @@
+{
+ "id": "engraving_ottomans",
+ "title": "One City Stood in Their Way. Then the Walls Broke ⚔️ #shorts",
+ "description": "In 1400 the Ottomans held lands on both sides of Constantinople. They took the city in 1453, Syria and Egypt in 1516-1517, and by about 1600 their empire reached from Algiers to Baghdad.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0), approximate for early periods. Narration: AI voice.\n\n#history #ottomanempire #constantinople #1453 #shorts",
+ "tags": [
+  "ottoman empire",
+  "constantinople",
+  "1453",
+  "mehmed ii",
+  "turkish history",
+  "history maps",
+  "rise of empires",
+  "istanbul",
+  "middle ages",
+  "animated map"
+ ],
+ "hero": {
+  "label": "OTTOMANS",
+  "names": [
+   "Ottoman Empire",
+   "Ottoman Sultanate"
+  ]
+ },
+ "hook": "grow",
+ "hook_map": 1600,
+ "names_show": {
+  "Safavid Empire": "PERSIA",
+  "Mamluke Sultanate": "MAMLUKS",
+  "Kingdom of Hungary": "HUNGARY",
+  "Imperial Hungary": "HUNGARY",
+  "Holy Roman Empire": "HOLY ROMAN EMPIRE",
+  "Tsardom of Muscovy": "RUSSIA",
+  "Poland-Lithuania": "POLAND"
+ },
+ "beats": [
+  {
+   "say": "One small state grew until it touched three continents."
+  },
+  {
+   "say": "In 1400, the Ottomans held land in Asia and in Europe.",
+   "map": 1400,
+   "year": "1400",
+   "sub": "A RISING STATE"
+  },
+  {
+   "say": "But one city stood right in the middle: Constantinople.",
+   "year": "1400",
+   "sub": "THE LAST WALL",
+   "cities": [
+    {
+     "n": "Constantinople",
+     "lon": 28.98,
+     "lat": 41.01,
+     "word": "Constantinople"
+    }
+   ]
+  },
+  {
+   "say": "In 1453, Mehmed the Second broke its walls. A 1,000 year old empire was gone.",
+   "map": 1492,
+   "hit": "broke",
+   "year": "1453",
+   "sub": "CONSTANTINOPLE FALLS",
+   "mood": "tense"
+  },
+  {
+   "say": "By 1517, Syria and Egypt had fallen too.",
+   "map": 1530,
+   "hit": "Egypt",
+   "year": "1517",
+   "sub": "INTO AFRICA",
+   "mood": "tense"
+  },
+  {
+   "say": "Around 1600, it reached from Algiers to Baghdad.",
+   "map": 1600,
+   "hit": "reached",
+   "year": "1600",
+   "sub": "THREE CONTINENTS",
+   "mood": "major",
+   "cities": [
+    {
+     "n": "Algiers",
+     "lon": 3.06,
+     "lat": 36.75,
+     "word": "Algiers"
+    },
+    {
+     "n": "Baghdad",
+     "lon": 44.36,
+     "lat": 33.31,
+     "word": "Baghdad"
+    }
+   ]
+  },
+  {
+   "say": "Which empire should we engrave next?"
+  }
+ ]
+}

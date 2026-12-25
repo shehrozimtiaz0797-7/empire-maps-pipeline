@@ -1,0 +1,106 @@
+{
+ "id": "engraving_byzantine",
+ "title": "The Empire That Refused to Die for 1,000 Years 🏛️ #shorts",
+ "description": "The Eastern Roman (Byzantine) Empire lost Egypt and Syria in the 640s and Carthage in 698, recovered by the time of Basil II (976-1025), was sacked by crusaders in 1204, took its capital back in 1261, and fell on 29 May 1453.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0), approximate for early periods. Narration: AI voice.\n\n#history #byzantine #constantinople #rome #shorts",
+ "tags": [
+  "byzantine empire",
+  "constantinople",
+  "eastern roman empire",
+  "1453",
+  "roman empire",
+  "history maps",
+  "basil ii",
+  "fourth crusade",
+  "lost empires",
+  "animated map"
+ ],
+ "hero": {
+  "label": "EASTERN ROME",
+  "names": [
+   "Eastern Roman Empire",
+   "Byzantine Empire"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": 600,
+ "clip": [
+  -10,
+  22,
+  46,
+  48
+ ],
+ "names_show": {
+  "Umayyad Caliphate": "THE CALIPHATE",
+  "Sasanian Empire": "PERSIA",
+  "Fatimid Caliphate": "FATIMIDS",
+  "Hungary": "HUNGARY",
+  "Ottoman Empire": "OTTOMANS",
+  "Mamluke Sultanate": "MAMLUKS",
+  "Seljuk Caliphate": "SELJUKS"
+ },
+ "beats": [
+  {
+   "say": "This empire should have died many times. It lived 1,000 years.",
+   "erase": "died"
+  },
+  {
+   "say": "Around 600, Constantinople still ruled lands from Spain to Egypt.",
+   "map": 600,
+   "year": "600",
+   "sub": "THE LAST ROMANS",
+   "cities": [
+    {
+     "n": "Constantinople",
+     "lon": 28.98,
+     "lat": 41.01,
+     "word": "Constantinople"
+    }
+   ]
+  },
+  {
+   "say": "Within a century, Arab armies took Syria, Egypt and Carthage.",
+   "map": 700,
+   "hit": "Syria",
+   "year": "700",
+   "sub": "HALF THE EMPIRE GONE",
+   "mood": "tense"
+  },
+  {
+   "say": "But it would not die. Around 1000, it was rich and feared again.",
+   "map": 1000,
+   "hit": "1000",
+   "year": "1000",
+   "sub": "THE COMEBACK"
+  },
+  {
+   "say": "In 1204, crusaders broke in and looted Constantinople itself.",
+   "year": "1204",
+   "sub": "BETRAYED",
+   "strike": "looted",
+   "mood": "tense"
+  },
+  {
+   "say": "It won the city back in 1261. But the land kept shrinking.",
+   "map": 1300,
+   "hit": "1261",
+   "year": "1261",
+   "sub": "ONE LAST RETURN"
+  },
+  {
+   "say": "By 1400, almost nothing was left.",
+   "map": 1400,
+   "hit": "almost",
+   "year": "1400",
+   "sub": "NEARLY GONE"
+  },
+  {
+   "say": "On 29 May 1453, the walls fell, and the last Rome was gone.",
+   "erase": "walls",
+   "year": "1453",
+   "sub": "THE END"
+  },
+  {
+   "say": "Which lost empire should we bring back next?"
+  }
+ ]
+}

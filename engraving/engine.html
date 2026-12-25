@@ -1,0 +1,117 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:B;src:url(fonts/bs.ttf)}@font-face{font-family:BI;src:url(fonts/bis.ttf)}@font-face{font-family:FI;src:url(fonts/fi.ttf)}
+body{margin:0;background:#efe4cb;overflow:hidden}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script type=module>
+const W=1080,HH=1920,c=document.getElementById('c'),X=c.getContext('2d');
+
+const F=await (await fetch('film.json')).json(),GEO=F.geo,DUR=F.DUR,AC=F.acts;
+await Promise.all([document.fonts.load('60px B'),document.fonts.load('60px BI'),document.fonts.load('60px FI')]);
+const INK='#1c1510',PAPER='#f0e5cc',RED='#a8231f',HERO='#c0392f';
+const COL={R:'#5f8a52',B:'#3f6ea0',A:'#d59a2b',V:'#7d5a94',T:'#3f8f8a',O:'#b8693a'};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),io=x=>(x=cl(x),x*x*(3-2*x)),eo=x=>1-Math.pow(1-cl(x),3),seg=(t,a,d)=>cl((t-a)/d);
+const h=n=>{const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+const mk=(w,hh)=>{const k=document.createElement('canvas');k.width=w;k.height=hh;return [k,k.getContext('2d')]};
+const pathOf=rs=>{const p=new Path2D();for(const r of rs){r.forEach((q,i)=>i?p.lineTo(q[0],q[1]):p.moveTo(q[0],q[1]));p.closePath()}return p};
+// swelling burin line as a lens-shaped polygon
+function burin(g,a,b,x,y,wd,p=1){const dx=x-a,dy=y-b,l=Math.hypot(dx,dy)||1,nx=-dy/l,ny=dx/l,n=6;const w=i=>wd*(.22+.78*Math.pow(Math.sin(Math.PI*cl(i,.02,.98)),.6))/2;
+ g.moveTo(a,b);for(let i=1;i<=n;i++){const u=i/n*p;g.lineTo(a+dx*u+nx*w(u),b+dy*u+ny*w(u))}for(let i=n;i>=1;i--){const u=i/n*p;g.lineTo(a+dx*u-nx*w(u),b+dy*u-ny*w(u))}g.closePath()}
+function hatch(g,arr,wd,p){ // p: 0..1 sweep; many burins at once
+ if(p<=0)return;const n=arr.length;g.beginPath();for(let i=0;i<n;i++){const u=cl((p*1.25-i/n)/.25);if(u<=0)break;const s=arr[i];burin(g,s[0],s[1],s[2],s[3],wd*(.8+.4*h(i)),u)}g.fillStyle=INK;g.fill()}
+function strokeRun(g,pts,w,p){ // contour with pressure
+ if(p<=0)return null;let len=0;const d=[0];for(let i=1;i<pts.length;i++){len+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);d.push(len)}const e=len*cl(p);g.strokeStyle=INK;g.lineCap='round';let tip=pts[0],ang=0;
+ for(let i=1;i<pts.length&&d[i-1]<e;i++){const u=cl((e-d[i-1])/(d[i]-d[i-1]||1)),a=pts[i-1],b=pts[i],q=[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u];g.lineWidth=w*(.6+.65*Math.abs(Math.sin(d[i]/47)));g.beginPath();g.moveTo(...a);g.lineTo(...q);g.stroke();tip=q;ang=Math.atan2(b[1]-a[1],b[0]-a[0])}
+ return {tip,ang,done:p>=1}}
+function blob(x,y,r,s){const p=new Path2D();for(let i=0;i<=72;i++){const a=i/72*6.2832,q=r*(1+.10*Math.sin(a*5+s)+.06*Math.sin(a*11+s*2.3)+.035*Math.sin(a*23+s*5));i?p.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q):p.moveTo(x+Math.cos(a)*q,y+Math.sin(a)*q)}p.closePath();return p}
+function tool(tip,ang,a=1){ // burin
+ X.save();X.translate(...tip);X.rotate(ang+Math.PI-.22);X.globalAlpha=a;X.scale(.95,.95);
+ X.fillStyle='rgba(30,20,10,.22)';X.beginPath();X.ellipse(120,26,120,12,.08,0,7);X.fill();
+ X.fillStyle='#8f969b';X.beginPath();X.moveTo(0,0);X.lineTo(16,-7);X.lineTo(150,-8);X.lineTo(150,7);X.lineTo(10,5);X.closePath();X.fill();X.strokeStyle=INK;X.lineWidth=1.6;X.stroke();X.fillStyle='#dfe4e6';X.fillRect(18,-5,130,3.5);
+ X.fillStyle='#7b4422';X.beginPath();X.moveTo(146,-10);X.bezierCurveTo(175,-16,190,-34,222,-32);X.bezierCurveTo(258,-30,258,30,222,30);X.bezierCurveTo(192,30,175,14,146,10);X.closePath();X.fill();X.stroke();X.fillStyle='rgba(255,220,170,.35)';X.beginPath();X.ellipse(215,-14,24,6,.1,0,7);X.fill();X.restore()}
+function cutSet(ls,t0,d,t,wd=4.2){let tot=ls.map(l=>l.length),s=0;const sum=tot.reduce((a,b)=>a+b,0),u=(t-t0)/d;let tp=null;ls.forEach((l,i)=>{const a=s/sum,b2=(s+tot[i])/sum;s+=tot[i];const q=(u-a)/(b2-a);if(q>0){const r=strokeRun(X,l,wd,q);if(q<1)tp=r}});return tp}
+// lettering cut glyph by glyph
+function letters(g,s,x,y,size,font,track,p,color=INK,align='center'){g.font=font.replace('$',size);g.textAlign='left';g.textBaseline='alphabetic';let w=0;const ws=[...s].map(ch=>{const q=g.measureText(ch).width+track;w+=q;return q});let xx=align=='center'?x-(w-track)/2:x;[...s].forEach((ch,i)=>{const u=cl(p*(s.length+2)-i);if(u>0){g.save();g.beginPath();g.rect(xx-4,y-size*1.1,(ws[i]+8)*u,size*1.6);g.clip();g.fillStyle=color;g.fillText(ch,xx,y);g.restore()}xx+=ws[i]});return w}
+function mkRub(p,n){const path=new Path2D();let tip=[0,0];const y0=-430,y1=400,s=(y1-y0)/n;for(let i=0;i<n;i++){const u=cl(p*n-i);if(u<=0)break;const y=y0+i*s,dir=i%2?-1:1,xa=dir>0?-520:520,xe=xa+dir*1040*u;const lo=Math.min(xa,xe),hi=Math.max(xa,xe);path.moveTo(lo,y-6);path.lineTo(hi,y-30);path.lineTo(hi+dir*14,y+s*.5);path.lineTo(hi,y+s+8);path.lineTo(lo,y+s+22);path.closePath();tip=[xe,y+s/2]}return{path,tip}}
+
+const WX=930,U=1000,DN=1240,Q=1.7,SH=U+DN;
+const sheet=()=>{const [k,g]=mk(WX*2*Q,SH*Q);g.scale(Q,Q);g.translate(WX,U);return[k,g]};
+const draw=k=>X.drawImage(k,-WX,-U,WX*2,SH);
+const [paperC,pg]=sheet();pg.fillStyle=PAPER;pg.fillRect(-WX,-U,WX*2,SH);
+for(let i=0;i<2600;i++){pg.fillStyle=`rgba(${120+60*h(i)},${90+40*h(i+9)},50,${.015+.03*h(i+3)})`;const r=2+34*h(i+5)*h(i+6);pg.beginPath();pg.ellipse(-WX+2*WX*h(i*3+1),-U+SH*h(i*3+2),r,r*(.5+.5*h(i)),h(i)*6,0,7);pg.fill()}
+pg.strokeStyle='rgba(120,95,60,.07)';pg.lineWidth=.5;for(let y=-U;y<DN;y+=5){pg.beginPath();pg.moveTo(-WX,y);pg.lineTo(WX,y);pg.stroke()}
+for(let i=0;i<5000;i++){const x=-WX+2*WX*h(i+.2),y=-U+SH*h(i+.7),a=h(i)*6.3;pg.strokeStyle=`rgba(${h(i)>.5?'255,250,235':'110,85,55'},.16)`;pg.lineWidth=.5;pg.beginPath();pg.moveTo(x,y);pg.lineTo(x+Math.cos(a)*9,y+Math.sin(a)*9);pg.stroke()}
+// ruled engraving inside a shape: long lines made of swelling strokes
+function rule(g,path,ang,sp,wd,al,bb=[-WX,-U,WX,DN]){g.save();g.clip(path,'evenodd');g.globalAlpha=al;g.fillStyle=INK;const a=ang*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a),cx=(bb[0]+bb[2])/2,cy=(bb[1]+bb[3])/2,R=Math.hypot(bb[2]-bb[0],bb[3]-bb[1])/2+10;let k=0,nn=0;g.beginPath();for(let v=-R;v<R;v+=sp){let u=-R-90*h(k+v);while(u<R){const l=70+120*h(k*1.7+ang);burin(g,cx+u*ca-v*sa,cy+u*sa+v*ca,cx+(u+l)*ca-v*sa,cy+(u+l)*sa+v*ca,wd*(.8+.4*h(k)));u+=l-6;k++}if(++nn%12==0){g.fill();g.beginPath()}}g.fill();g.restore()}
+const wash=cc=>{const [k,g]=mk(1000,1000);g.fillStyle=cc;g.globalAlpha=.62;g.fillRect(0,0,1000,1000);for(let i=0;i<900;i++){g.globalAlpha=.03+.05*h(i);g.fillStyle=h(i+4)>.5?'#fff':cc;const r=10+90*h(i+2);g.beginPath();g.ellipse(1000*h(i+.1),1000*h(i+.6),r,r*.6,h(i)*3,0,7);g.fill()}return k};const HW=wash(HERO);
+const bbx=rs=>{let a=[1e9,1e9,-1e9,-1e9];for(const r of rs)for(const q of r){a[0]=Math.min(a[0],q[0]);a[1]=Math.min(a[1],q[1]);a[2]=Math.max(a[2],q[0]);a[3]=Math.max(a[3],q[1])}return a};
+const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))%9973,7);
+const M={};
+for(const [y,g] of Object.entries(GEO.years)){await new Promise(r=>setTimeout(r));const m=M[y]={g,hero:pathOf(g.hero),land:pathOf(g.land)};
+ const [k,b]=sheet();b.drawImage(paperC,-WX,-U,WX*2,SH);b.lineJoin='round';
+ b.save();const sp=new Path2D();sp.rect(-WX,-U,WX*2,SH);sp.addPath(m.land);b.clip(sp,'evenodd');b.globalCompositeOperation='multiply';b.fillStyle='rgba(120,168,176,.42)';b.fillRect(-WX,-U,WX*2,SH);b.strokeStyle='rgba(70,130,145,.28)';b.lineWidth=16;b.stroke(m.land);b.globalCompositeOperation='source-over';
+ g.sea.forEach((ls,i)=>{b.strokeStyle=INK;b.globalAlpha=.85-.04*i;b.lineWidth=Math.max(.35,1.15-.06*i);for(const l of ls){b.beginPath();l.forEach((q,j)=>j?b.lineTo(...q):b.moveTo(...q));b.stroke()}});b.restore();
+ rule(b,m.land,12,13,.7,.4);
+ for(const n of g.nb){const p=pathOf(n.r),cc=COL[n.c]||COL.R,an=hash(n.n)%150;b.save();b.clip(p,'evenodd');b.globalCompositeOperation='multiply';b.fillStyle=cc+'38';b.fillRect(-WX,-U,WX*2,SH);for(const w of [66,40,18]){b.strokeStyle=cc+'2c';b.lineWidth=w;b.stroke(p)}b.restore();rule(b,p,an,9.5,.8,.5,bbx(n.r));b.save();b.clip(p,'evenodd');b.strokeStyle=INK;b.globalAlpha=.18;b.lineWidth=12;b.stroke(p);b.restore();b.lineWidth=1.3;b.strokeStyle=INK;b.stroke(p)}
+ b.strokeStyle=INK;b.lineWidth=2.1;b.stroke(m.land);m.bare=null;
+ // the hero state: clean paper, crimson wash, two families of lines, heavy outline
+ const bb=g.hb;b.save();b.clip(m.hero,'evenodd');b.drawImage(paperC,-WX,-U,WX*2,SH);b.globalCompositeOperation='multiply';b.drawImage(HW,-1000,-1000,2000,2250);b.strokeStyle=HERO;b.globalAlpha=.35;b.lineWidth=9;b.stroke(m.hero);b.restore();
+ rule(b,m.hero,-38,5.6,1.25,1,bb);b.save();b.clip(m.hero,'evenodd');const edge=new Path2D();b.restore();
+ const [e2,eg]=sheet();rule(eg,m.hero,40,5.6,1.1,1,bb);eg.globalCompositeOperation='destination-in';eg.lineWidth=cl(.16*Math.sqrt(g.area),10,46);eg.stroke(m.hero);b.drawImage(e2,-WX,-U,WX*2,SH);
+ b.strokeStyle=INK;b.lineWidth=4.2;b.stroke(m.hero);m.k=k}
+const [blank,bb]=sheet();bb.fillStyle='#f3e9d2';bb.fillRect(-WX,-U,WX*2,SH);for(let i=0;i<2600;i++){const x=-600+1200*h(i+.3),y=-650+1300*h(i+.9),a=-.5+h(i)*.5;bb.strokeStyle=`rgba(${h(i)>.45?'255,252,240':'130,105,70'},.22)`;bb.lineWidth=.6;bb.beginPath();bb.moveTo(x,y);bb.lineTo(x+Math.cos(a)*22,y+Math.sin(a)*22);bb.stroke()}
+// ---------- what is on the plate when
+const first=AC.find(a=>a.map!=null),steps=AC.filter(a=>a.map!=null&&a.hit!=null);
+const hookY=String(F.hook_map??first.map),T0=AC[1]?.t??2,REB=Math.max(.3,T0-.25);
+const at=t=>{let k=null;for(const s of steps)if(t>=s.hit-.02)k=s;return k};
+const fits=(s,w,max,min)=>{X.font='100px B';const m=X.measureText(s).width/100+s.length*.08;return cl(w*.86/m,min,max)};
+// ---------- camera
+const fit=y=>{const b=M[y].g.hb,w=b[2]-b[0],hh=b[3]-b[1];const z=cl(Math.min(800/w,820/hh),1,F.zoom_max||2.3);const lx=WX-(546/z),cx=cl((b[0]+b[2])/2,-lx,lx),cy=cl((b[1]+b[3])/2,-U+800/z+4,DN-1120/z-4);return[cx,cy,z]};
+const K=[];{let c=fit(hookY);K.push([0,c[0],c[1],c[2]*1.03],[REB-.1,c[0],c[1],c[2]*1.1]);let cur=null;for(let i=1;i<AC.length;i++){const a=AC[i];if(a.map!=null)cur=String(a.map);const f=fit(cur??String(first.map));const s=i%2?1.0:1.07;if(a.hit!=null&&a.from!=null){const p=K.at(-1);if(a.hit-.2>p[0]+.2)K.push([a.hit-.2,p[1],p[2],p[3]*1.03]);K.push([Math.min(a.hit+1.1,a.end),f[0],f[1],f[2]*s])}else K.push([Math.min(a.t+1.3,a.end),f[0],f[1],f[2]*s]);K.push([a.end,f[0],f[1],f[2]*s*1.05])}}
+function cam(t){let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;const a=K[i],b=K[i+1],u=io((t-a[0])/Math.max(.01,b[0]-a[0]));const z=Math.max(1,a[3]*Math.pow(b[3]/a[3],u));const lx=WX-546/z;return[cl(a[1]+(b[1]-a[1])*u,-lx,lx),cl(a[2]+(b[2]-a[2])*u,-U+800/z+4,DN-1120/z-4),z]}
+const VIS={};for(const y in M){const[cx,cy,z0]=fit(y),z=z0*1.05,g=M[y].g,box=[],hl=g.heroLab;const hn=(F.hero.labels||{})[y]||F.hero.label;X.font='100px B';const wd=(s,sz)=>(X.measureText(s).width/100+s.length*.1)*sz*z;const S=(x,q)=>[540+(x-cx)*z,800+(q-cy)*z];
+ if(hl){const sz=fits(hn,Math.max(hl.w,150),92,30/z),[a,b]=S(hl.x,hl.y),w=wd(hn,sz);box.push([a-w/2,b-sz*z*.6,a+w/2,b+sz*z*.6])}
+ VIS[y]=g.labels.filter(L=>{const sz=fits(L.s,Math.max(L.w,120),44,24/z),w=wd(L.s,sz);let[a,b]=S(L.x,L.y);const na=cl(a,70+w/2,1010-w/2);if(Math.abs(na-a)>90||b<400||b>1290)return false;L.x+=(na-a)/z;a=na;const q=[a-w/2,b-sz*z*.65,a+w/2,b+sz*z*.65];if(box.some(k=>q[0]<k[2]&&q[2]>k[0]&&q[1]<k[3]&&q[3]>k[1]))return false;box.push(q);return true})}
+const HITS=[...steps.filter(s=>s.from!=null).map(s=>s.hit),...AC.filter(a=>a.erase).map(a=>a.erase)];
+function label(s,x,y,size,track,p,al=1,col=INK){if(p<=0||al<=0)return;X.save();X.globalAlpha=al;X.font=`${size}px B`;X.lineJoin='round';if(p>=1){let w=0;[...s].forEach(ch=>w+=X.measureText(ch).width+track);let xx=x-(w-track)/2;X.strokeStyle='rgba(243,233,210,.9)';X.lineWidth=size*.2;X.textAlign='left';[...s].forEach(ch=>{X.strokeText(ch,xx,y);xx+=X.measureText(ch).width+track})}letters(X,s,x,y,size,'$px B',track,p,col);X.restore()}
+const gone=(y,t)=>{for(const a of AC)if(a!==AC[0]&&a.erase&&t>a.erase&&String((at(a.erase)||first).map)==y)return 1-seg(t,a.erase+.15,.7);return 1};let NOW=0;
+function heroName(y,p,al,z){al*=NOW<REB?1-(F.hook=='erase'?seg(NOW,(AC[0].erase??1)+.35,.7):0):gone(y,NOW);const L=M[y].g.heroLab;if(!L)return;const s=(F.hero.labels||{})[y]||F.hero.label,sz=fits(s,Math.max(L.w,150),92,30/z);X.font=`${sz}px B`;const w=X.measureText(s).width+sz*.08*s.length;HB=[L.x-w/2,L.y-sz*.42,L.x+w/2,L.y+sz*.45];label(s,L.x,L.y+sz*.36,sz,sz*.08,p,al)}
+let HB=null,CX=0;
+function chip(s,x,y,p,al,z,col=INK,sz0=26){if(p<=0||al<=0)return;const sz=sz0/Math.sqrt(z);X.save();X.globalAlpha=al;X.fillStyle=PAPER;X.strokeStyle=INK;X.lineWidth=2;X.beginPath();X.arc(x,y,5*eo(p),0,7);X.fill();X.stroke();X.beginPath();X.arc(x,y,1.7,0,7);X.fillStyle=INK;X.fill();X.font=`${sz}px BI`;X.lineJoin='round';X.strokeStyle='rgba(243,233,210,.92)';X.lineWidth=6;X.textAlign='left';let tx=x+11,ty=y+8;const w2=X.measureText(s).width;if(540+(tx+w2-CX)*z>1010)tx=x-11-w2;if(HB&&tx<HB[2]&&tx+w2>HB[0]&&ty-sz<HB[3]&&ty>HB[1])ty=y<(HB[1]+HB[3])/2+4?HB[1]-5:HB[3]+sz*.95;if(p>.6)X.strokeText(s,tx,ty);letters(X,s,tx,ty,sz,'$px BI',0,p,col,'left');X.restore()}
+window.DUR=DUR;window.EV=[];
+window.render=t=>{
+ X.setTransform(1,0,0,1,0,0);X.fillStyle=PAPER;X.fillRect(0,0,1080,HH);let[cx,cy,z]=cam(t),sx=0,sy=0;for(const q of HITS){const d=t-q;if(d>0&&d<.35){const a=9*(1-d/.35);sx+=a*Math.sin(d*95);sy+=a*Math.cos(d*83)}}
+ X.save();X.beginPath();X.rect(34,34,W-68,HH-68);X.clip();X.translate(540+sx,800+sy);X.scale(z,z);X.translate(-cx,-cy);X.imageSmoothingQuality='high';
+ CX=cx;NOW=t;let tip=null,ai=0;AC.forEach((a,i)=>{if(t>=a.t-.05)ai=i});const act=AC[ai],now=at(t);
+ if(t<REB){ // hook
+  const m=M[hookY];draw(m.k);
+  if(F.hook=='erase'){heroName(hookY,1,1,z);const e=(AC[0].erase??AC[0].t+.9),p=seg(t,e,Math.min(1.35,REB-e-.1));if(p>0){const b=mkRub(p,11);X.save();X.clip(m.hero,'evenodd');X.clip(b.path);draw(blank);X.restore();X.save();X.setLineDash([7,9]);X.strokeStyle=INK;X.globalAlpha=.45*p;X.lineWidth=2;X.stroke(m.hero);X.restore();if(p<1)tip=b.tip}}
+  else{const L=m.g.heroLab||{x:0,y:0},p=seg(t,.15,1.5);if(p<1){const b=blob(L.x,L.y,1100*eo(p)+30,3);X.save();X.clip(m.hero,'evenodd');const inv=new Path2D();inv.rect(-WX,-U,WX*2,SH);inv.addPath(b);X.clip(inv,'evenodd');draw(blank);X.restore();X.strokeStyle=INK;X.lineWidth=2;X.stroke(m.hero)}heroName(hookY,seg(t,.7,.6),1,z)}
+ }else if(!now||now===steps[0]){ // the first map is cut
+  const y=String(first.map),m=M[y],h0=M[hookY];draw(h0.k);const p=seg(t,REB,1.1);const L=m.g.heroLab||{x:0,y:0};if(p<1||y!=hookY){X.save();X.clip(h0.hero,'evenodd');draw(blank);X.restore();X.save();X.clip(blob(L.x,L.y,1900*eo(p)+5,3));draw(m.k);X.restore()}else draw(m.k);
+  heroName(y,seg(t,T0+.05,.7),1,z);
+ }else{const y=String(now.map),m=M[y],o=M[String(now.from)],tr=GEO.trans[now.from+'>'+now.map]||{pts:[[0,0]],ch:[]};const p=seg(t,now.hit,1.15);
+  if(p<1){draw(o.k);const all=new Path2D();tr.pts.forEach((q,i)=>all.addPath(blob(q[0],q[1],(i?620:1900)*eo(p)+4,i+q[0])));X.save();X.clip(all);draw(m.k);X.restore();if(tr.ch.length){X.save();X.clip(pathOf(tr.ch),'evenodd');X.globalAlpha=.5*(1-p);X.strokeStyle=tr.grow>tr.lost?HERO:'#6b5a3a';X.lineWidth=16;X.stroke(all);X.restore()}}else draw(m.k);
+  heroName(y,seg(t,now.hit+.25,.5),1,z)}
+ // the burin cuts the next border just before the change
+ for(const s of steps)if(s.from!=null&&t>s.hit-.75&&t<s.hit+.15){const tr=GEO.trans[s.from+'>'+s.map];if(tr&&tr.cut.length)tip=cutSet(tr.cut,s.hit-.75,.74,t)||tip;if(t<s.hit){const o=String(s.from);heroName(o,1,1-seg(t,s.hit-.2,.2),z)}}
+ // neighbours' names, cities, notes
+ const mapNow=t<REB?null:String((now??first).map);if(mapNow){const G=M[mapNow].g;for(const L of VIS[mapNow]){let hot=0;for(const a of AC)for(const[s,q]of a.hot||[])if(s==L.s&&t>q)hot=Math.max(hot,1-seg(t,q+.35,.6));const sz=fits(L.s,Math.max(L.w,120),44,24/z);X.save();X.translate(L.x,L.y);X.scale(1+.25*hot,1+.25*hot);label(L.s,0,sz*.36,sz,sz*.12,seg(t,(now&&now.from!=null?now.hit+.5:REB+.9),.4),1,hot>.05?RED:INK);X.restore()}
+  AC.forEach((a,i)=>{if(i<1)return;const nx=AC.slice(i+1).find(b=>b.map!=null&&b.from!=null&&b.map!=b.from)?.hit??1e9;for(const c of a.cities)chip(c.n,c.xy[0],c.xy[1],seg(t,c.t,.45),(1-seg(t,nx-.2,.3))*gone(mapNow,t),z);for(const c of a.notes){const p=seg(t,c.t,.5),al=1-seg(t,a.end+.2,.3);if(p>0&&al>0){X.save();X.globalAlpha=al;X.font=`${62/Math.sqrt(z)}px FI`;X.textAlign='center';X.lineWidth=11;X.lineJoin='round';X.strokeStyle='rgba(243,233,210,.9)';const ww=X.measureText(c.text).width;X.beginPath();X.rect(c.xy[0]-ww/2-8,c.xy[1]-80,(ww+16)*p,120);X.clip();X.strokeText(c.text,...c.xy);X.fillStyle=INK;X.fillText(c.text,...c.xy);X.restore()}}
+   if(a.strike&&t>a.strike-.05&&t<a.end+.2){const L=G.heroLab,s=seg(t,a.strike-.05,.55);if(L){X.save();X.globalAlpha=1-seg(t,a.end-.1,.3);X.fillStyle=RED;[[-1,.1,1.05,-.1,s*1.6],[-.97,-.14,1,.16,s*1.6-.6]].forEach(([a1,b1,a2,b2,u])=>{u=cl(u);if(u>0){const w=Math.max(150,L.w)/2;X.beginPath();burin(X,L.x+a1*w,L.y+b1*w*.6,L.x+a2*w,L.y+b2*w*.6,18,u);X.fill()}});X.restore()}}
+   if(i>0&&a.erase){const p=seg(t,a.erase,1.35);if(p>0){const b=mkRub(p,11),m=M[mapNow],q=m.g.hb,al=1;X.save();X.clip(m.hero,'evenodd');X.translate((q[0]+q[2])/2,(q[1]+q[3])/2);X.scale(1.25,(q[3]-q[1])/700);X.clip(b.path);X.scale(1/1.25,700/(q[3]-q[1]));X.translate(-(q[0]+q[2])/2,-(q[1]+q[3])/2);draw(blank);X.restore();X.save();X.setLineDash([7,9]);X.strokeStyle=INK;X.globalAlpha=.5*p;X.lineWidth=2;X.stroke(m.hero);X.restore();if(p<1)tip=[b.tip[0]*1.25+(q[0]+q[2])/2,b.tip[1]*(q[3]-q[1])/700+(q[1]+q[3])/2]}}})}
+ if(tip){if(Array.isArray(tip)){X.save();X.translate(...tip);X.rotate(-.5);X.fillStyle='#9aa1a6';X.strokeStyle=INK;X.lineWidth=2;X.beginPath();X.ellipse(0,0,46,20,0,0,7);X.fill();X.stroke();X.fillStyle='rgba(255,255,255,.6)';X.beginPath();X.ellipse(-10,-6,24,5,0,0,7);X.fill();X.fillStyle='#7b4422';X.beginPath();X.roundRect(36,-15,170,30,14);X.fill();X.stroke();X.restore()}else tool(tip.tip,-.62+Math.PI)}
+ X.restore();
+ // document sheet
+ for(const A of AC)if(A.sheet){const{a,o,title,date}=A.sheet,p=eo(seg(t,a,.55)),q=io(seg(t,o,.5));if(p>0&&q<1){X.save();X.translate(540,820+(1-p)*1300+q*1500);X.rotate(-.035-(1-p)*.12+q*.25);X.fillStyle='rgba(30,20,10,.28)';X.fillRect(-318,-398,660,830);X.fillStyle='#f8efd9';X.fillRect(-335,-415,670,830);X.strokeStyle=INK;X.lineWidth=5;X.strokeRect(-312,-392,624,784);X.lineWidth=1.5;X.strokeRect(-300,-380,600,760);
+  const sz=fits(title,620,62,30);letters(X,title,0,-270,sz,'$px B',sz*.06,seg(t,a+.4,.5));letters(X,date||'',0,-196,54,'$px FI',0,seg(t,a+.7,.4),RED);X.fillStyle=INK;for(let i=0;i<11;i++){const u=seg(t,a+.8+i*.12,.35);if(u>0){X.beginPath();for(let k=0;k<9;k++){const x0=-250+k*56+h(i*9+k)*8,wd=30+18*h(i*7+k);if((k+1)/9<=u&&!(i==10&&k>4))burin(X,x0,-130+i*36,x0+wd,-130+i*36+(h(k+i)-.5)*4,7)}X.fill()}}
+  const s=seg(t,a+2.25,.16);if(s>0){X.save();X.translate(165,280);X.scale(2.2-1.2*eo(s),2.2-1.2*eo(s));X.globalAlpha=s;X.fillStyle=RED;X.beginPath();for(let i=0;i<=40;i++){const g=i/40*6.283,r=62+5*Math.sin(g*7)+3*Math.sin(g*13);X.lineTo(Math.cos(g)*r,Math.sin(g)*r)}X.fill();X.strokeStyle='#6f1411';X.lineWidth=4;X.beginPath();X.arc(0,0,44,0,7);X.stroke();X.fillStyle='#6f1411';X.beginPath();[[-26,16],[-30,-14],[-13,2],[0,-22],[13,2],[30,-14],[26,16]].forEach(q=>X.lineTo(...q));X.closePath();X.fill();X.restore()}X.restore()}}
+ X.strokeStyle=INK;X.lineWidth=5;X.strokeRect(34,34,W-68,HH-68);X.lineWidth=1.5;X.strokeRect(46,46,W-92,HH-92);
+ // year cartouche
+ {let c=null;for(const a of AC)if(a.year&&t>=(a===AC[1]?REB+.3:a.yt)-.05)c=a;if(c){const t0=(c===AC[1]?REB+.3:c.yt)-.05,p=seg(t,t0,.35);let y=c.year,red=c===AC.filter(a=>a.year).at(-1)&&ai>=AC.length-2;if(c.spin){const u=io(seg(t,c.t+.2,Math.max(.6,c.end-c.t-.6)));y=String(Math.round(c.spin[0]+(c.spin[1]-c.spin[0])*u))}
+  X.save();X.translate(540,248);const pop=1+.12*(1-p);X.scale(pop,pop);X.fillStyle='rgba(30,20,10,.22)';X.fillRect(-262,-108,536,212);X.fillStyle='#f8efd9';X.fillRect(-270,-116,540,212);X.strokeStyle=INK;X.lineWidth=4;X.strokeRect(-258,-104,516,188);X.lineWidth=1.3;X.strokeRect(-249,-95,498,170);const s1=fits(y,520,122,50);letters(X,y,0,20,s1,'$px B',4,c.spin?1:p,red?RED:INK);const s2=fits(c.sub||' ',540,28,17);letters(X,c.sub||'',0,62,s2,'$px B',s2*.09,seg(t,t0+.15,.4));X.restore()}}
+ // caption slip
+ {let li=0;F.lines.forEach((l,i)=>{if(t>=l.t-.05)li=i});const S=F.lines[li].slips;let k=S[0];for(const s of S)if(t>=s.t-.04)k=s;X.font='62px BI';const rows=k.rows,rw=rows.map(r=>r.map(w=>X.measureText(w.s).width)),sp=17,tw=rw.map(r=>r.reduce((a,b)=>a+b,0)+sp*(r.length-1));const sc=Math.min(1,900/Math.max(...tw)),wd=Math.max(...tw)+88,hh=rows.length*80+40,p=eo(seg(t,k.t-.04,.12));
+  X.save();X.translate(540,1440);X.scale((.94+.06*p)*sc,(.94+.06*p)*sc);X.rotate(-.006);X.fillStyle='rgba(30,20,10,.25)';X.fillRect(-wd/2+7,-hh/2+8,wd,hh);X.fillStyle='#fbf4e2';X.beginPath();const n=26;for(let i=0;i<=n;i++)X.lineTo(-wd/2+wd*i/n,-hh/2+(h(i+li)-.5)*4);for(let i=0;i<=n;i++)X.lineTo(wd/2-wd*i/n,hh/2+(h(i+li+50)-.5)*4);X.closePath();X.fill();X.strokeStyle='rgba(28,21,16,.55)';X.lineWidth=1.5;X.stroke();X.textAlign='left';X.textBaseline='alphabetic';
+  rows.forEach((r,ri)=>{let x=-tw[ri]/2;r.forEach((w,j)=>{const on=t>=w.t-.03;X.fillStyle=on&&t<w.e?RED:INK;X.globalAlpha=on?1:.38;X.fillText(w.s,x,-hh/2+78+ri*80);X.globalAlpha=1;x+=rw[ri][j]+sp})});X.restore()}
+ if(F.note&&t>AC.at(-2).t){X.font='32px FI';X.textAlign='center';X.lineJoin='round';X.lineWidth=7;X.strokeStyle='rgba(243,233,210,.9)';X.globalAlpha=.9*seg(t,AC.at(-2).t,.4);X.fillStyle=INK;X.strokeText(F.note,540,1318);X.fillText(F.note,540,1318);X.globalAlpha=1}
+};
+render(0);window.READY=true;console.log('ready',Math.round(performance.now()));
+</script>
