@@ -123,6 +123,11 @@ def soundtrack(tl, voice, ev, path):
             if i % 8 == 4: add(mus, cello(c[3], 4 * b + .1), t, .28, .3)
         t += b; i += 1
     for q in (50, 57, 62, 66 if major < 1e8 else 65, 74): add(mus, pluck(q, 1.9), D - 1.55, .45)
+    try:   # 26 Dec (owner): a different tune in every video, music/tunes.py; the plucked strings above are only the fallback
+        import sys, tempfile, wave as _w; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'music')); import tunes
+        big = [t for k, t, d in ev if k == 'hit' and d >= 1 and .35 * D < t < .75 * D]; f = os.path.join(tempfile.mkdtemp(), 'm.wav'); tunes.make(D, f, drop=tense if .3 * D < tense < .75 * D else (big[0] if big else None), quiet=quiet, hit=D - 1.55, start2=tl.get('music') or None)
+        x = np.frombuffer(_w.open(f).readframes(10 ** 9), np.int16).reshape(-1, 2)[:N] / 32768.; mus = np.r_[x, np.zeros((N - len(x), 2))]
+    except Exception as e: print('old music:', str(e)[:200])
     ir = bp(noise(int(.9 * SR)) * ex(int(.9 * SR), .22), 250, 5000)
     for x, g in ((mus, .05), (fx, .03)):
         for c in (0, 1): x[:, c] += fftconvolve(x[:, c], ir)[:N] * g
