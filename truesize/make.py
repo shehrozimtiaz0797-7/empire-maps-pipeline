@@ -212,12 +212,12 @@ def build(spec_path, out, still=None):
         tunes.make(total, out + ".m.wav"); m_ = np.frombuffer(wave.open(out + ".m.wav").readframes(10 ** 9), np.int16).reshape(-1, 2).mean(1) / 32768.0; os.remove(out + ".m.wav")
         m_ = np.interp(np.arange(int(total * 44100)) / 44100, np.arange(len(m_)) / 48000, m_); r_ = np.sqrt((bed[:n] ** 2).mean()) + 1e-9; bed = np.r_[m_ / (np.sqrt((m_ ** 2).mean()) + 1e-9) * r_, np.zeros(max(0, n - len(m_)))]
     except Exception as e: print("old music:", str(e)[:200])
-    duck = np.convolve((np.abs(voice) > 0.02).astype(float), np.ones(8820) / 8820, "same")
-    mix = voice + fx + bed[:n] * 0.35 * (1 - 0.5 * np.clip(duck * 3, 0, 1))
+    sys.path.insert(0, os.path.join(HERE, "..", "music")); import voicefirst as VF   # 26 Dec (owner): the voice clearly over music and effects
+    mix = voice + VF.under(voice, fx, 44100, *VF.FX, win=.15) + VF.under(voice, bed[:n] * 0.35, 44100, *VF.MUSIC)
     mix = mix[: int(total * 44100)]; mix = mix / max(1e-6, np.abs(mix).max()) * 0.89
     with wave.open(out + ".wav", "wb") as w_:
         w_.setnchannels(1); w_.setsampwidth(2); w_.setframerate(44100); w_.writeframes((mix * 32767).astype(np.int16).tobytes())
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", out + ".wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", out + ".wav", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
     os.remove(tmp); os.remove(out + ".wav"); print("done", out, round(total, 1))
 
 if __name__ == "__main__":
