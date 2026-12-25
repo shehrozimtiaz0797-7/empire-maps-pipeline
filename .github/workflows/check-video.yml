@@ -16,7 +16,7 @@ jobs:
           gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D a
           F=$(find a -name final.mp4 | head -1); mkdir o
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration,size -of compact "$F" | tee o/info.txt
-          ffmpeg -v info -i "$F" -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:|LRA:" | tee -a o/info.txt
+          ffmpeg -v info -i "$F" -af ebur128=peak=true -f null - 2>&1 | tail -14 | grep -E "^ +(I|LRA|Peak):" | tee -a o/info.txt
           ffmpeg -v info -i "$F" -vf blackdetect=d=0.3 -af silencedetect=n=-45dB:d=0.7 -f null - 2>&1 | grep -E "black_|silence_" | tee -a o/info.txt || true
           ffmpeg -v error -i "$F" -vf "fps=1/2,scale=270:-1,tile=7x4" -frames:v 1 -q:v 3 o/sheet.jpg
           ffmpeg -v error -i "$F" -vf scale=720:-2 -c:v libx264 -crf 25 -c:a aac -b:a 160k -movflags +faststart o/small.mp4
