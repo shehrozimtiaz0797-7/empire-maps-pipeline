@@ -1,5 +1,15 @@
 # Changes
 
+## 2026-12-26 (03:55 MY) New format COLLAGE, one a day in the 08:50 MY run (public 11 AM MY); a different tune in every video
+- Owner, after the Napoleon/Louisiana sample: "or ye style and music aj sy upload hony chaye". Cut-paper pieces on an old paper map,
+  moving camera, torn-paper captions. Folder collage/ (README there). Queue: 001 Louisiana, 002 Run/Manhattan, 003 Zanzibar.
+  If a collage fails, the slot goes on with a normal map Short. "versus" stays in the 02:50 run (public 7 AM).
+- music/tunes.py: 8 own tunes (owner: "har video ma different music use karo jitny b abi tak bhjy 1 sy 8"). The tune changes with every
+  history.json entry, for collage, engraving, TRUE SIZE and the map Shorts. Comedy is unchanged. Any error = the old music.
+- daily-shorts.yml: input collage="true" makes the next collage (test: force=true, upload=false). check-video.yml puts a picture sheet of a
+  test run on branch "check".
+- Tested on GitHub without upload (50 s, -14.2 LUFS, every picture looked at). Timings and 4 a day unchanged.
+
 ## 2026-12-25 (10:35 MY) Two slots a day are now famous "vs" matchups
 - Review the owner asked for on 23 Dec ("agr ni chalta tm khud koi or viral topics par bana lyna"): 95,797 views, 251 subs, but Shorts
   of 23-24 Dec stay weak (views / hours): Khazar 112/30, British 8/34, True Size 5 78/36, Peak Empires 15 114/38, Mongol 173/54;
