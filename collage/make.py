@@ -229,7 +229,8 @@ def sound(st, path, work):
         import tunes
         mw = os.path.join(work, 'music.wav'); tunes.make(st.T, mw, drop=st.drop, quiet=st.quiet, hit=st.hit, pick=st.q.get('music'), start2=st.L[1]['t0'] if len(st.L) > 1 else None); w = wave.open(mw); m = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, 2)[:n] / 32768.; m = np.r_[m, np.zeros((n - len(m), 2))]
     except Exception as ex: print('NO MUSIC:', str(ex)[:200], flush=True); m = np.zeros((n, 2))
-    env = np.convolve(np.abs(v), np.ones(6000) / 6000, 'same'); a = v[:, None] * 1.15 + fx[:, None] * .42 + m * .72 * (1 - .40 * np.clip(env * 9, 0, 1))[:, None]; k = int(.4 * SR); a[-k:] *= np.linspace(1, 0, k)[:, None]
+    import voicefirst as VF   # 26 Dec (owner): the voice clearly over music and effects
+    v = v * 1.15; a = v[:, None] + VF.under(v, fx * .42, SR, *VF.FX, win=.15)[:, None] + VF.under(v, m * .72, SR, *VF.MUSIC); k = int(.4 * SR); a[-k:] *= np.linspace(1, 0, k)[:, None]
     with wave.open(path, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(a, -1, 1) * 32000).astype('<i2').tobytes())
 
 
