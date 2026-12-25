@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-26 (04:55 MY) Owner's Studio numbers: "Stayed to watch", last 28 days (use this when choosing topics)
+- Whole channel 33.6% stayed, 66.4% swiped away (about 45% around 22 Nov, 31-36% since 1 Dec).
+- Brands Made in Spain 54.6%, Where is Roblox Banned 46.5%, Austria vs Prussia 38.2%, Countries and Their Biggest Empire 28.8%,
+  British vs French Empire 27.4%. Only 5 Shorts, so a hint and not proof: a surprising question about today's world holds people better
+  than "How the X Empire..." or "X vs Y". Prefer such hooks in collage, engraving and normal map Shorts.
+- Three weak Shorts get new titles on 26 Dec after 16:00 (YouTube quota): UmQAa5JtQgA, 8ZrhymONVqc, 1cleR4a3hFU. Compare after 48 h.
+
 ## 2026-12-26 (04:50 MY) The voice comes first in every video
 - Owner: "music ki jo awaz hai wo slow rakha karo and bolny waly ki awaz zada hu". music/voicefirst.py: music stays 21 dB and effects 12 dB
   under the voice while somebody speaks (14 and 5 dB in the pauses). Used by collage, engraving, TRUE SIZE and comedy; map Shorts: music
