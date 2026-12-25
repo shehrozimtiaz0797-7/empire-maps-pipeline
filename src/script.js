@@ -211,7 +211,7 @@ const WORLD = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, '
 function worldPick(w) {
   const steps = []; let acc = [];
   for (const g of w.groups) { acc = [...acc, ...g.names.filter(n => !acc.includes(n))]; steps.push({ kind: 'empire', real_year: 2010, names: acc.slice(), new_names: g.names, label: g.label, sub: g.sub, fact: g.fact }); }
-  return { topic: { id: w.id, label: w.subject.toUpperCase(), name: `where ${w.subject} is banned`, names: [], world: w }, angle: 'world', years: steps.map((_, i) => i), steps };
+  return { topic: { id: w.id, label: w.subject.toUpperCase(), name: w.q || `where ${w.subject} is banned`, names: [], world: w }, angle: 'world', years: steps.map((_, i) => i), steps };
 }
 function worldTurn() {
   const done = new Set(readHistory().map(h => h.topic));
@@ -220,7 +220,7 @@ function worldTurn() {
   // owner 12 Dec: test 3-4 of these first, so two a day: 22:50 MY (public 05:00 MY) and 08:50 MY (public 01:45 MY)
   // owner 12 Dec evening: Roblox map 877 views in ~12 h vs Made-in 49-190, "Roblox wala he chalo": also the 12:50 MY slot
   const h = new Date().getUTCHours();
-  return process.env.FORCE_WORLD === '1' || [0, 1, 4, 5, 14, 15].includes(h) ? worldPick(left[0]) : null;
+  return process.env.FORCE_WORLD === '1' || [18, 19].includes(h) ? worldPick(left[0]) : null; // 26 Dec (owner): the 02:50 MY slot (public 7 AM) instead of versus; Studio 'stayed to watch': Roblox map 46.5%, British vs French 27.4%
 }
 
 function pickTopic(wanted) {
@@ -409,6 +409,24 @@ Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title":
 function worldPrompt(p) {
   const w = p.topic.world, n = p.steps.length;
   const list = p.steps.map((st, i) => `  map ${i + 1}: ${st.label} lights up in red. FACT: ${st.fact}`).join('\n');
+  // 26 Dec: any surprising "where in the world" question about today's world, not only bans (topics with a "q" in world_maps.json)
+  if (w.q) return `You write narration for "Empire Maps", a YouTube Shorts channel of animated maps.
+This Short answers "${w.q}" on a world map where countries light up in red, group by group:
+${list}
+Extra fact for the closing line: ${w.closing_fact}
+Write:
+- "lines": exactly ${n + 1} narration lines, one per map in order, plus one closing line.
+  * Line 1 is a strong, surprising hook AND the first group, e.g. "${w.hook_example}" (do not copy).
+  * Each line names its countries and tells ONLY the FACT given for that map, in your own vivid words. Do not add any other dates, numbers, reasons or countries.
+  * The closing line uses the extra fact, then asks viewers: ${w.ask}
+  * 9 to 17 words per line. ${Math.round((n + 1) * 11)} to ${Math.round((n + 1) * 15)} words in total. Simple, punchy English.
+  * Neutral tone: report the facts, never praise or insult any country, company, people or government.
+- "scenes": exactly ${n} objects: {"markers": [], "arrow": null}.
+- "hook_text": exactly "${w.hook_text}".
+- "title": YouTube title under 60 characters that asks or teases exactly this question truthfully, e.g. "${w.title_example}". Do not copy these recent titles${recentTitles()}.
+- "description": 2 short sentences about exactly this map, then a blank line, then 4 hashtags (${w.hashtags} #maps #shorts).
+- "tags": 10 to 14 search tags about this question, including ${w.tags.map(t => `"${t}"`).join(', ')}, "geography facts", "world map".
+Return ONLY JSON: {"lines": [...], "scenes": [...], "hook_text": "...", "title": "...", "description": "...", "tags": [...]}`;
   return `You write narration for "Empire Maps", a YouTube Shorts channel of animated maps.
 This Short is "Where in the World is ${w.subject} BANNED? (${w.as_of.split(' ').pop()} Map)": a world map where the countries that block ${w.subject} light up in red, group by group:
 ${list}
