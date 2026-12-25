@@ -24,6 +24,10 @@ on:
         description: "true = make the next ENGRAVING Short now (test)"
         required: false
         default: "false"
+      collage:
+        description: "true = make the next COLLAGE Short now (test)"
+        required: false
+        default: "false"
       comedy:
         description: "Make the next Empire Comedy Short (map + stickman skit) instead of a map Short"
         type: boolean
@@ -101,7 +105,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install drawing and music tools
-        run: pip install -q pillow numpy
+        run: |
+          pip install -q pillow numpy
+          # 26 Dec: instruments for music/tunes.py. If this fails the old music is used, the video is never lost.
+          pip install -q mido || true
+          for i in 1 2 3; do timeout 240 sudo apt-get install -y -qq fluidsynth fluid-soundfont-gm > /dev/null && break; sleep 8; done || true
       - name: Keep the border maps between runs
         uses: actions/cache@v4
         with:
@@ -114,6 +122,7 @@ jobs:
           COMEDY_FORCE: ${{ inputs.comedy }}
           TRUESIZE_FORCE: ${{ inputs.truesize }}
           ENGRAVING_FORCE: ${{ inputs.engraving }}
+          COLLAGE_FORCE: ${{ inputs.collage }}
           # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
           # (22:49 he confirmed: comedy stays on Empire; the NEW channel gets different, non-empire content)
           COMEDY_DAYS: "Tue,Thu,Sat"
@@ -121,6 +130,25 @@ jobs:
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
           if [ "$DO_UPLOAD" = "false" ]; then set -- "$@" --no-upload; fi
+          # 26 Dec (owner, after the Napoleon sample: "ye style and music aj sy upload hony chaye"): COLLAGE format (cut paper on an old map),
+          # one a day in the 08:50 MY run (public 11 AM MY). If it fails, the slot goes on with a normal map Short.
+          CO=""
+          if [ -z "$TOPIC" ] && [ "$TRUESIZE_FORCE" != "true" ] && [ "$COMEDY_FORCE" != "true" ] && [ "$ENGRAVING_FORCE" != "true" ]; then CO=$(python collage/next.py $([ "$COLLAGE_FORCE" = "true" ] && echo force)) || CO=""; fi
+          if [ -n "$CO" ]; then
+            echo "Collage: $CO"
+            mkdir -p output/collage logs ~/.fonts
+            for F in ofl/abrilfatface/AbrilFatface-Regular ofl/anton/Anton-Regular apache/specialelite/SpecialElite-Regular ofl/imfellenglish/IMFeENrm28P ofl/rye/Rye-Regular ofl/alfaslabone/AlfaSlabOne-Regular; do curl -fsSL --retry 6 --retry-all-errors -o ~/.fonts/$(basename $F).ttf https://github.com/google/fonts/raw/main/$F.ttf || true; done
+            fc-cache -f; N=$(fc-list | grep -ciE "abril|anton|special elite|fell|rye|alfa slab"); echo "fonts $N"
+            if [ "$N" -ge 6 ] && pip install -q edge-tts scipy shapely cairocffi opencv-python-headless && timeout 1500 python collage/make.py "$CO" output/collage/final.mp4 > logs/pipeline.log 2>&1; then
+              tail -4 logs/pipeline.log
+              rm -rf output/collage/work
+              if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
+              if node collage/upload.js "$CO" output/collage/final.mp4 >> logs/pipeline.log 2>&1; then tail -3 logs/pipeline.log; exit 0; fi
+            fi
+            tail -30 logs/pipeline.log || true
+            rm -rf output/collage
+            echo "Collage failed, making another Short so the slot is not lost"
+          fi
           # 25 Dec (owner, after the Poland sample: "perfect yar ye bhot achi hai ye use karo ab sy aj sy he"): ENGRAVING format,
           # one a day in the 12:50 MY run (public 7 PM MY). If it fails, the slot goes on with TRUE SIZE / a normal map Short.
           EN=""
