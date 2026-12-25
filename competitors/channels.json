@@ -1,0 +1,165 @@
+{
+ "_about": "Channels the competitor watcher follows. for: empire, nobody, wys, blocky, stick. Add or remove freely (id = UC...). Own channels are only for comparing.",
+ "own": {
+  "empire": "UCVdXw8lLp-Ap4OQR_S2LmRA",
+  "nobody": "UCMhJcTmQZvKaAXWhWbsWduQ",
+  "stick": "UCs1lPyPxwIF3Kk9BGd4ShmA",
+  "blocky": "UC95WlWMspzSHq_1D3vmsnHg",
+  "wys": "UCgXyut6f66tIalVXFvF7Tqg"
+ },
+ "watch": [
+  {
+   "id": "UCPKVNqfbunZCkbvjBgf6CdA",
+   "name": "GeoGlobeTales",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UCz6KO_6H1WU2GGB9JX39QGw",
+   "name": "Geo Map Animations",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UC7JrMLRDJLUh5BPBYykMcrQ",
+   "name": "History on Maps",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UC2Cl2g2xFTZoAEldxYVzQFg",
+   "name": "Geo History",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UCfhc7xi7-ZDfpVsjIaFjkgw",
+   "name": "MrSpherical",
+   "for": [
+    "empire",
+    "stick"
+   ]
+  },
+  {
+   "id": "UCmmPgObSUPw1HL2lq6H4ffA",
+   "name": "Geography Now",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UC510QYlOlKNyhy_zdQxnGYw",
+   "name": "Simple History",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UCbbQalJ4OaC0oQ0AqRaOJ9g",
+   "name": "Map Men",
+   "for": [
+    "empire"
+   ]
+  },
+  {
+   "id": "UCvz84_Q0BbvZThy75mbd-Dg",
+   "name": "Zack D. Films",
+   "for": [
+    "empire",
+    "nobody",
+    "wys"
+   ]
+  },
+  {
+   "id": "UCnM02drQP-dF7WMgtJHR4Xw",
+   "name": "Mr. Nightmare",
+   "for": [
+    "nobody",
+    "wys"
+   ]
+  },
+  {
+   "id": "UCRrZWZ8p_Jvhjc8w2KW3EBg",
+   "name": "Wansee Entertainment",
+   "for": [
+    "nobody",
+    "wys"
+   ]
+  },
+  {
+   "id": "UCsCAWoG-SagS7aFuWT1IZPw",
+   "name": "Horror Shorts Party",
+   "for": [
+    "nobody",
+    "wys"
+   ]
+  },
+  {
+   "id": "UC0f4lOhzr2fi2ziNd8ARAew",
+   "name": "LIGHTS ARE OFF",
+   "for": [
+    "nobody"
+   ]
+  },
+  {
+   "id": "UCempQYMx-XvBvlQH5gDu7nw",
+   "name": "DailyRoblox",
+   "for": [
+    "blocky"
+   ]
+  },
+  {
+   "id": "UCGxAobGOixsCXNTfsojFq_A",
+   "name": "The FatCat",
+   "for": [
+    "blocky"
+   ]
+  },
+  {
+   "id": "UCurFAFRlgRAN6mdi_-AIR_A",
+   "name": "Ethereal Rose",
+   "for": [
+    "blocky"
+   ]
+  },
+  {
+   "id": "UCX46a6d_OcXDeJZVDzDYDxw",
+   "name": "AnimatedShortsYT",
+   "for": [
+    "stick"
+   ]
+  },
+  {
+   "id": "UCz5osAvTYFKjb6Kjcep6vXA",
+   "name": "The Land Of Boggs",
+   "for": [
+    "stick"
+   ]
+  },
+  {
+   "id": "UCxRGk49YNiW3Cq8s7MGknqw",
+   "name": "joshiiwuh",
+   "for": [
+    "stick"
+   ]
+  },
+  {
+   "id": "UC2hm5rD_IrfYRMfq5YQudgA",
+   "name": "Haminations",
+   "for": [
+    "stick"
+   ]
+  },
+  {
+   "id": "UCbKWv2x9t6u8yZoB3KcPtnw",
+   "name": "Alan Becker",
+   "for": [
+    "stick"
+   ]
+  }
+ ]
+}
