@@ -1,0 +1,1075 @@
+{
+ "id": "collage_louisiana",
+ "title": "Napoleon Sold America This Land for 3 Cents an Acre 🗺️ #shorts",
+ "years": [
+  1803
+ ],
+ "description": "In 1803 Napoleon sold the Louisiana Territory to the United States for 15 million dollars, about 3 cents an acre. The country doubled in size with one signature, and a British bank helped pay for it.\n\nBorders are approximate. Sources: US Office of the Historian, Monticello, National Archives.\nSubscribe for a new map story every day.\n\n#history #maps #napoleon #usa #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "history facts",
+  "map animation",
+  "empire",
+  "did you know",
+  "world history",
+  "shorts",
+  "napoleon",
+  "louisiana purchase",
+  "thomas jefferson",
+  "usa history"
+ ],
+ "sheets": {
+  "na": {
+   "ext": [
+    -128,
+    13,
+    -60,
+    56
+   ],
+   "center": [
+    -96,
+    37.5
+   ],
+   "par": [
+    29.5,
+    45.5
+   ],
+   "scale": 6200,
+   "bold_rivers": [
+    "Mississippi"
+   ],
+   "mountains": [
+    {
+     "line": [
+      [
+       -106,
+       31
+      ],
+      [
+       -106.2,
+       39
+      ],
+      [
+       -111,
+       46
+      ],
+      [
+       -115.5,
+       54
+      ]
+     ],
+     "spread": 1.4,
+     "n": 330
+    }
+   ],
+   "labels": [
+    [
+     -82.6,
+     37.6,
+     "UNITED STATES",
+     118,
+     18,
+     -0.16
+    ],
+    [
+     -105,
+     28.5,
+     "NEW SPAIN",
+     120,
+     30,
+     0.3
+    ],
+    [
+     -90.5,
+     24.3,
+     "GULF OF MEXICO",
+     84,
+     18,
+     0
+    ],
+    [
+     -70.5,
+     32.5,
+     "ATLANTIC OCEAN",
+     110,
+     24,
+     -0.3
+    ],
+    [
+     -97,
+     52.6,
+     "BRITISH NORTH AMERICA",
+     110,
+     24,
+     0
+    ],
+    [
+     -74.5,
+     14.4,
+     "CARIBBEAN SEA",
+     70,
+     16,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "shape:louisiana/us1803",
+       "color": "yellow"
+      },
+      {
+       "src": "shape:louisiana/purchase",
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Haiti"
+       ],
+       "color": "red"
+      }
+     ],
+     "labels": [
+      [
+       -98.5,
+       41.2,
+       "LOUISIANA",
+       165,
+       26,
+       0,
+       "red"
+      ],
+      [
+       -98.5,
+       39.8,
+       "(FRANCE)",
+       92,
+       18,
+       0,
+       "red"
+      ]
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "shape:louisiana/us1803",
+       "color": "yellow"
+      },
+      {
+       "src": "shape:louisiana/purchase",
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Haiti"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "eu": {
+   "ext": [
+    -22,
+    33,
+    28,
+    62
+   ],
+   "center": [
+    4,
+    50
+   ],
+   "par": [
+    44,
+    56
+   ],
+   "scale": 5600,
+   "labels": [
+    [
+     2.4,
+     46.6,
+     "FRANCE",
+     150,
+     30,
+     0
+    ],
+    [
+     -1.9,
+     52.6,
+     "BRITAIN",
+     78,
+     4,
+     0
+    ],
+    [
+     3.2,
+     56.6,
+     "NORTH SEA",
+     80,
+     14,
+     0
+    ],
+    [
+     -9,
+     47.5,
+     "ATLANTIC",
+     90,
+     18,
+     -0.2
+    ],
+    [
+     12,
+     51,
+     "GERMAN STATES",
+     80,
+     12,
+     0
+    ],
+    [
+     -4,
+     40.6,
+     "SPAIN",
+     110,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "clip": [
+        -6,
+        41,
+        10,
+        52
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "Napoleon sold nearly a quarter of today's America. For three cents an acre.",
+   "sheet": "na",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -100,
+      41,
+      0.4
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4.6,
+     "to": [
+      -99,
+      40.6,
+      0.46
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "hat",
+     "at": 0,
+     "y": 560,
+     "s": 0.86,
+     "rot": -0.05,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "3¢",
+     "at": "three",
+     "x": 470,
+     "y": 1010,
+     "size": 300,
+     "step": 0.12
+    },
+    {
+     "type": "card",
+     "text": "AN ACRE",
+     "at": "acre",
+     "x": 800,
+     "y": 1190,
+     "size": 92,
+     "style": "yellow",
+     "rot": 0.06
+    }
+   ]
+  },
+  {
+   "say": "It's 1803. President Jefferson wants just one city: New Orleans.",
+   "cam": [
+    {
+     "at": "jefferson",
+     "dur": 1.5,
+     "to": [
+      -90.6,
+      31.4,
+      1.22
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "1803",
+     "at": "start",
+     "x": 540,
+     "y": 330,
+     "size": 200
+    },
+    {
+     "type": "pin",
+     "at": "new",
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "hold": 1
+    },
+    {
+     "type": "card",
+     "text": "New Orleans",
+     "at": "new",
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "dy": -190,
+     "size": 84,
+     "rot": -0.04,
+     "hold": 1
+    },
+    {
+     "type": "ring",
+     "at": "orleans",
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "r": [
+      150,
+      90
+     ],
+     "hold": 1
+    }
+   ]
+  },
+  {
+   "say": "He'll pay up to ten million dollars.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "$10,000,000",
+     "at": "ten",
+     "x": 540,
+     "y": 390,
+     "size": 118
+    }
+   ]
+  },
+  {
+   "say": "But Napoleon is in trouble.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      2.4,
+      47.6,
+      0.78
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 2.4,
+     "to": [
+      2.4,
+      47.4,
+      0.86
+     ]
+    }
+   ],
+   "gap": 0.14,
+   "items": [
+    {
+     "type": "pic",
+     "pic": "hat",
+     "at": "start",
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "dy": -60,
+     "s": 0.78,
+     "rot": -0.06
+    },
+    {
+     "type": "card",
+     "text": "Napoleon",
+     "at": "napoleon",
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "dx": 40,
+     "dy": 240,
+     "size": 92,
+     "rot": 0.04
+    },
+    {
+     "type": "ring",
+     "at": "trouble",
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "dy": 30,
+     "r": [
+      400,
+      360
+     ]
+    }
+   ]
+  },
+  {
+   "say": "His army in Haiti is dying of yellow fever.",
+   "sheet": "na",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -76,
+      21.5,
+      0.85
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 1.3,
+     "to": [
+      -73,
+      18.6,
+      1.75
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "fly",
+     "at": "haiti",
+     "ll": [
+      -72.6,
+      18.9
+     ],
+     "dx": 30,
+     "dy": -250,
+     "s": 0.84,
+     "move": "buzz"
+    },
+    {
+     "type": "card",
+     "text": "Haiti, 1802–03",
+     "at": "haiti",
+     "ll": [
+      -72.6,
+      18.9
+     ],
+     "dy": 290,
+     "size": 72,
+     "rot": -0.03
+    },
+    {
+     "type": "tiles",
+     "text": "FEVER",
+     "at": "yellow",
+     "x": 540,
+     "y": 1235
+    }
+   ]
+  },
+  {
+   "say": "And a new war with Britain is coming. He needs money, fast.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      0,
+      50.2,
+      1.0
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4.9,
+     "to": [
+      0.6,
+      49.4,
+      1.12
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "war",
+     "ll": [
+      -3.6,
+      49.9
+     ],
+     "dx": -40,
+     "dy": 30,
+     "s": 0.52,
+     "move": "sail"
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "britain",
+     "ll": [
+      -1.8,
+      47.6
+     ],
+     "dx": 300,
+     "dy": 90,
+     "s": 0.44,
+     "move": "sail",
+     "dir": -1,
+     "until": "needs"
+    },
+    {
+     "type": "tiles",
+     "text": "WAR",
+     "at": "war",
+     "x": 540,
+     "y": 330,
+     "size": 210,
+     "style": "dark"
+    },
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "money",
+     "y": 1090,
+     "s": 0.8,
+     "rot": -0.04
+    }
+   ]
+  },
+  {
+   "say": "So he makes a crazy offer. Forget one city. Take everything.",
+   "sheet": "na",
+   "drop": "everything",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -90.3,
+      30.9,
+      1.35
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 2.2,
+     "to": [
+      -90.5,
+      31.2,
+      1.22
+     ]
+    },
+    {
+     "at": "take",
+     "dur": 1.7,
+     "to": [
+      -99.5,
+      40.4,
+      0.46
+     ]
+    }
+   ],
+   "paint": {
+    "at": "everything",
+    "to": 1,
+    "dur": 2.6,
+    "from": [
+     -90.07,
+     29.95
+    ],
+    "reach": 1650
+   },
+   "items": [
+    {
+     "type": "pin",
+     "at": 0,
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "until": "take"
+    },
+    {
+     "type": "card",
+     "text": "New Orleans",
+     "at": 0,
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "dy": -190,
+     "size": 84,
+     "rot": -0.04,
+     "until": "take"
+    },
+    {
+     "type": "cross",
+     "at": "forget",
+     "ll": [
+      -90.07,
+      29.95
+     ],
+     "dy": -190,
+     "until": "take"
+    },
+    {
+     "type": "pic",
+     "pic": "hat",
+     "at": 0.3,
+     "y": 440,
+     "s": 0.6,
+     "rot": -0.05,
+     "until": "forget"
+    },
+    {
+     "type": "tiles",
+     "text": "EVERYTHING",
+     "at": "everything",
+     "x": 540,
+     "y": 330,
+     "size": 112,
+     "s": 0.92
+    }
+   ]
+  },
+  {
+   "say": "From the Mississippi to the Rocky Mountains. Fifteen million dollars.",
+   "cam": [
+    {
+     "at": 0.3,
+     "dur": 6,
+     "to": [
+      -98,
+      40,
+      0.5
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "mississippi",
+     "pts": [
+      [
+       -91.2,
+       31
+      ],
+      [
+       -90.9,
+       33
+      ],
+      [
+       -89.8,
+       35.5
+      ],
+      [
+       -89.3,
+       37
+      ],
+      [
+       -90.4,
+       38.8
+      ],
+      [
+       -91.2,
+       40.5
+      ],
+      [
+       -90.6,
+       42
+      ],
+      [
+       -91.5,
+       43.8
+      ],
+      [
+       -93,
+       45
+      ]
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Mississippi River",
+     "at": "mississippi",
+     "ll": [
+      -91.3,
+      38.5
+     ],
+     "dx": 20,
+     "dy": 130,
+     "size": 62,
+     "rot": 0.05
+    },
+    {
+     "type": "arrow",
+     "at": "to",
+     "pts": [
+      [
+       -92.4,
+       39.2
+      ],
+      [
+       -106.4,
+       42.4
+      ]
+     ],
+     "bend": -0.16
+    },
+    {
+     "type": "card",
+     "text": "Rocky Mountains",
+     "at": "rocky",
+     "ll": [
+      -107.5,
+      41.8
+     ],
+     "dx": 60,
+     "dy": -150,
+     "size": 62,
+     "rot": -0.05
+    },
+    {
+     "type": "tiles",
+     "text": "$15,000,000",
+     "at": "fifteen",
+     "x": 540,
+     "y": 1235,
+     "size": 122,
+     "s": 0.92
+    }
+   ]
+  },
+  {
+   "say": "One signature, and America doubled in size.",
+   "cam": [
+    {
+     "at": "america",
+     "dur": 1.3,
+     "to": [
+      -91,
+      39.6,
+      0.345
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "treaty",
+     "at": 0,
+     "y": 690,
+     "s": 0.72,
+     "rot": -0.04,
+     "words": [
+      "Treaty",
+      "30 April 1803"
+     ],
+     "sign": "signature",
+     "until": "america"
+    },
+    {
+     "type": "tiles",
+     "text": "X2",
+     "at": "doubled",
+     "x": 540,
+     "y": 420,
+     "size": 330,
+     "step": 0.14
+    }
+   ]
+  },
+  {
+   "say": "Nobody asked the people who already lived there.",
+   "quiet": true,
+   "gap": 0.5,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.3,
+     "to": [
+      -101.8,
+      41.4,
+      0.58
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "names",
+     "at": "start",
+     "list": [
+      [
+       "LAKOTA",
+       -101.5,
+       44.4
+      ],
+      [
+       "CROW",
+       -107.6,
+       45.7
+      ],
+      [
+       "MANDAN",
+       -101.2,
+       47.6
+      ],
+      [
+       "PAWNEE",
+       -97.6,
+       41
+      ],
+      [
+       "OSAGE",
+       -94.2,
+       37.6
+      ],
+      [
+       "ARAPAHO",
+       -103.4,
+       40
+      ],
+      [
+       "OMAHA",
+       -96.6,
+       42.9
+      ],
+      [
+       "CADDO",
+       -94.6,
+       33.2
+      ],
+      [
+       "BLACKFEET",
+       -108.8,
+       48.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And the wildest part? A British bank helped pay for it.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -1.2,
+      51.6,
+      0.95
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.9,
+     "to": [
+      -0.8,
+      51.2,
+      1.06
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "bank",
+     "at": "british",
+     "y": 540,
+     "s": 0.88,
+     "rot": -0.03,
+     "word": "BRITISH BANK"
+    },
+    {
+     "type": "card",
+     "text": "London",
+     "at": "british",
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "dx": 190,
+     "dy": 30,
+     "size": 74,
+     "rot": 0.05,
+     "hold": 1
+    }
+   ]
+  },
+  {
+   "say": "So British money went to Napoleon, while Britain was at war with him.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      1,
+      49.2,
+      0.92
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "money",
+     "ll": [
+      -0.12,
+      51.5
+     ],
+     "dx": -190,
+     "dy": -150,
+     "s": 0.6,
+     "rot": -0.06
+    },
+    {
+     "type": "arrow",
+     "at": "money",
+     "pts": [
+      [
+       0.1,
+       51.3
+      ],
+      [
+       2.2,
+       48.9
+      ]
+     ],
+     "bend": -0.28
+    },
+    {
+     "type": "pic",
+     "pic": "hat",
+     "at": "napoleon",
+     "ll": [
+      2.35,
+      48.86
+     ],
+     "dx": 60,
+     "dy": 170,
+     "s": 0.62,
+     "rot": 0.04
+    },
+    {
+     "type": "tiles",
+     "text": "WAR",
+     "at": "war",
+     "x": 540,
+     "y": 1250,
+     "size": 170,
+     "style": "dark"
+    }
+   ]
+  },
+  {
+   "say": "Best deal in history? Or the biggest steal?",
+   "sheet": "na",
+   "state": 1,
+   "hit": "steal",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -96,
+      39.6,
+      0.33
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      -96,
+      39.6,
+      0.36
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "DEAL",
+     "at": "deal",
+     "x": 540,
+     "y": 400,
+     "size": 190,
+     "until": "biggest"
+    },
+    {
+     "type": "tiles",
+     "text": "STEAL",
+     "at": "steal",
+     "x": 540,
+     "y": 400,
+     "size": 190
+    },
+    {
+     "type": "card",
+     "text": "15 states today, all or part",
+     "at": 0.5,
+     "y": 1130,
+     "size": 58,
+     "rot": -0.025
+    }
+   ]
+  }
+ ]
+}
