@@ -54,7 +54,14 @@ class Map:
         if not os.path.exists(path):
             os.makedirs(os.path.dirname(path), exist_ok=True)
             url = f'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_{y}.geojson'
-            urllib.request.urlretrieve(url, path)
+            for k in range(6):   # 26 Dec: retry + second source (a 503 cost a Short in a test)
+                try:
+                    raw = urllib.request.urlopen(url if k % 2 == 0 else url.replace('raw.githubusercontent.com/aourednik/historical-basemaps/master', 'cdn.jsdelivr.net/gh/aourednik/historical-basemaps@master'), timeout=60).read()
+                    json.loads(raw); break
+                except Exception:
+                    if k == 5: raise
+                    __import__('time').sleep(3 * (k + 1))
+            with open(path, 'wb') as f: f.write(raw)
         return json.load(open(path))['features']
 
     def render(self):
