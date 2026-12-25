@@ -1,5 +1,5 @@
 {
- "_about": "World map Shorts ('Where in the world is X banned?'), added 12 Dec 2026 after the owner asked for the formats that go viral (Geo Map Animations: 'Where in the World is Roblox BANNED? (2026 Map)' 1.1M views, YouTube BANNED 724K). Every fact here was checked by hand on the date in as_of, from the sources listed; the narration may only use these facts. 'names' are the country names in data/world_2010.geojson (e.g. Byelarus, Korea, Democratic People's Republic of). Update or remove a topic when a ban changes.",
+ "_about": "World map Shorts ('Where in the world is X banned?'), added 12 Dec 2026 after the owner asked for the formats that go viral (Geo Map Animations: 'Where in the World is Roblox BANNED? (2026 Map)' 1.1M views, YouTube BANNED 724K). Every fact here was checked by hand on the date in as_of, from the sources listed; the narration may only use these facts. 'names' are the country names in data/world_2010.geojson (e.g. Byelarus, Korea, Democratic People's Republic of). Update or remove a topic when a ban changes. 26 Dec: topics with 'q' are any surprising 'where in the world' question about today's world (hook_example, title_example, ask, hashtags, tags are needed); one a day in the 02:50 MY run.",
  "topics": [
   {
    "id": "world_tiktok",
@@ -498,6 +498,389 @@
     "https://protonvpn.com/blog/discord-banned-egypt",
     "https://www.techradar.com/vpn/vpn-privacy-security/discord-stopped-working-in-egypt-and-proton-vpn-records-massive-usage-spike",
     "https://heise.de/-9975931"
+   ]
+  },
+  {
+   "id": "world_no_rivers",
+   "subject": "No rivers",
+   "q": "Which countries have no rivers at all?",
+   "hook_text": "COUNTRIES WITH NO RIVERS",
+   "legend": "NO PERMANENT RIVER",
+   "as_of": "December 2026",
+   "total_label": "ABOUT 18 COUNTRIES",
+   "hook_example": "This country is huge, and it does not have a single river.",
+   "title_example": "These Countries Don't Have a Single River 🏜️",
+   "ask": "which river is closest to their home?",
+   "hashtags": "#rivers #geography",
+   "tags": [
+    "countries with no rivers",
+    "countries without rivers",
+    "saudi arabia rivers"
+   ],
+   "groups": [
+    {
+     "label": "SAUDI ARABIA",
+     "names": [
+      "Saudi Arabia"
+     ],
+     "sub": "LARGEST COUNTRY WITHOUT ONE",
+     "fact": "Saudi Arabia is the largest country in the world without a permanent river."
+    },
+    {
+     "label": "YEMEN & OMAN",
+     "names": [
+      "Yemen",
+      "Oman"
+     ],
+     "sub": "ONLY WADIS",
+     "fact": "Yemen and Oman have only wadis, dry valleys that carry water after rain."
+    },
+    {
+     "label": "UAE, QATAR & KUWAIT",
+     "names": [
+      "United Arab Emirates",
+      "Qatar",
+      "Kuwait"
+     ],
+     "sub": "WATER FROM THE SEA",
+     "fact": "The United Arab Emirates, Qatar and Kuwait have no permanent river and turn sea water into drinking water."
+    },
+    {
+     "label": "LIBYA",
+     "names": [
+      "Libya"
+     ],
+     "sub": "WATER FROM UNDER THE DESERT",
+     "fact": "Libya has no permanent river; its Great Man-Made River is a network of pipes that brings water from deep under the Sahara."
+    },
+    {
+     "label": "DJIBOUTI",
+     "names": [
+      "Djibouti"
+     ],
+     "sub": "EAST AFRICA",
+     "fact": "Tiny Djibouti in East Africa has no permanent river either."
+    }
+   ],
+   "closing_fact": "About 18 countries have no permanent river; many of the others are small islands or tiny states, like the Maldives, Malta and Monaco.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_countries_without_rivers",
+    "https://worldatlas.com/rivers/countries-without-rivers.html"
+   ]
+  },
+  {
+   "id": "world_mcdonalds_left",
+   "subject": "McDonald's",
+   "q": "Which countries did McDonald's leave?",
+   "hook_text": "COUNTRIES McDONALD'S LEFT",
+   "legend": "McDONALD'S CLOSED",
+   "as_of": "December 2026",
+   "total_label": "7 COUNTRIES ON THIS MAP",
+   "hook_example": "McDonald's is almost everywhere, but it gave up on these countries.",
+   "title_example": "Countries Where McDonald's Gave Up 🍔",
+   "ask": "is there a McDonald's in their town?",
+   "hashtags": "#mcdonalds #geography",
+   "tags": [
+    "countries without mcdonalds",
+    "countries mcdonalds left",
+    "where is there no mcdonalds"
+   ],
+   "groups": [
+    {
+     "label": "BOLIVIA",
+     "names": [
+      "Bolivia"
+     ],
+     "sub": "CLOSED IN 2002",
+     "fact": "McDonald's opened in Bolivia in 1997 and closed every restaurant there in 2002 after losing money."
+    },
+    {
+     "label": "JAMAICA & BARBADOS",
+     "names": [
+      "Jamaica",
+      "Barbados"
+     ],
+     "sub": "OPENED, THEN CLOSED",
+     "fact": "In the Caribbean, McDonald's opened in both Jamaica and Barbados, and later closed in both."
+    },
+    {
+     "label": "ICELAND",
+     "names": [
+      "Iceland"
+     ],
+     "sub": "CLOSED IN 2009",
+     "fact": "Iceland lost its McDonald's restaurants in 2009, after the financial crisis made imported ingredients too expensive."
+    },
+    {
+     "label": "RUSSIA",
+     "names": [
+      "Russia"
+     ],
+     "sub": "LEFT IN 2022",
+     "fact": "McDonald's left Russia in 2022 after more than 30 years; the restaurants got a new owner and a new name."
+    },
+    {
+     "label": "BELARUS & KAZAKHSTAN",
+     "names": [
+      "Byelarus",
+      "Kazakhstan"
+     ],
+     "sub": "SUPPLY PROBLEMS",
+     "fact": "The brand also disappeared from Belarus in late 2022 and from Kazakhstan in early 2023 because of supply problems."
+    }
+   ],
+   "closing_fact": "McDonald's still has restaurants in more than 100 countries and territories.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_countries_with_McDonald%27s_restaurants",
+    "https://en.wikipedia.org/wiki/McDonald%27s_in_Russia",
+    "https://www.lovefood.com/gallerylist/107883/countries-where-there-isnt-a-single-mcdonalds"
+   ]
+  },
+  {
+   "id": "world_left",
+   "subject": "Drive on the left",
+   "q": "Which countries drive on the left?",
+   "hook_text": "WHO DRIVES ON THE LEFT?",
+   "legend": "DRIVES ON THE LEFT",
+   "as_of": "December 2026",
+   "total_label": "ABOUT 75 COUNTRIES & TERRITORIES",
+   "hook_example": "A third of the world drives on the other side of the road.",
+   "title_example": "Which Countries Drive on the LEFT? 🚗",
+   "ask": "which side do they drive on?",
+   "hashtags": "#driving #geography",
+   "tags": [
+    "countries that drive on the left",
+    "left hand traffic",
+    "which side of the road"
+   ],
+   "groups": [
+    {
+     "label": "UK, IRELAND, MALTA & CYPRUS",
+     "names": [
+      "United Kingdom",
+      "Ireland",
+      "Malta",
+      "Cyprus"
+     ],
+     "sub": "ALL ISLANDS",
+     "fact": "Only four countries in Europe drive on the left, and all four are islands: the United Kingdom, Ireland, Malta and Cyprus."
+    },
+    {
+     "label": "INDIA & NEIGHBOURS",
+     "names": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan"
+     ],
+     "sub": "SOUTH ASIA",
+     "fact": "India, Pakistan, Bangladesh and their neighbours drive on the left; that is a very large part of all left-side drivers."
+    },
+    {
+     "label": "JAPAN & THAILAND",
+     "names": [
+      "Japan",
+      "Thailand"
+     ],
+     "sub": "NEVER BRITISH COLONIES",
+     "fact": "Japan and Thailand were never British colonies, but they drive on the left too."
+    },
+    {
+     "label": "INDONESIA TO NEW ZEALAND",
+     "names": [
+      "Indonesia",
+      "Malaysia",
+      "Brunei",
+      "Papua New Guinea",
+      "Australia",
+      "New Zealand",
+      "Fiji"
+     ],
+     "sub": "ASIA-PACIFIC",
+     "fact": "From Malaysia and Indonesia down to Australia and New Zealand, traffic keeps left."
+    },
+    {
+     "label": "KENYA TO SOUTH AFRICA",
+     "names": [
+      "Kenya",
+      "Uganda",
+      "Tanzania, United Republic of",
+      "Zambia",
+      "Malawi",
+      "Mozambique",
+      "Zimbabwe",
+      "Botswana",
+      "Namibia",
+      "South Africa",
+      "Lesotho",
+      "Swaziland"
+     ],
+     "sub": "AFRICA",
+     "fact": "In Africa an unbroken block of countries from Kenya to South Africa drives on the left."
+    },
+    {
+     "label": "GUYANA & SURINAME",
+     "names": [
+      "Guyana",
+      "Suriname"
+     ],
+     "sub": "SOUTH AMERICA",
+     "fact": "In South America only two countries drive on the left: Guyana and Suriname."
+    }
+   ],
+   "closing_fact": "About one third of the people in the world live in countries that drive on the left, and Sweden switched from left to right in 1967.",
+   "sources": [
+    "https://www.worldstandards.eu/cars/driving-on-the-left/",
+    "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+   ]
+  },
+  {
+   "id": "world_dollar",
+   "subject": "US dollar",
+   "q": "Which countries use the US dollar as their own money?",
+   "hook_text": "WHO ELSE USES THE US DOLLAR?",
+   "legend": "USES THE US DOLLAR",
+   "as_of": "December 2026",
+   "total_label": "NOT ONLY THE USA",
+   "hook_example": "You can pay with US dollars here, and it is not the United States.",
+   "title_example": "These Countries Use US Dollars, Not Their Own Money 💵",
+   "ask": "would they give up their own currency?",
+   "hashtags": "#dollar #geography",
+   "tags": [
+    "countries that use the us dollar",
+    "dollarization",
+    "ecuador us dollar"
+   ],
+   "groups": [
+    {
+     "label": "ECUADOR",
+     "names": [
+      "Ecuador"
+     ],
+     "sub": "SINCE 2000",
+     "fact": "Ecuador gave up its own currency, the sucre, and took the US dollar in 2000 after a financial crisis."
+    },
+    {
+     "label": "PANAMA",
+     "names": [
+      "Panama"
+     ],
+     "sub": "SINCE 1904",
+     "fact": "Panama has used the US dollar since 1904; its own balboa exists only as coins."
+    },
+    {
+     "label": "EL SALVADOR",
+     "names": [
+      "El Salvador"
+     ],
+     "sub": "SINCE 2001",
+     "fact": "El Salvador switched to the US dollar in 2001."
+    },
+    {
+     "label": "ZIMBABWE & LIBERIA",
+     "names": [
+      "Zimbabwe",
+      "Liberia"
+     ],
+     "sub": "NEXT TO THEIR OWN MONEY",
+     "fact": "In Africa, Zimbabwe and Liberia use the US dollar next to their own currencies."
+    }
+   ],
+   "closing_fact": "Timor-Leste and the Pacific island nations Palau, Micronesia and the Marshall Islands use the US dollar too.",
+   "sources": [
+    "https://wise.com/gb/blog/countries-that-use-dollars",
+    "https://www.frommers.com/tips/money-and-currency/places-you-can-use-the-us-dollar-instead-of-local-currency"
+   ]
+  },
+  {
+   "id": "world_monarchies",
+   "subject": "Monarchies",
+   "q": "Which countries still have a king, queen or other monarch?",
+   "hook_text": "WHO STILL HAS A KING?",
+   "legend": "HAS A MONARCH",
+   "as_of": "December 2026",
+   "total_label": "43 COUNTRIES",
+   "hook_example": "One king is head of state in 15 countries at the same time.",
+   "title_example": "Which Countries Still Have a King? 👑",
+   "ask": "does their country have a king or queen?",
+   "hashtags": "#monarchy #geography",
+   "tags": [
+    "countries with a king",
+    "countries that still have a monarchy",
+    "monarchies today"
+   ],
+   "groups": [
+    {
+     "label": "15 COUNTRIES, ONE KING",
+     "names": [
+      "United Kingdom",
+      "Canada",
+      "Australia",
+      "New Zealand",
+      "Papua New Guinea",
+      "Jamaica",
+      "Bahamas",
+      "Belize"
+     ],
+     "sub": "KING CHARLES III",
+     "fact": "King Charles III is head of state of 15 countries, including the United Kingdom, Canada, Australia and New Zealand."
+    },
+    {
+     "label": "SPAIN TO SCANDINAVIA",
+     "names": [
+      "Spain",
+      "Belgium",
+      "Netherlands",
+      "Denmark",
+      "Norway",
+      "Sweden"
+     ],
+     "sub": "SIX MORE KINGS",
+     "fact": "Spain, Belgium, the Netherlands, Denmark, Norway and Sweden each have their own king."
+    },
+    {
+     "label": "MOROCCO, LESOTHO & ESWATINI",
+     "names": [
+      "Morocco",
+      "Lesotho",
+      "Swaziland"
+     ],
+     "sub": "AFRICA HAS THREE",
+     "fact": "Africa has only three countries with a king: Morocco, Lesotho and Eswatini."
+    },
+    {
+     "label": "SAUDI ARABIA, JORDAN & THE GULF",
+     "names": [
+      "Saudi Arabia",
+      "Jordan",
+      "Kuwait",
+      "Qatar",
+      "Oman",
+      "United Arab Emirates"
+     ],
+     "sub": "KINGS, EMIRS & A SULTAN",
+     "fact": "Saudi Arabia and Jordan have kings, Kuwait and Qatar have emirs, and Oman has a sultan."
+    },
+    {
+     "label": "JAPAN & SOUTHEAST ASIA",
+     "names": [
+      "Japan",
+      "Thailand",
+      "Cambodia",
+      "Malaysia",
+      "Brunei",
+      "Bhutan"
+     ],
+     "sub": "THE LAST EMPEROR",
+     "fact": "Japan has the only emperor in the world, and Thailand, Cambodia and Malaysia have kings."
+    }
+   ],
+   "closing_fact": "43 countries, more than one in five, still have a monarch as head of state.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_current_monarchies",
+    "https://www.newtimes.co.rw/article/38518/news/international/monarchies-around-the-world-countries-where-royalty-still-reigns"
    ]
   }
  ]
