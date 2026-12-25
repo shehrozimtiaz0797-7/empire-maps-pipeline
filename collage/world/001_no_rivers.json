@@ -1,0 +1,873 @@
+{
+ "id": "world_no_rivers",
+ "title": "These Countries Don't Have a Single River 🏜️ #shorts",
+ "years": [
+  2026
+ ],
+ "description": "Saudi Arabia is the largest country without a permanent river. About 18 countries have none at all, so where does the water come from?\n\nSources: Wikipedia (List of countries without rivers), WorldAtlas.\n\nSubscribe for a new map story every day.\n\n#geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries without rivers",
+  "no rivers",
+  "saudi arabia",
+  "libya",
+  "great man-made river"
+ ],
+ "sheets": {
+  "ar": {
+   "ext": [
+    31,
+    9,
+    63,
+    35
+   ],
+   "labels": [
+    [
+     45,
+     24.4,
+     "SAUDI ARABIA",
+     170,
+     26,
+     -0.05
+    ],
+    [
+     38,
+     21.5,
+     "RED SEA",
+     80,
+     14,
+     1.05
+    ],
+    [
+     61,
+     17.5,
+     "ARABIAN SEA",
+     90,
+     18,
+     -0.4
+    ],
+    [
+     53.5,
+     31.8,
+     "IRAN",
+     120,
+     30,
+     0
+    ],
+    [
+     32.8,
+     26.5,
+     "EGYPT",
+     90,
+     14,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saudi Arabia"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saudi Arabia",
+        "Yemen",
+        "Oman"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saudi Arabia",
+        "Yemen",
+        "Oman",
+        "United Arab Emirates",
+        "Qatar",
+        "Kuwait",
+        "Bahrain"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "af": {
+   "ext": [
+    4,
+    6,
+    50,
+    38
+   ],
+   "labels": [
+    [
+     18,
+     28.6,
+     "SAHARA",
+     170,
+     40,
+     0
+    ],
+    [
+     18,
+     34.6,
+     "MEDITERRANEAN SEA",
+     90,
+     18,
+     0
+    ],
+    [
+     30.2,
+     26.5,
+     "EGYPT",
+     100,
+     16,
+     0
+    ],
+    [
+     39.6,
+     8.2,
+     "ETHIOPIA",
+     90,
+     14,
+     0
+    ],
+    [
+     45,
+     24,
+     "SAUDI ARABIA",
+     90,
+     10,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Libya"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Libya",
+        "Djibouti"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "al": {
+   "ext": [
+    -14,
+    -10,
+    84,
+    50
+   ],
+   "dots": [
+    [
+     73.5,
+     4.2,
+     9
+    ],
+    [
+     73.2,
+     1.5,
+     8
+    ],
+    [
+     73,
+     6.5,
+     7
+    ],
+    [
+     14.4,
+     35.9,
+     7
+    ]
+   ],
+   "labels": [
+    [
+     66,
+     8,
+     "INDIAN OCEAN",
+     110,
+     24,
+     0
+    ],
+    [
+     3,
+     24,
+     "SAHARA",
+     120,
+     30,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saudi Arabia",
+        "Yemen",
+        "Oman",
+        "United Arab Emirates",
+        "Qatar",
+        "Kuwait",
+        "Bahrain",
+        "Libya",
+        "Djibouti"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "This huge country does not have a single river.",
+   "sheet": "ar",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      45.4,
+      22.6,
+      0.235
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.2,
+     "to": [
+      45.4,
+      22.8,
+      0.27
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "tap",
+     "at": 0,
+     "y": 470,
+     "s": 0.72,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "0 RIVERS",
+     "at": "single",
+     "x": 540,
+     "y": 1160,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "Saudi Arabia is the biggest country on Earth without a permanent river.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "BIGGEST",
+     "at": "biggest",
+     "x": 540,
+     "y": 330,
+     "size": 150
+    },
+    {
+     "type": "ring",
+     "at": "without",
+     "ll": [
+      45,
+      24
+     ],
+     "r": [
+      400,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "say": "When it rains, water fills dry valleys called wadis. Then it is gone.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      45.4,
+      20.4,
+      0.62
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "fills",
+     "pts": [
+      [
+       43.2,
+       20.6
+      ],
+      [
+       44,
+       20.3
+      ],
+      [
+       44.9,
+       20.5
+      ],
+      [
+       45.8,
+       20.1
+      ],
+      [
+       46.7,
+       20.2
+      ],
+      [
+       47.6,
+       19.8
+      ]
+     ],
+     "until": "gone",
+     "w": 16,
+     "blue": true
+    },
+    {
+     "type": "card",
+     "text": "wadi",
+     "at": "wadis",
+     "ll": [
+      45.4,
+      20.3
+     ],
+     "dy": -190,
+     "size": 110,
+     "rot": -0.04
+    }
+   ]
+  },
+  {
+   "say": "Yemen and Oman are the same. Only wadis.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      50.6,
+      19.6,
+      0.33
+     ]
+    }
+   ],
+   "paint": {
+    "at": "yemen",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     47.5,
+     15.8
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Yemen",
+     "at": "yemen",
+     "ll": [
+      47.4,
+      15.9
+     ],
+     "size": 92,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "Oman",
+     "at": "oman",
+     "ll": [
+      56.6,
+      20.8
+     ],
+     "size": 92,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "So are the United Arab Emirates, Qatar, Kuwait and Bahrain.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      51.6,
+      26.2,
+      0.62
+     ]
+    }
+   ],
+   "paint": {
+    "at": "emirates",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     54,
+     24
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "UAE",
+     "at": "emirates",
+     "ll": [
+      54.3,
+      23.5
+     ],
+     "size": 92,
+     "rot": 0.04
+    },
+    {
+     "type": "card",
+     "text": "Qatar",
+     "at": "qatar",
+     "ll": [
+      51.2,
+      25.2
+     ],
+     "dx": 70,
+     "dy": -130,
+     "size": 80,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Kuwait",
+     "at": "kuwait",
+     "ll": [
+      47.6,
+      29.3
+     ],
+     "dx": -20,
+     "dy": -90,
+     "size": 80,
+     "rot": 0.03
+    },
+    {
+     "type": "card",
+     "text": "Bahrain",
+     "at": "bahrain",
+     "ll": [
+      50.5,
+      26.1
+     ],
+     "dx": -200,
+     "dy": 30,
+     "size": 80,
+     "rot": -0.05
+    }
+   ]
+  },
+  {
+   "say": "So where does the water come from? A lot of it comes from the sea.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 2,
+     "to": [
+      52,
+      26.5,
+      0.45
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "tap",
+     "at": 0.1,
+     "y": 640,
+     "s": 0.8,
+     "rot": -0.03
+    },
+    {
+     "type": "tiles",
+     "text": "THE SEA",
+     "at": "sea",
+     "x": 540,
+     "y": 1190,
+     "size": 180
+    }
+   ]
+  },
+  {
+   "say": "Giant plants take the salt out.",
+   "items": [
+    {
+     "type": "card",
+     "text": "SALT WATER",
+     "at": "salt",
+     "x": 330,
+     "y": 520,
+     "size": 88,
+     "style": "black",
+     "rot": -0.05
+    },
+    {
+     "type": "card",
+     "text": "DRINKING WATER",
+     "at": "out",
+     "x": 700,
+     "y": 900,
+     "size": 88,
+     "style": "yellow",
+     "rot": 0.04
+    },
+    {
+     "type": "cross",
+     "at": "out",
+     "x": 330,
+     "y": 520,
+     "r": [
+      200,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Libya has no river either. So it built one.",
+   "sheet": "af",
+   "drop": "built",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      18.5,
+      27,
+      0.3
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 2.6,
+     "to": [
+      17.6,
+      26.8,
+      0.38
+     ]
+    }
+   ],
+   "paint": {
+    "at": "libya",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     17.5,
+     27
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Libya",
+     "at": "libya",
+     "ll": [
+      17.6,
+      26.6
+     ],
+     "size": 120,
+     "rot": -0.04
+    },
+    {
+     "type": "tiles",
+     "text": "BUILT ONE",
+     "at": "built",
+     "x": 540,
+     "y": 330,
+     "size": 150,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "The Great Man-Made River. Pipes that carry ancient water from under the Sahara to the coast.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 2,
+     "to": [
+      18,
+      28,
+      0.44
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "pipes",
+     "pts": [
+      [
+       23.2,
+       24.4
+      ],
+      [
+       22.4,
+       27
+      ],
+      [
+       21.6,
+       29.2
+      ],
+      [
+       20.2,
+       31.9
+      ]
+     ],
+     "dur": 1.6,
+     "w": 18,
+     "blue": true
+    },
+    {
+     "type": "line",
+     "at": "carry",
+     "pts": [
+      [
+       14.4,
+       26.3
+      ],
+      [
+       14.2,
+       28.5
+      ],
+      [
+       13.6,
+       30.6
+      ],
+      [
+       13.3,
+       32.7
+      ]
+     ],
+     "dur": 1.6,
+     "w": 18,
+     "blue": true
+    },
+    {
+     "type": "card",
+     "text": "Tripoli",
+     "at": "coast",
+     "ll": [
+      13.2,
+      32.8
+     ],
+     "dy": -90,
+     "size": 74,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Benghazi",
+     "at": "coast",
+     "ll": [
+      20.1,
+      32.1
+     ],
+     "dy": -90,
+     "size": 74,
+     "rot": 0.03
+    },
+    {
+     "type": "pic",
+     "pic": "tap",
+     "at": "ancient",
+     "ll": [
+      18.4,
+      24.2
+     ],
+     "dy": 190,
+     "s": 0.36
+    }
+   ]
+  },
+  {
+   "say": "Tiny Djibouti has no permanent river either.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      42,
+      12.4,
+      0.8
+     ]
+    }
+   ],
+   "paint": {
+    "at": "djibouti",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     42.6,
+     11.7
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "tiny",
+     "ll": [
+      42.6,
+      11.8
+     ],
+     "r": [
+      130,
+      130
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Djibouti",
+     "at": "djibouti",
+     "ll": [
+      42.6,
+      11.8
+     ],
+     "dx": 60,
+     "dy": -240,
+     "size": 92,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "In total, about eighteen countries have none. Many are small islands.",
+   "sheet": "al",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      52,
+      17,
+      0.26
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      55,
+      16,
+      0.3
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "18",
+     "at": "eighteen",
+     "x": 540,
+     "y": 360,
+     "size": 330,
+     "step": 0.12
+    },
+    {
+     "type": "ring",
+     "at": "islands",
+     "ll": [
+      73.3,
+      4
+     ],
+     "r": [
+      50,
+      80
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Maldives",
+     "at": "islands",
+     "ll": [
+      73.3,
+      4
+     ],
+     "dx": -90,
+     "dy": -150,
+     "size": 78,
+     "rot": -0.04
+    }
+   ]
+  },
+  {
+   "say": "Which river is closest to your home?",
+   "hit": "home",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "YOUR RIVER?",
+     "at": "river",
+     "x": 540,
+     "y": 400,
+     "size": 150
+    },
+    {
+     "type": "pic",
+     "pic": "tap",
+     "at": "closest",
+     "y": 840,
+     "s": 0.7
+    }
+   ]
+  }
+ ]
+}
