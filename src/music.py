@@ -195,7 +195,7 @@ try:
     import os
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "music"))
     import tunes
-    tunes.make(TOTAL, OUT + ".tune.wav", drop=mid, hit=last, start2=starts[1] if len(starts) > 1 else None)
+    tunes.make(TOTAL, OUT + ".tune.wav", drop=mid, hit=max(last, min(VEND, TOTAL - 1.8)), start2=starts[1] if len(starts) > 1 else None)
     tw = np.frombuffer(wave.open(OUT + ".tune.wav").readframes(10 ** 9), np.int16).reshape(-1, 2) / 32768.0
     os.remove(OUT + ".tune.wav")
     L[:] = 0
