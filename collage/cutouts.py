@@ -145,6 +145,23 @@ def skyline():
         for r in range(int((780-y)//30)):
             for q in range(int(w//24)-0): F(c,.96 if (r*7+q*5+i)%4 else .3); c.rectangle(x+9+q*24,y+16+r*30,11,16); c.fill()
     F(c,.3); c.move_to(540,120); c.line_to(570,20); c.line_to(600,120); c.fill(); F(c,.2); c.rectangle(0,796,960,26); c.fill(); return s
+def tap():
+    s,c=grey(760,820); G(c,.95,.4,0,150,0,330); c.move_to(40,190); c.line_to(470,190); c.curve_to(640,190,690,270,690,400); c.line_to(690,470); c.line_to(560,470); c.line_to(560,410); c.curve_to(560,340,530,320,460,320); c.line_to(40,320); c.close_path(); c.fill_preserve(); F(c,.15); c.set_line_width(7); c.stroke()
+    G(c,.9,.35,300,0,380,0); c.rectangle(300,90,70,105); c.fill_preserve(); F(c,.15); c.stroke(); G(c,.95,.4,180,0,490,0); c.new_path(); c.save(); c.translate(335,72); c.scale(1,.24); c.arc(0,0,170,0,7); c.restore(); c.fill_preserve(); F(c,.15); c.stroke(); G(c,.7,.25,0,150,0,360); c.rectangle(20,160,46,190); c.fill(); c.rectangle(545,462,160,34); c.fill()
+    G(c,1,.35,570,540,700,790); c.move_to(625,530); c.curve_to(650,610,705,650,705,710); c.curve_to(705,760,670,795,625,795); c.curve_to(580,795,545,760,545,710); c.curve_to(545,650,600,610,625,530); c.fill_preserve(); F(c,.15); c.set_line_width(6); c.stroke(); F(c,1); c.set_line_width(12); c.new_path(); c.arc(620,712,48,1.7,2.9); c.stroke(); return s
+def burger():
+    s,c=grey(900,700); G(c,.92,.45,0,60,0,320); c.move_to(70,320); c.curve_to(70,110,280,50,450,50); c.curve_to(620,50,830,110,830,320); c.close_path(); c.fill_preserve(); F(c,.15); c.set_line_width(7); c.stroke()
+    for x,y,a in ((250,170,.4),(360,110,-.3),(480,150,.2),(590,110,-.5),(670,190,.5),(330,220,.1),(540,230,-.2)): c.save(); c.translate(x,y); c.rotate(a); c.scale(1,.55); c.new_path(); c.arc(0,0,22,0,7); c.restore(); F(c,.99); c.fill()
+    F(c,.62); c.move_to(50,335); [c.curve_to(50+k*100+25,400,50+k*100+75,400,50+k*100+100,340) for k in range(8)]; c.line_to(850,318); c.line_to(50,318); c.close_path(); c.fill_preserve(); F(c,.2); c.set_line_width(5); c.stroke()
+    G(c,.38,.10,0,390,0,500); c.move_to(90,390); c.line_to(810,390); c.curve_to(860,400,860,490,810,500); c.line_to(90,500); c.curve_to(40,490,40,400,90,390); c.fill(); F(c,.95); c.move_to(80,392); c.line_to(820,392); c.line_to(700,392); c.line_to(610,455); c.line_to(520,392); c.line_to(300,392); c.line_to(230,440); c.line_to(160,392); c.close_path(); c.fill()
+    G(c,.85,.4,0,505,0,640); c.move_to(70,512); c.line_to(830,512); c.curve_to(840,620,780,640,720,640); c.line_to(180,640); c.curve_to(120,640,60,620,70,512); c.fill_preserve(); F(c,.15); c.set_line_width(7); c.stroke(); return s
+def car():
+    s,c=grey(960,520); G(c,.9,.35,0,120,0,400); c.move_to(40,390); c.line_to(40,290); c.curve_to(60,240,150,235,230,225); c.curve_to(300,120,380,90,500,90); c.curve_to(620,90,690,130,760,225); c.curve_to(860,240,920,260,920,320); c.line_to(920,390); c.close_path(); c.fill_preserve(); F(c,.12); c.set_line_width(8); c.stroke()
+    for a in (((290,222),(350,145),(480,128),(480,222)),((510,222),(510,128),(620,135),(690,222))): F(c,.16); c.move_to(*a[0]); [c.line_to(*q) for q in a[1:]]; c.close_path(); c.fill()
+    F(c,.98); c.new_path(); c.arc(880,300,24,0,7); c.fill(); F(c,.3); c.set_line_width(5); c.move_to(495,235); c.line_to(495,380); c.stroke(); F(c,.2); c.rectangle(530,262,50,10); c.fill()
+    for x in (230,720):
+        for r,v in ((88,.08),(52,.75),(18,.2)): F(c,v); c.new_path(); c.arc(x,395,r,0,7); c.fill()
+    return s
 def cut(s,edge=15,cell=7.,tone=None):
     w,h=s.get_width(),s.get_height(); a=np.frombuffer(s.get_data(),np.uint8).reshape(h,w,4).copy(); p=60; a=cv2.copyMakeBorder(a,p,p,p,p,cv2.BORDER_CONSTANT,value=(0,0,0,0)); g=a[...,0].astype(np.float32)/255; m=a[...,3]
     Y,X=np.mgrid[:g.shape[0],:g.shape[1]].astype(np.float32); u,v=(X+Y)*.7071,(X-Y)*.7071; scr=(np.cos(u*2*np.pi/cell)*np.cos(v*2*np.pi/cell)+1)/2; dots=np.clip((g*1.08-scr*.92)*5+.5,0,1); im=.62*dots+.38*g; im=.10+.86*im
@@ -171,4 +188,4 @@ def card(tx,size,face='IM FELL English',bg=(.93,.965,.975),ink=(.12,.10,.10),pad
     g=np.frombuffer(s.get_data(),np.uint8).reshape(th+2*P,-1)[:,:tw+2*P]/255.; r=np.random.default_rng(len(tx)*13+int(size)); top=[[P+x,P+r.uniform(-3,3)] for x in np.linspace(0,tw,12)]; bot=[[P+x,P+th+r.uniform(-9,9)] for x in np.linspace(tw,0,max(14,tw//16))]; pm=np.zeros((th+2*P,tw+2*P),np.uint8); cv2.fillPoly(pm,[np.int32(top+bot)],255,cv2.LINE_AA); return pack(np.float32(bg)*(1-g[...,None])+np.float32(ink)*g[...,None]+r.normal(size=pm.shape)[...,None]*.016,pm)
 
 TREATY, BANK, COIN = ['Treaty', ''], ['BANK'], ['$']   # words printed on the paper, the bank and the coins (a story can change them)
-PICS = dict(hat=hat, ship=ship, fly=fly, bank=bank, treaty=treaty, coins=coins, crown=crown, swords=swords, cannon=cannon, castle=castle, helmet=helmet, snow=snow, train=train, gold=gold, nutmeg=nutmeg, palace=palace, watch=watch, island=island, skyline=skyline)
+PICS = dict(tap=tap,burger=burger,car=car,hat=hat, ship=ship, fly=fly, bank=bank, treaty=treaty, coins=coins, crown=crown, swords=swords, cannon=cannon, castle=castle, helmet=helmet, snow=snow, train=train, gold=gold, nutmeg=nutmeg, palace=palace, watch=watch, island=island, skyline=skyline)
