@@ -207,6 +207,11 @@ def build(spec_path, out, still=None):
         if kind == "result":
             pop = epic.piano(880, 0.8, 0.25) + epic.piano(1318.5, 0.8, 0.15); a = int(t0 * 44100); fx[a:a + len(pop)] += pop[: n - a]
     bed = epic.make_piano(total=total + 1, brk=(total, total + 1), drop=total + 0.5, end=total + 0.6, semis=3, bpm=84, seed=7, build_from=4.0)
+    try:   # 26 Dec (owner): a different tune in every video, music/tunes.py; the piano above is only the fallback
+        sys.path.insert(0, os.path.join(HERE, "..", "music")); import tunes
+        tunes.make(total, out + ".m.wav"); m_ = np.frombuffer(wave.open(out + ".m.wav").readframes(10 ** 9), np.int16).reshape(-1, 2).mean(1) / 32768.0; os.remove(out + ".m.wav")
+        m_ = np.interp(np.arange(int(total * 44100)) / 44100, np.arange(len(m_)) / 48000, m_); r_ = np.sqrt((bed[:n] ** 2).mean()) + 1e-9; bed = np.r_[m_ / (np.sqrt((m_ ** 2).mean()) + 1e-9) * r_, np.zeros(max(0, n - len(m_)))]
+    except Exception as e: print("old music:", str(e)[:200])
     duck = np.convolve((np.abs(voice) > 0.02).astype(float), np.ones(8820) / 8820, "same")
     mix = voice + fx + bed[:n] * 0.35 * (1 - 0.5 * np.clip(duck * 3, 0, 1))
     mix = mix[: int(total * 44100)]; mix = mix / max(1e-6, np.abs(mix).max()) * 0.89
