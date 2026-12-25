@@ -138,7 +138,8 @@ def soundtrack(tl, voice, ev, path):
     rms = lambda x: np.sqrt((x ** 2).mean()) + 1e-9
     vo = sosfilt(butter(2, 85, 'high', fs=SR, output='sos'), vo); env = np.maximum(lp(np.abs(vo), 18), 1e-4); vo *= np.where(env > .07, (env / .07) ** -.45, 1); vo /= np.abs(vo).max() + 1e-9
     act = np.clip(lp(np.abs(vo), 5) / .05, 0, 1); loud = vo[np.abs(vo) > .01]; vo *= .14 / rms(loud) if len(loud) else 1
-    mix = vo[:, None] + mus * .062 / rms(mus) * (1 - .42 * act)[:, None] + fx * .05 / rms(fx) * (1 - .3 * act)[:, None]
+    import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'music')); import voicefirst as VF   # 26 Dec (owner): the voice clearly over music and effects
+    mix = vo[:, None] + VF.under(vo, mus * .062 / rms(mus), SR, *VF.MUSIC) + VF.under(vo, fx * .05 / rms(fx), SR, *VF.FX, win=.15)
     f = int(.25 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]; mix = np.tanh(mix * 1.1); mix = mix / np.abs(mix).max() * .89
     import wave
     with wave.open(path, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype('<i2').tobytes())
