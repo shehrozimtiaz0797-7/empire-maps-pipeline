@@ -1,0 +1,25 @@
+name: Look at a finished test video
+# Takes the video of a daily-shorts run and puts a picture sheet + small copy on branch "check" (nothing is uploaded to YouTube).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "id of the daily-shorts run", required: true }
+permissions: { contents: write, actions: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.run_id }}" }
+    steps:
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D a
+          F=$(find a -name final.mp4 | head -1); mkdir o
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration,size -of compact "$F" | tee o/info.txt
+          ffmpeg -v info -i "$F" -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:|LRA:" | tee -a o/info.txt
+          ffmpeg -v info -i "$F" -vf blackdetect=d=0.3 -af silencedetect=n=-45dB:d=0.7 -f null - 2>&1 | grep -E "black_|silence_" | tee -a o/info.txt || true
+          ffmpeg -v error -i "$F" -vf "fps=1/2,scale=270:-1,tile=7x4" -frames:v 1 -q:v 3 o/sheet.jpg
+          ffmpeg -v error -i "$F" -vf scale=720:-2 -c:v libx264 -crf 25 -c:a aac -b:a 160k -movflags +faststart o/small.mp4
+          cd o; git init -q -b check; git add .
+          git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm "check $RUN"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" check
