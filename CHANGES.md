@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-26 (04:50 MY) The voice comes first in every video
+- Owner: "music ki jo awaz hai wo slow rakha karo and bolny waly ki awaz zada hu". music/voicefirst.py: music stays 21 dB and effects 12 dB
+  under the voice while somebody speaks (14 and 5 dB in the pauses). Used by collage, engraving, TRUE SIZE and comedy; map Shorts: music
+  0.8 -> 0.32 in src/video.js. Same rule now in khufia-ghar, stick-happens and blocky-nightmares. Do not make the music louder again.
+- src/geo.py, comedy/make.py: border maps with retries and a second source (a 503 stopped a test run).
+
 ## 2026-12-26 (03:55 MY) New format COLLAGE, one a day in the 08:50 MY run (public 11 AM MY); a different tune in every video
 - Owner, after the Napoleon/Louisiana sample: "or ye style and music aj sy upload hony chaye". Cut-paper pieces on an old paper map,
   moving camera, torn-paper captions. Folder collage/ (README there). Queue: 001 Louisiana, 002 Run/Manhattan, 003 Zanzibar.
