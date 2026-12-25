@@ -5,12 +5,14 @@ Border data: historical-basemaps by Andre Ourednik (GPL-3.0), downloaded on firs
 import json
 import math
 import os
+import time
 import urllib.request
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 BASE_URL = "https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/"
+MIRROR_URL = "https://cdn.jsdelivr.net/gh/aourednik/historical-basemaps@master/geojson/"
 
 
 def year_file(y):
@@ -22,7 +24,16 @@ def load_year(y, data_dir):
     if not os.path.exists(path):
         os.makedirs(data_dir, exist_ok=True)
         tmp = path + ".part"
-        urllib.request.urlretrieve(BASE_URL + year_file(y), tmp)
+        for k in range(6):   # 26 Dec: GitHub answered 503 once and the Short was lost; now 6 tries, every second one from the jsDelivr copy
+            try:
+                urllib.request.urlretrieve((BASE_URL, MIRROR_URL)[k % 2] + year_file(y), tmp)
+                with open(tmp, encoding="utf-8") as f:
+                    json.load(f)
+                break
+            except Exception:
+                if k == 5:
+                    raise
+                time.sleep(3 * (k + 1))
         os.replace(tmp, path)
     with open(path, encoding="utf-8") as f:
         feats = json.load(f)["features"]
