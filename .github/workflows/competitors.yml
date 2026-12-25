@@ -1,0 +1,23 @@
+name: Competitor watcher
+# 26 Dec 2026 (owner). Public YouTube feeds only: no key, no quota. Result: branch "competitors" (data.json, report.md).
+on:
+  schedule:
+    - cron: "23 1,8,14,20 * * *"
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: competitors, cancel-in-progress: false }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          mkdir -p /tmp/o; curl -fsSL -o /tmp/o/data.json "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/competitors/data.json" || rm -f /tmp/o/data.json
+          python competitors/watch.py /tmp/o
+          cd /tmp/o; git init -q -b competitors; git add data.json report.md
+          git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm "competitors $(date -u +'%Y-%m-%d %H:%M')"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" competitors
