@@ -1,0 +1,727 @@
+{
+ "id": "world_mcdonalds_left",
+ "title": "Countries Where McDonald's Gave Up 🍔 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "McDonald's is in more than 100 countries, but it closed every restaurant in these ones: Bolivia, Jamaica, Barbados, Iceland, Russia, Belarus and Kazakhstan.\n\nNot connected with McDonald's. Sources: Wikipedia (List of countries with McDonald's restaurants, McDonald's in Russia), loveFOOD.\n\nSubscribe for a new map story every day.\n\n#geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries without mcdonalds",
+  "mcdonalds",
+  "bolivia",
+  "iceland",
+  "russia"
+ ],
+ "sheets": {
+  "sa": {
+   "ext": [
+    -94,
+    -38,
+    -32,
+    26
+   ],
+   "labels": [
+    [
+     -52,
+     -9,
+     "BRAZIL",
+     150,
+     34,
+     0
+    ],
+    [
+     -66,
+     -33,
+     "ARGENTINA",
+     90,
+     14,
+     1.2
+    ],
+    [
+     -88,
+     -14,
+     "PACIFIC OCEAN",
+     110,
+     24,
+     0.9
+    ],
+    [
+     -73,
+     4,
+     "COLOMBIA",
+     70,
+     8,
+     0
+    ],
+    [
+     -75.5,
+     -8.5,
+     "PERU",
+     80,
+     12,
+     0.9
+    ],
+    [
+     -74,
+     14.6,
+     "CARIBBEAN SEA",
+     74,
+     14,
+     0
+    ],
+    [
+     -47,
+     16,
+     "ATLANTIC OCEAN",
+     90,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Bolivia"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Bolivia",
+        "Jamaica",
+        "Barbados"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "eu": {
+   "ext": [
+    -34,
+    4,
+    104,
+    77
+   ],
+   "center": [
+    40,
+    54
+   ],
+   "par": [
+    38,
+    66
+   ],
+   "labels": [
+    [
+     88,
+     62.5,
+     "RUSSIA",
+     190,
+     60,
+     0
+    ],
+    [
+     -14,
+     56,
+     "ATLANTIC",
+     90,
+     20,
+     0
+    ],
+    [
+     2.5,
+     46.8,
+     "FRANCE",
+     70,
+     10,
+     0
+    ],
+    [
+     10.5,
+     50.8,
+     "GERMANY",
+     66,
+     6,
+     0
+    ],
+    [
+     16,
+     62.5,
+     "SWEDEN",
+     66,
+     6,
+     1.1
+    ],
+    [
+     92,
+     43,
+     "CHINA",
+     90,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Iceland"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Iceland",
+        "Russia"
+       ],
+       "color": "red",
+       "minus": {
+        "src": 2010,
+        "names": [
+         "Ukraine"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Iceland",
+        "Russia",
+        "Belarus",
+        "Kazakhstan"
+       ],
+       "color": "red",
+       "minus": {
+        "src": 2010,
+        "names": [
+         "Ukraine"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "McDonald's is almost everywhere. But these countries lost it.",
+   "sheet": "sa",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -60,
+      -14,
+      0.24
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      -61,
+      -14,
+      0.28
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": 0,
+     "y": 520,
+     "s": 0.86,
+     "rot": -0.04,
+     "hold": 0
+    },
+    {
+     "type": "cross",
+     "at": "lost",
+     "y": 520,
+     "r": [
+      330,
+      230
+     ]
+    },
+    {
+     "type": "tiles",
+     "text": "GONE",
+     "at": "lost",
+     "x": 540,
+     "y": 1090,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "say": "Bolivia got its first McDonald's in 1997.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -64.6,
+      -16.4,
+      0.62
+     ]
+    }
+   ],
+   "paint": {
+    "at": "bolivia",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -64.6,
+     -16.6
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Bolivia",
+     "at": "bolivia",
+     "ll": [
+      -64.4,
+      -17
+     ],
+     "size": 120,
+     "rot": -0.04
+    },
+    {
+     "type": "tiles",
+     "text": "1997",
+     "at": "1997",
+     "x": 540,
+     "y": 350,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "Five years later, every single one was closed. They were losing money.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2002",
+     "at": "five",
+     "x": 540,
+     "y": 350,
+     "size": 210
+    },
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": 0.2,
+     "y": 870,
+     "s": 0.62,
+     "until": "losing"
+    },
+    {
+     "type": "cross",
+     "at": "closed",
+     "y": 870,
+     "r": [
+      250,
+      170
+     ],
+     "until": "losing"
+    },
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "losing",
+     "y": 900,
+     "s": 0.75,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "Jamaica and Barbados said goodbye too.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -68.6,
+      14.6,
+      0.52
+     ]
+    }
+   ],
+   "paint": {
+    "at": "jamaica",
+    "to": 2,
+    "dur": 1.2,
+    "reach": 1500,
+    "from": [
+     -77.3,
+     18.1
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "jamaica",
+     "ll": [
+      -77.3,
+      18.1
+     ],
+     "r": [
+      120,
+      80
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Jamaica",
+     "at": "jamaica",
+     "ll": [
+      -77.3,
+      18.1
+     ],
+     "dx": 60,
+     "dy": -170,
+     "size": 88,
+     "rot": -0.04
+    },
+    {
+     "type": "ring",
+     "at": "barbados",
+     "ll": [
+      -59.5,
+      13.2
+     ],
+     "r": [
+      70,
+      70
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Barbados",
+     "at": "barbados",
+     "ll": [
+      -59.5,
+      13.2
+     ],
+     "dx": -60,
+     "dy": 170,
+     "size": 88,
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "In 2009, Iceland lost its last one. After a money crisis, the imported food was too expensive.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -10,
+      58,
+      0.6
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 1.8,
+     "to": [
+      -16,
+      62.2,
+      1.5
+     ]
+    }
+   ],
+   "paint": {
+    "at": "iceland",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -18.5,
+     65
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2009",
+     "at": "2009",
+     "x": 540,
+     "y": 330,
+     "size": 200
+    },
+    {
+     "type": "card",
+     "text": "Iceland",
+     "at": "iceland",
+     "ll": [
+      -18.5,
+      64.9
+     ],
+     "dx": 20,
+     "dy": 190,
+     "size": 104,
+     "rot": -0.03
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "imported",
+     "ll": [
+      -14,
+      59.5
+     ],
+     "dx": 40,
+     "dy": 60,
+     "s": 0.5,
+     "move": "sail",
+     "dir": -1
+    }
+   ]
+  },
+  {
+   "say": "Then came the biggest exit of all. Russia.",
+   "drop": "russia",
+   "cam": [
+    {
+     "at": "biggest",
+     "dur": 1.8,
+     "to": [
+      58,
+      56,
+      0.33
+     ]
+    }
+   ],
+   "paint": {
+    "at": "russia",
+    "to": 2,
+    "dur": 2.2,
+    "reach": 1700,
+    "from": [
+     38,
+     55.7
+    ]
+   },
+   "items": [
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": 0.1,
+     "y": 420,
+     "s": 0.6,
+     "until": "russia"
+    },
+    {
+     "type": "tiles",
+     "text": "RUSSIA",
+     "at": "russia",
+     "x": 540,
+     "y": 350,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "In 2022, McDonald's left after more than thirty years.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2022",
+     "at": "2022",
+     "x": 540,
+     "y": 340,
+     "size": 200
+    },
+    {
+     "type": "card",
+     "text": "30+ YEARS",
+     "at": "thirty",
+     "y": 1090,
+     "size": 110,
+     "style": "yellow",
+     "rot": -0.04
+    }
+   ]
+  },
+  {
+   "say": "Most of the restaurants opened again, with a new owner and a new name.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      44,
+      56,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": "opened",
+     "y": 500,
+     "s": 0.72
+    },
+    {
+     "type": "card",
+     "text": "NEW NAME",
+     "at": "name",
+     "y": 880,
+     "size": 120,
+     "style": "red",
+     "rot": 0.04
+    },
+    {
+     "type": "pin",
+     "at": 0.1,
+     "ll": [
+      37.6,
+      55.75
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Belarus and Kazakhstan lost the brand as well.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      50,
+      50.5,
+      0.42
+     ]
+    }
+   ],
+   "paint": {
+    "at": "belarus",
+    "to": 3,
+    "dur": 2,
+    "reach": 1500,
+    "from": [
+     28,
+     53.5
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Belarus",
+     "at": "belarus",
+     "ll": [
+      28,
+      53.5
+     ],
+     "dy": -20,
+     "size": 80,
+     "rot": -0.04
+    },
+    {
+     "type": "card",
+     "text": "Kazakhstan",
+     "at": "kazakhstan",
+     "ll": [
+      67,
+      48
+     ],
+     "size": 92,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Still, you can find it in more than a hundred countries.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      50,
+      52,
+      0.33
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "100+",
+     "at": "hundred",
+     "x": 540,
+     "y": 430,
+     "size": 330,
+     "step": 0.1
+    },
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": "still",
+     "y": 900,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Is there one in your town?",
+   "hit": "town",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "YOUR TOWN?",
+     "at": "town",
+     "x": 540,
+     "y": 420,
+     "size": 160
+    },
+    {
+     "type": "pic",
+     "pic": "burger",
+     "at": 0.05,
+     "y": 860,
+     "s": 0.72
+    }
+   ]
+  }
+ ]
+}
