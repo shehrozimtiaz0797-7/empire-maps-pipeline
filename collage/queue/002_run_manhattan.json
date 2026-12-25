@@ -1,0 +1,713 @@
+{
+ "id": "collage_run_manhattan",
+ "title": "England Swapped This Tiny Island for Manhattan 🏝️ #shorts",
+ "years": [
+  1667
+ ],
+ "description": "Run is a two-mile island in Indonesia. In the 1600s it grew nutmeg, one of the most expensive spices in the world. In 1667, in the Treaty of Breda, the Dutch kept Run and England kept Manhattan.\n\nSources: Atlas of Mutual Heritage, National Geographic, Treaty of Breda (1667).\nSubscribe for a new map story every day.\n\n#history #maps #newyork #indonesia #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "history facts",
+  "map animation",
+  "empire",
+  "did you know",
+  "world history",
+  "shorts",
+  "manhattan",
+  "new york",
+  "indonesia",
+  "nutmeg",
+  "spice trade",
+  "new amsterdam"
+ ],
+ "sheets": {
+  "id": {
+   "ext": [
+    112,
+    -14,
+    146,
+    8
+   ],
+   "labels": [
+    [
+     121,
+     -5.6,
+     "BANDA SEA",
+     70,
+     16,
+     0
+    ],
+    [
+     115,
+     -1,
+     "BORNEO",
+     95,
+     16,
+     0
+    ],
+    [
+     121,
+     -2.2,
+     "SULAWESI",
+     62,
+     8,
+     -0.3
+    ],
+    [
+     138,
+     -4,
+     "NEW GUINEA",
+     95,
+     14,
+     0.2
+    ],
+    [
+     133,
+     -9.4,
+     "ARAFURA SEA",
+     70,
+     14,
+     0
+    ],
+    [
+     132,
+     4.5,
+     "PACIFIC OCEAN",
+     90,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {}
+   ],
+   "dots": [
+    [
+     129.68,
+     -4.55,
+     7
+    ],
+    [
+     129.77,
+     -4.53,
+     6
+    ],
+    [
+     129.93,
+     -4.57,
+     11
+    ],
+    [
+     129.9,
+     -4.5,
+     6
+    ],
+    [
+     130.04,
+     -4.6,
+     5
+    ]
+   ]
+  },
+  "ny": {
+   "ext": [
+    -83,
+    35,
+    -64,
+    47
+   ],
+   "labels": [
+    [
+     -74.5,
+     43.4,
+     "NEW NETHERLAND",
+     74,
+     8,
+     0
+    ],
+    [
+     -68.6,
+     38.6,
+     "ATLANTIC OCEAN",
+     100,
+     20,
+     -0.2
+    ],
+    [
+     -71.8,
+     42.9,
+     "NEW ENGLAND",
+     56,
+     6,
+     0
+    ],
+    [
+     -78,
+     37.6,
+     "VIRGINIA",
+     72,
+     12,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": 1650,
+       "names": [
+        "New Amsterdam"
+       ],
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": 1650,
+       "names": [
+        "New Amsterdam"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "England traded this tiny island for Manhattan.",
+   "sheet": "id",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      129.6,
+      -4.4,
+      0.62
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      129.6,
+      -4.5,
+      0.78
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "island",
+     "at": 0,
+     "y": 600,
+     "s": 0.92,
+     "hold": 0
+    },
+    {
+     "type": "card",
+     "text": "for this?",
+     "at": "island",
+     "x": 230,
+     "y": 960,
+     "size": 84,
+     "rot": -0.05
+    },
+    {
+     "type": "pic",
+     "pic": "skyline",
+     "at": "manhattan",
+     "y": 1080,
+     "x": 640,
+     "s": 0.62,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "It's called Run. And it's only two miles long.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      129.6,
+      -4.5,
+      1.25
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pin",
+     "at": "run",
+     "ll": [
+      129.68,
+      -4.55
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Run Island",
+     "at": "run",
+     "ll": [
+      129.68,
+      -4.55
+     ],
+     "dy": -200,
+     "size": 88,
+     "rot": -0.03
+    },
+    {
+     "type": "tiles",
+     "text": "2 MILES",
+     "at": "two",
+     "x": 540,
+     "y": 1200,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": "But in the sixteen hundreds, it grew something priceless: nutmeg.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "nutmeg",
+     "at": "priceless",
+     "y": 560,
+     "s": 0.95,
+     "move": "shake"
+    },
+    {
+     "type": "tiles",
+     "text": "NUTMEG",
+     "at": "nutmeg",
+     "x": 540,
+     "y": 1090,
+     "size": 160
+    }
+   ]
+  },
+  {
+   "say": "Back then, nutmeg came from these islands, and nowhere else.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      129,
+      -3.6,
+      0.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "ring",
+     "at": "these",
+     "ll": [
+      129.8,
+      -4.5
+     ],
+     "r": [
+      190,
+      130
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Banda Islands",
+     "at": "islands",
+     "ll": [
+      129.8,
+      -4.5
+     ],
+     "dy": -230,
+     "size": 84,
+     "rot": 0.03
+    },
+    {
+     "type": "tiles",
+     "text": "NOWHERE ELSE",
+     "at": "nowhere",
+     "x": 540,
+     "y": 1220,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "say": "The Dutch wanted every single tree.",
+   "drop": "every",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "dutch",
+     "x": 300,
+     "y": 520,
+     "s": 0.55,
+     "move": "sail"
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "wanted",
+     "x": 760,
+     "y": 640,
+     "s": 0.46,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "tiles",
+     "text": "EVERY TREE",
+     "at": "every",
+     "x": 540,
+     "y": 1110,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "say": "To get them, they killed or drove out most of the islanders.",
+   "quiet": true,
+   "gap": 0.5,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 2.5,
+     "to": [
+      129.8,
+      -4.6,
+      1.3
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "1621",
+     "at": "killed",
+     "y": 520,
+     "size": 130,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "But England still claimed one island: Run.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "england",
+     "y": 470,
+     "s": 0.62,
+     "rot": -0.04
+    },
+    {
+     "type": "pin",
+     "at": "run",
+     "ll": [
+      129.68,
+      -4.55
+     ]
+    },
+    {
+     "type": "ring",
+     "at": "run",
+     "ll": [
+      129.68,
+      -4.55
+     ],
+     "r": [
+      120,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then, in 1664, English ships took a small Dutch town in America: New Amsterdam.",
+   "sheet": "ny",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -72,
+      41,
+      0.55
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 2.4,
+     "to": [
+      -73.2,
+      40.9,
+      0.95
+     ]
+    }
+   ],
+   "paint": {
+    "at": "amsterdam",
+    "to": 1,
+    "dur": 1.8,
+    "reach": 1300,
+    "from": [
+     -73.97,
+     40.75
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "1664",
+     "at": "1664",
+     "x": 540,
+     "y": 330,
+     "size": 190
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "ships",
+     "ll": [
+      -72.5,
+      40.0
+     ],
+     "dy": 60,
+     "s": 0.58,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "pin",
+     "at": "town",
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "hold": 0
+    },
+    {
+     "type": "card",
+     "text": "New Amsterdam",
+     "at": "new",
+     "ll": [
+      -73.97,
+      40.75
+     ],
+     "dx": -120,
+     "dy": -190,
+     "size": 78,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "In 1667, they made peace. And they swapped.",
+   "sheet": "ny",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -73.2,
+      40.9,
+      0.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "treaty",
+     "at": 0,
+     "y": 620,
+     "s": 0.8,
+     "rot": -0.03,
+     "words": [
+      "Treaty of Breda",
+      "31 July 1667"
+     ],
+     "sign": "peace"
+    },
+    {
+     "type": "tiles",
+     "text": "SWAP",
+     "at": "swapped",
+     "x": 540,
+     "y": 1210,
+     "size": 190
+    }
+   ]
+  },
+  {
+   "say": "The Dutch kept Run. England kept Manhattan.",
+   "cut": true,
+   "sheet": "ny",
+   "state": 1,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -73.4,
+      40.8,
+      0.9
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      -73.6,
+      40.8,
+      1.05
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "island",
+     "at": "dutch",
+     "y": 480,
+     "s": 0.62,
+     "rot": -0.02
+    },
+    {
+     "type": "card",
+     "text": "DUTCH",
+     "at": "run",
+     "x": 250,
+     "y": 690,
+     "size": 80,
+     "style": "yellow",
+     "rot": -0.05
+    },
+    {
+     "type": "pic",
+     "pic": "skyline",
+     "at": "england",
+     "y": 1060,
+     "s": 0.62,
+     "rot": 0.02
+    },
+    {
+     "type": "card",
+     "text": "ENGLISH",
+     "at": "manhattan",
+     "x": 830,
+     "y": 1290,
+     "size": 80,
+     "style": "red",
+     "rot": 0.04
+    }
+   ]
+  },
+  {
+   "say": "Back then, the Dutch thought they got the better deal.",
+   "sheet": "id",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      129.6,
+      -4.5,
+      0.9
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      129.6,
+      -4.5,
+      1.05
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "nutmeg",
+     "at": "dutch",
+     "y": 560,
+     "s": 0.8
+    },
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "better",
+     "y": 1040,
+     "s": 0.7,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Today, one island has skyscrapers. The other still grows nutmeg. Who won?",
+   "sheet": "ny",
+   "state": 1,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -73.6,
+      40.8,
+      0.75
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 6,
+     "to": [
+      -73.6,
+      40.8,
+      0.9
+     ]
+    }
+   ],
+   "hit": "won",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "skyline",
+     "at": "skyscrapers",
+     "y": 520,
+     "s": 0.72
+    },
+    {
+     "type": "pic",
+     "pic": "nutmeg",
+     "at": "nutmeg",
+     "y": 1010,
+     "x": 700,
+     "s": 0.55
+    },
+    {
+     "type": "tiles",
+     "text": "WHO WON?",
+     "at": "who",
+     "x": 540,
+     "y": 1230,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}
