@@ -10,12 +10,13 @@ except Exception: D = {}
 V = D.setdefault('videos', {}); fail = []
 
 
-def feed(cid):
-    for k in range(4):
+def feed(cid, tries=2):
+    for k in range(tries):
         try: x = urllib.request.urlopen(urllib.request.Request('https://www.youtube.com/feeds/videos.xml?channel_id=' + cid, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30).read().decode('utf8', 'ignore'); break
-        except Exception:
-            if k == 3: return None
-            time.sleep(4 * (k + 1))
+        except Exception as e:
+            print('feed', cid, repr(e)[:80], file=sys.stderr)
+            if k == tries - 1: return None
+            time.sleep(2)
     L = []
     for e in x.split('<entry>')[1:]:
         g = lambda p: (re.search(p, e, re.S) or ['', ''])[1]
@@ -26,8 +27,15 @@ def feed(cid):
 age = lambda p: (now - dt.datetime.fromisoformat(p).replace(tzinfo=dt.timezone.utc)).total_seconds() / 86400
 med = lambda L: statistics.median(L) if L else 0
 own, rows = {}, []
-for name, cid, f, mine in [(k, i, [k], True) for k, i in C['own'].items() if i] + [(w['name'], w['id'], w['for'], False) for w in C['watch']]:
-    L = feed(cid); time.sleep(.5)
+ALL = [(k, i, [k], True) for k, i in C['own'].items() if i] + [(w['name'], w['id'], w['for'], False) for w in C['watch']]
+F = {}
+for wait in (0, 45, 75, 105):   # YouTube sometimes refuses most feeds for a few minutes (26 Dec 2026, 07:27): go round again for the missing ones only
+    miss = [a[1] for a in ALL if not F.get(a[1])]
+    if not miss: break
+    time.sleep(wait)
+    for cid in miss: F[cid] = feed(cid); time.sleep(.5)
+for name, cid, f, mine in ALL:
+    L = F.get(cid)
     if not L: fail.append(name); continue
     old = [q['views'] for q in L if age(q['pub']) >= 2] or [q['views'] for q in L]; m = med(old)
     if mine: own[name] = m; continue
