@@ -1,0 +1,650 @@
+{
+ "id": "collage_pheasant_island",
+ "title": "This Island Changes Country Every 6 Months 🇪🇸🇫🇷 #shorts",
+ "years": [
+  1659
+ ],
+ "description": "Pheasant Island lies in the Bidasoa river between Irun (Spain) and Hendaye (France). It is Spanish from 1 February to 31 July and French from 1 August to 31 January. In 1659 the Treaty of the Pyrenees was negotiated and signed here, and Louis XIV of France met his future wife, the Spanish princess Maria Theresa, on the island. It is about 200 metres long and the public is not allowed on it.\n\nSources: Wikipedia (Pheasant Island), The Connexion (The tiny Basque island that is both French and Spanish). River and island drawn approximately.\nSubscribe for a new map story every day.\n\n#spain #france #maps #history #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "geography facts",
+  "map animation",
+  "did you know",
+  "shorts",
+  "pheasant island",
+  "spain",
+  "france",
+  "border",
+  "condominium",
+  "treaty of the pyrenees",
+  "louis xiv",
+  "basque"
+ ],
+ "sheets": {
+  "eu": {
+   "ext": [
+    -10.5,
+    35.5,
+    9.5,
+    51.5
+   ],
+   "labels": [
+    [
+     -4,
+     40,
+     "SPAIN",
+     130,
+     30,
+     0
+    ],
+    [
+     2.4,
+     46.8,
+     "FRANCE",
+     120,
+     30,
+     0
+    ],
+    [
+     -7,
+     46,
+     "BAY OF BISCAY",
+     64,
+     8,
+     0
+    ],
+    [
+     4.5,
+     39.4,
+     "MEDITERRANEAN",
+     60,
+     6,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain"
+       ],
+       "color": "grey"
+      },
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "color": "grey"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "color": "grey"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain"
+       ],
+       "color": "grey"
+      },
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "bid": {
+   "ext": [
+    -2.25,
+    43.05,
+    -1.3,
+    43.6
+   ],
+   "dots": [
+    [
+     -1.7655,
+     43.3426,
+     5
+    ]
+   ],
+   "labels": [
+    [
+     -1.66,
+     43.4,
+     "FRANCE",
+     90,
+     16,
+     0
+    ],
+    [
+     -1.86,
+     43.27,
+     "SPAIN",
+     90,
+     16,
+     0
+    ],
+    [
+     -1.86,
+     43.43,
+     "BAY OF BISCAY",
+     50,
+     6,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Spain"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "This tiny island changes country every six months.",
+   "sheet": "bid",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -1.77,
+      43.35,
+      0.5
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      -1.77,
+      43.35,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "island",
+     "at": 0,
+     "y": 470,
+     "s": 0.75,
+     "hold": 0
+    },
+    {
+     "type": "ring",
+     "at": "tiny",
+     "ll": [
+      -1.7655,
+      43.3426
+     ],
+     "r": [
+      90,
+      90
+     ]
+    },
+    {
+     "type": "tiles",
+     "text": "6 MONTHS",
+     "at": "six",
+     "x": 540,
+     "y": 1150,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "From February to July, it belongs to Spain.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -1.5,
+      43.5,
+      0.42
+     ]
+    }
+   ],
+   "paint": {
+    "at": "spain",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1600,
+    "from": [
+     -3.7,
+     40.4
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "FEB - JUL",
+     "at": "february",
+     "size": 120,
+     "rot": -0.04,
+     "y": 380,
+     "style": "yellow"
+    },
+    {
+     "type": "pin",
+     "at": "belongs",
+     "ll": [
+      -1.7655,
+      43.3426
+     ]
+    }
+   ]
+  },
+  {
+   "say": "From August to January, it belongs to France.",
+   "paint": {
+    "at": "france",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1600,
+    "from": [
+     2.3,
+     46.6
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "AUG - JAN",
+     "at": "august",
+     "size": 120,
+     "rot": 0.04,
+     "y": 380,
+     "style": "paper"
+    },
+    {
+     "type": "pin",
+     "at": "belongs",
+     "ll": [
+      -1.7655,
+      43.3426
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It's called Pheasant Island. It sits in the river right on the border.",
+   "sheet": "bid",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -1.77,
+      43.34,
+      0.75
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "river",
+     "pts": [
+      [
+       -1.79,
+       43.375
+      ],
+      [
+       -1.775,
+       43.355
+      ],
+      [
+       -1.766,
+       43.343
+      ],
+      [
+       -1.752,
+       43.333
+      ],
+      [
+       -1.735,
+       43.318
+      ],
+      [
+       -1.72,
+       43.3
+      ]
+     ],
+     "w": 12,
+     "blue": true,
+     "hold": 2
+    },
+    {
+     "type": "card",
+     "text": "Pheasant Island",
+     "at": "pheasant",
+     "size": 86,
+     "rot": -0.03,
+     "ll": [
+      -1.7655,
+      43.3426
+     ],
+     "dx": -80,
+     "dy": -200
+    },
+    {
+     "type": "card",
+     "text": "Irun",
+     "at": "river",
+     "size": 70,
+     "rot": 0.03,
+     "ll": [
+      -1.79,
+      43.33
+     ],
+     "dx": -130,
+     "dy": 60
+    },
+    {
+     "type": "card",
+     "text": "Hendaye",
+     "at": "border",
+     "size": 70,
+     "rot": -0.03,
+     "ll": [
+      -1.76,
+      43.36
+     ],
+     "dx": 190,
+     "dy": 40
+    }
+   ]
+  },
+  {
+   "say": "It's only about 200 metres long.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "200 m",
+     "at": "200",
+     "x": 540,
+     "y": 1150,
+     "size": 200
+    },
+    {
+     "type": "ring",
+     "at": "only",
+     "ll": [
+      -1.7655,
+      43.3426
+     ],
+     "r": [
+      80,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In 1659, after years of war, France and Spain made peace right here.",
+   "drop": "peace",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "swords",
+     "at": "war",
+     "y": 470,
+     "s": 0.5,
+     "until": "peace"
+    },
+    {
+     "type": "pic",
+     "pic": "treaty",
+     "at": "peace",
+     "y": 640,
+     "s": 0.7,
+     "rot": -0.03,
+     "words": [
+      "Peace Treaty",
+      "7 Nov 1659"
+     ],
+     "sign": "here"
+    },
+    {
+     "type": "tiles",
+     "text": "1659",
+     "at": "1659",
+     "x": 540,
+     "y": 1230,
+     "size": 180
+    }
+   ]
+  },
+  {
+   "say": "The same year, King Louis XIV met his future wife here, a Spanish princess.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "king",
+     "y": 470,
+     "s": 0.6
+    },
+    {
+     "type": "card",
+     "text": "LOUIS XIV",
+     "at": "louis",
+     "size": 90,
+     "rot": -0.04,
+     "y": 820,
+     "x": 330,
+     "style": "paper"
+    },
+    {
+     "type": "card",
+     "text": "MARIA THERESA",
+     "at": "princess",
+     "size": 84,
+     "rot": 0.04,
+     "y": 1000,
+     "x": 700,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "Today, the two countries share it, taking turns.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -1.77,
+      43.34,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "SPAIN",
+     "at": "two",
+     "size": 110,
+     "rot": -0.05,
+     "y": 430,
+     "x": 300,
+     "style": "yellow"
+    },
+    {
+     "type": "card",
+     "text": "FRANCE",
+     "at": "countries",
+     "size": 110,
+     "rot": 0.05,
+     "y": 430,
+     "x": 780,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "The towns of Irun and Hendaye look after it, half a year each.",
+   "items": [
+    {
+     "type": "pin",
+     "at": "irun",
+     "ll": [
+      -1.79,
+      43.338
+     ]
+    },
+    {
+     "type": "pin",
+     "at": "hendaye",
+     "ll": [
+      -1.774,
+      43.36
+     ]
+    },
+    {
+     "type": "card",
+     "text": "HALF EACH",
+     "at": "half",
+     "size": 130,
+     "rot": 0.03,
+     "y": 1180,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "And almost nobody is allowed to visit.",
+   "quiet": true,
+   "items": [
+    {
+     "type": "pic",
+     "pic": "island",
+     "at": "nobody",
+     "y": 520,
+     "s": 0.6
+    },
+    {
+     "type": "cross",
+     "at": "visit",
+     "y": 520,
+     "r": [
+      260,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Spanish or French: which half of the year would you pick?",
+   "sheet": "eu",
+   "state": 3,
+   "cut": true,
+   "hit": "pick",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -1.2,
+      43.4,
+      0.5
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 5,
+     "to": [
+      -1.4,
+      43.4,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pin",
+     "at": "spanish",
+     "ll": [
+      -1.7655,
+      43.3426
+     ]
+    },
+    {
+     "type": "tiles",
+     "text": "YOU PICK",
+     "at": "which",
+     "x": 540,
+     "y": 1150,
+     "size": 160
+    }
+   ]
+  }
+ ]
+}

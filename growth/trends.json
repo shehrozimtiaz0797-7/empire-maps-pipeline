@@ -412,5 +412,59 @@
     "channel": "nobody-leaves",
     "idea": "rule-warning titles ('Never...' / 'If your X ever... DON'T...') for 2 of 4 stories (A/B vs POV titles) + 3 original rule themes in HOT",
     "status": "used"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "'How Many Countries Cover the Whole Moon?' 3.2M, 'How many countries fit on the Moon?' 2.2M / 1.8M",
+    "source": "YouTube search, Shorts since 19 Dec, by views",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "true-size space comparison; not mappable with collage/engraving, keep for TRUE SIZE",
+    "status": "noted"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "'They Tried to Erase Three Countries...' (Baltic) 4.0M, 'They Erased Poland From the Map' 4.2M",
+    "source": "YouTube search, by views",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "engraving 007 Baltic states 1940-1991",
+    "status": "used"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "'Berapa Negara Asia Tenggara Muat di India?' 5.1M; 'Negara dengan bentuk paling aneh' 827K",
+    "source": "YouTube search, by views",
+    "region": "Indonesia",
+    "channel": "empire-maps",
+    "idea": "weird country shapes / border oddities -> collage 006 Pheasant Island",
+    "status": "used"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "'Which Countries Celebrate Christmas?' 1.8M, 'Countries Where Christmas Is BANNED' 969K; New Year next",
+    "source": "YouTube search, by views",
+    "region": "global",
+    "channel": "empire-maps",
+    "idea": "date-line story Samoa skipped 30 Dec 2011 -> collage 005, public 30 Dec",
+    "status": "used"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "Google Trends US past 24 h: NFL/NBA games, restaurants open on Christmas, Hank Williams Jr; nothing mappable",
+    "source": "trends.google.com realtime US",
+    "region": "US",
+    "channel": "both",
+    "idea": "none",
+    "status": "noted"
+  },
+  {
+    "date": "2026-12-26",
+    "trend": "Horror Shorts: 'December 32 secret' 1.06M, 'Dad Told Us Never to Let Him In After Ten Nights' 1.6M, 'Never take this slide' 1.38M, 'Never open the door on Christmas night' 966K",
+    "source": "YouTube search, by views",
+    "region": "global",
+    "channel": "nobody-leaves",
+    "idea": "NEWYEAR themes in hwriter.py (Dec 32, countdown that does not stop, message dated tomorrow)",
+    "status": "used"
   }
 ]

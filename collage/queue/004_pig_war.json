@@ -1,0 +1,554 @@
+{
+ "id": "collage_pig_war",
+ "title": "America and Britain Almost Went to War Over a Pig 🐖 #shorts",
+ "years": [
+  1859
+ ],
+ "description": "On 15 June 1859 an American farmer on San Juan Island shot a pig that belonged to the British Hudson's Bay Company. Soldiers and warships came, and by the end of August 461 Americans with 14 cannons faced the British. Nobody fired: the only casualty was the pig. Both sides stayed on the island for 12 years, until Kaiser Wilhelm I of Germany decided on 21 October 1872 that the islands were American.\n\nSources: US National Park Service (San Juan Island, The Pig War), The Canadian Encyclopedia (Pig War).\nSubscribe for a new map story every day.\n\n#history #maps #pigwar #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "history facts",
+  "map animation",
+  "did you know",
+  "world history",
+  "shorts",
+  "pig war",
+  "san juan island",
+  "1859",
+  "usa",
+  "britain",
+  "canada",
+  "funny history"
+ ],
+ "sheets": {
+  "pnw": {
+   "ext": [
+    -126.5,
+    46.8,
+    -120.8,
+    50.4
+   ],
+   "dots": [
+    [
+     -123.08,
+     48.53,
+     13
+    ],
+    [
+     -122.9,
+     48.66,
+     12
+    ],
+    [
+     -122.88,
+     48.48,
+     9
+    ],
+    [
+     -123.0,
+     48.6,
+     6
+    ]
+   ],
+   "labels": [
+    [
+     -125.4,
+     49.6,
+     "VANCOUVER ISLAND",
+     58,
+     6,
+     -0.5
+    ],
+    [
+     -121.8,
+     47.6,
+     "WASHINGTON",
+     76,
+     12,
+     0
+    ],
+    [
+     -121.9,
+     50.0,
+     "BRITISH COLUMBIA",
+     56,
+     6,
+     0
+    ],
+    [
+     -125.4,
+     47.6,
+     "PACIFIC OCEAN",
+     64,
+     10,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United States of America"
+       ],
+       "color": "blue",
+       "clip": [
+        -126.5,
+        46.8,
+        -120.8,
+        50.4
+       ]
+      },
+      {
+       "src": "now",
+       "names": [
+        "Canada"
+       ],
+       "color": "red",
+       "clip": [
+        -126.5,
+        46.8,
+        -120.8,
+        50.4
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "In 1859, America and Britain almost went to war over a pig.",
+   "sheet": "pnw",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -123.5,
+      48.7,
+      0.36
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      -123.4,
+      48.7,
+      0.42
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "pig",
+     "at": 0,
+     "y": 520,
+     "s": 0.85,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "1859",
+     "at": "1859",
+     "x": 540,
+     "y": 1150,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "say": "It happened on these little islands, between American and British land.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.8,
+     "to": [
+      -123.1,
+      48.6,
+      0.75
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "ring",
+     "at": "islands",
+     "ll": [
+      -123.0,
+      48.58
+     ],
+     "r": [
+      230,
+      200
+     ]
+    },
+    {
+     "type": "card",
+     "text": "San Juan Islands",
+     "at": "islands",
+     "size": 84,
+     "rot": -0.03,
+     "ll": [
+      -123.08,
+      48.53
+     ],
+     "dy": -260
+    },
+    {
+     "type": "card",
+     "text": "BRITISH",
+     "at": "british",
+     "size": 86,
+     "rot": -0.05,
+     "y": 420,
+     "x": 260,
+     "style": "red"
+    },
+    {
+     "type": "card",
+     "text": "AMERICAN",
+     "at": "american",
+     "size": 86,
+     "rot": 0.04,
+     "y": 1250,
+     "x": 800,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "A treaty had split the land, but nobody agreed who owned these islands.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "treaty",
+     "at": "treaty",
+     "y": 600,
+     "s": 0.7,
+     "rot": -0.03,
+     "words": [
+      "Oregon Treaty",
+      "1846"
+     ]
+    },
+    {
+     "type": "card",
+     "text": "WHOSE?",
+     "at": "nobody",
+     "size": 140,
+     "rot": 0.04,
+     "y": 1200,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "Then, on 15 June 1859, an American farmer found a pig in his garden.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -123.1,
+      48.5,
+      1.2
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pin",
+     "at": "farmer",
+     "ll": [
+      -123.05,
+      48.48
+     ]
+    },
+    {
+     "type": "card",
+     "text": "15 June 1859",
+     "at": "june",
+     "size": 110,
+     "rot": -0.03,
+     "y": 380
+    },
+    {
+     "type": "pic",
+     "pic": "pig",
+     "at": "pig",
+     "y": 1060,
+     "s": 0.6,
+     "move": "buzz"
+    }
+   ]
+  },
+  {
+   "say": "He shot it. The pig belonged to a British company.",
+   "quiet": true,
+   "items": [
+    {
+     "type": "pic",
+     "pic": "pig",
+     "at": 0.05,
+     "y": 560,
+     "s": 0.7,
+     "until": "shot"
+    },
+    {
+     "type": "cross",
+     "at": "shot",
+     "y": 560,
+     "r": [
+      300,
+      200
+     ]
+    },
+    {
+     "type": "card",
+     "text": "HUDSON'S BAY CO.",
+     "at": "british",
+     "size": 92,
+     "rot": 0.03,
+     "y": 1100,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "Soon, American soldiers landed on the island.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -123.1,
+      48.55,
+      0.9
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "helmet",
+     "at": "soldiers",
+     "y": 520,
+     "s": 0.6
+    },
+    {
+     "type": "card",
+     "text": "US ARMY",
+     "at": "landed",
+     "size": 90,
+     "rot": -0.03,
+     "ll": [
+      -123.08,
+      48.53
+     ],
+     "dy": 200,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "The British sent warships.",
+   "drop": "warships",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "british",
+     "y": 520,
+     "s": 0.55,
+     "x": 330,
+     "move": "sail"
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "sent",
+     "y": 700,
+     "s": 0.5,
+     "x": 760,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "warships",
+     "y": 1060,
+     "s": 0.5,
+     "x": 420,
+     "move": "sail"
+    }
+   ]
+  },
+  {
+   "say": "By the end of August, 461 Americans with 14 cannons faced them.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "461",
+     "at": "461",
+     "x": 540,
+     "y": 380,
+     "size": 240
+    },
+    {
+     "type": "pic",
+     "pic": "cannon",
+     "at": "cannons",
+     "y": 900,
+     "s": 0.6
+    },
+    {
+     "type": "card",
+     "text": "14 CANNONS",
+     "at": "cannons",
+     "size": 100,
+     "rot": 0.03,
+     "y": 1230,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "But nobody fired a shot. The only casualty was the pig.",
+   "items": [
+    {
+     "type": "card",
+     "text": "NO SHOTS",
+     "at": "nobody",
+     "size": 120,
+     "rot": -0.04,
+     "y": 420,
+     "style": "black"
+    },
+    {
+     "type": "pic",
+     "pic": "pig",
+     "at": "casualty",
+     "y": 950,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Both armies stayed on the island together, for 12 years.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -123.1,
+      48.55,
+      0.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "castle",
+     "at": "armies",
+     "y": 520,
+     "s": 0.6
+    },
+    {
+     "type": "tiles",
+     "text": "12 YEARS",
+     "at": "12",
+     "x": 540,
+     "y": 1150,
+     "size": 160
+    }
+   ]
+  },
+  {
+   "say": "In 1872, Germany's Kaiser decided: the islands belong to the USA.",
+   "state": 1,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -123.4,
+      48.7,
+      0.45
+     ]
+    }
+   ],
+   "paint": {
+    "at": "islands",
+    "to": 1,
+    "dur": 2,
+    "reach": 1500,
+    "from": [
+     -123.08,
+     48.53
+    ]
+   },
+   "items": [
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "kaiser",
+     "y": 420,
+     "s": 0.55
+    },
+    {
+     "type": "tiles",
+     "text": "1872",
+     "at": "1872",
+     "x": 540,
+     "y": 1150,
+     "size": 200
+    },
+    {
+     "type": "card",
+     "text": "USA",
+     "at": "usa",
+     "size": 96,
+     "rot": -0.03,
+     "ll": [
+      -123.08,
+      48.53
+     ],
+     "dx": 120,
+     "dy": -120,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "All that, because of one pig. Was it worth it?",
+   "hit": "it#2",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "pig",
+     "at": "pig",
+     "y": 520,
+     "s": 0.8
+    },
+    {
+     "type": "tiles",
+     "text": "WORTH IT?",
+     "at": "worth",
+     "x": 540,
+     "y": 1150,
+     "size": 170
+    }
+   ]
+  }
+ ]
+}

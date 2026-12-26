@@ -162,6 +162,14 @@ def car():
     for x in (230,720):
         for r,v in ((88,.08),(52,.75),(18,.2)): F(c,v); c.new_path(); c.arc(x,395,r,0,7); c.fill()
     return s
+def pig():
+    s,c=grey(900,620); G(c,.95,.55,0,120,0,520); c.save(); c.translate(430,330); c.scale(1,.62); c.arc(0,0,300,0,7); c.restore(); c.fill_preserve(); F(c,.15); c.set_line_width(7); c.stroke()
+    G(c,.97,.6,560,140,820,420); c.new_path(); c.arc(690,280,135,0,7); c.fill_preserve(); F(c,.15); c.stroke()
+    for x0,x1 in ((610,650),(720,760)): G(c,.9,.5,x0,60,x1,200); c.move_to(x0-20,180); c.line_to(x0+5,70); c.line_to(x1,165); c.close_path(); c.fill_preserve(); F(c,.15); c.set_line_width(5); c.stroke()
+    G(c,.85,.45,760,280,880,380); c.save(); c.translate(810,320); c.scale(1,.72); c.new_path(); c.arc(0,0,62,0,7); c.restore(); c.fill_preserve(); F(c,.15); c.set_line_width(5); c.stroke()
+    F(c,.2); [ (c.new_path(), c.arc(x,322,11,0,7), c.fill()) for x in (792,830)]; [ (c.new_path(), c.arc(x,236,13,0,7), c.fill()) for x in (650,738)]
+    for x in (230,330,500,590): G(c,.8,.35,x,0,x+60,0); c.rectangle(x,470,58,110); c.fill_preserve(); F(c,.15); c.set_line_width(5); c.stroke(); F(c,.25); c.rectangle(x,560,58,22); c.fill()
+    F(c,.15); c.set_line_width(7); c.new_path(); c.move_to(135,300); c.curve_to(80,260,60,330,100,340); c.curve_to(140,350,120,280,80,300); c.stroke(); return s
 def cut(s,edge=15,cell=7.,tone=None):
     w,h=s.get_width(),s.get_height(); a=np.frombuffer(s.get_data(),np.uint8).reshape(h,w,4).copy(); p=60; a=cv2.copyMakeBorder(a,p,p,p,p,cv2.BORDER_CONSTANT,value=(0,0,0,0)); g=a[...,0].astype(np.float32)/255; m=a[...,3]
     Y,X=np.mgrid[:g.shape[0],:g.shape[1]].astype(np.float32); u,v=(X+Y)*.7071,(X-Y)*.7071; scr=(np.cos(u*2*np.pi/cell)*np.cos(v*2*np.pi/cell)+1)/2; dots=np.clip((g*1.08-scr*.92)*5+.5,0,1); im=.62*dots+.38*g; im=.10+.86*im
@@ -188,4 +196,4 @@ def card(tx,size,face='IM FELL English',bg=(.93,.965,.975),ink=(.12,.10,.10),pad
     g=np.frombuffer(s.get_data(),np.uint8).reshape(th+2*P,-1)[:,:tw+2*P]/255.; r=np.random.default_rng(len(tx)*13+int(size)); top=[[P+x,P+r.uniform(-3,3)] for x in np.linspace(0,tw,12)]; bot=[[P+x,P+th+r.uniform(-9,9)] for x in np.linspace(tw,0,max(14,tw//16))]; pm=np.zeros((th+2*P,tw+2*P),np.uint8); cv2.fillPoly(pm,[np.int32(top+bot)],255,cv2.LINE_AA); return pack(np.float32(bg)*(1-g[...,None])+np.float32(ink)*g[...,None]+r.normal(size=pm.shape)[...,None]*.016,pm)
 
 TREATY, BANK, COIN = ['Treaty', ''], ['BANK'], ['$']   # words printed on the paper, the bank and the coins (a story can change them)
-PICS = dict(tap=tap,burger=burger,car=car,hat=hat, ship=ship, fly=fly, bank=bank, treaty=treaty, coins=coins, crown=crown, swords=swords, cannon=cannon, castle=castle, helmet=helmet, snow=snow, train=train, gold=gold, nutmeg=nutmeg, palace=palace, watch=watch, island=island, skyline=skyline)
+PICS = dict(pig=pig,tap=tap,burger=burger,car=car,hat=hat, ship=ship, fly=fly, bank=bank, treaty=treaty, coins=coins, crown=crown, swords=swords, cannon=cannon, castle=castle, helmet=helmet, snow=snow, train=train, gold=gold, nutmeg=nutmeg, palace=palace, watch=watch, island=island, skyline=skyline)

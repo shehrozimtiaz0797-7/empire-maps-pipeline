@@ -1,0 +1,786 @@
+{
+ "id": "world_us_dollar",
+ "title": "These Countries Use US Dollars, Not Their Own Money 💵 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "The US dollar is not only American money. Ecuador took it in 2000, Panama has used it since 1904 and El Salvador since 2001. Zimbabwe and Liberia use it next to their own money, and Timor-Leste, Palau, Micronesia and the Marshall Islands use it too.\n\nSources: Wise (countries that use dollars), Frommer's (places you can use the US dollar).\n\nSubscribe for a new map story every day.\n\n#dollar #geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries that use the us dollar",
+  "dollarization",
+  "ecuador",
+  "panama",
+  "el salvador",
+  "us dollar"
+ ],
+ "sheets": {
+  "am": {
+   "ext": [
+    -120,
+    -22,
+    -50,
+    40
+   ],
+   "par": [
+    0,
+    25
+   ],
+   "labels": [
+    [
+     -100,
+     33,
+     "UNITED STATES",
+     80,
+     14,
+     0
+    ],
+    [
+     -102,
+     10,
+     "PACIFIC OCEAN",
+     90,
+     20,
+     0
+    ],
+    [
+     -74,
+     25,
+     "CARIBBEAN",
+     60,
+     10,
+     0
+    ],
+    [
+     -62,
+     -8,
+     "BRAZIL",
+     110,
+     24,
+     0
+    ],
+    [
+     -75,
+     -12,
+     "PERU",
+     70,
+     10,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Ecuador"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Ecuador",
+        "Panama"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Ecuador",
+        "Panama",
+        "El Salvador"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "af": {
+   "ext": [
+    -22,
+    -38,
+    55,
+    30
+   ],
+   "par": [
+    -20,
+    20
+   ],
+   "labels": [
+    [
+     18,
+     18,
+     "SAHARA",
+     120,
+     30,
+     0
+    ],
+    [
+     -15,
+     -5,
+     "ATLANTIC",
+     80,
+     16,
+     0
+    ],
+    [
+     70,
+     -20,
+     "INDIAN OCEAN",
+     80,
+     16,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Zimbabwe",
+        "Liberia"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "pa": {
+   "ext": [
+    110,
+    -20,
+    180,
+    22
+   ],
+   "par": [
+    -10,
+    10
+   ],
+   "dots": [
+    [
+     134.5,
+     7.5,
+     10
+    ],
+    [
+     158.2,
+     6.9,
+     9
+    ],
+    [
+     151.8,
+     7.4,
+     7
+    ],
+    [
+     138.1,
+     9.5,
+     7
+    ],
+    [
+     171.2,
+     7.1,
+     9
+    ],
+    [
+     168.7,
+     7.3,
+     7
+    ],
+    [
+     167.7,
+     8.7,
+     6
+    ]
+   ],
+   "labels": [
+    [
+     160,
+     -4,
+     "PACIFIC OCEAN",
+     100,
+     24,
+     0
+    ],
+    [
+     118,
+     -5,
+     "INDONESIA",
+     70,
+     10,
+     0
+    ],
+    [
+     145,
+     -6,
+     "NEW GUINEA",
+     64,
+     10,
+     0
+    ],
+    [
+     132,
+     -17,
+     "AUSTRALIA",
+     90,
+     20,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Palau",
+        "Federated States of Micronesia",
+        "Marshall Islands"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Palau",
+        "Federated States of Micronesia",
+        "Marshall Islands",
+        "East Timor"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "You can pay with US dollars here. And it's not the United States.",
+   "sheet": "am",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -80,
+      -1,
+      0.5
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      -79,
+      -1.5,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": 0,
+     "y": 470,
+     "s": 0.8,
+     "coin": "$",
+     "hold": 0
+    },
+    {
+     "type": "ring",
+     "at": "here",
+     "ll": [
+      -78.4,
+      -1.6
+     ],
+     "r": [
+      170,
+      170
+     ]
+    },
+    {
+     "type": "card",
+     "text": "NOT THE USA",
+     "at": "not",
+     "size": 120,
+     "rot": -0.04,
+     "y": 1150,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "Ecuador gave up its own money in 2000, after a money crisis.",
+   "paint": {
+    "at": "ecuador",
+    "to": 1,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     -78.5,
+     -1.5
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Ecuador",
+     "at": "ecuador",
+     "size": 110,
+     "rot": -0.03,
+     "ll": [
+      -78.4,
+      -1.6
+     ],
+     "dy": -40
+    },
+    {
+     "type": "tiles",
+     "text": "2000",
+     "at": "2000",
+     "x": 540,
+     "y": 360,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "Its old money, the sucre, was gone for good.",
+   "items": [
+    {
+     "type": "card",
+     "text": "SUCRE",
+     "at": "sucre",
+     "size": 150,
+     "rot": -0.04,
+     "y": 500,
+     "style": "paper"
+    },
+    {
+     "type": "cross",
+     "at": "gone",
+     "y": 500,
+     "r": [
+      260,
+      130
+     ]
+    },
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "gone",
+     "y": 1050,
+     "s": 0.6,
+     "coin": "$",
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Panama has used the US dollar since 1904.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -80,
+      8.5,
+      0.85
+     ]
+    }
+   ],
+   "paint": {
+    "at": "panama",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1400,
+    "from": [
+     -80,
+     8.6
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Panama",
+     "at": "panama",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      -80,
+      8.6
+     ],
+     "dy": -130
+    },
+    {
+     "type": "tiles",
+     "text": "1904",
+     "at": "1904",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "Its own money, the balboa, exists only as coins.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "balboa",
+     "y": 480,
+     "s": 0.75,
+     "coin": "B"
+    },
+    {
+     "type": "card",
+     "text": "BALBOA",
+     "at": "balboa",
+     "size": 120,
+     "rot": 0.03,
+     "y": 1120,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "El Salvador switched in 2001.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -88.9,
+      13.6,
+      0.95
+     ]
+    }
+   ],
+   "paint": {
+    "at": "salvador",
+    "to": 3,
+    "dur": 1.6,
+    "reach": 1400,
+    "from": [
+     -88.9,
+     13.7
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "El Salvador",
+     "at": "salvador",
+     "size": 92,
+     "rot": -0.03,
+     "ll": [
+      -88.9,
+      13.7
+     ],
+     "dy": -130
+    },
+    {
+     "type": "tiles",
+     "text": "2001",
+     "at": "2001",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "In Africa, Zimbabwe and Liberia use dollars next to their own money.",
+   "sheet": "af",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      11,
+      -4,
+      0.21
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      11,
+      -4,
+      0.22
+     ]
+    }
+   ],
+   "paint": {
+    "at": "zimbabwe",
+    "to": 1,
+    "dur": 2,
+    "reach": 1700,
+    "from": [
+     29.8,
+     -19
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Zimbabwe",
+     "at": "zimbabwe",
+     "size": 84,
+     "rot": -0.03,
+     "ll": [
+      29.8,
+      -19
+     ],
+     "dy": 110
+    },
+    {
+     "type": "card",
+     "text": "Liberia",
+     "at": "liberia",
+     "size": 84,
+     "rot": 0.04,
+     "ll": [
+      -9.4,
+      6.4
+     ],
+     "dx": 120,
+     "dy": -100
+    },
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "dollars",
+     "y": 420,
+     "s": 0.45,
+     "x": 600,
+     "coin": "$"
+    }
+   ]
+  },
+  {
+   "say": "Far out in the Pacific, Palau, Micronesia and the Marshall Islands use it too.",
+   "sheet": "pa",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      152,
+      3,
+      0.21
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      152,
+      3,
+      0.22
+     ]
+    }
+   ],
+   "paint": {
+    "at": "palau",
+    "to": 1,
+    "dur": 2,
+    "reach": 1900,
+    "from": [
+     134.5,
+     7.5
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "palau",
+     "ll": [
+      134.5,
+      7.5
+     ],
+     "r": [
+      90,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Palau",
+     "at": "palau",
+     "size": 74,
+     "rot": -0.03,
+     "ll": [
+      134.5,
+      7.5
+     ],
+     "dy": -130
+    },
+    {
+     "type": "ring",
+     "at": "micronesia",
+     "ll": [
+      155,
+      7
+     ],
+     "r": [
+      170,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Micronesia",
+     "at": "micronesia",
+     "size": 74,
+     "rot": 0.03,
+     "ll": [
+      155,
+      7
+     ],
+     "dy": -140
+    },
+    {
+     "type": "ring",
+     "at": "marshall",
+     "ll": [
+      170,
+      8
+     ],
+     "r": [
+      110,
+      110
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Marshall Islands",
+     "at": "marshall",
+     "size": 66,
+     "rot": -0.03,
+     "ll": [
+      168,
+      8
+     ],
+     "dx": -60,
+     "dy": 150
+    }
+   ]
+  },
+  {
+   "say": "So does Timor-Leste, in Asia.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      126,
+      -9,
+      0.8
+     ]
+    }
+   ],
+   "paint": {
+    "at": "does",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1400,
+    "from": [
+     125.8,
+     -8.8
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Timor-Leste",
+     "at": "asia",
+     "size": 92,
+     "rot": -0.03,
+     "ll": [
+      125.8,
+      -8.8
+     ],
+     "dy": -130
+    }
+   ]
+  },
+  {
+   "say": "Would your country give up its own money?",
+   "sheet": "am",
+   "state": 3,
+   "cut": true,
+   "hit": "money",
+   "drop": "give",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -84,
+      6,
+      0.42
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 5,
+     "to": [
+      -84,
+      6,
+      0.48
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "country",
+     "y": 470,
+     "s": 0.75,
+     "coin": "$"
+    },
+    {
+     "type": "tiles",
+     "text": "YOUR MONEY?",
+     "at": "money",
+     "x": 540,
+     "y": 1150,
+     "size": 140
+    }
+   ]
+  }
+ ]
+}

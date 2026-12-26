@@ -1,0 +1,682 @@
+{
+ "id": "collage_samoa_skipped_day",
+ "title": "This Country Deleted a Whole Day From Its Calendar 📅 #shorts",
+ "years": [
+  2011
+ ],
+ "description": "In Samoa, Thursday 29 December 2011 was followed by Saturday 31 December: Friday 30 December never happened. Samoa (and Tokelau) moved to the other side of the International Date Line to be on the same day as Australia and New Zealand, their main trading partners. American Samoa stayed behind, so the two are now 24 hours apart. In 1892 Samoa had moved the other way, closer to American traders, and had 4 July twice that year.\n\nSources: EarthSky (Friday, December 30, 2011, struck from Samoan calendar), NPR (Samoa decides to leap International Date Line into the future). The date line on this map is drawn approximately.\nSubscribe for a new map story every day.\n\n#samoa #dateline #maps #history #shorts",
+ "tags": [
+  "history",
+  "maps",
+  "geography",
+  "geography facts",
+  "map animation",
+  "did you know",
+  "shorts",
+  "samoa",
+  "international date line",
+  "skipped a day",
+  "december 30 2011",
+  "time zones",
+  "new year",
+  "pacific"
+ ],
+ "sheets": {
+  "sam": {
+   "ext": [
+    -179.9,
+    -24,
+    -164,
+    -2
+   ],
+   "dots": [
+    [
+     -171.8,
+     -9.2,
+     7
+    ],
+    [
+     -171.2,
+     -9.0,
+     6
+    ],
+    [
+     -172.5,
+     -8.6,
+     6
+    ],
+    [
+     -170.7,
+     -14.3,
+     9
+    ],
+    [
+     -169.5,
+     -14.2,
+     6
+    ],
+    [
+     -175.2,
+     -21.2,
+     9
+    ],
+    [
+     -174.8,
+     -18.7,
+     7
+    ]
+   ],
+   "labels": [
+    [
+     -167.5,
+     -19.5,
+     "PACIFIC OCEAN",
+     80,
+     16,
+     0
+    ],
+    [
+     -175.4,
+     -20.3,
+     "TONGA",
+     56,
+     8,
+     0
+    ],
+    [
+     -176.7,
+     -14.2,
+     "WALLIS & FUTUNA",
+     36,
+     2,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Samoa"
+       ],
+       "color": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  "nz": {
+   "ext": [
+    112,
+    -48,
+    180,
+    -8
+   ],
+   "par": [
+    -40,
+    -20
+   ],
+   "labels": [
+    [
+     134,
+     -25,
+     "AUSTRALIA",
+     130,
+     30,
+     0
+    ],
+    [
+     160,
+     -30,
+     "TASMAN SEA",
+     70,
+     12,
+     0
+    ],
+    [
+     172,
+     -38,
+     "NEW ZEALAND",
+     54,
+     6,
+     0.9
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Australia",
+        "New Zealand"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "This country deleted a whole day from its calendar.",
+   "sheet": "sam",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -172,
+      -13.5,
+      0.6
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      -172,
+      -13.6,
+      0.75
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": 0,
+     "y": 470,
+     "s": 0.7,
+     "hold": 0
+    },
+    {
+     "type": "card",
+     "text": "FRIDAY",
+     "at": "whole",
+     "size": 150,
+     "rot": -0.04,
+     "y": 1120,
+     "style": "paper"
+    },
+    {
+     "type": "cross",
+     "at": "calendar",
+     "y": 1120,
+     "r": [
+      260,
+      120
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In Samoa, Thursday, the 29th of December 2011, was followed by Saturday, the 31st.",
+   "paint": {
+    "at": "samoa",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1400,
+    "from": [
+     -171.76,
+     -13.83
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Samoa",
+     "at": "samoa",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      -171.76,
+      -13.83
+     ],
+     "dy": -150
+    },
+    {
+     "type": "tiles",
+     "text": "THU 29",
+     "at": "thursday",
+     "x": 540,
+     "y": 330,
+     "size": 150
+    },
+    {
+     "type": "tiles",
+     "text": "SAT 31",
+     "at": "saturday",
+     "x": 540,
+     "y": 1200,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": "Friday never happened.",
+   "drop": "never",
+   "items": [
+    {
+     "type": "card",
+     "text": "FRIDAY 30",
+     "at": "friday",
+     "size": 150,
+     "rot": 0.03,
+     "y": 500,
+     "style": "black"
+    },
+    {
+     "type": "cross",
+     "at": "never",
+     "y": 500,
+     "r": [
+      300,
+      130
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Why? Samoa sat just east of the date line, a whole day behind its neighbours.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -172.5,
+      -13,
+      0.42
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "line",
+     "pts": [
+      [
+       -173.6,
+       -3
+      ],
+      [
+       -173.6,
+       -11
+      ],
+      [
+       -173.2,
+       -16
+      ],
+      [
+       -173.2,
+       -22
+      ]
+     ],
+     "w": 10,
+     "hold": 0
+    },
+    {
+     "type": "card",
+     "text": "date line",
+     "at": "line",
+     "size": 74,
+     "rot": -0.05,
+     "ll": [
+      -173.6,
+      -8
+     ],
+     "dx": -60
+    },
+    {
+     "type": "card",
+     "text": "A DAY BEHIND",
+     "at": "behind",
+     "size": 110,
+     "rot": 0.03,
+     "y": 1250,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "Its biggest trade partners, Australia and New Zealand, were already in tomorrow.",
+   "sheet": "nz",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      158,
+      -30,
+      0.25
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.6,
+     "to": [
+      158,
+      -30,
+      0.27
+     ]
+    }
+   ],
+   "paint": {
+    "at": "australia",
+    "to": 1,
+    "dur": 2,
+    "reach": 1700,
+    "from": [
+     150,
+     -30
+    ]
+   },
+   "items": [
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "partners",
+     "y": 760,
+     "s": 0.45,
+     "x": 760,
+     "move": "sail",
+     "dir": -1
+    },
+    {
+     "type": "tiles",
+     "text": "TOMORROW",
+     "at": "tomorrow",
+     "x": 540,
+     "y": 330,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "say": "The prime minister said they were losing two working days every week.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "bank",
+     "at": "minister",
+     "y": 800,
+     "s": 0.5,
+     "x": 420,
+     "word": "BUSINESS"
+    },
+    {
+     "type": "tiles",
+     "text": "-2 DAYS",
+     "at": "two",
+     "x": 540,
+     "y": 330,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "So Samoa jumped across the date line, into the future.",
+   "sheet": "sam",
+   "state": 1,
+   "cut": true,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -172,
+      -12,
+      0.45
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      -172,
+      -12.5,
+      0.5
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "jumped",
+     "pts": [
+      [
+       -170.9,
+       -3
+      ],
+      [
+       -170.9,
+       -11
+      ],
+      [
+       -171.3,
+       -13.4
+      ],
+      [
+       -171.3,
+       -16
+      ],
+      [
+       -173.2,
+       -22
+      ]
+     ],
+     "w": 10,
+     "hold": 2
+    },
+    {
+     "type": "card",
+     "text": "NEW LINE",
+     "at": "across",
+     "size": 74,
+     "rot": 0.04,
+     "ll": [
+      -170.9,
+      -7
+     ],
+     "dx": 70,
+     "style": "yellow"
+    },
+    {
+     "type": "arrow",
+     "at": "jumped",
+     "pts": [
+      [
+       -174.8,
+       -12
+      ],
+      [
+       -171.9,
+       -12.6
+      ]
+     ],
+     "bend": -0.3
+    }
+   ]
+  },
+  {
+   "say": "Tiny Tokelau jumped with it.",
+   "items": [
+    {
+     "type": "ring",
+     "at": "tokelau",
+     "ll": [
+      -171.8,
+      -9.2
+     ],
+     "r": [
+      120,
+      120
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Tokelau",
+     "at": "tokelau",
+     "size": 80,
+     "rot": -0.03,
+     "ll": [
+      -171.8,
+      -9.2
+     ],
+     "dx": -150,
+     "dy": -60
+    }
+   ]
+  },
+  {
+   "say": "But American Samoa, right next door, stayed behind. Now it's 24 hours apart.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -171.2,
+      -14,
+      0.9
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "ring",
+     "at": "american",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "r": [
+      110,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "American Samoa",
+     "at": "american",
+     "size": 74,
+     "rot": 0.03,
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "dx": 40,
+     "dy": 170
+    },
+    {
+     "type": "tiles",
+     "text": "24 HOURS",
+     "at": "24",
+     "x": 540,
+     "y": 360,
+     "size": 160
+    }
+   ]
+  },
+  {
+   "say": "Funny thing: in 1892, Samoa had moved the other way, closer to American traders.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -172,
+      -13.5,
+      0.6
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "1892",
+     "at": "1892",
+     "x": 540,
+     "y": 360,
+     "size": 210
+    },
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "traders",
+     "y": 1080,
+     "s": 0.55,
+     "move": "sail"
+    }
+   ]
+  },
+  {
+   "say": "That year, it had the Fourth of July twice.",
+   "items": [
+    {
+     "type": "card",
+     "text": "4 JULY",
+     "at": "fourth",
+     "size": 120,
+     "rot": -0.05,
+     "y": 480,
+     "x": 360
+    },
+    {
+     "type": "card",
+     "text": "4 JULY",
+     "at": "twice",
+     "size": 120,
+     "rot": 0.05,
+     "y": 700,
+     "x": 720,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "Would you give up a Friday to be in the future?",
+   "hit": "future",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -172,
+      -13.7,
+      0.7
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 5,
+     "to": [
+      -172,
+      -13.7,
+      0.8
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": "friday",
+     "y": 480,
+     "s": 0.6
+    },
+    {
+     "type": "tiles",
+     "text": "YOUR FRIDAY?",
+     "at": "give",
+     "x": 540,
+     "y": 1180,
+     "size": 130
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "id": "world_drive_left",
+ "title": "Which Countries Drive on the LEFT? 🚗 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "About a third of the world's people live in countries that drive on the left: the UK, Ireland, Malta and Cyprus in Europe, India and its neighbours, Japan, Thailand, Indonesia, Australia, a block of Africa from Kenya to South Africa, and Guyana and Suriname. Sweden switched from left to right in 1967.\n\nSources: World Standards (driving on the left), Wikipedia (Left- and right-hand traffic).\n\nSubscribe for a new map story every day.\n\n#driving #geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries that drive on the left",
+  "left hand traffic",
+  "which side of the road",
+  "driving",
+  "sweden 1967"
+ ],
+ "sheets": {
+  "w": {
+   "ext": [
+    -172,
+    -52,
+    180,
+    74
+   ],
+   "par": [
+    -42,
+    42
+   ],
+   "labels": [
+    [
+     -150,
+     6,
+     "PACIFIC OCEAN",
+     120,
+     30,
+     0
+    ],
+    [
+     -35,
+     18,
+     "ATLANTIC",
+     90,
+     20,
+     0
+    ],
+    [
+     80,
+     -22,
+     "INDIAN OCEAN",
+     90,
+     20,
+     0
+    ],
+    [
+     20,
+     8,
+     "AFRICA",
+     110,
+     30,
+     0
+    ],
+    [
+     -60,
+     -12,
+     "SOUTH AMERICA",
+     70,
+     12,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland",
+        "Malta",
+        "Cyprus",
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Japan",
+        "Thailand",
+        "Malaysia",
+        "Indonesia",
+        "Brunei",
+        "Papua New Guinea",
+        "Australia",
+        "New Zealand"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland",
+        "Malta",
+        "Cyprus",
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Japan",
+        "Thailand",
+        "Malaysia",
+        "Indonesia",
+        "Brunei",
+        "Papua New Guinea",
+        "Australia",
+        "New Zealand",
+        "Kenya",
+        "Uganda",
+        "United Republic of Tanzania",
+        "Zambia",
+        "Malawi",
+        "Mozambique",
+        "Zimbabwe",
+        "Botswana",
+        "Namibia",
+        "South Africa",
+        "Lesotho",
+        "eSwatini"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland",
+        "Malta",
+        "Cyprus",
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Japan",
+        "Thailand",
+        "Malaysia",
+        "Indonesia",
+        "Brunei",
+        "Papua New Guinea",
+        "Australia",
+        "New Zealand",
+        "Kenya",
+        "Uganda",
+        "United Republic of Tanzania",
+        "Zambia",
+        "Malawi",
+        "Mozambique",
+        "Zimbabwe",
+        "Botswana",
+        "Namibia",
+        "South Africa",
+        "Lesotho",
+        "eSwatini",
+        "Guyana",
+        "Suriname"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "eu": {
+   "ext": [
+    -28,
+    30,
+    42,
+    71
+   ],
+   "par": [
+    35,
+    62
+   ],
+   "labels": [
+    [
+     -17,
+     49,
+     "ATLANTIC",
+     90,
+     20,
+     0
+    ],
+    [
+     17,
+     37.3,
+     "MEDITERRANEAN",
+     64,
+     10,
+     0
+    ],
+    [
+     2.5,
+     46.8,
+     "FRANCE",
+     70,
+     10,
+     0
+    ],
+    [
+     10.5,
+     51,
+     "GERMANY",
+     60,
+     6,
+     0
+    ],
+    [
+     26,
+     64.5,
+     "FINLAND",
+     56,
+     6,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland",
+        "Malta",
+        "Cyprus"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "United Kingdom",
+        "Ireland",
+        "Malta",
+        "Cyprus"
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Sweden"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "as": {
+   "ext": [
+    58,
+    -50,
+    182,
+    48
+   ],
+   "par": [
+    -30,
+    30
+   ],
+   "center": [
+    118,
+    0
+   ],
+   "labels": [
+    [
+     80,
+     -12,
+     "INDIAN OCEAN",
+     110,
+     26,
+     0
+    ],
+    [
+     160,
+     22,
+     "PACIFIC OCEAN",
+     100,
+     24,
+     0
+    ],
+    [
+     103,
+     35,
+     "CHINA",
+     120,
+     30,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Japan",
+        "Thailand"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India",
+        "Pakistan",
+        "Bangladesh",
+        "Sri Lanka",
+        "Nepal",
+        "Bhutan",
+        "Japan",
+        "Thailand",
+        "Malaysia",
+        "Indonesia",
+        "Brunei",
+        "Papua New Guinea",
+        "Australia",
+        "New Zealand"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "A third of the world's people drive on the left side of the road.",
+   "sheet": "w",
+   "state": 2,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      75,
+      8,
+      0.25
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      75,
+      8,
+      0.27
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "car",
+     "at": 0,
+     "y": 470,
+     "s": 0.8,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "1/3",
+     "at": "third",
+     "x": 540,
+     "y": 1130,
+     "size": 300,
+     "step": 0.12
+    }
+   ]
+  },
+  {
+   "say": "In Europe, only four countries do it. And all four are islands.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      6,
+      48,
+      0.42
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      6,
+      48,
+      0.5
+     ]
+    }
+   ],
+   "paint": {
+    "at": "four",
+    "to": 1,
+    "dur": 2,
+    "reach": 1500,
+    "from": [
+     -4,
+     53
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "4",
+     "at": "four",
+     "x": 540,
+     "y": 360,
+     "size": 280
+    },
+    {
+     "type": "card",
+     "text": "ISLANDS",
+     "at": "islands",
+     "size": 120,
+     "rot": 0.04,
+     "y": 1130,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "Britain, Ireland, Malta and Cyprus.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      12,
+      47,
+      0.42
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "Britain",
+     "at": "britain",
+     "size": 84,
+     "rot": -0.03,
+     "ll": [
+      -1.5,
+      53
+     ],
+     "dy": -120
+    },
+    {
+     "type": "card",
+     "text": "Ireland",
+     "at": "ireland",
+     "size": 78,
+     "rot": 0.04,
+     "ll": [
+      -8,
+      53.2
+     ],
+     "dx": -40,
+     "dy": 110
+    },
+    {
+     "type": "ring",
+     "at": "malta",
+     "ll": [
+      14.4,
+      35.9
+     ],
+     "r": [
+      70,
+      70
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Malta",
+     "at": "malta",
+     "size": 74,
+     "rot": -0.03,
+     "ll": [
+      14.4,
+      35.9
+     ],
+     "dx": -110,
+     "dy": -110
+    },
+    {
+     "type": "ring",
+     "at": "cyprus",
+     "ll": [
+      33.2,
+      35.0
+     ],
+     "r": [
+      80,
+      60
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Cyprus",
+     "at": "cyprus",
+     "size": 74,
+     "rot": 0.03,
+     "ll": [
+      33.2,
+      35
+     ],
+     "dx": 40,
+     "dy": -130
+    }
+   ]
+  },
+  {
+   "say": "Then India, Pakistan, Bangladesh and their neighbours.",
+   "sheet": "as",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      80,
+      22,
+      0.55
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      80,
+      23,
+      0.62
+     ]
+    }
+   ],
+   "paint": {
+    "at": "india",
+    "to": 1,
+    "dur": 2.2,
+    "reach": 1500,
+    "from": [
+     79,
+     22
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "India",
+     "at": "india",
+     "size": 110,
+     "rot": -0.03,
+     "ll": [
+      79,
+      22
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Pakistan",
+     "at": "pakistan",
+     "size": 80,
+     "rot": 0.04,
+     "ll": [
+      69,
+      30
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Bangladesh",
+     "at": "bangladesh",
+     "size": 70,
+     "rot": -0.03,
+     "ll": [
+      90.3,
+      24
+     ],
+     "dy": -90
+    }
+   ]
+  },
+  {
+   "say": "That alone is almost two billion people.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2 BILLION",
+     "at": "two",
+     "x": 540,
+     "y": 1150,
+     "size": 150
+    },
+    {
+     "type": "pic",
+     "pic": "car",
+     "at": "billion",
+     "y": 470,
+     "s": 0.6,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Japan and Thailand drive on the left too, and they were never British colonies.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.8,
+     "to": [
+      118,
+      26,
+      0.4
+     ]
+    }
+   ],
+   "paint": {
+    "at": "japan",
+    "to": 2,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     138,
+     36
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Japan",
+     "at": "japan",
+     "size": 90,
+     "rot": -0.03,
+     "ll": [
+      138,
+      36.5
+     ],
+     "dy": -110
+    },
+    {
+     "type": "card",
+     "text": "Thailand",
+     "at": "thailand",
+     "size": 84,
+     "rot": 0.04,
+     "ll": [
+      101,
+      15.5
+     ],
+     "dy": 90
+    },
+    {
+     "type": "card",
+     "text": "NEVER BRITISH",
+     "at": "never",
+     "size": 110,
+     "rot": -0.03,
+     "y": 1290,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "From Malaysia and Indonesia down to Australia and New Zealand, traffic keeps left.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      125,
+      -12,
+      0.32
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      130,
+      -14,
+      0.3
+     ]
+    }
+   ],
+   "paint": {
+    "at": "malaysia",
+    "to": 3,
+    "dur": 2.4,
+    "reach": 1800,
+    "from": [
+     102,
+     4
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Indonesia",
+     "at": "indonesia",
+     "size": 80,
+     "rot": -0.03,
+     "ll": [
+      117,
+      -2
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Australia",
+     "at": "australia",
+     "size": 100,
+     "rot": 0.03,
+     "ll": [
+      134,
+      -25
+     ]
+    },
+    {
+     "type": "card",
+     "text": "New Zealand",
+     "at": "zealand",
+     "size": 70,
+     "rot": -0.03,
+     "ll": [
+      172,
+      -41
+     ],
+     "dx": -80,
+     "dy": -90
+    }
+   ]
+  },
+  {
+   "say": "In Africa, one long block does it, from Kenya to South Africa.",
+   "sheet": "w",
+   "cut": true,
+   "state": 0,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      28,
+      -8,
+      0.38
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      29,
+      -10,
+      0.42
+     ]
+    }
+   ],
+   "paint": {
+    "at": "africa",
+    "to": 1,
+    "dur": 2.4,
+    "reach": 1600,
+    "from": [
+     37,
+     0
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Kenya",
+     "at": "kenya",
+     "size": 80,
+     "rot": -0.03,
+     "ll": [
+      38,
+      0.5
+     ],
+     "dy": -90
+    },
+    {
+     "type": "card",
+     "text": "South Africa",
+     "at": "south",
+     "size": 80,
+     "rot": 0.04,
+     "ll": [
+      24,
+      -30
+     ],
+     "dy": 90
+    }
+   ]
+  },
+  {
+   "say": "In South America, only two: Guyana and Suriname.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -58,
+      2,
+      0.4
+     ]
+    }
+   ],
+   "paint": {
+    "at": "guyana",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -58,
+     5
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "ONLY 2",
+     "at": "two",
+     "x": 540,
+     "y": 360,
+     "size": 200
+    },
+    {
+     "type": "card",
+     "text": "Guyana",
+     "at": "guyana",
+     "size": 74,
+     "rot": -0.03,
+     "ll": [
+      -59,
+      5
+     ],
+     "dx": -70,
+     "dy": -110
+    },
+    {
+     "type": "card",
+     "text": "Suriname",
+     "at": "suriname",
+     "size": 74,
+     "rot": 0.04,
+     "ll": [
+      -56,
+      4
+     ],
+     "dx": 60,
+     "dy": 110
+    }
+   ]
+  },
+  {
+   "say": "Sweden drove on the left too, until 1967.",
+   "sheet": "eu",
+   "state": 1,
+   "cut": true,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      14,
+      58,
+      0.55
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      15,
+      60,
+      0.62
+     ]
+    }
+   ],
+   "paint": {
+    "at": "sweden",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     16,
+     62
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Sweden",
+     "at": "sweden",
+     "size": 96,
+     "rot": -0.03,
+     "ll": [
+      16,
+      62.5
+     ],
+     "dy": -100
+    },
+    {
+     "type": "tiles",
+     "text": "1967",
+     "at": "1967",
+     "x": 540,
+     "y": 1150,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "say": "Then, in one day, the whole country switched to the right.",
+   "drop": "switched",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "car",
+     "at": "day",
+     "y": 480,
+     "s": 0.7,
+     "rot": -0.05,
+     "move": "buzz"
+    },
+    {
+     "type": "tiles",
+     "text": "SWITCH!",
+     "at": "switched",
+     "x": 540,
+     "y": 1150,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": "Which side do they drive on where you live?",
+   "sheet": "w",
+   "state": 2,
+   "cut": true,
+   "hit": "live",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      75,
+      8,
+      0.25
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 5,
+     "to": [
+      75,
+      8,
+      0.27
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "car",
+     "at": "side",
+     "y": 470,
+     "s": 0.7
+    },
+    {
+     "type": "tiles",
+     "text": "YOUR SIDE?",
+     "at": "where",
+     "x": 540,
+     "y": 1130,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}

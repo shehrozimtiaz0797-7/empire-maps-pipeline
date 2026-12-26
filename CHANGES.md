@@ -1,5 +1,24 @@
 # Changes
 
+## 2026-12-26 (20:00 MY) Growth task: 6 new stories, pig picture, engraving erase fix (no slot or time change)
+- Numbers (stats 11:11 UTC): 97,319 views, 299 subs (25 Dec 02:35 UTC: 95,797 / 251; 24 Dec: 95,581 / 234). Today's 3 uploads OK:
+  vs_usa_spanish 127 / 12 h, collage Louisiana 35 / 8 h, engraving Carthage public 11:00 UTC. Engraving Poland 246 / 24 h beats the
+  rise / versus Shorts of the same age (Khmer 157 / 32 h, Japan 53 / 19 h, Spain 75 / 36 h); comedy Mongols-Japan 392 / 43 h,
+  TRUE SIZE eu2 320 / 44 h. One collage only: too early to judge.
+- Trend research (YouTube Shorts since 19 Dec, by views): "How Many Countries Cover the Whole Moon?" 3.2M (+2.2M, 1.8M), "They Erased
+  Poland From the Map" 4.2M, "They Tried to Erase Three Countries" (Baltic) 4.0M, Indonesian "Berapa Negara Asia Tenggara Muat di
+  India?" 5.1M, "Which Countries Celebrate Christmas?" 1.8M, "Countries Where Christmas Is BANNED" 969K, weirdest-shaped countries
+  (Indonesian) 827K. Google Trends US: sport and Christmas only.
+- New collage stories for the 11 AM slot (world/ and queue/ take turns, see the 19:40 entry): world 004 drive on the left,
+  world 005 US dollar (facts checked 26 Dec, world_maps.json); queue 004 Pig War 1859, 002b Samoa deleted Friday 30 Dec 2011
+  (named 002b so it lands on 30 Dec, its 15th anniversary), 006 Pheasant Island (changes country every 6 months). Unused now:
+  world 5 + queue 5. Facts: NPS + Canadian Encyclopedia; EarthSky + NPR; Wikipedia + The Connexion.
+- engraving/queue: 007 Baltic states 1940-1991 (from the 4.0M "erase three countries" trend; Baltic Way: Wikipedia + Guinness).
+  Unused now 5 (003-007).
+- collage/cutouts.py: new original picture `pig`. engraving/engine.html: an `erase` rubs out the hero only on the map it happened
+  on, so a later map (1994) can bring the state back (Carthage and others unchanged).
+- All 6 specs rendered locally (FAKE_TTS) and every still looked at. Times, PUBLISH_SHIFT and 4 a day unchanged.
+
 ## 2026-12-26 (19:40 MY) 2 old-style + 2 new-style Shorts a day (OVERRIDES the slot plan in the growth manager's instructions)
 - Owner: "empire map par old style and new sytle dono chalao 2 old and 2 new daily / purny wo dekhna jinke view zada hai 1000+ wo use karna old style".
 - 7 AM (02:50 run) OLD map Short, 11 AM (08:50) COLLAGE, 7 PM (12:50) ENGRAVING, 12 AM (22:50) OLD map Short. Times unchanged.

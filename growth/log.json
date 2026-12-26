@@ -515,5 +515,62 @@
       "hwriter HOT + 3 original rule themes (closet note, babysitting rules, TV at 3 AM)"
     ],
     "judge_on": "2026-12-26 (first rule-title batch, 25 Dec run) vs POV titles at 24 h"
+  },
+  {
+    "date": "2026-12-26",
+    "time_utc": "11:50",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 299,
+      "subs_25dec_0235utc": 251,
+      "subs_24dec": 234,
+      "total_views": 97319,
+      "total_views_25dec_0235utc": 95797,
+      "total_views_24dec": 95581,
+      "views_now": {
+        "vs_usa_spanish_12h": 127,
+        "collage_louisiana_8h": 35,
+        "engraving_carthage_0h": 0,
+        "engraving_poland_24h": 246,
+        "rise_japan_19h": 53,
+        "rise_khmer_32h": 157,
+        "rise_spanish_36h": 75,
+        "comedy_mongols_japan_43h": 392,
+        "truesize_eu2_44h": 320,
+        "big_16_46h": 157
+      }
+    },
+    "decision": [
+      "all 3 uploads today OK (versus 02:50, collage 08:50, engraving 12:50); owner set 2 old + 2 new a day at 19:40 MY (comedy paused)",
+      "engraving Poland 246 at 24 h beats rise/versus Shorts of the same age; 1 data point, keep 1 a day",
+      "6 new specs: world 004 drive left, 005 US dollar; queue 004 Pig War, 002b Samoa skipped day (30 Dec), 006 Pheasant Island; engraving 007 Baltic states (trend 4.0M)",
+      "cutouts.py pig picture; engine.html erase limited to its own map"
+    ],
+    "judge_on": "2026-12-27 (collage Louisiana and engraving Carthage at 24 h, first world collage at 11 AM MY)"
+  },
+  {
+    "date": "2026-12-26",
+    "time_utc": "11:50",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 15,
+      "subs_24dec": 11,
+      "channel_views": 11072,
+      "channel_views_24dec": 9786,
+      "views_now": {
+        "part31_pov_peephole_22h": 344,
+        "part32_rule_basement_12h": 11,
+        "part33_rule_midnight_song_10h": 61,
+        "part34_rule_carolers_8h": 36,
+        "part29_mirror_34h": 226,
+        "part28_carolers_36h": 222
+      }
+    },
+    "decision": [
+      "no nlh-daily run by 11:20 UTC -> dispatched by hand (count 4)",
+      "rule-warning titles not better than POV so far; judge 27 Dec",
+      "hwriter NEWYEAR themes 27 Dec - 1 Jan"
+    ],
+    "judge_on": "2026-12-27"
   }
 ]

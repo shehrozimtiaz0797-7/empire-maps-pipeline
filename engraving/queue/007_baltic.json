@@ -1,0 +1,137 @@
+{
+ "id": "engraving_baltic",
+ "title": "3 Countries Vanished From the Map for 50 Years 🗺️ #shorts",
+ "description": "By 1920 Estonia, Latvia and Lithuania were independent countries on the Baltic Sea. In 1939 Nazi Germany and the Soviet Union signed the Molotov-Ribbentrop Pact, and in June 1940 the Soviet Union invaded and occupied all three. On 23 August 1989, 50 years after the pact, about 2 million people held hands in a 675 km human chain, the Baltic Way, through Tallinn, Riga and Vilnius. By 1991 all three were independent again.\n\nSources: Wikipedia (Baltic Way), Guinness World Records (longest human chain, multiple countries).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #estonia #latvia #lithuania #balticway #shorts",
+ "tags": [
+  "estonia",
+  "latvia",
+  "lithuania",
+  "baltic states",
+  "baltic way",
+  "1940",
+  "1991",
+  "european history",
+  "history maps",
+  "lost countries",
+  "animated map"
+ ],
+ "hero": {
+  "label": "BALTIC STATES",
+  "names": [
+   "Estonia",
+   "Latvia",
+   "Lithuania"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": 1938,
+ "zoom_max": 1.0,
+ "center": [
+  24.5,
+  57.0
+ ],
+ "width_km": 1700,
+ "names_show": {
+  "USSR": "SOVIET UNION",
+  "Finland": "FINLAND",
+  "Poland": "POLAND",
+  "Germany": "GERMANY",
+  "Russia": "RUSSIA",
+  "Sweden": "SWEDEN"
+ },
+ "beats": [
+  {
+   "say": "Three countries vanished from the map of Europe for about 50 years.",
+   "erase": "vanished"
+  },
+  {
+   "say": "By 1920, Estonia, Latvia and Lithuania were free countries on the Baltic Sea.",
+   "map": 1920,
+   "year": "1920",
+   "sub": "THREE FREE COUNTRIES",
+   "cities": [
+    {
+     "n": "Tallinn",
+     "lon": 24.75,
+     "lat": 59.44,
+     "word": "Estonia"
+    },
+    {
+     "n": "Riga",
+     "lon": 24.11,
+     "lat": 56.95,
+     "word": "Latvia"
+    }
+   ]
+  },
+  {
+   "say": "In 1939, Hitler and Stalin signed a deal with a secret part.",
+   "map": 1938,
+   "year": "1939",
+   "sub": "A SECRET DEAL",
+   "sheet": {
+    "title": "MOLOTOV-RIBBENTROP PACT",
+    "date": "23 August 1939"
+   },
+   "mood": "tense"
+  },
+  {
+   "say": "In June 1940, the Soviet army moved in.",
+   "year": "1940",
+   "sub": "OCCUPIED",
+   "mood": "tense"
+  },
+  {
+   "say": "All three were swallowed by the Soviet Union.",
+   "year": "1940",
+   "sub": "GONE FROM THE MAP",
+   "mood": "quiet",
+   "erase": "swallowed"
+  },
+  {
+   "say": "In 1989, about 2 million people held hands in a chain 675 km long.",
+   "year": "1989",
+   "sub": "THE BALTIC WAY",
+   "cities": [
+    {
+     "n": "Tallinn",
+     "lon": 24.75,
+     "lat": 59.44,
+     "word": "hands"
+    },
+    {
+     "n": "Riga",
+     "lon": 24.11,
+     "lat": 56.95,
+     "word": "chain"
+    },
+    {
+     "n": "Vilnius",
+     "lon": 25.28,
+     "lat": 54.69,
+     "word": "long"
+    }
+   ],
+   "notes": [
+    {
+     "text": "2,000,000",
+     "lon": 22.0,
+     "lat": 57.6,
+     "word": "million"
+    }
+   ],
+   "mood": "major"
+  },
+  {
+   "say": "By 1991, all three were free countries again, back on the map.",
+   "map": 1994,
+   "hit": "free",
+   "year": "1991",
+   "sub": "BACK ON THE MAP",
+   "mood": "major"
+  },
+  {
+   "say": "Could you hold hands with strangers across three countries?"
+  }
+ ]
+}
