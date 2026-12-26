@@ -1,5 +1,10 @@
 # Changes
 
+## 2026-12-26 (16:15 MY) New titles for 3 weak Shorts (title only; compare at 28 Dec 16:15)
+- UmQAa5JtQgA: "How the British Empire Expanded Across the Globe ⚔️" -> "This Small Island Ruled a Quarter of the World 🌍" (9 views at the change)
+- 8ZrhymONVqc: "How the Spanish Empire Claimed Five Continents 🌎" -> "How Did Spain End Up Ruling Land on 5 Continents? 🌎" (56 views at the change)
+- 1cleR4a3hFU: "How the Khazar Khaganate Dominated the Steppe ⚔️" -> "The Forgotten Empire Between Two Seas 🗺️" (121 views at the change)
+
 ## 2026-12-26 (07:30 MY) Competitor watcher
 - Owner: "competitor watcher b skill add karo nazar rakha karo". competitors/ (README there): 21 channels, 4 looks a day without quota,
   report on branch "competitors", daily ideas in competitors/ideas.md. GROWTH MANAGER: read ideas.md and the report before choosing topics.
