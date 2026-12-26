@@ -1,0 +1,16 @@
+[2026-12-26 18:51:11] Topic: the Swedish Empire (full: 1530, 1600, 1650, 1700, 1715, 1783)
+[2026-12-26 18:56:10] Fact-check changed 2 line(s)
+[2026-12-26 18:56:25] Voice ready (Charon, 43.7s, line pauses found: 6/6, line 1: 5.0s)
+[2026-12-26 18:56:25] Drawing map video (47.5s)...
+[2026-12-26 18:59:30] Video ready: /home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-27_02-56_swedish-full/final.mp4
+[2026-12-26 18:59:32] Uploaded: https://youtube.com/shorts/2UdY9L_6zVM (private, goes public 2026-12-26T23:00:00.000Z)
+[2026-12-26 18:59:32] Playlist add failed HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "Request had insufficient authentication scopes.",
+    "errors": [
+      {
+        "message": "Insufficient Permission",
+        "domain": "global",
+    
+[2026-12-26 18:59:32] Done: "How the Swedish Empire Conquered the North ⚔️" https://youtube.com/shorts/2UdY9L_6zVM

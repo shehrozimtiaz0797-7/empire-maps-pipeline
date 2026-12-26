@@ -1,0 +1,180 @@
+{
+  "topic": {
+    "id": "swedish",
+    "label": "SWEDISH EMPIRE",
+    "name": "the Swedish Empire",
+    "names": [
+      "Sweden"
+    ]
+  },
+  "angle": "full",
+  "years": [
+    1530,
+    1600,
+    1650,
+    1700,
+    1715,
+    1783
+  ],
+  "mode": "map",
+  "lines": [
+    "An impoverished northern kingdom broke free from Denmark, destined to conquer the frozen Baltic shores.",
+    "By 1600, Duke Charles pushed across the Baltic Sea, invading Polish Livonia to expand Swedish territory.",
+    "In 1650, following triumphs across Germany, Sweden annexed Pomerania and dominated northern European trade.",
+    "By 1700, brilliant King Charles the Twelfth routed a massive Russian army at Narva.",
+    "By 1715, following catastrophic defeat at Poltava, Peter the Great had seized Sweden's Baltic lands.",
+    "By 1783, King Gustav the Third governed a modest homeland, seeking peace and enlightenment.",
+    "Swedish military might faded, leaving behind neutrality. Which Swedish monarch was the most formidable?"
+  ],
+  "scenes": [
+    {
+      "year": 1530,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1600,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        {
+          "name": "Reval (Tallinn)",
+          "lat": 59.437,
+          "lon": 24.7535
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        "to": {
+          "lat": 59.437,
+          "lon": 24.7535
+        }
+      }
+    },
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Stralsund",
+          "lat": 54.3167,
+          "lon": 13.0833
+        },
+        {
+          "name": "Stettin",
+          "lat": 53.4285,
+          "lon": 14.5528
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        "to": {
+          "lat": 54.3167,
+          "lon": 13.0833
+        }
+      }
+    },
+    {
+      "year": 1700,
+      "markers": [
+        {
+          "name": "Narva",
+          "lat": 59.3797,
+          "lon": 28.1791
+        },
+        {
+          "name": "Riga",
+          "lat": 56.9496,
+          "lon": 24.1052
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 56.9496,
+          "lon": 24.1052
+        },
+        "to": {
+          "lat": 59.3797,
+          "lon": 28.1791
+        }
+      }
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Poltava",
+          "lat": 49.5883,
+          "lon": 34.5514
+        },
+        {
+          "name": "Saint Petersburg",
+          "lat": 59.9343,
+          "lon": 30.3351
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 49.5883,
+          "lon": 34.5514
+        },
+        "to": {
+          "lat": 59.9343,
+          "lon": 30.3351
+        }
+      }
+    },
+    {
+      "year": 1783,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        {
+          "name": "Helsinki",
+          "lat": 60.1699,
+          "lon": 24.9384
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1783,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "hook_text": "When Sweden Ruled the North",
+  "title": "How the Swedish Empire Conquered the North ⚔️",
+  "description": "Track the Swedish Empire expansion map from humble rebellion to regional hegemony and eventual retreat. Discover the dramatic rise and fall of Scandinavia's fiercest military power.\n\n#history #maps #shorts #swedishempire\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.",
+  "tags": [
+    "swedish empire expansion map",
+    "swedish empire map history",
+    "swedish empire at its greatest extent",
+    "history of empires",
+    "biggest empires in history",
+    "empire map",
+    "swedish empire",
+    "charles xii",
+    "gustavus adolphus",
+    "caroleans",
+    "thirty years war",
+    "baltic history"
+  ]
+}

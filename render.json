@@ -1,0 +1,186 @@
+{
+  "topic": {
+    "id": "swedish",
+    "label": "SWEDISH EMPIRE",
+    "name": "the Swedish Empire",
+    "names": [
+      "Sweden"
+    ]
+  },
+  "topic2": null,
+  "scenes": [
+    {
+      "year": 1530,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1600,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        {
+          "name": "Reval (Tallinn)",
+          "lat": 59.437,
+          "lon": 24.7535
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        "to": {
+          "lat": 59.437,
+          "lon": 24.7535
+        }
+      }
+    },
+    {
+      "year": 1650,
+      "markers": [
+        {
+          "name": "Stralsund",
+          "lat": 54.3167,
+          "lon": 13.0833
+        },
+        {
+          "name": "Stettin",
+          "lat": 53.4285,
+          "lon": 14.5528
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        "to": {
+          "lat": 54.3167,
+          "lon": 13.0833
+        }
+      }
+    },
+    {
+      "year": 1700,
+      "markers": [
+        {
+          "name": "Narva",
+          "lat": 59.3797,
+          "lon": 28.1791
+        },
+        {
+          "name": "Riga",
+          "lat": 56.9496,
+          "lon": 24.1052
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 56.9496,
+          "lon": 24.1052
+        },
+        "to": {
+          "lat": 59.3797,
+          "lon": 28.1791
+        }
+      }
+    },
+    {
+      "year": 1715,
+      "markers": [
+        {
+          "name": "Poltava",
+          "lat": 49.5883,
+          "lon": 34.5514
+        },
+        {
+          "name": "Saint Petersburg",
+          "lat": 59.9343,
+          "lon": 30.3351
+        }
+      ],
+      "arrow": {
+        "from": {
+          "lat": 49.5883,
+          "lon": 34.5514
+        },
+        "to": {
+          "lat": 59.9343,
+          "lon": 30.3351
+        }
+      }
+    },
+    {
+      "year": 1783,
+      "markers": [
+        {
+          "name": "Stockholm",
+          "lat": 59.3293,
+          "lon": 18.0686
+        },
+        {
+          "name": "Helsinki",
+          "lat": 60.1699,
+          "lon": 24.9384
+        }
+      ],
+      "arrow": null
+    },
+    {
+      "year": 1783,
+      "markers": [],
+      "arrow": null
+    }
+  ],
+  "lines": [
+    "An impoverished northern kingdom broke free from Denmark, destined to conquer the frozen Baltic shores.",
+    "By 1600, Duke Charles pushed across the Baltic Sea, invading Polish Livonia to expand Swedish territory.",
+    "In 1650, following triumphs across Germany, Sweden annexed Pomerania and dominated northern European trade.",
+    "By 1700, brilliant King Charles the Twelfth routed a massive Russian army at Narva.",
+    "By 1715, following catastrophic defeat at Poltava, Peter the Great had seized Sweden's Baltic lands.",
+    "By 1783, King Gustav the Third governed a modest homeland, seeking peace and enlightenment.",
+    "Swedish military might faded, leaving behind neutrality. Which Swedish monarch was the most formidable?"
+  ],
+  "hook_text": "When Sweden Ruled the North",
+  "brand": "EMPIRE MAPS",
+  "outro": null,
+  "mode": "map",
+  "line_starts": [
+    1.55,
+    7.515625000000001,
+    14.644457999999998,
+    21.895458,
+    27.609125000000002,
+    33.759750000000004,
+    39.837500000000006
+  ],
+  "line_ends": [
+    6.624687,
+    13.447979,
+    20.568625,
+    26.408292000000003,
+    33.154728999999996,
+    38.935521,
+    45.307104
+  ],
+  "total": 47.507104000000005,
+  "intro": 1.6,
+  "voice_end": 45.307104,
+  "font_serif": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Lora-Variable.ttf",
+  "font_bold": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Bold.ttf",
+  "font_medium": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/fonts/Poppins-Medium.ttf",
+  "data_dir": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/data",
+  "ffmpeg": "ffmpeg",
+  "out": "/home/runner/work/empire-maps-pipeline/empire-maps-pipeline/output/2026-12-27_02-56_swedish-full/silent.mp4",
+  "seed": 85324
+}
