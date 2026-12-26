@@ -3,6 +3,9 @@
 ## 2026-12-26 (19:50 MY) Owner's keyword list in the video tags
 - src/keywords.js: about 80 keywords the owner sent; each new upload gets the ones that are true for it after its own tags (max 470 characters).
   Never add tags about an empire that is not in the video.
+- Also (owner: "jo top viral worldwide use horahy wo b use karo"): at every upload the live YouTube search suggestions of 9 countries for
+  the video's subject; the best 8 that fit go in as tags. The run log shows them ("Searched worldwide now"). GROWTH MANAGER: use these
+  words in titles too when they fit.
 
 ## 2026-12-26 (20:00 MY) Growth task: 6 new stories, pig picture, engraving erase fix (no slot or time change)
 - Numbers (stats 11:11 UTC): 97,319 views, 299 subs (25 Dec 02:35 UTC: 95,797 / 251; 24 Dec: 95,581 / 234). Today's 3 uploads OK:
