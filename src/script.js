@@ -223,12 +223,33 @@ function worldTurn() {
   return process.env.FORCE_WORLD === '1' || [18, 19].includes(h) ? worldPick(left[0]) : null; // 26 Dec (owner): the 02:50 MY slot (public 7 AM) instead of versus; Studio 'stayed to watch': Roblox map 46.5%, British vs French 27.4%
 }
 
+// 26 Dec (owner): "2 old and 2 new daily / purny wo dekhna jinke view zada hai 1000+ wo use karna old style". The two old-style slots
+// (02:50 and 22:50 MY, public 7 AM and 12 AM) tell the empires whose Short reached 1,000 views (order = best views, 26 Dec numbers).
+// The SAME story told again is barely shown (Rome 2,513 -> 232, British 1,492 -> 9), a different story of the same empire does better
+// (Roman full 1,430, Ottoman full 1,489). So: first a story (full / fall) this empire never had, then the rise that rested longest.
+const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing', 'british', 'poland', 'spanish', 'germany', 'mughal', 'byzantine', 'russian', 'swedish', 'khmer', 'usa', 'portuguese', 'holy_roman', 'french', 'carolingian', 'songhai'];
+function hitTurn() {
+  if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15].includes(new Date().getUTCHours())) return null;
+  const same = id => (id === 'byz_ott' ? 'ottoman' : id), H = readHistory(), last = {}, did = {};
+  for (const x of H) { const k = same(x.topic); last[k] = Math.max(last[k] || 0, Date.parse(x.date) || 0); (did[k] = did[k] || []).push(x.angle); }
+  const days = id => (Date.now() - (last[id] || 0)) / 86400000;
+  const L = HITS.map(id => TOPICS.find(t => t.id === id)).filter(Boolean);
+  for (const angle of ['full', 'fall']) for (const t of L) {
+    if (days(t.id) < 6 || (did[t.id] || []).includes(angle) || (angle === 'fall' && t.id === 'germany')) continue;
+    const x = angle === 'fall' ? fallOf(t) : angles(t).find(q => q.angle === 'full' && q.years.length >= 4);
+    if (x) return angle === 'fall' ? x : { topic: t, ...x };
+  }
+  const old = L.filter(t => days(t.id) >= 21).sort((p, q) => last[p.id] - last[q.id]);
+  for (const t of old) { const x = riseOf(t, (did[t.id] || []).filter(q => q === 'rise').length); if (x) return x; }
+  return null;
+}
+
 function pickTopic(wanted) {
   if (wanted && /^(big|ext)_/.test(String(wanted).toLowerCase())) { const b = BIGGEST.find(x => x.id === String(wanted).toLowerCase()); if (b) return biggestPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
   if (wanted && String(wanted).toLowerCase().startsWith('world_')) { const w = WORLD.find(x => x.id === String(wanted).toLowerCase()); if (w) return worldPick(w); }
-  if (!wanted) { const b = worldTurn() || biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
+  if (!wanted) { const b = hitTurn() || worldTurn() || biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
