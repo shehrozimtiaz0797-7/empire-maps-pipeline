@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-12-26 (19:40 MY) 2 old-style + 2 new-style Shorts a day (OVERRIDES the slot plan in the growth manager's instructions)
+- Owner: "empire map par old style and new sytle dono chalao 2 old and 2 new daily / purny wo dekhna jinke view zada hai 1000+ wo use karna old style".
+- 7 AM (02:50 run) OLD map Short, 11 AM (08:50) COLLAGE, 7 PM (12:50) ENGRAVING, 12 AM (22:50) OLD map Short. Times unchanged.
+- OLD = src/script.js hitTurn(): the 22 empires whose Short reached 1,000 views (31 Shorts did; 27 of them tell ONE empire's rise or whole
+  story). First a story this empire never had (Delhi full, Swedish full, Carolingian full, Songhai full, Byzantine fall ...), then the
+  rise that rested 21+ days. Do not repeat the same story sooner: Rome 2,513 -> 232, British 1,492 -> 9.
+- COLLAGE at 11 AM takes collage/world/ and collage/queue/ in turns (one a day): keep at least 5 unused in both together. Old-style world
+  questions, versus and comedy are paused (comedy: COMEDY_DAYS empty; its numbers stay for the report on 31 Dec). Do not switch them on
+  without asking the owner.
+- Compare old and new after 7 days at 24/48 h: views, likes, subscribers.
+
 ## 2026-12-26 (16:15 MY) New titles for 3 weak Shorts (title only; compare at 28 Dec 16:15)
 - UmQAa5JtQgA: "How the British Empire Expanded Across the Globe ⚔️" -> "This Small Island Ruled a Quarter of the World 🌍" (9 views at the change)
 - 8ZrhymONVqc: "How the Spanish Empire Claimed Five Continents 🌎" -> "How Did Spain End Up Ruling Land on 5 Continents? 🌎" (56 views at the change)
