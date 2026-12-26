@@ -125,7 +125,7 @@ jobs:
           COLLAGE_FORCE: ${{ inputs.collage }}
           # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
           # (22:49 he confirmed: comedy stays on Empire; the NEW channel gets different, non-empire content)
-          COMEDY_DAYS: "Tue,Thu,Sat"
+          COMEDY_DAYS: ""   # 26 Dec: paused, owner wants exactly 2 old-style + 2 new-style a day (was Tue,Thu,Sat)
         run: |
           set --
           if [ -n "$TOPIC" ]; then set -- "$@" --topic "$TOPIC"; fi
