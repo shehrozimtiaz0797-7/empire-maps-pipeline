@@ -67,7 +67,7 @@ async function upload(file, quiz) {
     snippet: {
       title: quiz.title,
       description: quiz.description,
-      tags: require('./keywords').withKeywords(quiz),
+      tags: await require('./keywords').withKeywords(quiz),
       categoryId: env('YT_CATEGORY', '27'), // 27 = Education
       defaultLanguage: 'en',
       defaultAudioLanguage: 'en',
