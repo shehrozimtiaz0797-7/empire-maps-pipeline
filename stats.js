@@ -24,6 +24,9 @@ async function liveNumbers(get) {
     old[v.id] = Object.assign(o, { title: v.snippet.title, start: d.actualStartTime, end: d.actualEndTime || null, now: w, peak: Math.max(o.peak, w),
       views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0), public: v.status.privacyStatus === 'public' });
   }
+  try {   // the highest number the once-a-minute check (now.js) saw since the last round
+    const q = JSON.parse(fs.readFileSync('now-out/now.json', 'utf8')).streams || {}; for (const k in q) if (old[k]) old[k].peak = Math.max(old[k].peak || 0, q[k].peak || 0);
+  } catch (_) {}
   let health = null;   // YouTube's own check of the signal (part=status only: never read "cdn", it holds the stream key)
   if (Object.values(old).some(x => !x.end)) try {
     const st = (await get('liveStreams?part=status&mine=true')).items.map(x => x.status).filter(x => x.streamStatus === 'active')[0];
