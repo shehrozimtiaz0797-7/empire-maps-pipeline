@@ -1,5 +1,25 @@
 # Ideas from competitors (newest on top)
 
+## 2026-12-27
+Judged by title, description, length type and views; the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Nothing really new: MrSpherical's Soviet speedrun went from 2.1x to 2.7x (see 26 Dec); the other hits are wars or old. GeoGlobeTales' snow and Christmas questions are only normal for that channel so far.
+- Idea from the season (collage world): "This country never had a 30 December": Samoa jumped over a whole day in 2011. Show a calendar with one page missing in the first second, the reason (the date line) at the end. Writer: check the date and the reason again.
+**Nobody Leaves**
+- Ren's Rules (new on the list, small channel, animated): the long story "7 new rules... but she only wrote 6" has 40K, about 4x its usual long video; its Shorts have no hit. Pattern: a list of house rules in which ONE is false, and the viewer hunts for it.
+- Idea: the night guard's checklist has nine lines in his own handwriting, but he wrote only eight. We learn at the end which line was not his. Own list, own place, no grandmother.
+**Would You Survive?**
+- Would You Survive? (choice) (new on the list): "You have 3 seconds. Which one...?" 6.5x and 4.6x, paramedic "who is first?" 2.8x. Pattern: one job, 2-4 figures, a short timer, and the clue is on the screen from the first second, so people watch again. Its last three (ice, bouncer 2, pilot) are weak so far: the simple "spot the one" beats the harder, two-part questions.
+- Idea (phone story): two chats write "I'm outside, open the door" at the same minute. One of them has made a small mistake that has been visible since the first message. A: open for the first. B: open for the second. 3 seconds, then the clue is shown.
+**Blocky Nightmares**
+- STRONG: Fibblox (new on the list, English, Roblox-like town horror, the nearest channel to our series): one strange town rule in the title, "nobody ever bleeds" 10.5x (1.7M in 9 days), "we never listen to the ice cream truck" 4.6x. Pattern: a good-sounding or harmless rule, its hidden price, a child who looks behind it, then a question to the viewer. Warning: Part 2 got only 43K against 1.7M for Part 1, so every episode must work alone.
+- The FatCat: "The whole street runs on mother's scolding, then she goes to yoga" 3.8x in 7 hours. Pattern: a silly thing keeps the town alive, and then it stops.
+- Ideas for the town: (1) "Nobody in our town has ever lost anything": each lost thing is back on the pillow in the morning, until something comes back that nobody had lost. (2) New Year's Eve: the town clock always stops at 23:59 and everybody pretends not to notice; this year a new boy winds it. Do not use their title formula word for word.
+**Stick Happens**
+- Nothing new. joshiiwuh's Christmas types stay at 9-10x; the two New Year ideas of 26 Dec are still the best and must be out by 31 December.
+**List**: added Fibblox, Ren's Rules, Would You Survive? (choice). Next to look at: Ethereal Rose (dress-up jokes, not our subject) and one or two more English Roblox-like horror channels.
+**Watcher**: when YouTube refuses some feeds, the report now keeps their last good numbers (the 07:26 run was lost for this reason).
+
 ## 2026-12-26 (second look, 09:00 UTC)
 Judged by title, description, length and views; the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
