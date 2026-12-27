@@ -4,3 +4,7 @@ Owner: "hn start karo daily 12 ghanty hum live b kary gy sath". Runs on the owne
 - `.github/workflows/live-clips.yml` renders all clips and puts zips on the release `live-v1` + `packs.txt`. `live.ps1` (started by Start-Empire-Live.bat) downloads them, asks the stream key once on the owner's computer and plays them in a new random order.
 - The clips are recorded: never add fake viewers, chat or scores. Never put the stream key in files, logs or chat.
 - New clips: add empires, facts or a new question type, run the workflow with a new zip name and add it to packs.txt.
+
+## Paper style (27 Dec 2026, 21:37: the owner chose it, "hn sai hai set kar do")
+- `paper.py` + `paper.c` draw the same questions as cut paper (same length and file format as `quiz.py`; it uses quiz.py for questions, borders and voice). `paper-clips.yml` renders them to the release `live-v2` (paper-0..9.zip, packs.txt comes last, when all are done).
+- `live.ps1` and `server.sh` take live-v2 when its packs.txt exists, otherwise live-v1 (the first style).
