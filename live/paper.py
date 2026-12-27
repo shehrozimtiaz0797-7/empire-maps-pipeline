@@ -266,21 +266,15 @@ class Scene:
         o=T['opts'];r=T['reveal'];return [(.25,.8),(2.55,1.2),(T['year']+1.3,.6),(T['size'],.6),(T['lands'],.6)]+[(o+.15+i*.5,.7) for i in range(4)]+[(T['count']-1.6,.4),(r+.05,1.),(r+.55,.5),(r+1.4,.6)]+([(s.g0+i*s.step,.6) for i in range(len(s.ys))] if len(s.ys)>1 else [])+[(DUR-5,.5)]
 
 # --- sound: voice in front, quiet music, paper noises
-def sfx(cues,n,speech=()):          # speech: (from, to) while somebody talks: no rustling then, only a soft tap
-    talk=lambda t:any(a-.3<t<b+.2 for a,b in speech)
-    r=np.random.default_rng(3);fx=np.zeros(n);t_=lambda d:np.arange(int(d*SR))/SR
+def sfx(cues,n,speech=()):          # 27 Dec: the owner heard the paper noises as "karr karr", so there are only clean tones now, and none while somebody speaks
+    fx=np.zeros(n);t_=lambda d:np.arange(int(d*SR))/SR;talk=lambda t:any(a-.5<t<b+.2 for a,b in speech)
     def put_(x,t):k=int(t*SR);x=x[:n-k];fx[k:k+len(x)]+=x
-    def rustle(d,g):
-        t=t_(d);x=np.diff(r.normal(0,1,len(t)),prepend=0);e=np.zeros(len(t))
-        for _ in range(int(87*d)):k=r.integers(0,len(t));m=min(len(t)-k,int(.012*SR));e[k:k+m]+=r.uniform(.3,1)*np.exp(-np.arange(m)/(.003*SR))
-        y=np.convolve(x*(e+.16)*np.sin(np.pi*np.minimum(1,t/d)**.7)**1.3,np.ones(5)/5,'same');return y/np.abs(y).max()*.42*g
-    def tap(f,g):t=t_(.16);return (np.sin(2*np.pi*f*t*(1-t))*np.exp(-t*34)*.6+np.convolve(r.normal(0,1,len(t)),np.ones(24)/24,'same')*np.exp(-t*70)*1.2)*g
-    put_(rustle(.5,.6),0)
+    def tone(f,d,g,at=.006):t=t_(d);return np.sin(2*np.pi*f*t)*np.exp(-t*(5/d))*np.minimum(1,t/at)*np.minimum(1,(d-t)/.01)*g
     for t0,g in cues:
-        if talk(t0):put_(tap(150,.35*g),t0+.36)
-        else:put_(rustle(.36,.45*g),t0);put_(tap(95 if g>1 else 150,g),t0+.36)
-    for i in range(10):put_(tap(330 if i<9 else 440,.5+.05*i),T['reveal']-10+i);0
-    t=t_(1.8);put_(sum(np.sin(2*np.pi*f*t)*np.exp(-t*4) for f in (784,988,1175,1568))*.16,T['reveal']+.05);put_(rustle(.5,1),DUR-.5);return fx
+        if not talk(t0):put_(tone(196,.28,.5*g),t0+.36)                     # a piece lands: soft low tap
+    for i in range(10):
+        if not talk(T['reveal']-10+i):put_(tone(523 if i<9 else 784,.16,.35+.03*i),T['reveal']-10+i)
+    put_(sum(tone(f,1.8,.16) for f in (784,988,1175,1568)),T['reveal']+.02);return fx
 def resound(q,i,src,out):           # new sound for a clip that exists: the picture is copied
     s=Scene.__new__(Scene);s.q=q;ys=q['all'] if len(q['all'])<7 else sorted(set([q['all'][0],q['year'],q['all'][-1]]+q['all'][::2]))[:7];s.ys=ys if q['year'] in ys else sorted(ys+[q['year']]);s.g0=T['reveal']+4.2;s.step=min(2.3,9.2/max(1,len(s.ys)))
     with tempfile.TemporaryDirectory() as tmp:
