@@ -3,9 +3,8 @@
 param([double]$Hours = 11.75, [string]$Server = 'rtmps://a.rtmps.youtube.com/live2', [string]$Folder = '')
 $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
 if (-not $Folder) { $Folder = Join-Path $HOME 'EmpireLive' }
-$Rel = 'https://github.com/shehrozimtiaz0797-7/empire-maps-pipeline/releases/download/live-v1'
 $win = $env:OS -eq 'Windows_NT'; $curl = if ($win) { 'curl.exe' } else { 'curl' }
-New-Item -ItemType Directory -Force $Folder, (Join-Path $Folder 'clips') | Out-Null; Set-Location $Folder
+New-Item -ItemType Directory -Force $Folder, (Join-Path $Folder 'paper') | Out-Null; Set-Location $Folder
 function Get-File($url, $out) {
   if (Test-Path $out) { return }
   for ($k = 1; $k -le 8; $k++) {
@@ -25,14 +24,21 @@ if ($win -and -not (Test-Path $ff)) {
   Remove-Item -Recurse -Force 'fftmp', 'ffmpeg.zip'
 }
 # 2. clips
-if (Test-Path 'packs.txt') { Copy-Item -Force 'packs.txt' 'packs.old' }
-& $curl -L --fail --retry 5 -s -o 'packs.new' "$Rel/packs.txt"
-if ($LASTEXITCODE -eq 0) { Move-Item -Force 'packs.new' 'packs.txt' } elseif (-not (Test-Path 'packs.txt')) { throw 'Internet check karein, list nahi mili.' }
-foreach ($p in (Get-Content 'packs.txt' | Where-Object { $_.Trim() })) {
-  $p = $p.Trim(); $done = "clips/$p.done"
-  if (-not (Test-Path $done)) { Write-Host "  2/3 Live ki videos download ho rahi hain: $p"; Get-File "$Rel/$p" $p; Expand-Archive -Force $p 'clips'; Remove-Item -Force $p; Set-Content $done 'ok' }
+$base = 'https://github.com/shehrozimtiaz0797-7/empire-maps-pipeline/releases/download'; $clips = @()
+foreach ($v in @(@('live-v2', 'paper'), @('live-v1', 'clips'))) {   # live-v2: paper style, chosen by the owner on 27 Dec 2026. live-v1: the first style, only while the new clips are not ready
+  $tag, $dir = $v; $list0 = "packs-$dir.txt"; New-Item -ItemType Directory -Force $dir | Out-Null; $new = 0
+  & $curl -L --fail --retry 5 -s -o 'packs.new' "$base/$tag/packs.txt"
+  if ($LASTEXITCODE -eq 0) { Move-Item -Force 'packs.new' $list0 }
+  if (Test-Path $list0) {
+    foreach ($p in (Get-Content $list0 | Where-Object { $_.Trim() })) {
+      $p = $p.Trim(); $done = "$dir/$p.done"
+      if (-not (Test-Path $done) -and $new -lt 3) {      # 3 new packs (about 1 GB) a day, so the live never waits long for the download
+        Write-Host "  2/3 Live ki videos download ho rahi hain: $p"; Get-File "$base/$tag/$p" $p; Expand-Archive -Force $p $dir; Remove-Item -Force $p; Set-Content $done 'ok'; $new++ }
+    }
+  }
+  $clips = @(Get-ChildItem $dir -Filter '*.ts' | ForEach-Object { $_.Name } | Where-Object { $_ -notmatch '^[pq]125\.ts$' } | ForEach-Object { "$dir/$_" })   # 125: border file is wrong for that year
+  if ($clips.Count -ge 10) { break }
 }
-$clips = @(Get-ChildItem 'clips' -Filter '*.ts' | ForEach-Object { $_.Name } | Where-Object { $_ -ne 'q125.ts' })   # q125: border file is wrong for that year
 if ($clips.Count -lt 10) { throw 'Videos nahi milin.' }
 # 3. stream key: typed here only, never shown
 $kf = 'key.txt'
@@ -68,7 +74,7 @@ while ((Get-Date) -lt $end.AddSeconds(-20)) {
     foreach ($c in $r) { if ($list.Count -lt $need) { $list.Add($c) } }
     $last = @($r | Select-Object -Last ([math]::Min(40, [int]($clips.Count / 3))))
   }
-  $txt = "ffconcat version 1.0`n" + (($list | ForEach-Object { "file 'clips/$_'`nduration $len" }) -join "`n") + "`n"
+  $txt = "ffconcat version 1.0`n" + (($list | ForEach-Object { "file '$_'`nduration $len" }) -join "`n") + "`n"
   [IO.File]::WriteAllText((Join-Path $Folder 'list.txt'), $txt)
   $t = Get-Date
   # 27 Dec: sent as a steady 0.4 Mbit/s in 720p, 10 seconds ahead, and catches up after a stall. The clips themselves need up to 3 Mbit/s for moments: too much for the owner's upload, the sound broke up.
