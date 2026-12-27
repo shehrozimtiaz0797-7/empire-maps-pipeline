@@ -1,0 +1,711 @@
+{
+ "id": "world_two_capitals",
+ "title": "These Countries Have More Than One Capital 🏛️ #shorts",
+ "years": [
+  2026
+ ],
+ "description": "South Africa has three capital cities: Pretoria (government), Cape Town (parliament) and Bloemfontein (judiciary). Amsterdam is the capital of the Netherlands in its constitution, but the government sits in The Hague. Kuala Lumpur is Malaysia's capital, while Putrajaya is its administrative capital. Sri Lanka's parliament is in Sri Jayawardenepura Kotte, next to Colombo. Benin, Ivory Coast (Côte d'Ivoire) and Eswatini also split their capital.\n\nSources: Wikipedia (List of countries with multiple capitals), WorldAtlas (Countries with more than one capital city).\n\nSubscribe for a new map story every day.\n\n#geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "countries with two capitals",
+  "three capitals",
+  "south africa",
+  "pretoria",
+  "cape town",
+  "bloemfontein",
+  "the hague",
+  "putrajaya",
+  "capital cities"
+ ],
+ "sheets": {
+  "af": {
+   "ext": [
+    -24,
+    -52,
+    58,
+    26
+   ],
+   "par": [
+    -25,
+    5
+   ],
+   "labels": [
+    [
+     22,
+     -2,
+     "AFRICA",
+     120,
+     40,
+     0
+    ],
+    [
+     -10,
+     -20,
+     "ATLANTIC",
+     90,
+     18,
+     0
+    ],
+    [
+     45,
+     -28,
+     "INDIAN OCEAN",
+     80,
+     14,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "South Africa"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "South Africa"
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Benin",
+        "Ivory Coast",
+        "eSwatini"
+       ],
+       "color": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "ext": [
+    -1,
+    49.3,
+    11,
+    55.2
+   ],
+   "labels": [
+    [
+     2.5,
+     54,
+     "NORTH SEA",
+     90,
+     16,
+     0
+    ],
+    [
+     9.2,
+     51,
+     "GERMANY",
+     80,
+     12,
+     0
+    ],
+    [
+     4.3,
+     50.4,
+     "BELGIUM",
+     60,
+     8,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Netherlands"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "asx": {
+   "ext": [
+    73,
+    -8,
+    111,
+    18
+   ],
+   "labels": [
+    [
+     91,
+     4,
+     "INDIAN OCEAN",
+     90,
+     18,
+     0
+    ],
+    [
+     104,
+     10,
+     "SOUTH CHINA SEA",
+     60,
+     8,
+     0
+    ],
+    [
+     100,
+     9,
+     "THAILAND",
+     50,
+     6,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Malaysia"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Malaysia",
+        "Sri Lanka"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "This country does not have one capital city. It has three.",
+   "sheet": "af",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      24,
+      -30,
+      0.64
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      24,
+      -30.5,
+      0.7
+     ]
+    }
+   ],
+   "paint": {
+    "at": "three",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     24,
+     -29
+    ]
+   },
+   "items": [
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": 0,
+     "y": 470,
+     "s": 0.7,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "3 CAPITALS",
+     "at": "three",
+     "x": 540,
+     "y": 1150,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": "South Africa runs its government from Pretoria.",
+   "items": [
+    {
+     "type": "pin",
+     "at": "pretoria",
+     "ll": [
+      28.19,
+      -25.75
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Pretoria",
+     "at": "pretoria",
+     "ll": [
+      28.19,
+      -25.75
+     ],
+     "dy": -120,
+     "size": 90,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "GOVERNMENT",
+     "at": "government",
+     "y": 1130,
+     "size": 96,
+     "style": "black",
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Its parliament sits in Cape Town.",
+   "items": [
+    {
+     "type": "pin",
+     "at": "cape",
+     "ll": [
+      18.42,
+      -33.92
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Cape Town",
+     "at": "cape",
+     "ll": [
+      18.42,
+      -33.92
+     ],
+     "dx": 60,
+     "dy": -120,
+     "size": 90,
+     "rot": 0.03
+    },
+    {
+     "type": "card",
+     "text": "PARLIAMENT",
+     "at": "parliament",
+     "y": 1130,
+     "size": 96,
+     "style": "yellow",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "And its judicial capital is Bloemfontein.",
+   "items": [
+    {
+     "type": "pin",
+     "at": "bloemfontein",
+     "ll": [
+      26.21,
+      -29.12
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Bloemfontein",
+     "at": "bloemfontein",
+     "ll": [
+      26.21,
+      -29.12
+     ],
+     "dy": -120,
+     "size": 84,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "JUDGES",
+     "at": "judicial",
+     "y": 1130,
+     "size": 96,
+     "style": "red",
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "The Netherlands has a split too. Amsterdam is the capital.",
+   "sheet": "nl",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      5,
+      52.2,
+      0.34
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      4.8,
+      52.2,
+      0.4
+     ]
+    }
+   ],
+   "paint": {
+    "at": "netherlands",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     5.3,
+     52.2
+    ]
+   },
+   "items": [
+    {
+     "type": "pin",
+     "at": "amsterdam",
+     "ll": [
+      4.9,
+      52.37
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Amsterdam",
+     "at": "amsterdam",
+     "ll": [
+      4.9,
+      52.37
+     ],
+     "dx": 80,
+     "dy": -130,
+     "size": 90,
+     "rot": 0.03
+    },
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "capital",
+     "y": 420,
+     "s": 0.55
+    }
+   ]
+  },
+  {
+   "say": "But the government and parliament work in The Hague.",
+   "drop": "hague",
+   "items": [
+    {
+     "type": "pin",
+     "at": "hague",
+     "ll": [
+      4.3,
+      52.08
+     ]
+    },
+    {
+     "type": "card",
+     "text": "The Hague",
+     "at": "hague",
+     "ll": [
+      4.3,
+      52.08
+     ],
+     "dx": -60,
+     "dy": 140,
+     "size": 90,
+     "rot": -0.03
+    },
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": "government",
+     "y": 420,
+     "s": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Malaysia's capital is Kuala Lumpur.",
+   "sheet": "asx",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      101.7,
+      3.3,
+      0.55
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      101.7,
+      3.1,
+      0.9
+     ]
+    }
+   ],
+   "paint": {
+    "at": "capital",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     101.7,
+     3.5
+    ]
+   },
+   "items": [
+    {
+     "type": "pin",
+     "at": "kuala",
+     "ll": [
+      101.69,
+      3.14
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Kuala Lumpur",
+     "at": "kuala",
+     "ll": [
+      101.69,
+      3.14
+     ],
+     "dy": -130,
+     "size": 86,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "But its government offices moved to Putrajaya, just to the south.",
+   "items": [
+    {
+     "type": "pin",
+     "at": "putrajaya",
+     "ll": [
+      101.69,
+      2.93
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Putrajaya",
+     "at": "putrajaya",
+     "ll": [
+      101.69,
+      2.93
+     ],
+     "dy": 130,
+     "size": 86,
+     "rot": 0.03
+    },
+    {
+     "type": "pic",
+     "pic": "bank",
+     "at": "offices",
+     "y": 380,
+     "s": 0.55,
+     "word": "GOV"
+    }
+   ]
+  },
+  {
+   "say": "Sri Lanka's parliament is in Kotte, right next to Colombo.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      80.7,
+      7.6,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "parliament",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     80.7,
+     7.6
+    ]
+   },
+   "items": [
+    {
+     "type": "pin",
+     "at": "kotte",
+     "ll": [
+      79.9,
+      6.89
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Kotte",
+     "at": "kotte",
+     "ll": [
+      79.9,
+      6.89
+     ],
+     "dx": -150,
+     "dy": -90,
+     "size": 84,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Colombo",
+     "at": "colombo",
+     "ll": [
+      79.9,
+      6.89
+     ],
+     "dx": -170,
+     "dy": 60,
+     "size": 74,
+     "rot": 0.03,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "And in Africa, Benin, Ivory Coast and Eswatini split their capitals as well.",
+   "sheet": "af",
+   "state": 1,
+   "cut": true,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      14,
+      -9,
+      0.27
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      14,
+      -9,
+      0.29
+     ]
+    }
+   ],
+   "paint": {
+    "at": "benin",
+    "to": 2,
+    "dur": 2,
+    "reach": 2200,
+    "from": [
+     2.3,
+     9.5
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Benin",
+     "at": "benin",
+     "ll": [
+      2.3,
+      9.5
+     ],
+     "dx": 40,
+     "dy": -130,
+     "size": 74,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Ivory Coast",
+     "at": "ivory",
+     "ll": [
+      -5.5,
+      7.5
+     ],
+     "dx": -40,
+     "dy": 130,
+     "size": 74,
+     "rot": 0.03
+    },
+    {
+     "type": "card",
+     "text": "Eswatini",
+     "at": "eswatini",
+     "ll": [
+      31.5,
+      -26.5
+     ],
+     "dx": 110,
+     "dy": -60,
+     "size": 74,
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "How many capitals does your country have?",
+   "hit": "have",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "YOUR CAPITAL?",
+     "at": "capitals",
+     "x": 540,
+     "y": 380,
+     "size": 140
+    },
+    {
+     "type": "pic",
+     "pic": "palace",
+     "at": "country",
+     "y": 700,
+     "s": 0.5
+    }
+   ]
+  }
+ ]
+}
