@@ -1,0 +1,13 @@
+name: Cancel runs (by number)
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "run numbers, separated by spaces", required: true}
+permissions:
+  actions: write
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", IDS: "${{ inputs.ids }}"}
+        run: for i in $IDS; do gh run cancel "$i" || true; done
