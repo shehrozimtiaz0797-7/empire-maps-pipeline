@@ -102,7 +102,7 @@ def build(spec):
         A, B = out[str(p)]['_h'], out[str(q)]['_h']; ch = A.symmetric_difference(B).buffer(-1).buffer(1)
         cut = B.simplify(.8).boundary.difference(A.boundary.buffer(4)); cut = linemerge(cut) if cut.geom_type == 'MultiLineString' else cut
         L = sorted([l for l in getattr(cut, 'geoms', [cut]) if l.geom_type == 'LineString' and l.length > 18], key=lambda l: -l.length)[:14]
-        pts = sorted(polys(ch), key=lambda q_: -q_.area)[:5]
+        pts = sorted([q_ for q_ in polys(ch) if not q_.is_empty and q_.area > 0], key=lambda q_: -q_.area)[:5]
         trans[f'{p}>{q}'] = dict(cut=[[[round(u, 1), round(v, 1)] for u, v in l.coords] for l in L], pts=[[round(r.representative_point().x), round(r.representative_point().y)] for r in pts] or [[0, 0]], ch=rings(ch, 20), grow=round(B.difference(A).area), lost=round(A.difference(B).area))
     for v in out.values(): v.pop('_h')
     ll = lambda lo, la: [round(v, 1) for v in (lambda q: ((q[0] - cx) * S, -(q[1] - cy) * S))(T.transform(lo, la))]
