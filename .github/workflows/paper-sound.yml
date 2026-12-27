@@ -1,5 +1,5 @@
 name: Live quiz clips, new sound
-# 27 Dec 2026 (owner: "awaz saaf ni aa rahi"). Gives every finished paper clip a new sound; the picture is copied. New zips: sound3-0..9.zip, packs.txt changes last.
+# 27 Dec 2026 (owner: "awaz saaf ni aa rahi"). Gives every finished paper clip a new sound; the picture is copied. New zips: sound4-0..9.zip, packs.txt changes last.
 on: {workflow_dispatch: {}}
 permissions: {contents: write}
 concurrency: {group: paper-clips}
@@ -26,12 +26,12 @@ jobs:
           one() { n=$(basename $1 .ts); i=$((10#${n#p})); for k in 1 2 3; do python live/paper.py sound $i $1 out/$n.ts && return 0; rm -f out/$n.ts; sleep 5; done; echo "FAILED $n"; }
           export -f one; ls old/*.ts | xargs -P2 -I{} bash -c 'one {}'
           ls old | wc -l; ls out | wc -l; [ $(ls old | wc -l) = $(ls out | wc -l) ]
-          (cd out && zip -0 -q ../sound3-$PART.zip *.ts); gh release upload live-v2 sound3-$PART.zip --clobber
+          (cd out && zip -0 -q ../sound4-$PART.zip *.ts); gh release upload live-v2 sound4-$PART.zip --clobber
   list:
     needs: make
     runs-on: ubuntu-latest
     steps:
       - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
         run: |
-          for p in 0 1 2 3 4 5 6 7 8 9; do echo sound3-$p.zip; done > packs.txt
+          for p in 0 1 2 3 4 5 6 7 8 9; do echo sound4-$p.zip; done > packs.txt
           gh release upload live-v2 packs.txt --clobber
