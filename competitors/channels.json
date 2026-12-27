@@ -115,6 +115,21 @@
    ]
   },
   {
+   "id": "UCTR7WdnTHQmFRnsJNscNq4w",
+   "name": "Ren's Rules",
+   "for": [
+    "nobody",
+    "wys"
+   ]
+  },
+  {
+   "id": "UC3C_Zy4aMx4LZ5-UqtNHihw",
+   "name": "Would You Survive? (choice)",
+   "for": [
+    "wys"
+   ]
+  },
+  {
    "id": "UCempQYMx-XvBvlQH5gDu7nw",
    "name": "DailyRoblox",
    "for": [
@@ -124,6 +139,13 @@
   {
    "id": "UCGxAobGOixsCXNTfsojFq_A",
    "name": "The FatCat",
+   "for": [
+    "blocky"
+   ]
+  },
+  {
+   "id": "UCEjtH22GEbWXms0lcyw-Y6Q",
+   "name": "Fibblox",
    "for": [
     "blocky"
    ]
