@@ -1,5 +1,10 @@
 # Changes
 
+## 2026-12-27 (19:40 MY) LIVE quiz (owner: "hn start karo daily 12 ghanty hum live b kary gy sath")
+- New folder live/ (read live/README.md): 185 quiz clips "Which empire is this?" on the release live-v1, played to YouTube Live 11 h 45 min a day
+  from the owner's computer (live.ps1) or a small server (server.sh). The 4 Shorts a day and their times do not change. GROWTH MANAGER: do not touch the live;
+  if live hours or viewers show up in the numbers, report them separately from the Shorts.
+
 ## 2026-12-27 (19:40 MY) Growth task: Indonesia engraving, two-capitals collage, engraving geo fix (no slot or time change)
 - Numbers (stats 11:13 UTC): 98,311 views, 301 subs (26 Dec 11:11 UTC: 97,319 / 299; +992 / +2). Today's 3 uploads OK: Swedish full
   (02:50), collage world no rivers (08:50), engraving Austria-Hungary (12:50). Same age: engraving Poland 392 / 48 h (best of the week),
