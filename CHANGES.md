@@ -1,5 +1,20 @@
 # Changes
 
+## 2026-12-27 (19:40 MY) Growth task: Indonesia engraving, two-capitals collage, engraving geo fix (no slot or time change)
+- Numbers (stats 11:13 UTC): 98,311 views, 301 subs (26 Dec 11:11 UTC: 97,319 / 299; +992 / +2). Today's 3 uploads OK: Swedish full
+  (02:50), collage world no rivers (08:50), engraving Austria-Hungary (12:50). Same age: engraving Poland 392 / 48 h (best of the week),
+  but engraving Carthage 13 / 24 h and collage Louisiana 48 / 32 h are below old-style Delhi 54 / 19 h and versus USA-Spain 170 / 36 h.
+  Only 1-3 of each new format: no verdict yet.
+- Trend research (YouTube Shorts since 20 Dec, by views): "How the Netherlands Accidentally Became Indonesia" 2.5M, Baltic "erase three
+  countries" 4.1M, size questions (Saturn 4.4M, Moon 2.2M, Sun 1.7M), "Which Countries Celebrate Christmas?" 2.6M. Google Trends US / PH:
+  sport, Boxing Day, Cuba (politics, skipped), Japan snow.
+- engraving/queue/003b_indonesia.json: Dutch East Indies 1619 -> 27 Dec 1949 (named 003b so it is next: 28 Dec 7 PM MY). Facts: Wikipedia
+  (Round Table Conference, List of islands of Indonesia) + VIVA + World History Encyclopedia + Tempo. Unused engravings now 5 (003b-007).
+- engraving/geo.py: empty change pieces are skipped (the 1650 > 1700 change of the Indonesia spec crashed with "getX on empty Point").
+- collage/world/006_two_capitals.json: South Africa's 3 capitals, Amsterdam / The Hague, Kuala Lumpur / Putrajaya, Kotte / Colombo, Benin,
+  Ivory Coast, Eswatini. Facts: Wikipedia (List of countries with multiple capitals) + WorldAtlas. Unused collages: world 5, queue 5.
+- Both specs rendered locally (FAKE_TTS) and every still looked at. Times, PUBLISH_SHIFT and 4 a day unchanged.
+
 ## 2026-12-26 (19:50 MY) Owner's keyword list in the video tags
 - src/keywords.js: about 80 keywords the owner sent; each new upload gets the ones that are true for it after its own tags (max 470 characters).
   Never add tags about an empire that is not in the video.
