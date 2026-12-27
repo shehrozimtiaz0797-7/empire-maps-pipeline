@@ -1,0 +1,72 @@
+# Empire Maps LIVE: plays the quiz clips to YouTube for 11 h 45 min (under 12 h, so YouTube saves the recording and the hours count).
+# Everything stays in the folder EmpireLive of this user. The stream key is asked once and saved encrypted for this Windows user only.
+param([double]$Hours = 11.75, [string]$Server = 'rtmps://a.rtmps.youtube.com/live2', [string]$Folder = '')
+$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
+if (-not $Folder) { $Folder = Join-Path $HOME 'EmpireLive' }
+$Rel = 'https://github.com/shehrozimtiaz0797-7/empire-maps-pipeline/releases/download/live-v1'
+$win = $env:OS -eq 'Windows_NT'; $curl = if ($win) { 'curl.exe' } else { 'curl' }
+New-Item -ItemType Directory -Force $Folder, (Join-Path $Folder 'clips') | Out-Null; Set-Location $Folder
+function Get-File($url, $out) {
+  if (Test-Path $out) { return }
+  for ($k = 1; $k -le 8; $k++) {
+    & $curl -L --fail --retry 5 -C - -# -o "$out.part" $url
+    if ($LASTEXITCODE -eq 0) { Move-Item -Force "$out.part" $out; return }
+    Write-Host "  Internet ruk gaya, dobara koshish ($k)..."; Start-Sleep 5
+  }
+  throw "Download nahi hua: $url"
+}
+Write-Host ''; Write-Host '  EMPIRE MAPS LIVE' -ForegroundColor Yellow; Write-Host ''
+# 1. ffmpeg (free program that sends the video)
+$ff = if ($win) { Join-Path $Folder 'ffmpeg.exe' } else { 'ffmpeg' }
+if ($win -and -not (Test-Path $ff)) {
+  Write-Host '  1/3 Video program download ho raha hai (sirf pehli dafa)...'
+  Get-File 'https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip' 'ffmpeg.zip'
+  Expand-Archive -Force 'ffmpeg.zip' 'fftmp'; Get-ChildItem 'fftmp' -Recurse -Filter 'ffmpeg.exe' | Select-Object -First 1 | Move-Item -Force -Destination $ff
+  Remove-Item -Recurse -Force 'fftmp', 'ffmpeg.zip'
+}
+# 2. clips
+if (Test-Path 'packs.txt') { Copy-Item -Force 'packs.txt' 'packs.old' }
+& $curl -L --fail --retry 5 -s -o 'packs.new' "$Rel/packs.txt"
+if ($LASTEXITCODE -eq 0) { Move-Item -Force 'packs.new' 'packs.txt' } elseif (-not (Test-Path 'packs.txt')) { throw 'Internet check karein, list nahi mili.' }
+foreach ($p in (Get-Content 'packs.txt' | Where-Object { $_.Trim() })) {
+  $p = $p.Trim(); $done = "clips/$p.done"
+  if (-not (Test-Path $done)) { Write-Host "  2/3 Live ki videos download ho rahi hain: $p"; Get-File "$Rel/$p" $p; Expand-Archive -Force $p 'clips'; Remove-Item -Force $p; Set-Content $done 'ok' }
+}
+$clips = @(Get-ChildItem 'clips' -Filter '*.ts' | ForEach-Object { $_.Name })
+if ($clips.Count -lt 10) { throw 'Videos nahi milin.' }
+# 3. stream key: typed here only, never shown
+$kf = 'key.txt'
+if (-not (Test-Path $kf)) {
+  Write-Host ''; Write-Host '  3/3 YouTube Studio > Create > Go live > Stream > "Stream key" copy karein,' -ForegroundColor Cyan
+  Write-Host '      phir yahan right-click se paste karein aur Enter dabayein. (Key nazar nahi aayegi. Kisi ko na dein.)' -ForegroundColor Cyan
+  $sec = Read-Host '  Stream key' -AsSecureString; ConvertFrom-SecureString $sec | Set-Content $kf
+}
+$sec = Get-Content $kf | ConvertTo-SecureString; $key = (New-Object System.Net.NetworkCredential('', $sec)).Password.Trim()
+if ($key.Length -lt 10) { Remove-Item $kf; throw 'Key sahi nahi lagi. Dobara chalayein aur key paste karein.' }
+# keep the computer awake while the live runs (the screen may switch off)
+if ($win) { try { Add-Type -Name P -Namespace W -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'; [W.P]::SetThreadExecutionState([uint32]2147483649) | Out-Null } catch {} }
+$end = (Get-Date).AddHours($Hours); $len = 51.2; $fast = 0
+Write-Host ''; Write-Host ("  LIVE CHAL RAHA HAI. Khud band hoga: {0:hh:mm tt}. Is window ko band na karein." -f $end) -ForegroundColor Green
+Write-Host '  Pehle band karna ho to: Ctrl + C'; Write-Host ''
+$last = @()
+while ((Get-Date) -lt $end.AddSeconds(-20)) {
+  $left = ($end - (Get-Date)).TotalSeconds; $need = [math]::Max(1, [math]::Floor($left / $len)); $list = New-Object System.Collections.Generic.List[string]
+  while ($list.Count -lt $need) {                       # every question once, in a new order, then again in another order
+    $r = @($clips | Sort-Object { Get-Random }); $first = @($r | Where-Object { $last -notcontains $_ }); $r = $first + @($r | Where-Object { $last -contains $_ })
+    foreach ($c in $r) { if ($list.Count -lt $need) { $list.Add($c) } }
+    $last = @($r | Select-Object -Last ([math]::Min(40, [int]($clips.Count / 3))))
+  }
+  $txt = "ffconcat version 1.0`n" + (($list | ForEach-Object { "file 'clips/$_'`nduration $len" }) -join "`n") + "`n"
+  [IO.File]::WriteAllText((Join-Path $Folder 'list.txt'), $txt)
+  $t = Get-Date
+  $ErrorActionPreference = 'Continue'   # Windows PowerShell stops the script when a program writes a warning otherwise
+  & $ff -hide_banner -loglevel error -re -f concat -safe 0 -i list.txt -c copy -bsf:a aac_adtstoasc -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
+  $ErrorActionPreference = 'Stop'
+  if ((Get-Date) -lt $end.AddSeconds(-20)) {
+    if (((Get-Date) - $t).TotalSeconds -lt 30) { $fast++ } else { $fast = 0 }
+    if ($fast -ge 6) { Write-Host '  YouTube connect nahi ho raha. Key ghalat ho sakti hai ya Go live abhi on nahi hua (24 ghante lagte hain).' -ForegroundColor Red
+      Write-Host '  Nayi key dene ke liye EmpireLive folder se key.txt delete karein aur dobara chalayein.' -ForegroundColor Red; exit 1 }
+    Write-Host '  Connection toota, 10 second mein khud dobara jurega...' -ForegroundColor Yellow; Start-Sleep 10
+  }
+}
+Write-Host '  Aaj ka live poora ho gaya. Shukriya!' -ForegroundColor Green
