@@ -24,7 +24,13 @@ async function liveNumbers(get) {
     old[v.id] = Object.assign(o, { title: v.snippet.title, start: d.actualStartTime, end: d.actualEndTime || null, now: w, peak: Math.max(o.peak, w),
       views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0), public: v.status.privacyStatus === 'public' });
   }
-  return { streams: Object.values(old).sort((x, y) => Date.parse(y.start) - Date.parse(x.start)).slice(0, 60) };
+  let health = null;   // YouTube's own check of the signal (part=status only: never read "cdn", it holds the stream key)
+  if (Object.values(old).some(x => !x.end)) try {
+    const st = (await get('liveStreams?part=status&mine=true')).items.map(x => x.status).filter(x => x.streamStatus === 'active')[0];
+    health = st ? { status: st.healthStatus.status, issues: (st.healthStatus.configurationIssues || []).map(i => i.type).slice(0, 5), at: new Date(now).toISOString() } : { status: 'noData', issues: [], at: new Date(now).toISOString() };
+  } catch (e) { console.error('live health: ' + e.message.slice(0, 150)); }
+  const log = ((PREV && PREV.log) || []).slice(-150); if (health) log.push([Math.round(now / 1000), health.status]);
+  return { health, log, streams: Object.values(old).sort((x, y) => Date.parse(y.start) - Date.parse(x.start)).slice(0, 60) };
 }
 
 async function main() {
