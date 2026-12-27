@@ -1,8 +1,8 @@
 name: Live stats for the HTML dashboard
 
 on:
-  # Each run refreshes stats.json every 5 min for ~55 min, then starts the next run itself.
-  # The hourly timer is only a backup in case the chain ever stops. ~5 YouTube quota units per refresh.
+  # Each run refreshes stats.json every ~9 min and the fast numbers (now.js) every minute for ~55 min, then starts the next run itself.
+  # The hourly timer is only a backup in case the chain ever stops. about 18 YouTube quota units per full round, 2 per fast one.
   schedule:
     - cron: "7 * * * *"
   workflow_dispatch:
@@ -31,7 +31,7 @@ jobs:
           node-version: "22"
       - name: Refresh stats.json every 5 minutes for ~55 minutes
         run: |
-          for i in $(seq 1 12); do
+          for i in $(seq 1 6); do
             if node stats.js; then
               ( cd stats-out && rm -rf .git && git init -q -b stats && git add stats.json \
                 && git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm "stats $(date -u +%FT%TZ)" \
@@ -39,8 +39,8 @@ jobs:
             else
               echo "stats failed this round, trying again in 5 min"
             fi
-            if [ "$i" -lt 12 ]; then
-              for j in 1 2 3 4 5; do   # 28 Dec: people watching the live, about once a minute (branch "now")
+            if [ "$i" -lt 7 ]; then
+              for j in 1 2 3 4 5 6 7 8 9; do   # 28 Dec: fast numbers about once a minute (now.js, branch "now")
                 sleep 54
                 timeout 40 node now.js && ( cd now-out && rm -rf .git && git init -q -b now && git add now.json \
                   && git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm now \
