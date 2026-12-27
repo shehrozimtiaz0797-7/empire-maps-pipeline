@@ -39,7 +39,14 @@ jobs:
             else
               echo "stats failed this round, trying again in 5 min"
             fi
-            if [ "$i" -lt 12 ]; then sleep 285; fi
+            if [ "$i" -lt 12 ]; then
+              for j in 1 2 3 4 5; do   # 28 Dec: people watching the live, about once a minute (branch "now")
+                sleep 54
+                timeout 40 node now.js && ( cd now-out && rm -rf .git && git init -q -b now && git add now.json \
+                  && git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm now \
+                  && timeout 40 git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" now ) || true
+              done
+            fi
           done
           exit 0
       - name: Start the next run
