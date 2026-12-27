@@ -1,470 +1,524 @@
 [
-  {
-    "date": "2026-12-17",
-    "trend": "'Empires Then vs Now' map Shorts (VIPORK 'Then vs Now: The Fall of Great Empires' 700K, Then & Now Maps 198K and 185K in <7 days)",
-    "source": "YouTube search (type short, since 10 Dec, by views)",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "Biggest-empire title 'Countries and Their Biggest Empire: Then vs Now (Part N)' + new set big_9",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "'I Blindly Ranked Countries and their Biggest Empires' 207K",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "confirms the biggest-empire series; big_9 added (Belgium, Tajikistan, Turkmenistan, Bangladesh)",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "'Countries That Once Controlled Turkey/Poland/India' (Slaymin 751K, 605K, 178K)",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "new format: one country, then each empire that ruled it (needs a new render mode + checks per empire)",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "True-size maps: 'How Many Countries Fit in the Pacific?' 2.7M, Atlantic 2.0M, 'Brazil so huge 15 countries fit' 1.8M, 'Delete empty land' 3.2M",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "'How many countries fit inside the Mongol/Roman Empire?' (areas from historical-basemaps, honest)",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "Abbasid Caliphate map Short 400K (Geoevum)",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "Iraq->Abbasid already in big_8 (public 17 Dec 17:45 UTC)",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "POV horror 'X... but Y (Part 1)' titles: 'POV: Schwimmunterricht... Bademeister ist ein Zombie (Teil 1)' 290K; Hindi 'LOCKDOWN 2 Part 9' 53K; 'HOME LOCKDOWN Part 1' 45K",
-    "source": "YouTube search (horror animation POV story part, shorts, since 10 Dec)",
-    "region": "DE, IN, ID",
-    "channel": "nobody-leaves",
-    "idea": "'POV: ...' + emoji titles for parts 7-9",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "'Rules for the Babysitter' (Last Rule) 13K; voice-copying monsters ('Don't Answer It... It's Copying Our Voices' Part 1)",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "nobody-leaves",
-    "idea": "next series idea: rules-based babysitting / sleepover where something copies voices (fits the voice-copying hook that already works)",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "Google Year in Search 2026: FIFA World Cup #1 (US) and #4 (India); Iran #8 (US); GTA VI top game",
-    "source": "https://searchengineland.com/google-top-trending-searches-2026-503854 ; https://gadgets.beebom.com/news/india-year-in-search-2026",
-    "region": "US, IN",
-    "channel": "empire-maps",
-    "idea": "no honest map fit today (World Cup is over; Iran = current conflict, not used as bait)",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "US Google Trends 16 Dec: Spurs vs Cavaliers, PSG vs Mamelodi Sundowns, GTA 6 March 2027, Dune 3, India vs Sri Lanka",
-    "source": "https://newstodayworld.org/breaking-news/2026/12/16/trending-topics-last-24-hours-google-december-16-2026/",
-    "region": "US",
-    "channel": "none",
-    "idea": "sports/entertainment, no honest map or horror fit",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-17",
-    "trend": "TikTok/IG 13-14 Dec: Lord of the Rings 'Hunt for Gollum' trailer, Avengers: Doomsday hype, HBO Harry Potter premiere, IShowSpeed Asia tour, Up-house balloon flight",
-    "source": "https://virlo.ai/trending/2026-12-14 ; https://virlo.ai/trending/2026-12-13",
-    "region": "global",
-    "channel": "none",
-    "idea": "no honest fit (copyrighted franchises); watch for a horror-adjacent trend",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "Map Shorts 'Countries That Once Controlled France/Turkey/Poland 🗿' (Slaymin) 977k / 807k / 678k in <7 days",
-    "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "new format 'Countries that once controlled X' (needs new code + per-year checks) -> asked owner first",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "Napoleon map Shorts: 'Napoleon Deleted 300 German States' 521k; 'THEY ERASED POLAND' 2.8M",
-    "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "comedy 002 Napoleon vs Russia 1812 moved to FRONT of the comedy queue (Sat 19 Dec); fits December/winter",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "'Then vs Now: The Fall of Great Empires' 777k; 'Countries Then and Now' 680k",
-    "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "already in big_10-13 'Past vs Present' titles (queued today)",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "History comedy/countryballs Shorts: 'What if India becomes a Powerful EMPIRE?' 769k, 'Countries That Lost Their Empires Part 2' 146k, 'Mongol Empire vs China and India' meme 25k",
-    "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='empire history comedy'",
-    "region": "IN/global",
-    "channel": "empire-maps",
-    "idea": "comedy 004 Mongols vs Japan; keep 'Part N' series wording",
-    "used": "yes"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "POV horror parts: 'POV: Ibu harus milih anaknya yang asli' 349k, 'HOME LOCKDOWN - Part 1 | Aap Kya Karoge?' 46k, '¿Qué Harías? (Parte 1)' 59k, 'AouB?' 16k",
-    "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='pov horror part 1'",
-    "region": "ID/IN/ES/FR",
-    "channel": "nobody-leaves",
-    "idea": "'what would you do?' question in titles/last line = next title test after the POV test (parts 7-9) is judged",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "Christmas horror: CaseOh 'Best Christmas Horror Game' 693k (US trending); Blumhouse 'PLAY HOUSE' trailer 4.3M",
-    "source": "YouTube mostPopular US/GB 18 Dec (Composio)",
-    "region": "US/GB",
-    "channel": "nobody-leaves",
-    "idea": "holiday-night horror for the next series after Room 214 (no copyrighted characters)",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "YouTube trending IN/PK: SRK 'KING' trailer 100M, 'Love & War' trailer 129M, GTA 6 gameplay, Bhangarh Fort at night 5.2M",
-    "source": "YouTube mostPopular IN/PK 18 Dec (Composio)",
-    "region": "IN/PK",
-    "channel": "none",
-    "idea": "Bollywood/gaming, no honest map fit; Bhangarh (haunted fort) noted as horror mood only",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "Google Year in Search 2026 India: gold rate, IPL, Gemini/Claude",
-    "source": "https://gadgets.beebom.com/news/india-year-in-search-2026",
-    "region": "IN",
-    "channel": "none",
-    "idea": "no map/horror fit",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-18",
-    "trend": "ID trending: Roblox/Minecraft horror (Siren Head anomaly 269k, 'Hantu Smiley' 151k)",
-    "source": "YouTube mostPopular ID 18 Dec (Composio)",
-    "region": "ID",
-    "channel": "nobody-leaves",
-    "idea": "'smiling thing at the door' style concept for a later series; not now",
-    "used": "no"
-  },
-  {
-    "date": "2026-12-19",
-    "trend": "'How Many Countries Fit in X? (True Size)' question titles: Pacific 2.97M, Atlantic 2.07M, Texas 1.76M, South America 1.31M, 'Can Africa Hold Russia and Canada?' 939K (Map Contest, last 7 days)",
-    "source": "YouTube search (since 12 Dec, by views)",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "question titles on TRUE SIZE 002/003; later specs: 'How many countries fit in X' if the engine can drop several countries",
-    "status": "done (titles)"
-  },
-  {
-    "date": "2026-12-19",
-    "trend": "Countries named in empire titles: 'Portugal vs Brazil, Belgium vs DR Congo & Italy vs Libya' 110K, 'Empires Then vs Now' 221K, 'How Big Was Your Country at Its Peak?' 122K, 'I Blindly Ranked Countries and their Biggest Empires' 226K",
-    "source": "YouTube search (since 12 Dec, by views)",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "Biggest titles name the 4 countries",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-19",
-    "trend": "Famous versus still works on our channel: Germany vs French Empire 392 in 12 h",
-    "source": "own stats",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "vs_austria_germany added (only pair that passes the data check)",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-19",
-    "trend": "Animated horror: 'Hat Man, the Mimic & Baba Yaga vs the Sandman' 491K; Malayalam 'Don't answer even if Mom calls' 608K; Hindi bhoot cartoons 600-735K",
-    "source": "YouTube search 'scary story animation #shorts' (since 12 Dec, by views)",
-    "region": "IN/global",
-    "channel": "nobody-leaves",
-    "idea": "THEMES: sleep-paralysis hat man, Mom-voice mimic, winter storm, Christmas Eve",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-19",
-    "trend": "Google Trends: football dominates (BR: Bayern-Werder, Lecce-Inter; Year in Search 2026: World Cup); no map/history topic usable honestly; US/UK/IN/PK/ID/PH/TR pages not reachable this run",
-    "source": "Google Trends BR daily, Year in Search news",
-    "region": "multi",
-    "channel": "both",
-    "idea": "none (sports/politics/people = no honest map or horror angle)",
-    "status": "skipped"
-  },
-  {
-    "date": "2026-12-20",
-    "trend": "Google Trends daily (US, GB, IN, PK, ID, BR, PH, TR): sports (cricket India, BBL, Liga 1, Fenerbahce), celebrities, 'israel iran war' (US), 'starship', 'tokyo snow', 'hainan'",
-    "source": "trends.google.com RSS 11:20 UTC",
-    "region": "multi",
-    "channel": "both",
-    "idea": "none usable honestly (war = never bait; sports/people have no map angle)",
-    "status": "skipped"
-  },
-  {
-    "date": "2026-12-20",
-    "trend": "True Size question titles keep going viral: Map Contest 'How Many Countries Fit in the Pacific?' 3.1M, '...Inside Texas?' 2.0M, '...South America?' 1.3M, 'Can Africa Hold Russia, China and India?' 549K, 'Is Australia Bigger Than the Mainland USA?' 446K, 'How Many Times Does Brazil Fit Inside Africa?' 487K (last 7 days)",
-    "source": "YouTube search, Shorts since 13 Dec, by views",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "TRUE SIZE 004-007 with question titles (Brazil vs mainland USA, Turkey vs Germany, Indonesia vs Mongolia, Saudi Arabia vs Greenland) - big audience countries",
-    "status": "queued"
-  },
-  {
-    "date": "2026-12-20",
-    "trend": "Countryballs empire Shorts 7-11M ('THEY CALLED GERMANY WEAK', 'They Forgot About the British Empire'); 'Empires Then vs Now' 137K; 'How Big Was Your Country at Its Peak?' 143K; 'Napoleon Deleted 300 German States' 592K",
-    "source": "YouTube search, Shorts since 13 Dec",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "Then vs Now sets big_14-16 (named countries in title); countryballs = no engine for it, noted only",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-20",
-    "trend": "POV horror: family-member double ('Mama kocht in der Kueche... aber Mama klopft am Fenster' 59K, 'Segurei a mao da minha mae no escuro... e NAO ERA ELA' 50K, 'Tiara yang Kugandeng... Bukan Tiara?!' 45K); choice-ending POV (Indonesian 'TOMBOL STOP atau TARIK ADIK?' 153K, 'STARTER LAGI atau KELUAR & LARI?' 53K, French 'AouB?'); Hindi/Malayalam animated ghost stories 0.5-1M",
-    "source": "YouTube search, Shorts since 13 Dec",
-    "region": "ID, IN, DE, BR, FR",
-    "channel": "nobody-leaves",
-    "idea": "hwriter THEMES + family double / car on empty road / brother's room; A-or-B choice ending in 2 of 4 stories",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-21",
-    "trend": "'How Many Countries Fit in/Inside X? (True Size)' Map Contest: Pacific 3.37M, South America 1.37M, Atlantic 1.10M, Soviet Union 803K, Brazil inside Africa 586K, 'Can Russia Hold the USA and Brazil?' 552K; Geo Space 'Brazil Is So Huge That 15 Countries Can Fit Inside It' 2.09M, 'Canada Can Fit 6 European Countries' 757K, 'Afghanistan vs Mexico: Who Is Bigger?' 441K",
-    "source": "YouTube search, Shorts since 14 Dec, by views",
-    "region": "global/US",
-    "channel": "empire-maps",
-    "idea": "TRUE SIZE question titles; 008 'Is Congo Bigger Than Greenland?' queued. Next idea: a 'fits inside' item (country onto @africa group) once checked",
-    "status": "done (008)"
-  },
-  {
-    "date": "2026-12-21",
-    "trend": "history map Shorts: 'Countries that Once Controlled Turkey' 996K, Mongols in 90 s (RU) 733K, 'Napoleon Deleted 300 German States' 626K, Dutch Empire 487K, Maratha vs Mughal 448K",
-    "source": "YouTube search, Shorts since 14 Dec",
-    "region": "global, IN, RU",
-    "channel": "empire-maps",
-    "idea": "comedy 005 Hannibal over the Alps (Rome vs Carthage, famous + elephants); 'who controlled X' needs a new engine, not now",
-    "status": "done (005)"
-  },
-  {
-    "date": "2026-12-21",
-    "trend": "POV horror: Indonesian 'POV: invited to play gamelan at a ghost pavilion at midnight' 1.2M, 'the guests are all here... the singer turned to me' 472K; Malayalam 'don't stop on this ghat road at night' 996K, 'don't answer even if Mom calls' 763K; Telugu '13th floor' 640K; Hindi 'witch under the bed' 684K; 'POV: when the music stops, don't move' 75K; phone-camera-only ghost 37K; family double still strong (DE 59K, BR 59K)",
-    "source": "YouTube search, Shorts since 14 Dec",
-    "region": "ID, IN, DE, BR, US",
-    "channel": "nobody-leaves",
-    "idea": "hwriter: 5 new themes (midnight party guests not alive, missing elevator floor, phone camera shows someone behind Mom, store music stops, whisper under the bed) + HOT list 2 of 4",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-21",
-    "trend": "Google Trends / news: year-end 'Year in Search' lists (World Cup 2026 top in US); no new country-in-the-news story that a map Short can use honestly",
-    "source": "web search",
-    "region": "US, global",
-    "channel": "empire-maps",
-    "idea": "none today",
-    "status": "skip"
-  },
-  {
-    "date": "2026-12-22",
-    "trend": "'How Many Countries Fit in/Inside X? (True Size)' Shorts: Pacific 3.41M, Atlantic 1.18M, Titan 554K, Asia 393K, Algeria 307K; 'Canada Can Fit 6 European Countries' 761K; '5 Countries That Can Fit Inside the USA' 511K",
-    "source": "YouTube search, Shorts since 15 Dec, by views",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "TRUE SIZE with country groups: India vs 6 European countries combined (eu1)",
-    "status": "queued as next TRUE SIZE (23 Dec, 7 PM MY)"
-  },
-  {
-    "date": "2026-12-22",
-    "trend": "Indian history map Shorts: 'What If Shivaji Maharaj Returned...' 1.35M, 'Maratha vs Mughal Empire' 623K, '5 Greatest Indian Warrior Kings' 1.10M; 'Top 4 Biggest Empires in Real History' 562K; Dutch Empire countryball 508K",
-    "source": "YouTube search",
-    "region": "India, global",
-    "channel": "empire-maps",
-    "idea": "Maratha vs Mughal peak-borders versus (needs both polities checked in historical-basemaps first)",
-    "status": "idea, check data next run"
-  },
-  {
-    "date": "2026-12-22",
-    "trend": "Viral geography: 'If your flag has GREEN it disappears' 1.58M, 'What If Brazil Moved to India?' 1.16M, 'Chile reached Russia...' 964K",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "moving-a-country already = TRUE SIZE engine; Chile/Brazil moves can go into later group specs",
-    "status": "idea"
-  },
-  {
-    "date": "2026-12-22",
-    "trend": "Horror POV: 'Your Mom Only Moves When You Blink' 5K, Hindi '2 AM Mummy at door and on phone' 3.3K/1 day, 'same man in every photo' 3.9K, 'entire classroom freezes except you' 32K, '6 Rules to Survive Krampus' 37K (Christmas)",
-    "source": "YouTube search",
-    "region": "US, India",
-    "channel": "nobody-leaves",
-    "idea": "4 themes + Christmas story 23-26 Dec in hwriter.py",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-22",
-    "trend": "Google Trends / news: year-end 'Year in Search 2026' lists (World Cup, GTA VI, Dolly Parton, Bad Bunny); no country-in-the-news story a map Short can use honestly",
-    "source": "web search",
-    "region": "US, UK, global",
-    "channel": "both",
-    "idea": "none",
-    "status": "skip"
-  },
-  {
-    "date": "2026-12-23",
-    "trend": "'How Many Countries Fit Inside X? (True Size)' dominates geography Shorts since 16 Dec: Atlantic 1.24M, 'How many countries fit in China?' 992K, Soviet Union 860K, 'Canada Can Fit 6 European Countries Inside It!' 766K, Antarctica 575K, Russia 507K, 'Can Africa Hold China, the USA and Canada?' 498K",
-    "source": "YouTube search (Shorts since 16 Dec, by views)",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "TRUE SIZE Part 6 'Russia Is 7 Times Bigger Than These 6 European Countries!' (same 6-country group onto Australia, Brazil, Canada, Russia)",
-    "status": "queued 004zz (makes 24 Dec 04:50 UTC)"
-  },
-  {
-    "date": "2026-12-23",
-    "trend": "'COUNTRIES REAL SIZE MAP' countryballs 2.70M / 1.07M",
-    "source": "YouTube search",
-    "region": "TR/global",
-    "channel": "empire-maps",
-    "idea": "confirms true-size demand; countryballs characters not used (other creators' style)",
-    "status": "note"
-  },
-  {
-    "date": "2026-12-23",
-    "trend": "Christmas horror Shorts: 'Don't get on Santa's nice list' 40K, Krampus survival rules 40K, 'Never show up early to church at Christmas' 30K, 'If your Christmas tree ever moves... don't open the last present' 26K, 'Mom is inside the snowman' 20K (in 1 day)",
-    "source": "YouTube search (Shorts since 16 Dec)",
-    "region": "US/global",
-    "channel": "nobody-leaves",
-    "idea": "4 original Christmas themes in hwriter XMAS; 24-25 Dec 2 of 4 stories Christmas",
-    "status": "done"
-  },
-  {
-    "date": "2026-12-23",
-    "trend": "POV family-double still running: Indonesian 'POV ... pendopo hantu jam 12 malam' 1.29M, 'Your Mom Only Moves When You Blink' 5.3K, Hindi 'Raat 2 baje darwaze pe Mummy... aur phone pe bhi' 5.5K",
-    "source": "YouTube search",
-    "region": "ID/IN/US",
-    "channel": "nobody-leaves",
-    "idea": "keep HOT Mom-double themes (already in)",
-    "status": "keep"
-  },
-  {
-    "date": "2026-12-23",
-    "trend": "Google Trends / news: year-end lists and Christmas; no country-in-the-news story usable honestly for a map Short",
-    "source": "web search",
-    "region": "US, UK, IN, PK, ID, BR, PH, TR",
-    "channel": "both",
-    "idea": "none",
-    "status": "skip"
-  },
-  {
-    "date": "2026-12-24",
-    "trend": "Google Trends daily RSS (US, UK, IN, PK, ID, BR, PH, TR): Christmas Eve, weather, sports, lotteries, phones (santa tracker PH, frases de feliz natal BR, soğuk TR); no country-in-the-news story usable honestly for a map Short",
-    "source": "trends.google.com/trending/rss",
-    "region": "US, UK, IN, PK, ID, BR, PH, TR",
-    "channel": "both",
-    "idea": "none",
-    "status": "skip"
-  },
-  {
-    "date": "2026-12-24",
-    "trend": "Map Shorts since 17 Dec by views: 'Berapa Negara Asia Tenggara Muat di India?' (Indonesian) 4.72M, 'How many countries fit on the Moon?' 2.11M, 'How Many Countries Fit in the Atlantic? (True Size)' 1.31M, 'What If Brazil Moved to India?' 1.17M, 'How many COUNTRIES fit in CHINA?' 1.12M, '...Inside the Soviet Union? (True Size)' 903K",
-    "source": "YouTube search (empire-maps account, order=viewCount, short)",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "TRUE SIZE: Indonesian audience is the biggest single map-Shorts audience this week -> Indonesia vs Mongolia spec moved to the front (Part 7, 25 Dec)",
-    "status": "used"
-  },
-  {
-    "date": "2026-12-24",
-    "trend": "History map Shorts since 17 Dec: 'They Erased Poland From the Map' (countryballs) 4.12M, '5 Greatest Indian Warrior Kings Battle Royale' 1.54M, 'Maratha Empire vs Mughal Empire: Kaun Jeeta?' 902K, Indonesian 'Gimana Kalau Kekaisaran Kembali dalam SEHARI?' 694K, 'What If Every Empire Came Back for One Day?' 239K, 'Greece vs Egypt... Empires Then vs Now' 173K",
-    "source": "YouTube search",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "comedy 006: Napoleon's return from Elba 1815 (the Napoleon comedy is our best comedy, 793); 'every empire back for one day' = possible future format (needs code); Maratha/Mughal skipped (communal sensitivity)",
-    "status": "used (006) / backlog"
-  },
-  {
-    "date": "2026-12-24",
-    "trend": "Animated horror Shorts since 17 Dec by views: Indonesian 'POV: Kamu Diajak Nabuh di Pendopo Hantu Jam 12 Malam', Hindi bhoot rickshaw, 'Never Look Under His Bed...', 'POV: When the music stops, don't move', 'FLIGHT 66 Part 2', 'If Your Bed Ever Follows You To The Bathroom... GO BACK TO SLEEP', 'Never Let Your Daughter Inside...'; Christmas: 'Christmas ki raat... darwaza mat kholna', 'Follow the rules (Santa)', 'Never Let Him Read Your Name (Krampus)'",
-    "source": "YouTube search (order=viewCount; view counts not read, YouTube quota ran out)",
-    "region": "global",
-    "channel": "nobody-leaves",
-    "idea": "rule-warning titles ('Never...' / 'If your X ever... DON'T...') for 2 of 4 stories (A/B vs POV titles) + 3 original rule themes in HOT",
-    "status": "used"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "'How Many Countries Cover the Whole Moon?' 3.2M, 'How many countries fit on the Moon?' 2.2M / 1.8M",
-    "source": "YouTube search, Shorts since 19 Dec, by views",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "true-size space comparison; not mappable with collage/engraving, keep for TRUE SIZE",
-    "status": "noted"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "'They Tried to Erase Three Countries...' (Baltic) 4.0M, 'They Erased Poland From the Map' 4.2M",
-    "source": "YouTube search, by views",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "engraving 007 Baltic states 1940-1991",
-    "status": "used"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "'Berapa Negara Asia Tenggara Muat di India?' 5.1M; 'Negara dengan bentuk paling aneh' 827K",
-    "source": "YouTube search, by views",
-    "region": "Indonesia",
-    "channel": "empire-maps",
-    "idea": "weird country shapes / border oddities -> collage 006 Pheasant Island",
-    "status": "used"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "'Which Countries Celebrate Christmas?' 1.8M, 'Countries Where Christmas Is BANNED' 969K; New Year next",
-    "source": "YouTube search, by views",
-    "region": "global",
-    "channel": "empire-maps",
-    "idea": "date-line story Samoa skipped 30 Dec 2011 -> collage 005, public 30 Dec",
-    "status": "used"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "Google Trends US past 24 h: NFL/NBA games, restaurants open on Christmas, Hank Williams Jr; nothing mappable",
-    "source": "trends.google.com realtime US",
-    "region": "US",
-    "channel": "both",
-    "idea": "none",
-    "status": "noted"
-  },
-  {
-    "date": "2026-12-26",
-    "trend": "Horror Shorts: 'December 32 secret' 1.06M, 'Dad Told Us Never to Let Him In After Ten Nights' 1.6M, 'Never take this slide' 1.38M, 'Never open the door on Christmas night' 966K",
-    "source": "YouTube search, by views",
-    "region": "global",
-    "channel": "nobody-leaves",
-    "idea": "NEWYEAR themes in hwriter.py (Dec 32, countdown that does not stop, message dated tomorrow)",
-    "status": "used"
-  }
+ {
+  "date": "2026-12-17",
+  "trend": "'Empires Then vs Now' map Shorts (VIPORK 'Then vs Now: The Fall of Great Empires' 700K, Then & Now Maps 198K and 185K in <7 days)",
+  "source": "YouTube search (type short, since 10 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "Biggest-empire title 'Countries and Their Biggest Empire: Then vs Now (Part N)' + new set big_9",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "'I Blindly Ranked Countries and their Biggest Empires' 207K",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "confirms the biggest-empire series; big_9 added (Belgium, Tajikistan, Turkmenistan, Bangladesh)",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "'Countries That Once Controlled Turkey/Poland/India' (Slaymin 751K, 605K, 178K)",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "new format: one country, then each empire that ruled it (needs a new render mode + checks per empire)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "True-size maps: 'How Many Countries Fit in the Pacific?' 2.7M, Atlantic 2.0M, 'Brazil so huge 15 countries fit' 1.8M, 'Delete empty land' 3.2M",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "'How many countries fit inside the Mongol/Roman Empire?' (areas from historical-basemaps, honest)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "Abbasid Caliphate map Short 400K (Geoevum)",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "Iraq->Abbasid already in big_8 (public 17 Dec 17:45 UTC)",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "POV horror 'X... but Y (Part 1)' titles: 'POV: Schwimmunterricht... Bademeister ist ein Zombie (Teil 1)' 290K; Hindi 'LOCKDOWN 2 Part 9' 53K; 'HOME LOCKDOWN Part 1' 45K",
+  "source": "YouTube search (horror animation POV story part, shorts, since 10 Dec)",
+  "region": "DE, IN, ID",
+  "channel": "nobody-leaves",
+  "idea": "'POV: ...' + emoji titles for parts 7-9",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "'Rules for the Babysitter' (Last Rule) 13K; voice-copying monsters ('Don't Answer It... It's Copying Our Voices' Part 1)",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "nobody-leaves",
+  "idea": "next series idea: rules-based babysitting / sleepover where something copies voices (fits the voice-copying hook that already works)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "Google Year in Search 2026: FIFA World Cup #1 (US) and #4 (India); Iran #8 (US); GTA VI top game",
+  "source": "https://searchengineland.com/google-top-trending-searches-2026-503854 ; https://gadgets.beebom.com/news/india-year-in-search-2026",
+  "region": "US, IN",
+  "channel": "empire-maps",
+  "idea": "no honest map fit today (World Cup is over; Iran = current conflict, not used as bait)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "US Google Trends 16 Dec: Spurs vs Cavaliers, PSG vs Mamelodi Sundowns, GTA 6 March 2027, Dune 3, India vs Sri Lanka",
+  "source": "https://newstodayworld.org/breaking-news/2026/12/16/trending-topics-last-24-hours-google-december-16-2026/",
+  "region": "US",
+  "channel": "none",
+  "idea": "sports/entertainment, no honest map or horror fit",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-17",
+  "trend": "TikTok/IG 13-14 Dec: Lord of the Rings 'Hunt for Gollum' trailer, Avengers: Doomsday hype, HBO Harry Potter premiere, IShowSpeed Asia tour, Up-house balloon flight",
+  "source": "https://virlo.ai/trending/2026-12-14 ; https://virlo.ai/trending/2026-12-13",
+  "region": "global",
+  "channel": "none",
+  "idea": "no honest fit (copyrighted franchises); watch for a horror-adjacent trend",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Map Shorts 'Countries That Once Controlled France/Turkey/Poland 🗿' (Slaymin) 977k / 807k / 678k in <7 days",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "new format 'Countries that once controlled X' (needs new code + per-year checks) -> asked owner first",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Napoleon map Shorts: 'Napoleon Deleted 300 German States' 521k; 'THEY ERASED POLAND' 2.8M",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "comedy 002 Napoleon vs Russia 1812 moved to FRONT of the comedy queue (Sat 19 Dec); fits December/winter",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "'Then vs Now: The Fall of Great Empires' 777k; 'Countries Then and Now' 680k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='history map'",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "already in big_10-13 'Past vs Present' titles (queued today)",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "History comedy/countryballs Shorts: 'What if India becomes a Powerful EMPIRE?' 769k, 'Countries That Lost Their Empires Part 2' 146k, 'Mongol Empire vs China and India' meme 25k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='empire history comedy'",
+  "region": "IN/global",
+  "channel": "empire-maps",
+  "idea": "comedy 004 Mongols vs Japan; keep 'Part N' series wording",
+  "used": "yes"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "POV horror parts: 'POV: Ibu harus milih anaknya yang asli' 349k, 'HOME LOCKDOWN - Part 1 | Aap Kya Karoge?' 46k, '¿Qué Harías? (Parte 1)' 59k, 'AouB?' 16k",
+  "source": "YouTube search (type short, since 11 Dec, by views, via Composio) q='pov horror part 1'",
+  "region": "ID/IN/ES/FR",
+  "channel": "nobody-leaves",
+  "idea": "'what would you do?' question in titles/last line = next title test after the POV test (parts 7-9) is judged",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Christmas horror: CaseOh 'Best Christmas Horror Game' 693k (US trending); Blumhouse 'PLAY HOUSE' trailer 4.3M",
+  "source": "YouTube mostPopular US/GB 18 Dec (Composio)",
+  "region": "US/GB",
+  "channel": "nobody-leaves",
+  "idea": "holiday-night horror for the next series after Room 214 (no copyrighted characters)",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "YouTube trending IN/PK: SRK 'KING' trailer 100M, 'Love & War' trailer 129M, GTA 6 gameplay, Bhangarh Fort at night 5.2M",
+  "source": "YouTube mostPopular IN/PK 18 Dec (Composio)",
+  "region": "IN/PK",
+  "channel": "none",
+  "idea": "Bollywood/gaming, no honest map fit; Bhangarh (haunted fort) noted as horror mood only",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "Google Year in Search 2026 India: gold rate, IPL, Gemini/Claude",
+  "source": "https://gadgets.beebom.com/news/india-year-in-search-2026",
+  "region": "IN",
+  "channel": "none",
+  "idea": "no map/horror fit",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-18",
+  "trend": "ID trending: Roblox/Minecraft horror (Siren Head anomaly 269k, 'Hantu Smiley' 151k)",
+  "source": "YouTube mostPopular ID 18 Dec (Composio)",
+  "region": "ID",
+  "channel": "nobody-leaves",
+  "idea": "'smiling thing at the door' style concept for a later series; not now",
+  "used": "no"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "'How Many Countries Fit in X? (True Size)' question titles: Pacific 2.97M, Atlantic 2.07M, Texas 1.76M, South America 1.31M, 'Can Africa Hold Russia and Canada?' 939K (Map Contest, last 7 days)",
+  "source": "YouTube search (since 12 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "question titles on TRUE SIZE 002/003; later specs: 'How many countries fit in X' if the engine can drop several countries",
+  "status": "done (titles)"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Countries named in empire titles: 'Portugal vs Brazil, Belgium vs DR Congo & Italy vs Libya' 110K, 'Empires Then vs Now' 221K, 'How Big Was Your Country at Its Peak?' 122K, 'I Blindly Ranked Countries and their Biggest Empires' 226K",
+  "source": "YouTube search (since 12 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "Biggest titles name the 4 countries",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Famous versus still works on our channel: Germany vs French Empire 392 in 12 h",
+  "source": "own stats",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "vs_austria_germany added (only pair that passes the data check)",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Animated horror: 'Hat Man, the Mimic & Baba Yaga vs the Sandman' 491K; Malayalam 'Don't answer even if Mom calls' 608K; Hindi bhoot cartoons 600-735K",
+  "source": "YouTube search 'scary story animation #shorts' (since 12 Dec, by views)",
+  "region": "IN/global",
+  "channel": "nobody-leaves",
+  "idea": "THEMES: sleep-paralysis hat man, Mom-voice mimic, winter storm, Christmas Eve",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "trend": "Google Trends: football dominates (BR: Bayern-Werder, Lecce-Inter; Year in Search 2026: World Cup); no map/history topic usable honestly; US/UK/IN/PK/ID/PH/TR pages not reachable this run",
+  "source": "Google Trends BR daily, Year in Search news",
+  "region": "multi",
+  "channel": "both",
+  "idea": "none (sports/politics/people = no honest map or horror angle)",
+  "status": "skipped"
+ },
+ {
+  "date": "2026-12-20",
+  "trend": "Google Trends daily (US, GB, IN, PK, ID, BR, PH, TR): sports (cricket India, BBL, Liga 1, Fenerbahce), celebrities, 'israel iran war' (US), 'starship', 'tokyo snow', 'hainan'",
+  "source": "trends.google.com RSS 11:20 UTC",
+  "region": "multi",
+  "channel": "both",
+  "idea": "none usable honestly (war = never bait; sports/people have no map angle)",
+  "status": "skipped"
+ },
+ {
+  "date": "2026-12-20",
+  "trend": "True Size question titles keep going viral: Map Contest 'How Many Countries Fit in the Pacific?' 3.1M, '...Inside Texas?' 2.0M, '...South America?' 1.3M, 'Can Africa Hold Russia, China and India?' 549K, 'Is Australia Bigger Than the Mainland USA?' 446K, 'How Many Times Does Brazil Fit Inside Africa?' 487K (last 7 days)",
+  "source": "YouTube search, Shorts since 13 Dec, by views",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE 004-007 with question titles (Brazil vs mainland USA, Turkey vs Germany, Indonesia vs Mongolia, Saudi Arabia vs Greenland) - big audience countries",
+  "status": "queued"
+ },
+ {
+  "date": "2026-12-20",
+  "trend": "Countryballs empire Shorts 7-11M ('THEY CALLED GERMANY WEAK', 'They Forgot About the British Empire'); 'Empires Then vs Now' 137K; 'How Big Was Your Country at Its Peak?' 143K; 'Napoleon Deleted 300 German States' 592K",
+  "source": "YouTube search, Shorts since 13 Dec",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "Then vs Now sets big_14-16 (named countries in title); countryballs = no engine for it, noted only",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-20",
+  "trend": "POV horror: family-member double ('Mama kocht in der Kueche... aber Mama klopft am Fenster' 59K, 'Segurei a mao da minha mae no escuro... e NAO ERA ELA' 50K, 'Tiara yang Kugandeng... Bukan Tiara?!' 45K); choice-ending POV (Indonesian 'TOMBOL STOP atau TARIK ADIK?' 153K, 'STARTER LAGI atau KELUAR & LARI?' 53K, French 'AouB?'); Hindi/Malayalam animated ghost stories 0.5-1M",
+  "source": "YouTube search, Shorts since 13 Dec",
+  "region": "ID, IN, DE, BR, FR",
+  "channel": "nobody-leaves",
+  "idea": "hwriter THEMES + family double / car on empty road / brother's room; A-or-B choice ending in 2 of 4 stories",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-21",
+  "trend": "'How Many Countries Fit in/Inside X? (True Size)' Map Contest: Pacific 3.37M, South America 1.37M, Atlantic 1.10M, Soviet Union 803K, Brazil inside Africa 586K, 'Can Russia Hold the USA and Brazil?' 552K; Geo Space 'Brazil Is So Huge That 15 Countries Can Fit Inside It' 2.09M, 'Canada Can Fit 6 European Countries' 757K, 'Afghanistan vs Mexico: Who Is Bigger?' 441K",
+  "source": "YouTube search, Shorts since 14 Dec, by views",
+  "region": "global/US",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE question titles; 008 'Is Congo Bigger Than Greenland?' queued. Next idea: a 'fits inside' item (country onto @africa group) once checked",
+  "status": "done (008)"
+ },
+ {
+  "date": "2026-12-21",
+  "trend": "history map Shorts: 'Countries that Once Controlled Turkey' 996K, Mongols in 90 s (RU) 733K, 'Napoleon Deleted 300 German States' 626K, Dutch Empire 487K, Maratha vs Mughal 448K",
+  "source": "YouTube search, Shorts since 14 Dec",
+  "region": "global, IN, RU",
+  "channel": "empire-maps",
+  "idea": "comedy 005 Hannibal over the Alps (Rome vs Carthage, famous + elephants); 'who controlled X' needs a new engine, not now",
+  "status": "done (005)"
+ },
+ {
+  "date": "2026-12-21",
+  "trend": "POV horror: Indonesian 'POV: invited to play gamelan at a ghost pavilion at midnight' 1.2M, 'the guests are all here... the singer turned to me' 472K; Malayalam 'don't stop on this ghat road at night' 996K, 'don't answer even if Mom calls' 763K; Telugu '13th floor' 640K; Hindi 'witch under the bed' 684K; 'POV: when the music stops, don't move' 75K; phone-camera-only ghost 37K; family double still strong (DE 59K, BR 59K)",
+  "source": "YouTube search, Shorts since 14 Dec",
+  "region": "ID, IN, DE, BR, US",
+  "channel": "nobody-leaves",
+  "idea": "hwriter: 5 new themes (midnight party guests not alive, missing elevator floor, phone camera shows someone behind Mom, store music stops, whisper under the bed) + HOT list 2 of 4",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-21",
+  "trend": "Google Trends / news: year-end 'Year in Search' lists (World Cup 2026 top in US); no new country-in-the-news story that a map Short can use honestly",
+  "source": "web search",
+  "region": "US, global",
+  "channel": "empire-maps",
+  "idea": "none today",
+  "status": "skip"
+ },
+ {
+  "date": "2026-12-22",
+  "trend": "'How Many Countries Fit in/Inside X? (True Size)' Shorts: Pacific 3.41M, Atlantic 1.18M, Titan 554K, Asia 393K, Algeria 307K; 'Canada Can Fit 6 European Countries' 761K; '5 Countries That Can Fit Inside the USA' 511K",
+  "source": "YouTube search, Shorts since 15 Dec, by views",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE with country groups: India vs 6 European countries combined (eu1)",
+  "status": "queued as next TRUE SIZE (23 Dec, 7 PM MY)"
+ },
+ {
+  "date": "2026-12-22",
+  "trend": "Indian history map Shorts: 'What If Shivaji Maharaj Returned...' 1.35M, 'Maratha vs Mughal Empire' 623K, '5 Greatest Indian Warrior Kings' 1.10M; 'Top 4 Biggest Empires in Real History' 562K; Dutch Empire countryball 508K",
+  "source": "YouTube search",
+  "region": "India, global",
+  "channel": "empire-maps",
+  "idea": "Maratha vs Mughal peak-borders versus (needs both polities checked in historical-basemaps first)",
+  "status": "idea, check data next run"
+ },
+ {
+  "date": "2026-12-22",
+  "trend": "Viral geography: 'If your flag has GREEN it disappears' 1.58M, 'What If Brazil Moved to India?' 1.16M, 'Chile reached Russia...' 964K",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "moving-a-country already = TRUE SIZE engine; Chile/Brazil moves can go into later group specs",
+  "status": "idea"
+ },
+ {
+  "date": "2026-12-22",
+  "trend": "Horror POV: 'Your Mom Only Moves When You Blink' 5K, Hindi '2 AM Mummy at door and on phone' 3.3K/1 day, 'same man in every photo' 3.9K, 'entire classroom freezes except you' 32K, '6 Rules to Survive Krampus' 37K (Christmas)",
+  "source": "YouTube search",
+  "region": "US, India",
+  "channel": "nobody-leaves",
+  "idea": "4 themes + Christmas story 23-26 Dec in hwriter.py",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-22",
+  "trend": "Google Trends / news: year-end 'Year in Search 2026' lists (World Cup, GTA VI, Dolly Parton, Bad Bunny); no country-in-the-news story a map Short can use honestly",
+  "source": "web search",
+  "region": "US, UK, global",
+  "channel": "both",
+  "idea": "none",
+  "status": "skip"
+ },
+ {
+  "date": "2026-12-23",
+  "trend": "'How Many Countries Fit Inside X? (True Size)' dominates geography Shorts since 16 Dec: Atlantic 1.24M, 'How many countries fit in China?' 992K, Soviet Union 860K, 'Canada Can Fit 6 European Countries Inside It!' 766K, Antarctica 575K, Russia 507K, 'Can Africa Hold China, the USA and Canada?' 498K",
+  "source": "YouTube search (Shorts since 16 Dec, by views)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE Part 6 'Russia Is 7 Times Bigger Than These 6 European Countries!' (same 6-country group onto Australia, Brazil, Canada, Russia)",
+  "status": "queued 004zz (makes 24 Dec 04:50 UTC)"
+ },
+ {
+  "date": "2026-12-23",
+  "trend": "'COUNTRIES REAL SIZE MAP' countryballs 2.70M / 1.07M",
+  "source": "YouTube search",
+  "region": "TR/global",
+  "channel": "empire-maps",
+  "idea": "confirms true-size demand; countryballs characters not used (other creators' style)",
+  "status": "note"
+ },
+ {
+  "date": "2026-12-23",
+  "trend": "Christmas horror Shorts: 'Don't get on Santa's nice list' 40K, Krampus survival rules 40K, 'Never show up early to church at Christmas' 30K, 'If your Christmas tree ever moves... don't open the last present' 26K, 'Mom is inside the snowman' 20K (in 1 day)",
+  "source": "YouTube search (Shorts since 16 Dec)",
+  "region": "US/global",
+  "channel": "nobody-leaves",
+  "idea": "4 original Christmas themes in hwriter XMAS; 24-25 Dec 2 of 4 stories Christmas",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-23",
+  "trend": "POV family-double still running: Indonesian 'POV ... pendopo hantu jam 12 malam' 1.29M, 'Your Mom Only Moves When You Blink' 5.3K, Hindi 'Raat 2 baje darwaze pe Mummy... aur phone pe bhi' 5.5K",
+  "source": "YouTube search",
+  "region": "ID/IN/US",
+  "channel": "nobody-leaves",
+  "idea": "keep HOT Mom-double themes (already in)",
+  "status": "keep"
+ },
+ {
+  "date": "2026-12-23",
+  "trend": "Google Trends / news: year-end lists and Christmas; no country-in-the-news story usable honestly for a map Short",
+  "source": "web search",
+  "region": "US, UK, IN, PK, ID, BR, PH, TR",
+  "channel": "both",
+  "idea": "none",
+  "status": "skip"
+ },
+ {
+  "date": "2026-12-24",
+  "trend": "Google Trends daily RSS (US, UK, IN, PK, ID, BR, PH, TR): Christmas Eve, weather, sports, lotteries, phones (santa tracker PH, frases de feliz natal BR, soğuk TR); no country-in-the-news story usable honestly for a map Short",
+  "source": "trends.google.com/trending/rss",
+  "region": "US, UK, IN, PK, ID, BR, PH, TR",
+  "channel": "both",
+  "idea": "none",
+  "status": "skip"
+ },
+ {
+  "date": "2026-12-24",
+  "trend": "Map Shorts since 17 Dec by views: 'Berapa Negara Asia Tenggara Muat di India?' (Indonesian) 4.72M, 'How many countries fit on the Moon?' 2.11M, 'How Many Countries Fit in the Atlantic? (True Size)' 1.31M, 'What If Brazil Moved to India?' 1.17M, 'How many COUNTRIES fit in CHINA?' 1.12M, '...Inside the Soviet Union? (True Size)' 903K",
+  "source": "YouTube search (empire-maps account, order=viewCount, short)",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE: Indonesian audience is the biggest single map-Shorts audience this week -> Indonesia vs Mongolia spec moved to the front (Part 7, 25 Dec)",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-24",
+  "trend": "History map Shorts since 17 Dec: 'They Erased Poland From the Map' (countryballs) 4.12M, '5 Greatest Indian Warrior Kings Battle Royale' 1.54M, 'Maratha Empire vs Mughal Empire: Kaun Jeeta?' 902K, Indonesian 'Gimana Kalau Kekaisaran Kembali dalam SEHARI?' 694K, 'What If Every Empire Came Back for One Day?' 239K, 'Greece vs Egypt... Empires Then vs Now' 173K",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "comedy 006: Napoleon's return from Elba 1815 (the Napoleon comedy is our best comedy, 793); 'every empire back for one day' = possible future format (needs code); Maratha/Mughal skipped (communal sensitivity)",
+  "status": "used (006) / backlog"
+ },
+ {
+  "date": "2026-12-24",
+  "trend": "Animated horror Shorts since 17 Dec by views: Indonesian 'POV: Kamu Diajak Nabuh di Pendopo Hantu Jam 12 Malam', Hindi bhoot rickshaw, 'Never Look Under His Bed...', 'POV: When the music stops, don't move', 'FLIGHT 66 Part 2', 'If Your Bed Ever Follows You To The Bathroom... GO BACK TO SLEEP', 'Never Let Your Daughter Inside...'; Christmas: 'Christmas ki raat... darwaza mat kholna', 'Follow the rules (Santa)', 'Never Let Him Read Your Name (Krampus)'",
+  "source": "YouTube search (order=viewCount; view counts not read, YouTube quota ran out)",
+  "region": "global",
+  "channel": "nobody-leaves",
+  "idea": "rule-warning titles ('Never...' / 'If your X ever... DON'T...') for 2 of 4 stories (A/B vs POV titles) + 3 original rule themes in HOT",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "'How Many Countries Cover the Whole Moon?' 3.2M, 'How many countries fit on the Moon?' 2.2M / 1.8M",
+  "source": "YouTube search, Shorts since 19 Dec, by views",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "true-size space comparison; not mappable with collage/engraving, keep for TRUE SIZE",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "'They Tried to Erase Three Countries...' (Baltic) 4.0M, 'They Erased Poland From the Map' 4.2M",
+  "source": "YouTube search, by views",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "engraving 007 Baltic states 1940-1991",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "'Berapa Negara Asia Tenggara Muat di India?' 5.1M; 'Negara dengan bentuk paling aneh' 827K",
+  "source": "YouTube search, by views",
+  "region": "Indonesia",
+  "channel": "empire-maps",
+  "idea": "weird country shapes / border oddities -> collage 006 Pheasant Island",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "'Which Countries Celebrate Christmas?' 1.8M, 'Countries Where Christmas Is BANNED' 969K; New Year next",
+  "source": "YouTube search, by views",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "date-line story Samoa skipped 30 Dec 2011 -> collage 005, public 30 Dec",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "Google Trends US past 24 h: NFL/NBA games, restaurants open on Christmas, Hank Williams Jr; nothing mappable",
+  "source": "trends.google.com realtime US",
+  "region": "US",
+  "channel": "both",
+  "idea": "none",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-26",
+  "trend": "Horror Shorts: 'December 32 secret' 1.06M, 'Dad Told Us Never to Let Him In After Ten Nights' 1.6M, 'Never take this slide' 1.38M, 'Never open the door on Christmas night' 966K",
+  "source": "YouTube search, by views",
+  "region": "global",
+  "channel": "nobody-leaves",
+  "idea": "NEWYEAR themes in hwriter.py (Dec 32, countdown that does not stop, message dated tomorrow)",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "'How the Netherlands Accidentally Became Indonesia' 2.5M (Madeography, 20 Dec)",
+  "source": "YouTube search, Shorts since 20 Dec, by views",
+  "region": "global/Indonesia",
+  "channel": "empire-maps",
+  "idea": "engraving 003b Indonesia: Dutch East Indies 1619 -> 27 Dec 1949",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "'They Tried to Erase Three Countries' (Baltic) 4.1M; 'Countries that expanded over time' 1.0M; 'Territorial evolution' 946K",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "engraving 007 Baltic already queued; territorial change stories keep working",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "Size questions: 'How many countries to wrap Saturn' 4.4M, 'fit on the Moon' 2.2M + 1.9M, 'fit on the Sun' 1.7M, 'fit in India' 1.7M",
+  "source": "YouTube search",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE-style question is still the biggest repeat pattern; ask owner before giving it a slot again",
+  "status": "idea"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "'Which Countries Celebrate Christmas?' 2.6M (GeoGlobeTales), 'What did India's map look like in 1947' 888K, 'Made in the Philippines' 971K",
+  "source": "YouTube search",
+  "region": "global/India/Philippines",
+  "channel": "empire-maps",
+  "idea": "world question odd facts -> collage world 006 two capitals; brands-by-country (Spain 54.6% stayed) for a later world collage",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "Google Trends US 26 Dec: sport, Boxing Day, Cuba (politics: skipped), Maldives; Philippines 27 Dec: Japan snow, Singapore, PBA",
+  "source": "newstodayworld (Google Trends US list), bynai PH trending",
+  "region": "US/PH",
+  "channel": "both",
+  "idea": "no honest map story in the daily lists today except Maldives (already in no-rivers)",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-27",
+  "trend": "Horror: 'TOWN RULES: Dont get in the CAR... Part 1' 915K, 'Break a Rule, You Die: Anti-Santa' 233K, 'In this town, every child is taught one rule' 118K, 'Rule #21: Mom has 5 fingers' 100K, 'Dad said nine-forty' 251K",
+  "source": "YouTube search, Shorts since 20 Dec",
+  "region": "global",
+  "channel": "nobody-leaves",
+  "idea": "4 original town-rule / fake-rule themes in hwriter HOT",
+  "status": "used"
+ }
 ]
