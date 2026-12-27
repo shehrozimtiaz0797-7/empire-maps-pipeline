@@ -1,1 +1,17 @@
-{"stop": false, "slots": []}
+{
+ "stop": false,
+ "slots": [
+  {
+   "start": "2026-12-27T18:30:00Z",
+   "minutes": 710,
+   "key": "a",
+   "video": "AGBKWJIEC2E"
+  },
+  {
+   "start": "2026-12-28T06:30:00Z",
+   "minutes": 710,
+   "key": "b",
+   "video": "6H0qpQug3vc"
+  }
+ ]
+}
