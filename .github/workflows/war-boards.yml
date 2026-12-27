@@ -1,0 +1,64 @@
+name: Empire War boards (live)
+# 28 Dec 2026: the board between two wars (who won, viewers who typed an empire in the chat) is made on the live server, so the wars need the same picture
+# settings as the server's ffmpeg (Ubuntu 24.04). This copies the wars of release live-v3 into those settings -> release live-v4, and makes card.zip
+# (background, shields, fonts, sounds, who wins which war). Run it again after new wars were made with war-clips.yml.
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: war-boards}
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: {wars: "${{ steps.l.outputs.wars }}", all: "${{ steps.l.outputs.all }}"}
+    steps:
+      - id: l
+        env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          gh release view live-v4 >/dev/null 2>&1 || gh release create live-v4 --latest=false --title "Empire War live files" --notes "Wars in the server's picture settings and card.zip. Made by war-boards.yml."
+          gh release view live-v3 --json assets -q '.assets[].name' | grep '^war-.*ts$' | sort > a; gh release view live-v4 --json assets -q '.assets[].name' | grep '^war-.*ts$' | sort > b || true
+          echo "all=$(sed 's/war-0*//;s/.ts//' a | paste -sd,)" >> "$GITHUB_OUTPUT"
+          echo "wars=$(comm -23 a b | paste -d' ' - - - - | jq -Rsc 'split("\n")|map(select(length>0))')" >> "$GITHUB_OUTPUT"
+  wars:
+    needs: list
+    if: needs.list.outputs.wars != '[]'
+    runs-on: ubuntu-latest
+    container: ubuntu:24.04
+    timeout-minutes: 60
+    strategy: {fail-fast: false, max-parallel: 9, matrix: {w: "${{ fromJSON(needs.list.outputs.wars) }}"}}
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", W: "${{ matrix.w }}"}
+        run: |
+          apt-get update -qq; DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg gh curl ca-certificates >/dev/null; mkdir -p o
+          for f in $W; do
+            curl -fsSL --retry 5 -o i.ts https://github.com/$GH_REPO/releases/download/live-v3/$f
+            ffmpeg -v error -y -i i.ts -map 0:v:0 -map 0:a:0 -vf "format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv" -c:v libx264 -preset veryfast -threads 2 -profile:v high -level 4.1 -crf 22 -maxrate 3300k -bufsize 6600k -g 60 -keyint_min 60 -sc_threshold 0 -bf 2 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a copy -f mpegts o/$f 2>&1 | tail -2
+            ffprobe -v error -show_entries format=duration -of csv=p=0 o/$f; ffmpeg -v quiet -i o/$f -map 0:v:0 -c copy -frames:v 1 -bsf:v filter_units=pass_types=7-8 -f h264 - | od -An -tx1 | tr -d ' \n'; echo
+            gh release upload live-v4 o/$f --clobber
+          done
+  card:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {GH_TOKEN: "${{ github.token }}", ALL: "${{ needs.list.outputs.all }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm libcairo2 >/dev/null
+          pip -q install numpy opencv-python-headless pillow mido fonttools brotli cairocffi
+          cp fonts/Poppins-*.ttf live/; gcc -O3 -march=native -shared -fPIC live/war.c -o live/war.so
+          mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 @fontsource/barlow-condensed >/dev/null && for f in *.tgz; do mkdir -p x && tar xzf $f -C x; done
+          cp x/package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png; cp x/package/example/img/earth-blue-marble.jpg $GITHUB_WORKSPACE/live/marble.jpg
+          python - <<'P'
+          import os
+          from fontTools.ttLib import TTFont
+          for w in (600, 700, 800):
+              t = TTFont('/tmp/n/x/package/files/barlow-condensed-latin-%d-normal.woff2' % w); t.flavor = None; t.save(os.environ['GITHUB_WORKSPACE'] + '/live/Barlow-%d.ttf' % w)
+          P
+          cd $GITHUB_WORKSPACE; mkdir -p cv; unzip -oq live/card-voice.zip -d cv
+          curl -fsSL -o w.ts https://github.com/$GITHUB_REPOSITORY/releases/download/live-v3/war-014.ts; ffmpeg -v quiet -y -ss 62 -i w.ts -frames:v 1 f.png
+          # four processes: who wins each war is found by running the simulation once more
+          echo "$ALL" | tr ',' '\n' | split -n r/4 - part.; for p in part.a?; do (python live/card_assets.py cv f.png c.$p "$(paste -sd, $p)" > l.$p 2>&1 || echo bad >> l.$p) & done; wait; tail -n 4 l.*
+          python -c "import json,glob;w={};[w.update(json.load(open(f))) for f in glob.glob('c.part.*/winners.json')];print(len(w),w);json.dump(w,open('c.part.aa/winners.json','w'));assert len(w)==len('$ALL'.split(','))"
+          (cd c.part.aa && zip -q ../card.zip *); gh release upload live-v4 card.zip --clobber
