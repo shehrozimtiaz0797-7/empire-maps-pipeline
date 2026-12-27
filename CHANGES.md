@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-12-28 (05:20 MY) 3 old-style map stories + 1 engraving a day (OVERRIDES "2 old + 2 new" and every older slot plan)
+- Owner, about "How the Frankish Empire Forged Medieval Europe" (angle full, 863 views in 5 h): "ye jis style or format par bani wo acha hai isi par bani chaye".
+- 7 AM, 11 AM and 12 AM = OLD map Short, whole story of one empire (src/script.js hitTurn, new list MORE: 16 whole stories never told, every map
+  checked; about 31 stories = 10 days in stock). 7 PM = ENGRAVING as before. Times and 4 a day unchanged.
+- COLLAGE is PAUSED (collage/next.py, COLLAGE_ON=1 switches it on): 49 and 32 views. Write no new collage specs. Do not switch it on without asking the owner.
+- Honest state: whole stories so far 863 / 77 / 46 views, so one strong hit, not yet a proof. GROWTH MANAGER: compare whole stories with engravings on
+  31 Dec at 24/48 h and tell the owner; add to MORE only after checking that each name exists in each year of the border maps.
+
 ## 2026-12-27 (19:40 MY) LIVE quiz (owner: "hn start karo daily 12 ghanty hum live b kary gy sath")
 - New folder live/ (read live/README.md): 185 quiz clips "Which empire is this?" on the release live-v1, played to YouTube Live 11 h 45 min a day
   from the owner's computer (live.ps1) or a small server (server.sh). The 4 Shorts a day and their times do not change. GROWTH MANAGER: do not touch the live;
