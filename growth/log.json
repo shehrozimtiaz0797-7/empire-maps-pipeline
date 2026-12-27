@@ -572,5 +572,66 @@
       "hwriter NEWYEAR themes 27 Dec - 1 Jan"
     ],
     "judge_on": "2026-12-27"
+  },
+  {
+    "date": "2026-12-27",
+    "time_utc": "11:40",
+    "channel": "empire-maps",
+    "numbers": {
+      "subs": 301,
+      "subs_yday": 299,
+      "total_views": 98311,
+      "total_views_yday": 97319,
+      "views_day": 992,
+      "views_now": {
+        "world_no_rivers_collage_8h": 20,
+        "engraving_austria_hungary_0h": 0,
+        "swedish_full_12h": 39,
+        "delhi_full_19h": 54,
+        "engraving_carthage_24h": 13,
+        "collage_louisiana_32h": 48,
+        "vs_usa_spanish_36h": 170,
+        "japan_rise_43h": 98,
+        "engraving_poland_48h": 392,
+        "khmer_rise_56h": 175
+      }
+    },
+    "decision": [
+      "all 3 uploads so far today OK (02:50 old-style Swedish full, 08:50 collage world no rivers, 12:50 engraving Austria-Hungary); 22:50 still to come",
+      "new formats mixed: engraving Poland 392/48h is the best Short of the week, but Carthage only 13/24h and collage Louisiana 48/32h are below old-style Delhi 54/19h and versus 170/36h; too few to judge (1-3 each)",
+      "engraving 003b Indonesia (Dutch East Indies 1619-1949) from the 2.5M 'Netherlands became Indonesia' trend, next in line (28 Dec 7 PM); engraving/geo.py fix for empty change pieces",
+      "collage world 006 countries with more than one capital (GeoGlobeTales-style odd fact; Malaysia/Putrajaya inside)",
+      "'Empire Maps Live Stream' (E3az_WRqYP0) seen in stats at 10:46 UTC: made by the live/ task, not by this task; not touched"
+    ],
+    "judge_on": "2026-12-28 (engraving Austria-Hungary and world collage at 24 h; 3 retitled Shorts at 16:15 MY)"
+  },
+  {
+    "date": "2026-12-27",
+    "time_utc": "11:40",
+    "channel": "nobody-leaves",
+    "numbers": {
+      "subs": 15,
+      "subs_yday": 15,
+      "channel_views": 11540,
+      "channel_views_yday": 11072,
+      "views_day": 468,
+      "views_now": {
+        "part31_pov_peephole_46h": 406,
+        "part32_rule_basement_36h": 78,
+        "part33_rule_midnight_song_34h": 63,
+        "part34_rule_carolers_32h": 71,
+        "part35_rule_photos_22h": 42,
+        "part36_pov_dad_rule_12h": 150,
+        "part37_plain_grandpa_10h": 1,
+        "part38_plain_blizzard_8h": 12
+      }
+    },
+    "decision": [
+      "no scheduled nlh-daily run by 11:14 UTC again: dispatched by hand (count 4) -> Parts 39-42 scheduled 13:00/23:00/01:00/03:00 UTC",
+      "title A/B ended: POV titles 150-406, rule-warning / plain titles 1-78 at the same age -> hwriter: all titles POV from 28 Dec batch",
+      "Part 41 title went out cut mid-word ('...at the end of th'): retitled 'POV: You booked the cheapest hotel room in town' before it is public; hwriter now cuts at a word",
+      "4 original town-rule / fake-rule themes from trends (TOWN RULES 915K, 'In this town...' 118K)"
+    ],
+    "judge_on": "2026-12-28 (Parts 39-42; first all-POV batch on 28 Dec)"
   }
 ]
