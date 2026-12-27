@@ -239,7 +239,7 @@ def say(t, tmp, i, voice='en-US-ChristopherNeural', rate='+0%'):
                 if k == 5: raise
                 time.sleep(5 * (k + 1))
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True); return np.frombuffer(r.stdout, np.float32)
-def sound(q, i, tmp):
+def sound(q, i, tmp, extra=None):        # extra: other noises than the ticks and the bell (paper.py)
     from voicefirst import under; import tunes, wave
     n = int(DUR * SR); v = np.zeros(n, np.float32); o = q['options']; name = {e['name']: e['say'] for e in E.values()}
     def put(x, t): k = int(t * SR); x = x[:n - k]; v[k:k + len(x)] += x
@@ -253,6 +253,7 @@ def sound(q, i, tmp):
     for k in range(5):                                                     # soft ticks in the last five seconds
         tt = T['reveal'] - 5 + k; m = np.arange(int(.09 * SR)) / SR; y = np.sin(2 * np.pi * (1050 if k < 4 else 1400) * m) * np.exp(-m * 60) * .5; j = int(tt * SR); fx[j:j + len(y)] += y
     m = np.arange(int(1.6 * SR)) / SR; ding = sum(np.sin(2 * np.pi * f * m) * np.exp(-m * 4.5) for f in (784, 1175, 1568)) * .16; j = int(T['reveal'] * SR); fx[j:j + len(ding)] += ding
+    if extra is not None: fx = extra
     if v.any(): v *= .16 / np.sqrt((v[np.abs(v) > .01] ** 2).mean())
     f = f'{tmp}/m.wav'; tunes.make(DUR, f, drop=T['reveal'], hit=DUR - 2.2, pick=q['tune'])
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True); mu = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)[:n]
