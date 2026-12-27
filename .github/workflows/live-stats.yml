@@ -42,7 +42,7 @@ jobs:
             if [ "$i" -lt 7 ]; then
               for j in 1 2 3 4 5 6 7 8 9; do   # 28 Dec: fast numbers about once a minute (now.js, branch "now")
                 sleep 54
-                timeout 40 node now.js && ( cd now-out && rm -rf .git && git init -q -b now && git add now.json \
+                timeout 40 node now.js && ( cd now-out && rm -rf .git && git init -q -b now && git add now.json $(ls chat.json 2>/dev/null) \
                   && git -c user.name=empire-maps-bot -c user.email=empire-maps-bot@users.noreply.github.com commit -qm now \
                   && timeout 40 git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" now ) || true
               done
