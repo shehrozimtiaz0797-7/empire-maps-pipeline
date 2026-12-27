@@ -36,7 +36,15 @@ for wait in (0, 45, 75, 105):   # YouTube sometimes refuses most feeds for a few
     for cid in miss: F[cid] = feed(cid); time.sleep(.5)
 for name, cid, f, mine in ALL:
     L = F.get(cid)
-    if not L: fail.append(name); continue
+    if not L:   # refused in every round: use the numbers of the last good look instead of losing the whole run (27 Dec 2026)
+        fail.append(name)
+        if mine:
+            if name in D.get('own', {}): own[name] = D['own'][name]
+            continue
+        for i, r in V.items():
+            if r.get('channel') == name and r.get('seen'):
+                v = r['seen'][-1][1]; rows.append(dict(channel=name, f=f, id=i, title=r['title'], views=v, short=r['short'], age=age(r['pub']), usual=r['usual'], x=v / r['usual'] if r['usual'] else 0, day=0))
+        continue
     old = [q['views'] for q in L if age(q['pub']) >= 2] or [q['views'] for q in L]; m = med(old)
     if mine: own[name] = m; continue
     kind = {s: [q['views'] for q in L if q['short'] == s and age(q['pub']) >= 2] for s in (True, False)}   # Shorts and long videos have their own usual views
@@ -58,5 +66,5 @@ for k, t in (('empire', 'Empire Maps'), ('nobody', 'Nobody Leaves'), ('wys', 'Wo
     R += [f"- **{r['x']:.1f}x** {n(r['views'])} views, {r['age']:.0f} days, {'Short' if r['short'] else 'long'}: \"{r['title'][:110]}\" ({r['channel']}, https://youtu.be/{r['id']})" for r in hits] or ['- no hit above 2x in the last 3 weeks']
     if hot: R += ['', 'Growing fast now:'] + [f"- +{n(r['day'])} a day, {n(r['views'])} views: \"{r['title'][:110]}\" ({r['channel']}, https://youtu.be/{r['id']})" for r in hot]
     R += ['']
-if fail: R += ['Could not read: ' + ', '.join(fail)]
-open(os.path.join(OUT, 'report.md'), 'w').write('\n'.join(R)); print('\n'.join(R)); sys.exit(1 if len(fail) > 8 else 0)
+if fail: R += ['Could not read today (numbers from the last good look): ' + ', '.join(fail)]
+open(os.path.join(OUT, 'report.md'), 'w').write('\n'.join(R)); print('\n'.join(R)); sys.exit(1 if len(fail) == len(ALL) else 0)   # red only when nothing at all could be read
