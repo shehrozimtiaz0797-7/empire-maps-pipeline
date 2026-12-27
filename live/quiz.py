@@ -255,8 +255,12 @@ def sound(q, i, tmp, extra=None):        # extra: other noises than the ticks an
     m = np.arange(int(1.6 * SR)) / SR; ding = sum(np.sin(2 * np.pi * f * m) * np.exp(-m * 4.5) for f in (784, 1175, 1568)) * .16; j = int(T['reveal'] * SR); fx[j:j + len(ding)] += ding
     if extra is not None: fx = extra
     if v.any(): v *= .16 / np.sqrt((v[np.abs(v) > .01] ** 2).mean())
+    if extra is not None and not hasattr(tunes.Song, 'soft'):      # live in the paper style (28 Dec: "karr karr" on small speakers): no snares, shakers, clicks and no deep booms
+        tunes.Song.soft = True; n0, h0 = tunes.Song.note, tunes.Song.hit
+        tunes.Song.note = lambda o, p, *a, **k: None if p in (-1, 116) else n0(o, p, *a, **k); tunes.Song.hit = lambda o, *a: None
+        tunes.drums = lambda o: np.zeros((int((o.X.T + 3) * SR), 2))
     f = f'{tmp}/m.wav'; tunes.make(DUR, f, drop=T['reveal'], hit=DUR - 2.2, pick=q['tune'])
-    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True); mu = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)[:n]
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f] + (['-af', 'highpass=f=130,highpass=f=130,lowpass=f=4200'] if extra is not None else []) + ['-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True); mu = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)[:n]
     mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); mu = under(v, mu, SR, *((-21, -13) if extra is None else (-26, -15))); fx = under(v, fx, SR, *((-12, -7) if extra is None else (-24, -13))); mix = mu + (v + fx)[:, None]   # paper style, 27 Dec: owner heard the voice not clearly, so music and noises went down
     fade = np.ones(n); k = int(.25 * SR); fade[:k] = np.linspace(0, 1, k); k = int(.6 * SR); fade[-k:] = np.linspace(1, 0, k); mix *= fade[:, None]
     if extra is not None: mix *= min(1, .9 / np.abs(mix).max())      # never cut off the peaks
