@@ -4,6 +4,29 @@
 const fs = require('fs');
 const { accessToken } = require('./src/youtube');
 
+// 27 Dec 2026 (owner: "dashboard empire map ka live ka b add karo ... sepaete section banao"): numbers of the live quiz (live/README.md).
+// The state is kept inside stats.json itself. minutes = our own estimate: people watching at each check x time since the check before
+// (YouTube's own live watch time comes 2-3 days later, from the hourly task in empire-maps-social).
+let PREV = null;
+async function liveNumbers(get) {
+  try { PREV = JSON.parse(fs.readFileSync('stats-out/stats.json', 'utf8')).live || null; }
+  catch (_) {
+    const r = await fetch('https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/stats/stats.json?t=' + Date.now());
+    if (r.ok) PREV = (await r.json()).live || null; else if (r.status !== 404) throw new Error('old live numbers not readable ' + r.status);
+  }
+  const old = Object.fromEntries(((PREV && PREV.streams) || []).map(x => [x.id, x])), now = Date.now();
+  const mine = (await get('liveBroadcasts?part=id&mine=true&broadcastType=all&maxResults=10')).items.map(x => x.id);
+  const ids = [...new Set([...mine, ...Object.keys(old).slice(0, 20)])].slice(0, 40);
+  if (ids.length) for (const v of (await get('videos?part=snippet,statistics,liveStreamingDetails,status&id=' + ids.join(','))).items) {
+    const d = v.liveStreamingDetails || {}; if (!d.actualStartTime) continue;                      // not started yet
+    const o = old[v.id] || { id: v.id, peak: 0, minutes: 0 }, on = !d.actualEndTime, w = on ? Number(d.concurrentViewers || 0) : 0;
+    if (on) { const gap = o.seen ? Math.min(15, (now - o.seen) / 60000) : 0; o.minutes = Math.round((o.minutes + gap * ((o.now || 0) + w) / 2) * 10) / 10; o.seen = now; }
+    old[v.id] = Object.assign(o, { title: v.snippet.title, start: d.actualStartTime, end: d.actualEndTime || null, now: w, peak: Math.max(o.peak, w),
+      views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0), public: v.status.privacyStatus === 'public' });
+  }
+  return { streams: Object.values(old).sort((x, y) => Date.parse(y.start) - Date.parse(x.start)).slice(0, 60) };
+}
+
 async function main() {
   const token = await accessToken();
   const get = async (path) => {
@@ -58,6 +81,7 @@ async function main() {
   // Dastan-e-Saltanat stopped by the owner on 17 Dec 2026
   try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
   try { out.stick = await other('UCs1lPyPxwIF3Kk9BGd4ShmA', 'Stick Happens'); } catch (e) { console.error('stick stats: ' + e.message.slice(0, 200)); }
+  try { out.live = await liveNumbers(get); } catch (e) { console.error('live stats: ' + e.message.slice(0, 200)); if (PREV) out.live = PREV; }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
   console.log(JSON.stringify(out));
