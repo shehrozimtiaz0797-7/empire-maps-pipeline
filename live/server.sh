@@ -29,7 +29,7 @@ def order(clips, n, last=()):
 if sys.argv[1:] == ['packs']: packs(); print(len(glob.glob('clips/*.ts')), 'videos ready'); sys.exit()
 key = open('key').read().strip() if os.path.exists('key') else ''
 if len(key) < 10: sys.exit('No stream key yet: type empire-key')
-end = time.time() + HOURS * 3600; packs(); clips = sorted(glob.glob('clips/*.ts'))
+end = time.time() + HOURS * 3600; packs(); clips = [c for c in sorted(glob.glob('clips/*.ts')) if 'q125' not in c]   # q125: border file is wrong for that year
 if len(clips) < 10: sys.exit('no clips')
 print('live until', time.ctime(end), len(clips), 'clips', flush=True)
 while time.time() < end - 20:
