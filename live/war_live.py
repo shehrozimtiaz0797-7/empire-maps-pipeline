@@ -8,6 +8,9 @@ LIST = os.environ.get('LIST', 'https://api.github.com/repos/%s/releases/tags/liv
 MIN = int(os.environ.get('MIN', 4))
 
 
+PROG = None; RUN = []
+
+
 def log(*a): print(*a, flush=True)
 
 
@@ -25,6 +28,15 @@ def plan():
         log('plan not readable:', type(e).__name__)
         try: return json.load(open('plan.json'))
         except Exception: return {'slots': []}
+
+
+def again(p):
+    # another "program" number in the plan: end, the service starts again with the newest program (a break of about half a minute)
+    global PROG
+    v = p.get('program', 0)
+    if PROG is None: PROG = v
+    elif v != PROG:
+        log('new program'); [q.terminate() for q in RUN]; time.sleep(2); os._exit(0)
 
 
 def now_slot(p):
@@ -70,9 +82,11 @@ def send(slot, last):
     for i in range(n): link(i, choose())
     with open('q/list.txt', 'w') as f: f.write('ffconcat version 1.0\n' + ''.join("file '%04d.ts'\n" % i for i in range(n)))
     log('LIVE slot', start, 'key', k, 'until', time.strftime('%H:%M UTC', time.gmtime(end)), len(wars()), 'wars')
-    p = subprocess.Popen(['ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-re', '-f', 'concat', '-safe', '0', '-i', 'q/list.txt', '-c', 'copy', '-bsf:a', 'aac_adtstoasc',
+    p = subprocess.Popen(['ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-re', '-f', 'concat', '-safe', '0', '-i', 'q/list.txt', '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy',
+                          # the sound is made new as ONE even stream: copied sound came 1 ms after its neighbour where two wars meet, and YouTube then crackled until the end of the live
+                          '-af', 'aresample=async=1:min_hard_comp=0.008:first_pts=0', '-c:a', 'aac', '-aac_coder', 'twoloop', '-b:a', '320k', '-ar', '48000', '-ac', '2',
                           '-t', '%d' % (end - time.time()), '-flvflags', 'no_duration_filesize', '-f', 'flv', SERVER + '/' + key], stderr=subprocess.PIPE, text=True)
-    err = []
+    err = []; RUN[:] = [p]
 
     def reader():
         for l in p.stderr: err.append(l.replace(key, '***').strip()[:200]); del err[:-20]
@@ -83,7 +97,7 @@ def send(slot, last):
             known.update(new); i0 = int((time.time() - t0) / 150) + 3
             for i in range(i0, n): link(i, choose())
             log('mixed in', len(new), 'new wars, now', len(known))
-        s = now_slot(plan()); bad = bad + 1 if s is None or s[:2] != (start, k) else 0
+        pl = plan(); again(pl); s = now_slot(pl); bad = bad + 1 if s is None or s[:2] != (start, k) else 0
         if bad >= 2: log('plan says stop'); p.terminate(); break
     p.wait(); log('sender ended', ' | '.join(err[-3:]))
 
@@ -92,7 +106,7 @@ if __name__ == '__main__':
     os.makedirs('wars', exist_ok=True); os.makedirs('keys', exist_ok=True)
     threading.Thread(target=getter, daemon=True).start(); last = []; idle = 0; log('ready, keys:', ' '.join(sorted(os.listdir('keys'))))
     while True:
-        s = now_slot(plan())
+        pl = plan(); again(pl); s = now_slot(pl)
         if s and len(wars()) >= MIN: send(s, last); idle = 0; time.sleep(6)
         else:
             idle += 1
