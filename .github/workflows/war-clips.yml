@@ -1,0 +1,64 @@
+name: Empire War clips (live)
+# 28 Dec 2026, owner: "hn sai hai ab isko live kar do". Makes wars with live/war.py (each one a new simulation, about 4-5 minutes) and puts every finished war on the release live-v3 at once.
+# The server (live/war_live.py) downloads new ones by itself.
+on:
+  workflow_dispatch:
+    inputs:
+      first: {description: "first war number", default: "1"}
+      jobs: {description: "how many machines, as a list", default: "[0,1,2,3,4,5,6,7,8,9]"}
+      each: {description: "wars per machine", default: "3"}
+permissions: {contents: write}
+concurrency: {group: war-clips}
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip -q install numpy opencv-python-headless pillow edge-tts cairocffi
+          gh release view live-v3 >/dev/null 2>&1 || gh release create live-v3 --latest=false --title "Empire War clips" --notes "Wars for the Empire War live. Made by war-clips.yml." || true
+          mkdir -p voice; gh release download live-v3 -p voice.zip 2>/dev/null && unzip -oq voice.zip -d voice || true
+          mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 >/dev/null && tar xzf *.tgz && cp package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png && cp package/example/img/earth-blue-marble.jpg $GITHUB_WORKSPACE/live/marble.jpg; cd $GITHUB_WORKSPACE
+          cp fonts/Poppins-*.ttf live/; for w in 600 700 800; do cp fonts/Poppins-Bold.ttf live/Barlow-$w.ttf; done
+          gcc -O3 -march=native -shared -fPIC live/war.c -o live/war.so
+          python live/war.py voices voice; (cd voice && zip -q ../voice.zip *.mp3); gh release upload live-v3 voice.zip --clobber
+      - uses: actions/upload-artifact@v4
+        with: {name: voice, path: voice, retention-days: 1, overwrite: true}
+  make:
+    needs: voices
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: {part: "${{ fromJSON(inputs.jobs) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/download-artifact@v4
+        with: {name: voice, path: voice}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm libcairo2
+          pip -q install numpy opencv-python-headless pillow edge-tts mido fonttools brotli cairocffi
+          cp fonts/Poppins-*.ttf live/; gcc -O3 -march=native -shared -fPIC live/war.c -o live/war.so
+          mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 @fontsource/barlow-condensed >/dev/null && for f in *.tgz; do mkdir -p x && tar xzf $f -C x; done
+          cp x/package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png; cp x/package/example/img/earth-blue-marble.jpg $GITHUB_WORKSPACE/live/marble.jpg
+          python - <<'P'
+          import os
+          from fontTools.ttLib import TTFont
+          for w in (600, 700, 800):
+              t = TTFont('/tmp/n/x/package/files/barlow-condensed-latin-%d-normal.woff2' % w); t.flavor = None; t.save(os.environ['GITHUB_WORKSPACE'] + '/live/Barlow-%d.ttf' % w)
+          P
+          cd $GITHUB_WORKSPACE && python -c "import sys;sys.path.insert(0,'live');import quiz;print(len(quiz.feats(2010)),'countries')"
+      - env: {GH_TOKEN: "${{ github.token }}", PART: "${{ matrix.part }}", FIRST: "${{ inputs.first }}", EACH: "${{ inputs.each }}"}
+        run: |
+          mkdir -p out log; one() { n=$1; f=out/war-$(printf %03d $n).ts; for k in 1 2; do python live/war.py make $n out voice > log/$n.txt 2>&1 && gh release upload live-v3 $f --clobber && tail -2 log/$n.txt && return 0; done; echo "FAILED $n"; tail -15 log/$n.txt; echo $n >> bad.txt; }
+          export -f one; touch bad.txt
+          for k in $(seq 0 $((EACH-1))); do echo $((FIRST + PART*EACH + k)); done | xargs -P3 -I{} bash -c 'one {}'
+          [ $(wc -l < bad.txt) -lt $EACH ]
