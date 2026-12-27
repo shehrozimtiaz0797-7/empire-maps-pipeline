@@ -1,0 +1,65 @@
+name: Live quiz clips, paper style
+# 27 Dec 2026: the owner chose the paper style ("hn sai hai set kar do"). Renders every question with live/paper.py and puts the zips on the release live-v2.
+# At most 5 jobs at once, so the daily videos of all channels always get their machines. A clip that is already done is kept when a job is started again.
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: "test: make only this question number", default: ""}
+permissions:
+  contents: write
+concurrency: {group: paper-clips}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip -q install numpy opencv-python-headless pillow edge-tts mido fonttools brotli
+          cp fonts/Poppins-*.ttf live/
+          gcc -O3 -march=native -shared -fPIC live/paper.c -o live/paper.so
+          mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 @fontsource/fredoka >/dev/null && for f in *.tgz; do mkdir -p x && tar xzf $f -C x; done
+          cp x/package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png
+          python - <<'P'
+          import os
+          from fontTools.ttLib import TTFont
+          for w in (600, 700):
+              t = TTFont('/tmp/n/x/package/files/fredoka-latin-%d-normal.woff2' % w); t.flavor = None; t.save(os.environ['GITHUB_WORKSPACE'] + '/live/Fredoka-%d.ttf' % w)
+          P
+      - name: Make the clips
+        env: {PART: "${{ matrix.part }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          python live/quiz.py list; mkdir -p out; bad=0
+          N=$(python -c "import json;print(len(json.load(open('live/questions.json'))))")
+          one() { f=out/p$(printf %03d $1).ts; for k in 1 2 3; do python live/paper.py make $1 $f && return 0; rm -f $f; sleep 5; done; echo "FAILED $1"; echo $1 >> bad.txt; }
+          export -f one; touch bad.txt
+          L=""; for i in $(seq 0 $((N-1))); do
+            if [ -n "$ONLY" ]; then [ "$i" = "$ONLY" ] && [ "$PART" = 0 ] || continue; else [ $((i % 10)) = "$PART" ] || continue; fi
+            L="$L $i"
+          done
+          [ -z "$L" ] || printf "%s\n" $L | xargs -P2 -I{} bash -c 'one {}'
+          ls -la out | tail -3; echo "failed: $(wc -l < bad.txt)"; [ $(wc -l < bad.txt) -le 2 ]
+      - name: Put them on the release
+        env: {GH_TOKEN: "${{ github.token }}", PART: "${{ matrix.part }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          ls out/*.ts >/dev/null 2>&1 || exit 0
+          Z=paper-$PART.zip; [ -z "$ONLY" ] || Z=test.zip
+          (cd out && zip -0 -q ../$Z *.ts)
+          gh release view live-v2 >/dev/null 2>&1 || gh release create live-v2 --latest=false --title "Live quiz clips, paper style" --notes "Clips for the Empire Maps live quiz. Made by paper-clips.yml." || true
+          gh release upload live-v2 $Z --clobber
+  list:
+    needs: make
+    if: inputs.only == ''
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          for p in 0 1 2 3 4 5 6 7 8 9; do echo paper-$p.zip; done > packs.txt
+          gh release upload live-v2 packs.txt --clobber
