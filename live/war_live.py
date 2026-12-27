@@ -159,8 +159,12 @@ def send(slot, last):
     if len(key) < 10: log('no stream key', k); time.sleep(30); return
     os.makedirs('q', exist_ok=True)
 
+    base = os.path.dirname(wars()[0])                # one live uses one folder only: the two folders have different picture settings
+
+    def pool(): return sorted(glob.glob(base + '/war-*.ts'))
+
     def choose():                                    # a war that was not on for a while
-        r = wars(); m = max(1, len(r) * 2 // 3); w = random.choice([w for w in r if w not in last[-m:]] or r); last.append(w); del last[:-200]; return os.path.abspath(w)
+        r = pool(); m = max(1, len(r) * 2 // 3); w = random.choice([w for w in r if w not in last[-m:]] or r); last.append(w); del last[:-200]; return os.path.abspath(w)
 
     def link(i, w): os.symlink(w, 'q/next'); os.replace('q/next', 'q/%04d.ts' % i)
     # q/0000.ts, 0001.ts ... are links: ffmpeg opens them one by one, so a later link can still get a newly downloaded war
@@ -186,9 +190,9 @@ def send(slot, last):
         for l in p.stderr: err.append(l.replace(key, '***').strip()[:200]); del err[:-20]
     threading.Thread(target=reader, daemon=True).start()
     if has: threading.Thread(target=boards, args=(p, seq, ends), daemon=True).start()
-    known = set(wars()); t0 = time.time(); bad = 0
+    known = set(pool()); t0 = time.time(); bad = 0
     while p.poll() is None:
-        time.sleep(45); new = [w for w in wars() if w not in known]
+        time.sleep(45); new = [w for w in pool() if w not in known]
         if new:                                      # new wars take places that are surely not open yet (a war is longer than 2.5 minutes)
             known.update(new); i0 = (int((time.time() - t0) / 150) + 3) * step
             fill(i0)
