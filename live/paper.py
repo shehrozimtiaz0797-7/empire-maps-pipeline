@@ -271,22 +271,35 @@ def sfx(cues,n,speech=()):          # 27 Dec: the owner heard the paper noises a
     def put_(x,t):k=int(t*SR);x=x[:n-k];fx[k:k+len(x)]+=x
     def tone(f,d,g,at=.006):t=t_(d);return np.sin(2*np.pi*f*t)*np.exp(-t*(5/d))*np.minimum(1,t/at)*np.minimum(1,(d-t)/.01)*g
     for t0,g in cues:
-        if not talk(t0):put_(tone(196,.28,.5*g),t0+.36)                     # a piece lands: soft low tap
+        if not talk(t0):put_(tone(330,.22,.32*g),t0+.36)                     # a piece lands: soft low tap
     for i in range(10):
         if not talk(T['reveal']-10+i):put_(tone(523 if i<9 else 784,.16,.35+.03*i),T['reveal']-10+i)
     put_(sum(tone(f,1.8,.16) for f in (784,988,1175,1568)),T['reveal']+.02);return fx
+def aac(wav,tmp):
+    """ffmpeg's AAC encoder sometimes puts loud pops into speech (28 Dec: the owner heard "karr karr"). So: encode in several ways, compare each with the
+    original sound and take the one without pops; a clip with pops is never used."""
+    dec=lambda f:np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','2','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).reshape(-1,2)
+    w=dec(wav);best=None
+    for k,(coder,br,db) in enumerate((('fast',192,0),('twoloop',192,0),('fast',224,0),('twoloop',224,0),('fast',256,0),('twoloop',256,0),('fast',192,-1.5),('twoloop',192,-1.5),('fast',256,-2.5),('twoloop',256,-2.5),('fast',192,-4),('twoloop',224,-4))):
+        f=f'{tmp}/e{k}.aac';subprocess.run(['ffmpeg','-v','error','-y','-i',wav,'-af',f'volume={db}dB','-c:a','aac','-aac_coder',coder,'-b:a',f'{br}k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','adts',f],check=True)
+        d=dec(f);n=min(len(w),len(d)-1024);e=np.abs(d[1024:1024+n]-w[:n]*10**(db/20)).max()
+        if best is None or e<best[0]:best=(float(e),f,(coder,br,db))
+        if e<.06:break
+    print('aac',best[2],'largest error %.3f'%best[0],flush=True)
+    if best[0]>.10:raise SystemExit('sound has pops')
+    return best[1]
 def resound(q,i,src,out):           # new sound for a clip that exists: the picture is copied
     s=Scene.__new__(Scene);s.q=q;ys=q['all'] if len(q['all'])<7 else sorted(set([q['all'][0],q['year'],q['all'][-1]]+q['all'][::2]))[:7];s.ys=ys if q['year'] in ys else sorted(ys+[q['year']]);s.g0=T['reveal']+4.2;s.step=min(2.3,9.2/max(1,len(s.ys)))
     with tempfile.TemporaryDirectory() as tmp:
-        a=quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH));subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i',a,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','mpegts',out],check=True)
+        a=aac(quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH)),tmp);subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i',a,'-map','0:v','-map','1:a','-c','copy','-t',str(DUR),'-f','mpegts',out],check=True)
 SPEECH=((.7,3.3),(T['opts']+.2,T['count']+2.4),(T['reveal']+.45,T['reveal']+9.5))
 def make(q,i,out):
     t0=time.time();s=Scene(q);t1=time.time()
     with tempfile.TemporaryDirectory() as tmp:
-        a=quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH))
+        a=aac(quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH)),tmp)
         p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r',str(FPS),'-i','-','-i',a,'-map','0:v','-map','1:a','-frames:v',str(N),
             '-c:v','libx264','-preset','veryfast','-profile:v','high','-level','4.1','-pix_fmt','yuv420p','-crf','22','-maxrate','4000k','-bufsize','8000k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','2',
-            '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:a','aac','-b:a','192k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','mpegts',out],stdin=subprocess.PIPE)
+            '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:a','copy','-t',str(DUR),'-f','mpegts',out],stdin=subprocess.PIPE)
         for f in range(N):p.stdin.write(s.frame(f/FPS).tobytes())
         p.stdin.close()
         if p.wait():raise SystemExit('ffmpeg failed')
