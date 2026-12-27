@@ -45,7 +45,13 @@ $sec = Get-Content $kf | ConvertTo-SecureString; $key = (New-Object System.Net.N
 if ($key.Length -lt 10) { Remove-Item $kf; throw 'Key sahi nahi lagi. Dobara chalayein aur key paste karein.' }
 # keep the computer awake while the live runs (the screen may switch off)
 if ($win) { try { Add-Type -Name P -Namespace W -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'; [W.P]::SetThreadExecutionState([uint32]2147483649) | Out-Null } catch {} }
-$end = (Get-Date).AddHours($Hours); $len = 51.2; $fast = 0
+$len = 51.2; $fast = 0
+# A restart in the middle keeps the first end time, so the whole live stays under 12 hours (a longer one may not be saved)
+$sf = 'session.txt'; $end = $null; $now = Get-Date
+if (Test-Path $sf) { try { $end = [datetime]::ParseExact((Get-Content $sf -Raw).Trim(), 's', [Globalization.CultureInfo]::InvariantCulture) } catch { $end = $null } }
+elseif ((Get-Item $kf).LastWriteTime -gt $now.AddHours(-11)) { $end = (Get-Item $kf).LastWriteTime.AddHours($Hours) }
+if ($null -eq $end -or $end -lt $now.AddMinutes(3) -or $end -gt $now.AddHours($Hours)) { $end = $now.AddHours($Hours) }
+$end.ToString('s') | Set-Content $sf
 Write-Host ''; Write-Host ("  LIVE CHAL RAHA HAI. Khud band hoga: {0:hh:mm tt}. Is window ko band na karein." -f $end) -ForegroundColor Green
 Write-Host '  Pehle band karna ho to: Ctrl + C'; Write-Host ''
 $last = @()
@@ -59,8 +65,9 @@ while ((Get-Date) -lt $end.AddSeconds(-20)) {
   $txt = "ffconcat version 1.0`n" + (($list | ForEach-Object { "file 'clips/$_'`nduration $len" }) -join "`n") + "`n"
   [IO.File]::WriteAllText((Join-Path $Folder 'list.txt'), $txt)
   $t = Get-Date
+  # 27 Dec: sent as a steady 0.65 Mbit/s in 720p. The clips themselves need up to 3 Mbit/s for moments: too much for the owner's upload, the sound broke up.
   $ErrorActionPreference = 'Continue'   # Windows PowerShell stops the script when a program writes a warning otherwise
-  & $ff -hide_banner -loglevel error -re -f concat -safe 0 -i list.txt -c copy -bsf:a aac_adtstoasc -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
+  & $ff -hide_banner -loglevel error -re -f concat -safe 0 -i list.txt -vf 'scale=1280:720:flags=bicubic' -c:v libx264 -preset veryfast -b:v 550k -minrate 550k -maxrate 550k -bufsize 1100k -x264-params 'nal-hrd=cbr:force-cfr=1' -g 60 -keyint_min 60 -sc_threshold 0 -pix_fmt yuv420p -c:a aac -b:a 96k -ar 48000 -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
   $ErrorActionPreference = 'Stop'
   if ((Get-Date) -lt $end.AddSeconds(-20)) {
     if (((Get-Date) - $t).TotalSeconds -lt 30) { $fast++ } else { $fast = 0 }
