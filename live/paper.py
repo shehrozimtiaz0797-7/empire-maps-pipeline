@@ -266,7 +266,8 @@ class Scene:
         o=T['opts'];r=T['reveal'];return [(.25,.8),(2.55,1.2),(T['year']+1.3,.6),(T['size'],.6),(T['lands'],.6)]+[(o+.15+i*.5,.7) for i in range(4)]+[(T['count']-1.6,.4),(r+.05,1.),(r+.55,.5),(r+1.4,.6)]+([(s.g0+i*s.step,.6) for i in range(len(s.ys))] if len(s.ys)>1 else [])+[(DUR-5,.5)]
 
 # --- sound: voice in front, quiet music, paper noises
-def sfx(cues,n):
+def sfx(cues,n,speech=()):          # speech: (from, to) while somebody talks: no rustling then, only a soft tap
+    talk=lambda t:any(a-.3<t<b+.2 for a,b in speech)
     r=np.random.default_rng(3);fx=np.zeros(n);t_=lambda d:np.arange(int(d*SR))/SR
     def put_(x,t):k=int(t*SR);x=x[:n-k];fx[k:k+len(x)]+=x
     def rustle(d,g):
@@ -274,18 +275,24 @@ def sfx(cues,n):
         for _ in range(int(87*d)):k=r.integers(0,len(t));m=min(len(t)-k,int(.012*SR));e[k:k+m]+=r.uniform(.3,1)*np.exp(-np.arange(m)/(.003*SR))
         y=np.convolve(x*(e+.16)*np.sin(np.pi*np.minimum(1,t/d)**.7)**1.3,np.ones(5)/5,'same');return y/np.abs(y).max()*.42*g
     def tap(f,g):t=t_(.16);return (np.sin(2*np.pi*f*t*(1-t))*np.exp(-t*34)*.6+np.convolve(r.normal(0,1,len(t)),np.ones(24)/24,'same')*np.exp(-t*70)*1.2)*g
-    put_(rustle(.6,1),0)
-    for k in (.1,.35,.6,.98):put_(rustle(.42,.6),k)
-    for t0,g in cues:put_(rustle(.36,.6*g),t0);put_(tap(95 if g>1 else 150,g),t0+.36)
-    for i in range(10):put_(tap(330 if i<9 else 440,.5+.05*i),T['reveal']-10+i);put_(rustle(.3,.3),T['reveal']-9.28+i)
-    put_(rustle(.8,.7),T['reveal']+.1);t=t_(1.8);put_(sum(np.sin(2*np.pi*f*t)*np.exp(-t*4) for f in (784,988,1175,1568))*.16,T['reveal']+.05);put_(rustle(.5,1),DUR-.5);return fx
+    put_(rustle(.5,.6),0)
+    for t0,g in cues:
+        if talk(t0):put_(tap(150,.35*g),t0+.36)
+        else:put_(rustle(.36,.45*g),t0);put_(tap(95 if g>1 else 150,g),t0+.36)
+    for i in range(10):put_(tap(330 if i<9 else 440,.5+.05*i),T['reveal']-10+i);0
+    t=t_(1.8);put_(sum(np.sin(2*np.pi*f*t)*np.exp(-t*4) for f in (784,988,1175,1568))*.16,T['reveal']+.05);put_(rustle(.5,1),DUR-.5);return fx
+def resound(q,i,src,out):           # new sound for a clip that exists: the picture is copied
+    s=Scene.__new__(Scene);s.q=q;ys=q['all'] if len(q['all'])<7 else sorted(set([q['all'][0],q['year'],q['all'][-1]]+q['all'][::2]))[:7];s.ys=ys if q['year'] in ys else sorted(ys+[q['year']]);s.g0=T['reveal']+4.2;s.step=min(2.3,9.2/max(1,len(s.ys)))
+    with tempfile.TemporaryDirectory() as tmp:
+        a=quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH));subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i',a,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','mpegts',out],check=True)
+SPEECH=((.7,3.3),(T['opts']+.2,T['count']+2.4),(T['reveal']+.45,T['reveal']+9.5))
 def make(q,i,out):
     t0=time.time();s=Scene(q);t1=time.time()
     with tempfile.TemporaryDirectory() as tmp:
-        a=quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR)))
+        a=quiz.sound(q,i,tmp,sfx(s.cues(),int(DUR*SR),SPEECH))
         p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r',str(FPS),'-i','-','-i',a,'-map','0:v','-map','1:a','-frames:v',str(N),
             '-c:v','libx264','-preset','veryfast','-profile:v','high','-level','4.1','-pix_fmt','yuv420p','-crf','22','-maxrate','4000k','-bufsize','8000k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','2',
-            '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:a','aac','-b:a','160k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','mpegts',out],stdin=subprocess.PIPE)
+            '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:a','aac','-b:a','192k','-ar',str(SR),'-ac','2','-t',str(DUR),'-f','mpegts',out],stdin=subprocess.PIPE)
         for f in range(N):p.stdin.write(s.frame(f/FPS).tobytes())
         p.stdin.close()
         if p.wait():raise SystemExit('ffmpeg failed')
@@ -293,6 +300,7 @@ def make(q,i,out):
 if __name__=='__main__':
     Q=json.load(open(os.path.join(HERE,'questions.json')));i=int(sys.argv[2]);q=Q[i]
     if sys.argv[1]=='make':make(q,i,sys.argv[3])
+    elif sys.argv[1]=='sound':resound(q,i,sys.argv[3],sys.argv[4])
     else:
         s=Scene(q)
         for t in sys.argv[3].split(','):Image.fromarray(s.frame(float(t))).save('%s-%s.jpg'%(sys.argv[4],t),quality=90)
