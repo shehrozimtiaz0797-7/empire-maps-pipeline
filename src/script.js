@@ -224,17 +224,20 @@ function worldTurn() {
 }
 
 // 26 Dec (owner): "2 old and 2 new daily / purny wo dekhna jinke view zada hai 1000+ wo use karna old style". The two old-style slots
-// (02:50 and 22:50 MY, public 7 AM and 12 AM) tell the empires whose Short reached 1,000 views (order = best views, 26 Dec numbers).
+// (02:50, 22:50 and since 28 Dec also 08:50 MY, public 7 AM, 12 AM and 11 AM) tell the empires whose Short reached 1,000 views (order = best views, 26 Dec numbers).
 // The SAME story told again is barely shown (Rome 2,513 -> 232, British 1,492 -> 9), a different story of the same empire does better
 // (Roman full 1,430, Ottoman full 1,489). So: first a story (full / fall) this empire never had, then the rise that rested longest.
 const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing', 'british', 'poland', 'spanish', 'germany', 'mughal', 'byzantine', 'russian', 'swedish', 'khmer', 'usa', 'portuguese', 'holy_roman', 'french', 'carolingian', 'songhai'];
+// 28 Dec (owner: "ye jis style or format par bani wo acha hai isi par bani chaye", about Carolingian full, 863 views in 5 h): whole stories
+// (angle full) that were never told, after those of HITS. Checked: every name exists in every one of its years.
+const MORE = ['mali', 'golden_horde', 'safavid', 'venice', 'maurya', 'vijayanagara', 'ethiopia', 'chola', 'srivijaya', 'mamluk', 'hittite', 'dutch', 'axum', 'ghana_empire', 'carthage'];
 function hitTurn() {
-  if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15].includes(new Date().getUTCHours())) return null;
+  if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15, 0, 1].includes(new Date().getUTCHours())) return null;
   const same = id => (id === 'byz_ott' ? 'ottoman' : id), H = readHistory(), last = {}, did = {};
   for (const x of H) { const k = same(x.topic); last[k] = Math.max(last[k] || 0, Date.parse(x.date) || 0); (did[k] = did[k] || []).push(x.angle); }
   const days = id => (Date.now() - (last[id] || 0)) / 86400000;
-  const L = HITS.map(id => TOPICS.find(t => t.id === id)).filter(Boolean);
-  for (const angle of ['full', 'fall']) for (const t of L) {
+  const list = a => a.map(id => TOPICS.find(t => t.id === id)).filter(Boolean), L = list(HITS);
+  for (const angle of ['full', 'fall']) for (const t of angle === 'full' ? L.concat(list(MORE)) : L) {
     if (days(t.id) < 6 || (did[t.id] || []).includes(angle) || (angle === 'fall' && t.id === 'germany')) continue;
     const x = angle === 'fall' ? fallOf(t) : angles(t).find(q => q.angle === 'full' && q.years.length >= 4);
     if (x) return angle === 'fall' ? x : { topic: t, ...x };
