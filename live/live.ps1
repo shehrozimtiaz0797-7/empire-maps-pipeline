@@ -65,9 +65,9 @@ while ((Get-Date) -lt $end.AddSeconds(-20)) {
   $txt = "ffconcat version 1.0`n" + (($list | ForEach-Object { "file 'clips/$_'`nduration $len" }) -join "`n") + "`n"
   [IO.File]::WriteAllText((Join-Path $Folder 'list.txt'), $txt)
   $t = Get-Date
-  # 27 Dec: sent as a steady 0.65 Mbit/s in 720p. The clips themselves need up to 3 Mbit/s for moments: too much for the owner's upload, the sound broke up.
+  # 27 Dec: sent as a steady 0.4 Mbit/s in 720p, 10 seconds ahead, and catches up after a stall. The clips themselves need up to 3 Mbit/s for moments: too much for the owner's upload, the sound broke up.
   $ErrorActionPreference = 'Continue'   # Windows PowerShell stops the script when a program writes a warning otherwise
-  & $ff -hide_banner -loglevel error -re -f concat -safe 0 -i list.txt -vf 'scale=1280:720:flags=bicubic' -c:v libx264 -preset veryfast -b:v 550k -minrate 550k -maxrate 550k -bufsize 1100k -x264-params 'nal-hrd=cbr:force-cfr=1' -g 60 -keyint_min 60 -sc_threshold 0 -pix_fmt yuv420p -c:a aac -b:a 96k -ar 48000 -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
+  & $ff -hide_banner -loglevel error -readrate 1 -readrate_catchup 2 -readrate_initial_burst 10 -f concat -safe 0 -i list.txt -vf 'scale=1280:720:flags=bicubic,fps=15' -c:v libx264 -preset veryfast -b:v 330k -minrate 330k -maxrate 330k -bufsize 990k -x264-params 'nal-hrd=cbr:force-cfr=1' -g 30 -keyint_min 30 -sc_threshold 0 -pix_fmt yuv420p -c:a aac -b:a 64k -ar 48000 -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
   $ErrorActionPreference = 'Stop'
   if ((Get-Date) -lt $end.AddSeconds(-20)) {
     if (((Get-Date) - $t).TotalSeconds -lt 30) { $fast++ } else { $fast = 0 }
