@@ -1,5 +1,19 @@
 [
  {
+  "id": "assyria",
+  "label": "ASSYRIA",
+  "name": "the Assyrian Empire",
+  "names": [
+   "Assyria"
+  ],
+  "years": [
+   -1500,
+   -1000,
+   -700
+  ],
+  "peak": -700
+ },
+ {
   "id": "ethiopia",
   "label": "ETHIOPIAN EMPIRE",
   "name": "the Ethiopian Empire (Abyssinia)",
@@ -317,20 +331,6 @@
    1300
   ],
   "peak": 1100
- },
- {
-  "id": "assyria",
-  "label": "ASSYRIA",
-  "name": "the Assyrian Empire",
-  "names": [
-   "Assyria"
-  ],
-  "years": [
-   -1500,
-   -1000,
-   -700
-  ],
-  "peak": -700
  },
  {
   "id": "mamluk",
