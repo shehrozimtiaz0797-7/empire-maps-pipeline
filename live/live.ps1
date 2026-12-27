@@ -46,6 +46,11 @@ if ($key.Length -lt 10) { Remove-Item $kf; throw 'Key sahi nahi lagi. Dobara cha
 # keep the computer awake while the live runs (the screen may switch off)
 if ($win) { try { Add-Type -Name P -Namespace W -MemberDefinition '[DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'; [W.P]::SetThreadExecutionState([uint32]2147483649) | Out-Null } catch {} }
 $len = 51.2; $fast = 0
+# Only one sender at a time: two programs with the same key throw each other out. The newest window wins, older ones stop by themselves.
+"$PID" | Set-Content 'pid.txt'
+if ($win) { Get-Process ffmpeg -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $ff } | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep 2 }
+function Test-Mine { (Get-Content 'pid.txt' -ErrorAction SilentlyContinue | Select-Object -First 1) -eq "$PID" }
+$tries = 0; $worked = $false
 # A restart in the middle keeps the first end time, so the whole live stays under 12 hours (a longer one may not be saved)
 $sf = 'session.txt'; $end = $null; $now = Get-Date
 if (Test-Path $sf) { try { $end = [datetime]::ParseExact((Get-Content $sf -Raw).Trim(), 's', [Globalization.CultureInfo]::InvariantCulture) } catch { $end = $null } }
@@ -56,6 +61,7 @@ Write-Host ''; Write-Host ("  LIVE CHAL RAHA HAI. Khud band hoga: {0:hh:mm tt}. 
 Write-Host '  Pehle band karna ho to: Ctrl + C'; Write-Host ''
 $last = @()
 while ((Get-Date) -lt $end.AddSeconds(-20)) {
+  if (-not (Test-Mine)) { Write-Host '  Live ab doosri window se chal rahi hai. Ye window band kar dein.' -ForegroundColor Yellow; exit 0 }
   $left = ($end - (Get-Date)).TotalSeconds; $need = [math]::Max(1, [math]::Floor($left / $len)); $list = New-Object System.Collections.Generic.List[string]
   while ($list.Count -lt $need) {                       # every question once, in a new order, then again in another order
     $r = @($clips | Sort-Object { Get-Random }); $first = @($r | Where-Object { $last -notcontains $_ }); $r = $first + @($r | Where-Object { $last -contains $_ })
@@ -67,13 +73,14 @@ while ((Get-Date) -lt $end.AddSeconds(-20)) {
   $t = Get-Date
   # 27 Dec: sent as a steady 0.4 Mbit/s in 720p, 10 seconds ahead, and catches up after a stall. The clips themselves need up to 3 Mbit/s for moments: too much for the owner's upload, the sound broke up.
   $ErrorActionPreference = 'Continue'   # Windows PowerShell stops the script when a program writes a warning otherwise
-  & $ff -hide_banner -loglevel error -readrate 1 -readrate_catchup 2 -readrate_initial_burst 10 -f concat -safe 0 -i list.txt -vf 'scale=1280:720:flags=bicubic,fps=15' -c:v libx264 -preset veryfast -b:v 330k -minrate 330k -maxrate 330k -bufsize 990k -x264-params 'nal-hrd=cbr:force-cfr=1' -g 30 -keyint_min 30 -sc_threshold 0 -pix_fmt yuv420p -c:a aac -b:a 64k -ar 48000 -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { Write-Host ('  ' + ([string]$_).Replace($key, '***')) }
+  & $ff -hide_banner -loglevel error -readrate 1 -readrate_catchup 2 -readrate_initial_burst 10 -f concat -safe 0 -i list.txt -vf 'scale=1280:720:flags=bicubic,fps=15' -c:v libx264 -preset veryfast -b:v 330k -minrate 330k -maxrate 330k -bufsize 990k -x264-params 'nal-hrd=cbr:force-cfr=1' -g 30 -keyint_min 30 -sc_threshold 0 -pix_fmt yuv420p -c:a aac -b:a 64k -ar 48000 -flvflags no_duration_filesize -f flv "$Server/$key" 2>&1 | ForEach-Object { ([string]$_).Replace($key, '***') | Add-Content 'log.txt' }
   $ErrorActionPreference = 'Stop'
   if ((Get-Date) -lt $end.AddSeconds(-20)) {
-    if (((Get-Date) - $t).TotalSeconds -lt 30) { $fast++ } else { $fast = 0 }
-    if ($fast -ge 6) { Write-Host '  YouTube connect nahi ho raha. Key ghalat ho sakti hai ya Go live abhi on nahi hua (24 ghante lagte hain).' -ForegroundColor Red
+    if (((Get-Date) - $t).TotalSeconds -lt 30) { $fast++ } else { $fast = 0; $worked = $true }
+    if ($fast -ge 6 -and $worked) { Start-Sleep 45 }      # the internet is away for longer: keep trying all night
+    elseif ($fast -ge 6) { Write-Host '  YouTube connect nahi ho raha. Key ghalat ho sakti hai ya Go live abhi on nahi hua (24 ghante lagte hain).' -ForegroundColor Red
       Write-Host '  Nayi key dene ke liye EmpireLive folder se key.txt delete karein aur dobara chalayein.' -ForegroundColor Red; exit 1 }
-    Write-Host '  Connection toota, 10 second mein khud dobara jurega...' -ForegroundColor Yellow; Start-Sleep 10
+    $tries++; Write-Host ("  {0:hh:mm tt}  Internet ka connection toota ({1}), khud dobara jur raha hai..." -f (Get-Date), $tries) -ForegroundColor Yellow; Start-Sleep 4
   }
 }
 Write-Host '  Aaj ka live poora ho gaya. Shukriya!' -ForegroundColor Green
