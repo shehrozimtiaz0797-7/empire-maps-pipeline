@@ -1,0 +1,132 @@
+{
+ "id": "engraving_indonesia",
+ "title": "How a Tiny Country Ruled 17,000 Islands 🏝️ #shorts",
+ "description": "The Netherlands is more than 40 times smaller than Indonesia, yet it ruled the islands for centuries. The Dutch East India Company (VOC) was formed in 1602 and in 1619 it burned Jayakarta and built Batavia (today Jakarta) on its ruins. The company was dissolved on 31 December 1799 and the Dutch state took over its lands. On 17 August 1945 Sukarno declared Indonesian independence; after four years of fighting the Netherlands transferred sovereignty on 27 December 1949. Indonesia has more than 17,000 islands (17,508 officially listed).\n\nSources: Wikipedia (Dutch-Indonesian Round Table Conference, List of islands of Indonesia), World History Encyclopedia (Dutch East India Company), VIVA (Dissolution of VOC; Dutch acknowledged Indonesia's independence), Tempo.\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #indonesia #netherlands #voc #shorts",
+ "tags": [
+  "indonesia",
+  "netherlands",
+  "dutch east indies",
+  "voc",
+  "dutch east india company",
+  "batavia",
+  "jakarta",
+  "indonesian independence",
+  "1949",
+  "history maps",
+  "animated map",
+  "sejarah indonesia"
+ ],
+ "hero": {
+  "label": "DUTCH EAST INDIES",
+  "names": [
+   "Dutch East Indies",
+   "Netherlands Indies",
+   "Indonesia"
+  ],
+  "labels": {
+   "1945": "INDONESIA",
+   "1960": "INDONESIA"
+  }
+ },
+ "hook": "grow",
+ "hook_map": 1938,
+ "zoom_max": 1.0,
+ "center": [
+  118.0,
+  -2.5
+ ],
+ "width_km": 5600,
+ "names_show": {
+  "Brunei": "BRUNEI",
+  "Dutch Guinea": "DUTCH NEW GUINEA",
+  "Siam": "SIAM",
+  "Thailand": "THAILAND"
+ },
+ "beats": [
+  {
+   "say": "A country more than 40 times smaller ruled over 17,000 islands on the other side of the world."
+  },
+  {
+   "say": "In 1619, Dutch traders burned a port on Java and built Batavia on its ruins.",
+   "map": 1650,
+   "year": "1619",
+   "sub": "BATAVIA",
+   "cities": [
+    {
+     "n": "Batavia",
+     "lon": 106.85,
+     "lat": -6.2,
+     "word": "Batavia"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "say": "Their company came for spices, and took one island after another.",
+   "map": 1700,
+   "hit": "island",
+   "year": "1700",
+   "sub": "THE SPICE COMPANY"
+  },
+  {
+   "say": "In 1799 the company was shut down, and the Dutch state took over its land.",
+   "map": 1800,
+   "hit": "state",
+   "year": "1800",
+   "sub": "THE STATE TAKES OVER",
+   "sheet": {
+    "title": "VOC DISSOLVED",
+    "date": "31 Dec. 1799"
+   }
+  },
+  {
+   "say": "By 1900, they ruled almost the whole chain of islands.",
+   "map": 1900,
+   "hit": "whole",
+   "year": "1900",
+   "sub": "THE NETHERLANDS INDIES",
+   "mood": "major"
+  },
+  {
+   "say": "Then, on 17 August 1945, Sukarno declared a new country: Indonesia.",
+   "map": 1945,
+   "hit": "Indonesia",
+   "year": "1945",
+   "sub": "INDEPENDENCE DECLARED",
+   "sheet": {
+    "title": "PROCLAMATION",
+    "date": "17 August 1945"
+   },
+   "cities": [
+    {
+     "n": "Jakarta",
+     "lon": 106.85,
+     "lat": -6.2,
+     "word": "declared"
+    }
+   ],
+   "mood": "major"
+  },
+  {
+   "say": "The Dutch fought to take it back. 4 years of war followed.",
+   "year": "1949",
+   "sub": "FOUR YEARS OF WAR",
+   "mood": "quiet"
+  },
+  {
+   "say": "On 27 December 1949, the Netherlands finally handed the islands over.",
+   "map": 1960,
+   "hit": "handed",
+   "year": "1949",
+   "sub": "FREE",
+   "sheet": {
+    "title": "SOVEREIGNTY",
+    "date": "27 Dec. 1949"
+   },
+   "mood": "major"
+  },
+  {
+   "say": "Did you know Jakarta was once called Batavia?"
+  }
+ ]
+}
