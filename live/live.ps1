@@ -32,7 +32,7 @@ foreach ($p in (Get-Content 'packs.txt' | Where-Object { $_.Trim() })) {
   $p = $p.Trim(); $done = "clips/$p.done"
   if (-not (Test-Path $done)) { Write-Host "  2/3 Live ki videos download ho rahi hain: $p"; Get-File "$Rel/$p" $p; Expand-Archive -Force $p 'clips'; Remove-Item -Force $p; Set-Content $done 'ok' }
 }
-$clips = @(Get-ChildItem 'clips' -Filter '*.ts' | ForEach-Object { $_.Name })
+$clips = @(Get-ChildItem 'clips' -Filter '*.ts' | ForEach-Object { $_.Name } | Where-Object { $_ -ne 'q125.ts' })   # q125: border file is wrong for that year
 if ($clips.Count -lt 10) { throw 'Videos nahi milin.' }
 # 3. stream key: typed here only, never shown
 $kf = 'key.txt'
