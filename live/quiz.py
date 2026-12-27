@@ -257,11 +257,16 @@ def sound(q, i, tmp, extra=None):        # extra: other noises than the ticks an
     if v.any(): v *= .16 / np.sqrt((v[np.abs(v) > .01] ** 2).mean())
     f = f'{tmp}/m.wav'; tunes.make(DUR, f, drop=T['reveal'], hit=DUR - 2.2, pick=q['tune'])
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True); mu = np.frombuffer(r.stdout, np.float32).reshape(-1, 2)[:n]
-    mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); mu = under(v, mu, SR, -21, -13); fx = under(v, fx, SR, -12, -7); mix = mu + (v + fx)[:, None]
+    mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); mu = under(v, mu, SR, *((-21, -13) if extra is None else (-26, -15))); fx = under(v, fx, SR, *((-12, -7) if extra is None else (-24, -13))); mix = mu + (v + fx)[:, None]   # paper style, 27 Dec: owner heard the voice not clearly, so music and noises went down
     fade = np.ones(n); k = int(.25 * SR); fade[:k] = np.linspace(0, 1, k); k = int(.6 * SR); fade[-k:] = np.linspace(1, 0, k); mix *= fade[:, None]
+    if extra is not None: mix *= min(1, .9 / np.abs(mix).max())      # never cut off the peaks
     import wave as w; raw = f'{tmp}/a.wav'
     with w.open(raw, 'wb') as z: z.setnchannels(2); z.setsampwidth(2); z.setframerate(SR); z.writeframes((np.clip(mix, -1, 1) * 32000).astype('<i2').tobytes())
-    out = f'{tmp}/n.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', str(SR), out], check=True)
+    out = f'{tmp}/n.wav'
+    if extra is None: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', str(SR), out], check=True)
+    else:                                                                  # one steady gain and a soft limiter: loudnorm's moving gain made the voice sound rough
+        t = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', raw, '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        g = -15.5 - float(t[t.rindex('I:') + 2:].split()[0]); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.82:attack=4:release=60:level=false,aresample={SR}', '-ar', str(SR), out], check=True)
     print('options end %.1f (count from %.0f), answer ends %.1f (max %.1f)' % (end, T['count'], T['reveal'] + .45 + len(r_ans) / SR, T['end'])); return out
 
 def make(q, i, out):
