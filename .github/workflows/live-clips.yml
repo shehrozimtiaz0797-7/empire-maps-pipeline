@@ -1,0 +1,54 @@
+name: Live quiz clips (for the 12-hour live)
+# 27 Dec 2026 (owner: "hn start karo daily 12 ghanty hum live b kary gy sath"). Renders every question of live/quiz.py and puts the zips on the release live-v1.
+# At most 3 jobs at once, so the daily videos of all channels always get their machines.
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: "test: make only this question number", default: ""}
+permissions:
+  contents: write
+concurrency: {group: live-clips}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: {part: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+          pip -q install numpy opencv-python-headless pillow edge-tts mido
+          cp fonts/Poppins-*.ttf live/
+      - name: Make the clips
+        env: {PART: "${{ matrix.part }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          python live/quiz.py list; mkdir -p out; bad=0
+          N=$(python -c "import json;print(len(json.load(open('live/questions.json'))))")
+          for i in $(seq 0 $((N-1))); do
+            if [ -n "$ONLY" ]; then [ "$i" = "$ONLY" ] && [ "$PART" = 0 ] || continue; else [ $((i % 6)) = "$PART" ] || continue; fi
+            f=out/q$(printf %03d $i).ts
+            python live/quiz.py make $i $f || python live/quiz.py make $i $f || { rm -f $f; bad=$((bad+1)); echo "FAILED $i"; }
+          done
+          ls -la out | tail -3; echo "failed: $bad"; [ $bad -le 2 ]
+      - name: Put them on the release
+        env: {GH_TOKEN: "${{ github.token }}", PART: "${{ matrix.part }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          ls out/*.ts >/dev/null 2>&1 || exit 0
+          Z=live-$PART.zip; [ -z "$ONLY" ] || Z=test.zip
+          (cd out && zip -0 -q ../$Z *.ts)
+          gh release view live-v1 >/dev/null 2>&1 || gh release create live-v1 --latest=false --title "Live quiz clips" --notes "Clips for the Empire Maps live quiz. Made by live-clips.yml." || true
+          gh release upload live-v1 $Z --clobber
+  list:
+    needs: make
+    if: inputs.only == ''
+    runs-on: ubuntu-latest
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: |
+          for p in 0 1 2 3 4 5; do echo live-$p.zip; done > packs.txt
+          gh release upload live-v1 packs.txt --clobber
