@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 170
     strategy:
       fail-fast: false
-      max-parallel: 12
+      max-parallel: 2      # all pipelines share 20 machines: the videos and the dashboard come first
       matrix: {part: "${{ fromJSON(inputs.jobs) }}"}
     defaults: {run: {shell: bash}}
     steps:
@@ -41,7 +41,7 @@ jobs:
           gh release view live-v5 >/dev/null 2>&1 || gh release create live-v5 --latest=false --title "Empire War clips, standing" --notes "Standing wars for the Empire War live. Made by war-vert.yml." || sleep 5
           curl -fsSL --retry 5 -o card.zip https://github.com/$GH_REPO/releases/download/live-v4/card.zip; mkdir -p card; unzip -oq card.zip -d card; python3 live/cardv.py card board.ts ""
           H() { ffmpeg -v error -i $1 -map 0:v:0 -c copy -frames:v 1 -bsf:v filter_units=pass_types=7-8 -f h264 - | md5sum; }
-          mkdir -p out log; one() { n=$1; f=out/war-$(printf %03d $n).ts; for k in 1 2; do python3 live/warv.py make $n out voice > log/$n.txt 2>&1 && [ "$(H $f)" = "$(H board.ts)" ] && gh release upload live-v5 $f --clobber && tail -2 log/$n.txt && return 0; done; echo "FAILED $n $(H $f) $(H board.ts)"; tail -15 log/$n.txt; echo $n >> bad.txt; }
+          mkdir -p out log; gh release view live-v5 --json assets -q '.assets[].name' > have.txt; one() { n=$1; grep -q "war-$(printf %03d $n).ts" have.txt && return 0; f=out/war-$(printf %03d $n).ts; for k in 1 2; do python3 live/warv.py make $n out voice > log/$n.txt 2>&1 && [ "$(H $f)" = "$(H board.ts)" ] && gh release upload live-v5 $f --clobber && tail -2 log/$n.txt && return 0; done; echo "FAILED $n $(H $f) $(H board.ts)"; tail -15 log/$n.txt; echo $n >> bad.txt; }
           export -f one H; touch bad.txt
           for k in $(seq 0 $((EACH-1))); do echo $((FIRST + PART*EACH + k)); done | xargs -P3 -I{} bash -c 'one {}'
           [ $(wc -l < bad.txt) -lt $EACH ]
