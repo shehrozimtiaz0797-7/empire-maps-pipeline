@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-12-28 (19:30 MY) Growth task: Dutch and Maurya whole stories first (no slot, time or style change)
+- Numbers (stats 11:07 UTC): 99,932 views, 304 subs (27 Dec 11:13 UTC: 98,311 / 301; +1,621 / +3). Today's 3 uploads OK, all whole stories:
+  Songhai full 932 / 12 h (best Short of the week), Mali full 29 / 8 h, Golden Horde public 11:00 UTC. Frankish full 889 / 19 h.
+  Older formats at 2-3 days: engraving Austria-Hungary 186, collage no rivers 57, engraving Carthage 39, collage Louisiana 62.
+- Trend research (YouTube Shorts since 21 Dec, by views): "EVERY COUNTRY IN EUROPE GOT THEIR EMPIRE BACK" 7.5M, "What If Every Country
+  With US in Its Name Joined America" 2.4M, "How Many Countries Fit on the Moon?" 1.9M / 935K, "What Did India's Map Look Like in 1947?"
+  945K; fall-of-empire Shorts: Mughal 152K, Second French Empire 127K, Mongol 122K, British 128K, "They Called Turkey the Sick Man" 127K.
+- src/script.js MORE: dutch and maurya moved to the front (Indonesia: "How the Netherlands Accidentally Became Indonesia" 2.5M; India
+  audience), carthage last. Next: Dutch (22:50 tonight), Maurya, Safavid, Vijayanagara, Chola. Simulated: 14 whole stories never told
+  in stock, then the falls of British, Byzantine, Delhi (matches the fall trend). Stock is above 12.
+
 ## 2026-12-28 (11:20 MY) ALL FOUR Shorts in the old map style (OVERRIDES every older slot plan, also the one of 05:20)
 - Owner: "great isi format and style par agy b hu sari videos yehi use karo jo 882 and 894 wala hai" (Frankish 882 / 11 h, Songhai 894 / 4 h; engraving Austria-Hungary 141, collage 40).
 - 7 AM, 11 AM, 7 PM, 12 AM: src/script.js hitTurn (whole story of one empire first). Times and 4 a day unchanged. Applies from the 12:50 run of 28 Dec.
