@@ -3,7 +3,7 @@ Due = force, or the 12 MY slot (04:50 UTC run) every day, and a queued spec not 
 import datetime as dt, glob, json, os, sys
 force = len(sys.argv) > 1 and sys.argv[1] == 'force'
 now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))) - dt.timedelta(minutes=20)
-if not force and now.hour != int(os.environ.get('TRUESIZE_HOUR', '12')):
+if not force and (os.environ.get('TRUESIZE_ON') != '1' or now.hour != int(os.environ.get('TRUESIZE_HOUR', '12'))):   # 28 Dec: paused, see CHANGES.md
     sys.exit(0)
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 try:
