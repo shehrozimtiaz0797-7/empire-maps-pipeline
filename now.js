@@ -13,24 +13,63 @@ const other = f => fetch('https://raw.githubusercontent.com/shehrozimtiaz0797-7/
 const WORD = [['rome', /\b(rome|roma|roman|romans|rom)\b|🏛/], ['ottoman', /\b(ottomans?|osmanl[iı]|turks?|turkey|t[uü]rk(iye)?|usmani)\b|🇹🇷/], ['mongol', /\b(mongols?|mongolia|genghis)\b|🇲🇳/], ['egypt', /\b(egypt|egyptian|egipto|misr|masr|pharaoh)\b|🇪🇬/], ['persia', /\b(persians?|persia|iran|faris)\b|🇮🇷/],
   ['viking', /\b(vikings?|norse|norway|sweden|denmark)\b|🇳🇴|🇸🇪|🇩🇰/], ['byzantine', /\b(byzantium|byzantines?|bizans|greece)\b|🇬🇷/], ['frank', /\b(franks?|frankish|france|french)\b|🇫🇷/], ['carthage', /\b(carthage|carthago|tunisia|hannibal)\b|🇹🇳/], ['caliphate', /\b(caliphate|caliph|khilafat|arabs?|arabia|islamic)\b|🇸🇦/],
   ['poland', /\b(poland|polska|polish)\b|🇵🇱/], ['russia', /\b(russia|russian|rossiya)\b|🇷🇺/]];
-const BAD = /fuck|shit|bitch|cunt|nigg|fag|rape|porn|sex|nazi|hitler|kill|dick|cock|puss|slut|whore|isis|terror/i;
+const BAD = /fuck|shit|poo+p|bitch|cunt|nigg|fag|rape|porn|sex|nazi|hitler|kill|dick|cock|puss|slut|whore|isis|terror/i;
+// Short answers in the chat, as the channel (owner, 28 Dec 2026: "live chat b dekha karo ... and reply diya karo"). Needs the secret YT_CHAT_TOKEN (tools/chat-login.js); without it nothing is sent.
+// Only fixed sentences, never the viewer's own words; ideas are written down by the hourly Claude task (live/ideas.json).
+const HELP = /kill(ing)? my ?self|suicid|want to die|end my life/i, LINK = /https?:|www\.|\.(com|net|gg|ly|me)\b|t\.me/i, NAME = { rome: 'ROME', ottoman: 'the OTTOMANS', mongol: 'the MONGOLS', egypt: 'EGYPT', persia: 'PERSIA', viking: 'the VIKINGS', byzantine: 'BYZANTIUM', frank: 'the FRANKS', carthage: 'CARTHAGE', caliphate: 'the CALIPHATE', poland: 'POLAND', russia: 'RUSSIA' };
+function answer(n, t, e, first, k) {
+  const one = l => l[k % l.length];
+  if (HELP.test(t)) return `${n} I'm really sorry you feel this way. You matter. Please talk to someone you trust or a local helpline right now 💛`;
+  if (BAD.test(t) || LINK.test(t)) return '';
+  if (/\b(bot|robot|is this ai|are you ai|real person)\b/.test(t)) return `${n} Yes, a program answers here and the wars are a computer simulation. Which empire is yours?`;
+  if (/\b(is (this|it) real|real history|really happen)/.test(t)) return `${n} It is a computer simulation, not real history. Real history is in our Shorts 🗺️`;
+  if (/\b(add|include|put in|new empire|make a|what about|can you|please do|topic|where is|where's)\b/.test(t)) return one([`${n} Good idea, thank you! It goes on our list ✍️`, `${n} Thanks, noted for a future war! ✍️`]);
+  if (e) return one([`${n} fights for ${NAME[e]}! ⚔️ Look for your name on the board after this war.`, `${n} joins ${NAME[e]}! 🛡️ Your name comes on the board between the wars.`]);
+  if (/\b(who (will|is going to|gonna) win|who wins)\b/.test(t)) return `${n} Watch until the final battle! Who is your pick?`;
+  if (/\b(how|what)\b.*\b(play|join|do|work)/.test(t)) return `${n} Type one empire, like ROME or VIKINGS, and your name appears on the board after the war.`;
+  if (/^(hi+|hey+|hello+|hola|salam|salaam|assalam|yo|sup|ciao|hallo|merhaba|namaste|bonjour)\b|any(body|one)|good (morning|evening|night)/.test(t)) return one([`Hey ${n}, welcome! 👋 Which empire are you fighting for?`, `Hello ${n}! 👋 Pick your empire: type one word, like ROME.`]);
+  return first ? `Welcome ${n}! 👋 Type your empire and your name comes on the board.` : '';
+}
+async function say(chatId, text) {
+  const body = new URLSearchParams({ client_id: process.env.YT_CHAT_CLIENT_ID || process.env.YT_CLIENT_ID, client_secret: process.env.YT_CHAT_CLIENT_SECRET || process.env.YT_CLIENT_SECRET, refresh_token: process.env.YT_CHAT_TOKEN, grant_type: 'refresh_token' });
+  const k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body, signal: AbortSignal.timeout(8000) })).json(); if (!k.access_token) throw new Error('chat login: ' + k.error);
+  const r = await fetch('https://www.googleapis.com/youtube/v3/liveChat/messages?part=snippet', { method: 'POST', headers: { Authorization: 'Bearer ' + k.access_token, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(8000),
+    body: JSON.stringify({ snippet: { liveChatId: chatId, type: 'textMessageEvent', textMessageDetails: { messageText: text.slice(0, 190) } } }) });
+  if (!r.ok) throw new Error('chat answer: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 120));
+}
 async function chat(get, id, chatId, out) {
   const F = 'now-out/chat.json', S = 'chat-state.json', read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (_) { return {}; } };
-  let c = read(F), st = read(S); if (c.video !== id) { c = { video: id, people: [] }; st = {}; }
-  c.hello = c.hello || [];
+  let c = read(F), st = read(S);
+  if (!c.at) c = await fetch('https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/now/chat.json?t=' + Date.now(), { signal: AbortSignal.timeout(8000) }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));   // a new run goes on where the last one stopped
+  if (c.video !== id) { c = { video: id, people: [], use: c.use }; st = {}; }
+  c.people = c.people || []; c.hello = c.hello || []; c.done = c.done || {};
+  const day = new Date(Date.now() - 8 * 3600e3).toISOString().slice(0, 10); if (!c.use || c.use.day !== day) c.use = { day, reads: 0, said: 0 };   // the quota day of YouTube; the uploads must never run out of quota
   st.n = (st.n || 0) + 1; if (out.now > 0 || (st.views !== undefined && out.views > st.views)) st.seen = Date.now(); st.views = out.views;   // YouTube often says 0 watching while somebody is there
-  if (st.n % 3 === 1 && Date.now() - (st.seen || 0) < 6 * 60000) {
+  const busy = Date.now() - (st.seen || 0) < 6 * 60000;
+  if (c.use.reads < 260 && (busy || st.n % 10 === 1)) {
+    c.use.reads++;
     const r = await get('liveChat/messages?part=snippet,authorDetails&maxResults=200&liveChatId=' + encodeURIComponent(chatId) + (st.page ? '&pageToken=' + st.page : ''), true); st.page = r.nextPageToken || st.page;
-    for (const m of r.items || []) {
-      const t = String((m.snippet || {}).displayMessage || '').toLowerCase().slice(0, 200), n = String((m.authorDetails || {}).displayName || '').replace(/[^A-Za-z0-9_.@ -]/g, '').trim().slice(0, 22), e = (WORD.find(w => w[1].test(t)) || [])[0];
-      if (n.replace(/[^A-Za-z0-9]/g, '').length < 2 || BAD.test(n) || (m.authorDetails || {}).isChatOwner && !e) continue;
-      if (!e) { if (!BAD.test(t) && !c.people.some(p => p.n === n)) { c.hello = c.hello.filter(p => p.n !== n); c.hello.unshift({ n, t: Date.parse(m.snippet.publishedAt) }); } continue; }   // wrote, but no empire: the board says hello to the name
+    const all = (r.items || []).filter(m => m.snippet && m.authorDetails), at = m => Date.parse(m.snippet.publishedAt), mine = all.filter(m => m.authorDetails.isChatOwner), ask = {};
+    for (const m of all) {
+      const t = String(m.snippet.displayMessage || '').toLowerCase().slice(0, 200), n = String(m.authorDetails.displayName || '').replace(/[^A-Za-z0-9_.@ -]/g, '').trim().slice(0, 22), e = (WORD.find(w => w[1].test(t)) || [])[0], own = m.authorDetails.isChatOwner;
+      if (n.replace(/[^A-Za-z0-9]/g, '').length < 2 || BAD.test(n) || own && !e) continue;
+      if (!own) { st.seen = Math.max(st.seen || 0, at(m)); if (m.snippet.type === 'textMessageEvent' && Date.now() - at(m) < 8 * 60000) ask[n] = [t, e, at(m)]; }
+      if (!e) { if (!BAD.test(t) && !HELP.test(t) && !c.people.some(p => p.n === n)) { c.hello = c.hello.filter(p => p.n !== n); c.hello.unshift({ n, t: at(m) }); } continue; }   // wrote, but no empire: the board says hello to the name
       c.hello = c.hello.filter(p => p.n !== n);
-      c.people = c.people.filter(p => p.n !== n); c.people.unshift({ n, e, t: Date.parse(m.snippet.publishedAt) });
+      c.people = c.people.filter(p => p.n !== n); c.people.unshift({ n, e, t: at(m) });
+    }
+    let q = 0;
+    if (process.env.YT_CHAT_TOKEN) for (const [n, [t, e, when]] of Object.entries(ask)) {
+      if (q >= 3 || c.use.said >= 40) break;                                                          // at most 3 in one go, 40 a day
+      if (Date.now() - (c.done[n] || 0) < 5 * 60000 || mine.some(m => at(m) > when && String(m.snippet.displayMessage).includes(n))) continue;   // one answer per person in 5 minutes
+      const s = answer(n[0] === '@' ? n : '@' + n, t, e, !c.done[n], c.use.said); if (!s) continue;
+      c.done[n] = Date.now(); c.use.said++; q++;
+      try { await say(chatId, s); console.log('answered'); } catch (x) { console.error(x.message.slice(0, 200)); break; }
     }
   }
+  c.done = Object.fromEntries(Object.entries(c.done).filter(x => Date.now() - x[1] < 3 * 3600e3).sort((x, y) => y[1] - x[1]).slice(0, 200));
   c.hello = c.hello.filter(p => Date.now() - p.t < 15 * 60000).slice(0, 5);
-  c.people = c.people.filter(p => Date.now() - p.t < 45 * 60000).slice(0, 80); c.at = new Date().toISOString(); fs.writeFileSync(F, JSON.stringify(c)); fs.writeFileSync(S, JSON.stringify(st)); console.log('chat', c.people.length, 'fighters');
+  c.people = c.people.filter(p => Date.now() - p.t < 45 * 60000).slice(0, 80); c.at = new Date().toISOString(); fs.writeFileSync(F, JSON.stringify(c)); fs.writeFileSync(S, JSON.stringify(st)); console.log('chat', c.people.length, 'fighters,', c.use.reads, 'reads,', c.use.said, 'answers today');
 }
 
 async function main() {
