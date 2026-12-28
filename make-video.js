@@ -69,7 +69,12 @@ function cleanup() {
 }
 
 (async () => {
-  const script = SAMPLE ? sampleScript() : env('SCRIPT_FILE') ? fileScript(env('SCRIPT_FILE')) : await writeScript(arg('--topic'));
+  let script = SAMPLE ? sampleScript() : env('SCRIPT_FILE') ? fileScript(env('SCRIPT_FILE')) : await writeScript(arg('--topic'));
+  // 29 Dec 2026 (owner OK on the sample): fast start for two of the four daily Shorts (src/fast.js); any problem = the old way
+  const fast = SAMPLE || script.file ? null : require('./src/fast');
+  if (fast && fast.on()) {
+    try { script = await fast.shorten(script); process.env.VOICE_PACE = env('FAST_PACE', '1.1'); } catch (e) { log(`Fast start not possible (${String(e.message).slice(0, 200)}): the old way`); }
+  }
   const n = new Date(), p = v => String(v).padStart(2, '0');
   const dir = path.join(ROOT, 'output', `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}_${p(n.getHours())}-${p(n.getMinutes())}_${slugify(script.topic.id + '-' + script.angle)}`);
   fs.mkdirSync(dir, { recursive: true });
@@ -89,7 +94,9 @@ function cleanup() {
     voice.segments = (voice.segments || []).map(sg => ({ ...sg, start: sg.start / f, end: sg.end / f }));
     voice.file = fast; voice.dur = nd;
   }
-  const video = await buildVideo(script, voice, dir);
+  let video = null;
+  if (script.fast) { try { video = await fast.build(script, voice, dir); } catch (e) { log(`Fast film failed (${String(e.message).slice(0, 300)}): the old way`); } }
+  if (!video) video = await buildVideo(script, voice, dir);
 
   let videoId = null;
   if (NO_UPLOAD) log('Upload skipped (--no-upload). Video is in: ' + dir);
