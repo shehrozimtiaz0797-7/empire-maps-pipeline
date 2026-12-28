@@ -230,7 +230,9 @@ function worldTurn() {
 const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing', 'british', 'poland', 'spanish', 'germany', 'mughal', 'byzantine', 'russian', 'swedish', 'khmer', 'usa', 'portuguese', 'holy_roman', 'french', 'carolingian', 'songhai'];
 // 28 Dec (owner: "ye jis style or format par bani wo acha hai isi par bani chaye", about Carolingian full, 863 views in 5 h): whole stories
 // (angle full) that were never told, after those of HITS. Checked: every name exists in every one of its years.
-const MORE = ['mali', 'golden_horde', 'safavid', 'venice', 'maurya', 'vijayanagara', 'ethiopia', 'chola', 'srivijaya', 'mamluk', 'hittite', 'dutch', 'axum', 'ghana_empire', 'carthage'];
+// 28 Dec 19:30 MY (growth task): order by trend + audience size. 'How the Netherlands Accidentally Became Indonesia' 2.5M (Shorts since 20 Dec),
+// India map Shorts 945K / 432K this week, while Mali full had 29 views in 8 h and Axum rise 34 in 7 days. Carthage last (engraving told it 26 Dec).
+const MORE = ['mali', 'golden_horde', 'dutch', 'maurya', 'safavid', 'vijayanagara', 'chola', 'venice', 'ethiopia', 'srivijaya', 'mamluk', 'hittite', 'axum', 'ghana_empire', 'carthage'];
 function hitTurn() {
   if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15, 0, 1, 4, 5].includes(new Date().getUTCHours())) return null;
   const same = id => (id === 'byz_ott' ? 'ottoman' : id), H = readHistory(), last = {}, did = {};
