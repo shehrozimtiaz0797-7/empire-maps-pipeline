@@ -1,5 +1,29 @@
 # Ideas from competitors (newest on top)
 
+## 2026-12-28 (Monday)
+Judged by title, description, length type and views; the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Geography Now: "The 6 floral kingdoms explained" 2.7x (567K, 13 days, Short). Pattern: the world is divided in a way nobody taught you, and one piece is absurdly small. The other hits are wars, a film scene or politics: not for us. MrSpherical's Soviet speedrun is now 3.1x (see 26 Dec).
+- Idea (collage world): "Scientists split all the plants on Earth into 6 kingdoms. One of them fits in a corner of a single country." Show the world in 6 colours with one tiny dot in the first second, the answer (the Cape, South Africa) at the end. Writer: check the number of kingdoms (it depends on the system used) and the size.
+**Nobody Leaves**
+- Nothing new: Christmas, snow and motorway collections are at or below normal, and MJV's home alone video stays at 2.1x.
+- Idea for the first days of January: the family takes the tree down and finds one ornament nobody bought: a tiny model of their own house, with a light on in the one room that is always locked.
+**Would You Survive?**
+- Would You Survive? (choice): "Ski test #1: where do you ski? 1, 2 or 3?" 1.8x after only 14 hours. Same pattern as 27 Dec: one choice, and the reason is in the picture from the first second. Its other new ones (pilot, bouncer 2, ice) stayed at 0.2-0.3x.
+- Fake Text Horror (new on the list, phone stories, small: usually about 220 views): its best is a tracker alert while the person lies in bed, 1.1K, about 5x. Pattern: an ordinary phone notice that cannot be true.
+- Idea (phone story): you were ill in bed all day, but the phone says "9,412 steps today" and shows the route: it goes round and round your own bed. A: look under the bed. B: leave the room. The clue: the step count is still going up.
+**Blocky Nightmares**
+- WARNING about "In this town": seven small channels with this formula were looked at today, and most of their videos stop at about 1-2K views. Fibblox itself had 1.7M with one video, but its 5 newer ones have only 5-43K. The strange rule works; the title words "In This Town..." are worn out. Keep our own titles.
+- BloxCurfew (new on the list): "Pick a door in 3 seconds" 5.7K, about 4.5x its usual. Pattern: the viewer must choose before the timer ends.
+- The FatCat: "Dad got a crab haircut, now he can only walk sideways" 2.3x in a day: one silly rule taken literally. DailyRoblox "He drank the whole sea" 8.2x: a pure joke, not our subject.
+- Our own numbers: Parts 1-4 of the 9 PM town have 0.9-1.3K each after a day, the last Night Shift parts mostly 10-140. An early sign, but the town with ONE clear rule is the better direction.
+- Idea for the town: it is 8:59 PM and there are three identical front doors in your street, all with your number. One detail, visible from the first second, shows which is home. 3 seconds, then the clue.
+**Stick Happens**
+- Nothing new: joshiiwuh has not posted since 24 Dec and The Land Of Boggs is at its normal level. The New Year ideas of 26 Dec go out by 31 December.
+- Next season (2-6 January): first day back. Kevin has forgotten his password, his desk and what his job is; Dave has too, but pretends he has not.
+**Our channels, usual views (median of the feed)**: first look 25 Dec -> today: Empire 122 -> 34, Nobody 221 -> 90, WYS 9 -> 3, Blocky 77 -> 91, Stick 944 -> 740. Only 3 days apart, so not yet a real week; compare again on Monday 4 January. The Empire number is not reliable: its many live streams (0-100 views) are counted with the Shorts; the last two empire history Shorts have about 0.9K each.
+**List**: added BloxCurfew and Fake Text Horror; removed Ethereal Rose (dress-up jokes, not our subject). Next to look at: Town Stories (Roblox-like, active, one video of 22K against about 1.4K). No good new English animated horror channel found today: stopped, tiny or not in English.
+
 ## 2026-12-27
 Judged by title, description, length type and views; the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
