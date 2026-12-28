@@ -84,8 +84,9 @@ async function shorten(script) {
 ${JSON.stringify(all, null, 1)}
 On-screen texts: ${JSON.stringify([w.screen1.join(' '), w.screen2, w.question.join(' ')])}
 Fix every sentence that is wrong, exaggerated or does not fit its year. Same number of sentences, one short sentence each (3 to 10 words). Change ONLY what is factually wrong, with the smallest possible change, and keep it just as vivid; a correct sentence stays exactly as it is.
-Return ONLY JSON: {"lines": [...], "changed": number, "screen_ok": true or false (false if an on-screen text is wrong or misleading)}`, { temperature: 0.2 });
-  if (c.screen_ok === false) throw new Error('on-screen text did not pass the fact check');
+Return ONLY JSON: {"lines": [...], "changed": number, "screen": [the 3 on-screen texts, corrected only if factually wrong, never longer]}`, { temperature: 0.2 });
+  const same = (x, y) => one(x).toUpperCase() === y.toUpperCase();   // a corrected on-screen text cannot be split safely: then this script is not used
+  if (Array.isArray(c.screen) && (!same(c.screen[0], w.screen1.join(' ')) || !same(c.screen[1], w.screen2) || !same(c.screen[2], w.question.join(' ')))) throw new Error('on-screen text corrected by the fact check: ' + JSON.stringify(c.screen).slice(0, 150));
   if (!Array.isArray(c.lines) || c.lines.length !== all.length) throw new Error('fact check gave no lines');
   if (c.changed) log(`Fact-check changed ${c.changed} line(s) of the fast script`);
   const lines = c.lines.map(one), v = check({ hook1: lines[0], hook2: lines[1], lines: lines.slice(2), screen1: w.screen1, screen2: w.screen2, question: w.question, markers: w.markers }, p);
@@ -104,4 +105,15 @@ async function build(script, voice, dir) {
   return { file, duration: d };
 }
 
-module.exports = { on, shorten, build, plan, check };
+// Stories written by hand (src/fast-scripts.json, 29 Dec 2026, facts checked by hand): told first, in that order, each one once (history: angle "fast"). Then the machine writes.
+function hand(history, wanted) {
+  let L = []; try { L = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'fast-scripts.json'), 'utf8')); } catch (_) { return null; }
+  const told = new Set((history || []).filter(h => h.angle === 'fast').map(h => h.topic)), x = L.find(s => (wanted ? s.id === wanted : !told.has(s.id))); if (!x) return null;
+  const T = JSON.parse(fs.readFileSync(path.join(ROOT, 'topics.json'), 'utf8')).find(t => t.id === x.id); if (!T) return null;
+  const p = { peak: x.peak, brk: x.brk, use: x.years }, v = check(x, p);
+  return { topic: { id: T.id, label: T.label, name: T.name, names: T.names }, angle: 'fast', years: x.years, mode: 'map', lines: [v.h1, v.h2, ...v.lines],
+    scenes: [x.peak, x.brk, ...x.years].map((y, i) => ({ year: y, markers: i > 1 ? v.markers[i - 2] : [], arrow: null })), hook_text: v.question.join(' '), title: x.title,
+    description: `${x.description}\n\n#history #maps #shorts #${T.label.toLowerCase().replace(/[^a-z]/g, '')}\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.`, tags: x.tags, fast: { ...p, ...v } };
+}
+
+module.exports = { on, hand, shorten, build, plan, check };
