@@ -36,14 +36,54 @@ class Sim:
                 if k and (not s.surge or f-s.surge[-1][0]>max(105,430)):s.surge.append((f,max(k,key=lambda i:s.tgt[i])))
         s.x+=(s.tgt-s.x)*max(.012,.06/s.k*1.6);tot=max(1,s.c[1:13].sum());sh=s.c[1:13]/tot
         v=s.x*1.0+ (np.log(np.maximum(sh,.004)*12)*(.10+s.snow*prog**1.2) if f>60 else 0)
+        more=1.
+        if hasattr(s,'push'):more=s.push(v,sh) if f>60 else 1.;v=s.v_ if hasattr(s,'v_') else v
         p=np.zeros((16,16),np.uint16);sharp=1.2+2.6*prog
         for a in range(12):
             for b in range(12):p[a+1,b+1]=int(65535*min(.97,1/(1+math.exp(-sharp*(v[a]-v[b])))))
-        p=np.ascontiguousarray(p);n=int((2100000 if f<s.fill*.7 else 700000+900000*prog)*s.speed)
+        p=np.ascontiguousarray(p);n=int((2100000 if f<s.fill*.7 else 700000+900000*prog)*s.speed*more)
         lib.step(P(s.o),P(s.h),P(s.ter),GW,GH,P(p),n,0 if f<60 else 26+int(40*prog));lib.count(P(s.o),GW*GH,P(s.c))
         for i in range(12):
             if f>60 and s.alive[i] and s.c[i+1]<140:
                 s.alive[i]=False;s.o[s.o==i+1]=0;s.fall.append((f,i))
+class Drama(Sim):
+    """Wars from number 101 (owner, 28 Dec 2026: "jo battle haar rahi ho wo hi jeet jaye kisi kisi battle mein ... suspense hona chahiye"): the same simulation, with two more rules.
+    LAST STAND: an empire that is nearly gone can get one big push back. DUEL: the last two swing to and fro, in some wars the one with a few percent left wins. Not in every war."""
+    EVEN=dict(rome=.12,carthage=.02,ottoman=.12,mongol=-.55,persia=-.22,egypt=.08,byzantine=.16,frank=.36,viking=.34,caliphate=.12,poland=.28,russia=.05)
+    def __init__(s,seed,frames,force=None):
+        super().__init__(seed,frames);s.force=force;s.low=False;s.least=[1,1];s.dr=np.random.default_rng(seed*7+1);s.even=np.array([s.EVEN[e[0]] for e in E]);s.rage={};s.top=np.zeros(12);s.tag=[];s.legs=None;s.kind='';s.nstand=0;s.leg0=0;s.trace=[]
+        s.maxstand=int(s.dr.choice([0,1,2],p=[.25,.45,.30]))
+    def share(s):c=s.c[1:13].astype(float);return c/max(1,c.sum())
+    def duel(s):
+        a,b=[i for i in range(12) if s.alive[i]];sh=s.share();a,b=(a,b) if sh[a]<=sh[b] else (b,a);r=s.dr;u=r.uniform;p=sh[a]      # a = the smaller one now
+        for _ in range(60):
+          s.kind=str(r.choice(['plain','comeback','seesaw','drop'],p=[.22,.33,.30,.15]))
+          s.legs={'plain':[0],'comeback':[u(.03,.12),u(.50,.62),u(.34,.42),1] if r.random()<.6 else [u(.03,.12),1],'seesaw':[max(.12,p*.6),u(.58,.74),u(.22,.38)]+([u(.55,.70)] if r.random()<.5 else [])+[int(r.random()<.5)],'drop':[u(.62,.78),u(.06,.16),1] if r.random()<.6 else [u(.80,.92),0]}[s.kind]
+          if s.force not in (a,b) or (s.legs[-1]==1)==(s.force==a):break
+        if s.kind in('comeback','seesaw') and s.legs[0]>p:s.legs[0]=p      # so small already: the comeback starts from here
+        s.a,s.b=a,b;s.i=0;s.up=s.legs[0]>p;s.leg0=s.d0=s.t
+    def push(s,v,sh):
+        """changes the strengths of this moment; returns how many cells are tried, as a factor"""
+        n=sum(s.alive);f=s.t;v=v+s.even*(.9 if n>2 else 0);s.v_=v
+        s.top=np.maximum(s.top,sh)
+        if n>4 and f>s.fill*1.6 and s.nstand<s.maxstand:
+            for i in range(12):
+                if s.alive[i] and i not in s.rage and sh[i]<.035 and s.top[i]>.065 and s.dr.random()<.35:s.rage[i]=[f,s.dr.uniform(.13,.22)];s.nstand+=1;s.tag.append((f,i,'stand'));break
+                elif s.alive[i] and i not in s.rage and sh[i]<.035:s.rage[i]=[0,0]
+        for i,(t0,to) in s.rage.items():
+            if t0 and s.alive[i]:
+                if sh[i]<to and f-t0<900:v[i]=max(v[j] for j in range(12) if s.alive[j])+1.5
+                else:s.rage[i]=[0,0]
+        if n!=2:return 1.
+        if s.legs is None:s.duel()
+        to=s.legs[s.i];x=sh[s.a];s.least=[min(s.least[0],x),min(s.least[1],1-x)]
+        if f-s.d0<250 and s.i==0 and len(s.legs)>1 and ((x>=to) if s.up else (x<=to)):v[s.a]=v[s.b]=0;return .6      # nothing turns behind the FINAL BATTLE sign
+        if s.i<len(s.legs)-1 and ((x>=to) if s.up else (x<=to)):
+            s.i+=1;to=s.legs[s.i];up=to>x;who=s.a if up else s.b;new=up!=s.up;s.up=up;s.leg0=f
+            if new:s.tag.append((f,who,'back' if (x if up else 1-x)<.30 else 'turn'))
+        if not s.low and s.i<len(s.legs)-1 and min(to,1-to)<.13 and min(x,1-x)<.24 and s.up==(to>.5):s.low=True;s.tag.append((f,s.a if x<.5 else s.b,'low'))
+        last=s.i==len(s.legs)-1;d=1.15+min(1.4,(f-s.leg0)/300) if not last else 1.25+2.2*cl(((x if s.up else 1-x)-.62)/.25)+min(1.,(f-s.leg0)/900);v[s.a],v[s.b]=(d/2,-d/2) if s.up else (-d/2,d/2)
+        w=x if s.up else 1-x;return 1.7 if not last else 1.7+4.2*cl((w-.68)/.2)      # quick only when it is decided
 W,H,FPS=1920,1080,30;PWD=W-MW
 Fo=lambda s,w=800:ImageFont.truetype(os.path.join(HERE,f'Barlow-{w}.ttf'),s)
 cl=lambda x,a=0,b=1:min(max(x,a),b);ease=lambda x:(lambda x:x*x*(3-2*x))(cl(x));eout=lambda x:1-(1-cl(x))**3
@@ -129,6 +169,8 @@ def _crown(c):
     c.scale(2,2);P_=[(12,56),(6,20),(24,36),(40,8),(56,36),(74,20),(68,56)];c.move_to(*P_[0]);[c.line_to(*q) for q in P_[1:]];c.close_path();c.set_source_rgb(1,.80,.25);c.fill_preserve();c.set_source_rgb(.25,.14,.02);c.set_line_width(3);c.set_line_join(cairo.LINE_JOIN_ROUND);c.stroke()
     for x,col in((24,(.85,.2,.2)),(40,(.2,.6,.9)),(56,(.85,.2,.2))):c.arc(x,46,4,0,7);c.set_source_rgb(*col);c.fill()
 CROWN=vec(160,130,_crown)
+PB={i:spr(f'{i}%',48,WH,5,(10,12,20)) for i in range(101)}
+BAN={'stand':[spr(f'{e[1]}: LAST STAND!',84,WH,6,(10,12,20)) for e in E],'back':[spr(f'{e[1]}: COMEBACK!',92,(255,226,90),7,(10,12,20)) for e in E],'turn':[spr(f'{e[1]} STRIKE'+('' if e[1][-1]=='S' else 'S')+' BACK!',84,WH,6,(10,12,20)) for e in E]}
 SUR=[spr(f'{e[1]}: POWER SURGE!',54,WH,0) for e in E];LAB=spr('LIVE WAR MAP',30,(255,214,84),0,w=700)
 DIG={c_:spr(c_,40,(196,208,232),0,w=700) for c_ in '0123456789:'}
 SEAD=cv2.distanceTransform((LAND<128).astype(np.uint8),cv2.DIST_L2,5);WN=cv2.GaussianBlur(np.random.default_rng(1).normal(0,1,(MH//4,MW//4+200)).astype(np.float32),(0,0),sigmaX=5,sigmaY=1.3);WN/=WN.std()
@@ -183,7 +225,7 @@ class Film:
             sub=mp[y0:y1,x0:x1];ov=sub.copy();ip=np.round((pl-[x0,y0])*16).astype(np.int32);cv2.fillPoly(ov,[ip],[min(255,int(v*1.15)) for v in E[a][4]],cv2.LINE_AA,4);cv2.polylines(ov,[ip],True,(255,255,255),3,cv2.LINE_AA,4);mp[y0:y1,x0:x1]=cv2.addWeighted(sub,1-al,ov,al,0)
         for i in range(12):
             if not m.alive[i] or s.win is not None:continue
-            a_=eout((t-.5)/.4);z=s.sz[i];hw=BIG[i].shape[1]*z/2;x=cl(s.pos[i][0],hw+6,MW-hw-6);y=cl(s.pos[i][1],90,MH-60);zs=max(.24,z*.62);put(mp,SHI[i],x,y-z*62-zs*70,zs,a_);put(mp,BIG[i],x,y,z,a_)
+            a_=eout((t-.5)/.4);z=s.sz[i];hw=BIG[i].shape[1]*z/2;x=cl(s.pos[i][0],hw+6,MW-hw-6);y=cl(s.pos[i][1],90 if sum(m.alive)>2 else 210,MH-60);zs=max(.24,z*.62);put(mp,SHI[i],x,y-z*62-zs*70,zs,a_);put(mp,BIG[i],x,y,z,a_)
         # battles: swords and sparks
         s.fxs=[z for z in s.fxs if m.t-z[0]<20]
         for t0,x,y,z,sd in s.fxs:
@@ -233,6 +275,18 @@ class Film:
             if 0<u<2.1 and m.alive[sg[1]]:
                 i=sg[1];sp=SUR[i];xo=mix(-700,0,eout(u/.3))-700*ease((u-1.8)/.3);wd=sp.shape[1]+110;rr(f,max(0,30+xo),970,max(3,30+xo+wd),1046,[v*.62 for v in E[i][4]],.95,14)
                 if xo>-60:put(f,SHI[i],76+xo,1008,.50);put(f,sp,116+xo,1008,1,1,True)
+        for fr,i,k_ in [z for z in getattr(m,'tag',[]) if z[2] in BAN][-1:]:   # last stand, comeback, strike back
+            u=(m.t-fr)/FPS;hot=k_=='back'
+            if u<.05:s.shake=12 if hot else 7
+            if 0<=u<2.0 and s.win is None and m.alive[i]:
+                if hot and u<.25:f[:,:MW]=cv2.addWeighted(f[:,:MW],1,np.full_like(f[:,:MW],255),.45*(1-u/.25),0)
+                a=eout(u/.16)*(1-ease((u-1.7)/.3));sp=BAN[k_][i];sc=min(1,1150/sp.shape[1]);w=(sp.shape[1]*sc+140)/2+30;y_=232;rr(f,MW/2-w*a-5,y_-70,MW/2+w*a+5,y_+70,(255,222,84) if hot else (255,232,170),min(1,a*1.4),20);rr(f,MW/2-w*a,y_-64,MW/2+w*a,y_+64,[v*.62 for v in E[i][4]],min(1,a*1.4),16);put(f,SHI[i],MW/2-w+82,y_,.72*back(u/.3),a);put(f,sp,MW/2+62,y_,sc*mix(1.35,1,eout(u/.18)),a)
+        if n==2 and s.win is None and hasattr(m,'tag') and (m.t-m.fall[-1][0])/FPS>4.0:   # the final: who has how much, as one bar
+            a_,b_=[i for i in range(12) if m.alive[i]];q=getattr(s,'bar',.5);q+=(m.c[a_+1]/max(1,m.c[a_+1]+m.c[b_+1])-q)*.12;s.bar=q;x0,x1=190,MW-190;xm=x0+(x1-x0)*cl(q,.012,.988);k=eout(((m.t-m.fall[-1][0])/FPS-4.0)/.4);y0=22
+            rr(f,x0-7,y0-7,x1+7,y0+63,(8,10,20),.9*k,16);rr(f,x0,y0,xm,y0+56,[min(255,v*1.05) for v in E[a_][4]],k,10);rr(f,xm,y0,x1,y0+56,[min(255,v*1.05) for v in E[b_][4]],k,10);rr(f,xm-4,y0-10,xm+4,y0+66,WH,k,3)
+            if min(q,1-q)<.16:rr(f,x0-7,y0-7,x1+7,y0+63,(255,60,40),.10+.10*math.sin(t*9),16)
+            for i,x_,p_ in((a_,x0-52,q),(b_,x1+52,1-q)):put(f,SHI[i],x_,y0+30,.52,k)
+            pa,pb=PB[int(round(100*q))],PB[int(round(100*(1-q)))];put(f,pa,x0+72,y0+29,1,k);put(f,pb,x1-72,y0+29,1,k)
         if n==2 and s.win is None:
             u=(m.t-m.fall[-1][0])/FPS-1.7;ab=[i for i in range(12) if m.alive[i]]
             if 0<u<2.6:
@@ -259,6 +313,8 @@ def lines():
     for k,n in NAMES.items():
         p=n in('The Ottomans','The Mongols','The Franks','The Vikings');h='have' if p else 'has';s='' if p else 's'
         T['fa_'+k]=f'{n} {h} fallen!';T['fb_'+k]=f'{n} {"are" if p else "is"} out of the war!';T['ld_'+k]=f'{n} take{s} the lead!';T['su_'+k]=f'Power surge! {n} {"are" if p else "is"} on the attack!';T['wi_'+k]=f'{n} win{s} the war! What a battle!'
+        T['st_'+k]=f'{n} refuse{s} to die! This is the last stand!';T['cb_'+k]=f'Wait! {n} {"are" if p else "is"} coming back!';T['tu_'+k]=f'The battle turns! {n} strike{s} back!';T['wc_'+k]=f'{n} win{s} the war! What an unbelievable comeback!'
+    T.update(low0='It looks like it is over!',low1='Only a few percent left! Can they survive?',low2='One more push, and this war is over!')
     return T
 def voices(d):
     import asyncio,edge_tts
@@ -287,10 +343,13 @@ def sound(ev,num,vd,tmp):
     win=ev['win'];two=ev['fall'][-2][0];C_=[(.3,9,f'intro{num%4}',1)]                       # (time, weight, line, how late it may come)
     for q,(t,k) in enumerate(ev['fall'][:-1]):C_.append((t+.15,8,('fa_','fb_')[r.random()<.35]+k,2.6))
     for t,k in ev['lead']:C_.append((t+.2,4,'ld_'+k,1.5))
+    for t,k,q in ev.get('tag',[]):
+        if q=='low':C_.append((t+.1,7,f'low{num%3}',1.5))
+        else:C_.append((t+.1,{'back':9,'turn':7,'stand':6}[q],{'back':'cb_','turn':'tu_','stand':'st_'}[q]+k,1.6))
     for t,k in ev['surge']:C_.append((t+.1,5,'su_'+k,1.2))
     for c,k in ((6,'left6'),(4,'left4'),(3,'left3')):
         if len(ev['fall'])>=12-c:C_.append((ev['fall'][11-c][0]+2.3,6,k,2.5))
-    C_+=[(two+2.0,9,f'final{num%2}',3),(win[0]+.35,10,'wi_'+win[1],9),(win[0]+4.2,3,'next',2)]
+    C_+=[(two+2.0,9,f'final{num%2}',3),(win[0]+.35,10,('wc_' if ev.get('cb') else 'wi_')+win[1],9),(win[0]+4.2,3,'next',2)]
     busy=[]                                                                             # heavy lines first, the others only where nobody talks
     for t,w,k,late in sorted(C_,key=lambda c:-c[1]):
         d=len(L(k))/SR
@@ -306,6 +365,9 @@ def sound(ev,num,vd,tmp):
     def tone(f,d,g,f1=None):t=T(d);w=f*np.ones(len(t)) if f1 is None else f1+(f-f1)*np.exp(-t*9);return np.sin(2*np.pi*np.cumsum(w)/SR)*np.exp(-t*4.5/d)*np.minimum(1,t/.006)*np.minimum(1,(d-t)/.02)*g
     for t,_ in ev['fall']:put_(fx,tone(300,.7,.6,150),t);put_(fx,tone(600,.5,.18,300),t)
     for t,_ in ev['surge']:[put_(fx,tone(f,.3,.22),t+q*.09) for q,f in enumerate((392,523,659))]
+    for t,_,k in ev.get('tag',[]):
+        if k in('back','turn'):[put_(fx,tone(f,.34,.26),t+q*.08) for q,f in enumerate((440,554,659,880) if k=='back' else (392,494,587))]
+        elif k=='stand':put_(fx,tone(262,.6,.35,392),t)
     for q in range(2):put_(fx,tone(330,.35,.4,220),.15+1.35*q)
     for q,f in enumerate((523,659,784,1047)):put_(fx,tone(f,1.4,.22),win[0]+.05+q*.09)
     if not hasattr(tunes.Song,'soft'):
@@ -333,13 +395,30 @@ def trial(seed,frames):                          # the same war without pictures
             if m.t-since>0:cur,since=b,m.t;lead.append(m.t)
         if two is None and sum(m.alive)==2:two=m.c[1:13].max()/m.c[1:13].sum()
     ok=sum(m.alive)==1 and two<.90 and frames*.75<m.t;return ok,m.t,two,len(lead),E[m.alive.index(True)][0]
+def new_sim(num):
+    """wars from 101: the winners take turns (every empire wins equally often); a seed is taken in which that empire really reaches the final"""
+    want=[0,9,4,2,8,11,7,5,1,6,3,10][num%12];best=None
+    for q in range(40):
+        seed=num*100+q;fr=int(np.random.default_rng(seed).integers(5000,5900));m=Drama(seed,fr,want)
+        while sum(m.alive)>2 and m.t<fr*1.6:
+            m.step()
+            if not m.alive[want]:break
+        if sum(m.alive)!=2 or not m.alive[want]:continue
+        t2=m.t
+        while sum(m.alive)>1 and m.t<t2+30*130:m.step()
+        d=(m.t-t2)/30;ok=sum(m.alive)==1 and m.alive[want];print('try',seed,E[want][0],m.kind,'duel %.0f s, all %.0f s'%(d,m.t/30),ok,flush=True)
+        if ok and (d>14 or m.kind=='plain' and d>9) and m.t<30*330:return seed,fr,want
+        if ok:best=(seed,fr,want)
+    return best
 def make(num,out,vd,frames=None,crf='24'):
+    if num>100:frames=1
     t0=time.time();frames=frames or int(np.random.default_rng(num).integers(5400,6700));best=None
-    for q in range(9):
+    for q in range(9 if num<=100 else 0):
         r=trial(num*100+q,frames);print('trial',num*100+q,r,flush=True)
         if r[0]:best=num*100+q;break
         if best is None and r[1]<frames*1.49 and r[2]:best=num*100+q
-    s=Film(Sim(best,frames),0);tmp=tempfile.mkdtemp();vf=f'{tmp}/v.ts'
+    if num>100:best,frames,want=new_sim(num)
+    s=Film(Sim(best,frames) if num<=100 else Drama(best,frames,want),0);tmp=tempfile.mkdtemp();vf=f'{tmp}/v.ts'
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-threads','2','-profile:v','high','-level','4.1','-pix_fmt','yuv420p','-crf',crf,'-maxrate','3300k','-bufsize','6600k','-g','60','-keyint_min','60','-sc_threshold','0','-bf','2',
         '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-f','mpegts',vf],stdin=subprocess.PIPE)
     n=0;lead=[];cur=None;cand=None
@@ -352,10 +431,11 @@ def make(num,out,vd,frames=None,crf='24'):
             elif cand is None or cand[0]!=b:cand=(b,s.m.t)
             elif s.m.t-cand[1]>60:cur=b;cand=None;lead.append((s.m.t/FPS,E[b][0]))
         if n%900==0:print(n,'frames %.0f s'%(time.time()-t0),flush=True)
-        if n>frames*1.7:raise SystemExit('war without end')
+        if n>max(frames*1.7,30*345):raise SystemExit('war without end')
     p.stdin.close()
     if p.wait():raise SystemExit('ffmpeg failed')
     ev=dict(n=n,fall=[(a/FPS,E[b][0]) for a,b in s.m.fall],win=(s.win/FPS,E[s.wi][0]),surge=[(a/FPS,E[b][0]) for a,b in s.m.surge],lead=lead)
+    if num>100:ev.update(tag=[(a/FPS,E[b][0],k) for a,b,k in s.m.tag],cb=s.m.least[0 if s.wi==s.m.a else 1]<.2);print('kind',s.m.kind,ev['tag'],flush=True)
     a=sound(ev,num,vd,tmp);o=f'{out}/war-{num:03d}.ts';subprocess.run(['ffmpeg','-v','error','-y','-i',vf,'-i',a,'-map','0:v','-map','1:a','-c','copy','-t','%.4f'%(n/FPS),'-f','mpegts',o],check=True)
     print(num,'winner',ev['win'],'%.0f s long, made in %.0f s, %d MB'%(n/FPS,time.time()-t0,os.path.getsize(o)>>20),flush=True);return ev
 if __name__=='__main__':
