@@ -30,10 +30,19 @@ function answer(n, t, e, first, k) {
   if (/^(hi+|hey+|hello+|hola|salam|salaam|assalam|yo|sup|ciao|hallo|merhaba|namaste|bonjour)\b|any(body|one)|good (morning|evening|night)/.test(t)) return one([`Hey ${n}, welcome! 👋 Which empire are you fighting for?`, `Hello ${n}! 👋 Pick your empire: type one word, like ROME.`]);
   return first ? `Welcome ${n}! 👋 Type your empire and your name comes on the board.` : '';
 }
-async function say(chatId, text) {
-  const body = new URLSearchParams({ client_id: process.env.YT_CHAT_CLIENT_ID || process.env.YT_CLIENT_ID, client_secret: process.env.YT_CHAT_CLIENT_SECRET || process.env.YT_CLIENT_SECRET, refresh_token: process.env.YT_CHAT_TOKEN, grant_type: 'refresh_token' });
+let KEY = '';
+async function chatKey() {
+  if (KEY) return KEY;
+  const body = new URLSearchParams({ client_id: process.env.YT_CHAT_CLIENT_ID, client_secret: process.env.YT_CHAT_CLIENT_SECRET, refresh_token: process.env.YT_CHAT_TOKEN, grant_type: 'refresh_token' });
   const k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body, signal: AbortSignal.timeout(8000) })).json(); if (!k.access_token) throw new Error('chat login: ' + k.error);
-  const r = await fetch('https://www.googleapis.com/youtube/v3/liveChat/messages?part=snippet', { method: 'POST', headers: { Authorization: 'Bearer ' + k.access_token, 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(8000),
+  return (KEY = k.access_token);
+}
+// the chat login belongs to another Google project with its own 10,000 units a day: reading the chat there costs the uploads nothing
+async function chatGet(p) {
+  const r = await fetch('https://www.googleapis.com/youtube/v3/' + p, { headers: { Authorization: 'Bearer ' + await chatKey() }, signal: AbortSignal.timeout(8000) }), d = await r.json(); if (!r.ok) throw new Error('chat read: ' + JSON.stringify(d).slice(0, 160)); return d;
+}
+async function say(chatId, text) {
+  const r = await fetch('https://www.googleapis.com/youtube/v3/liveChat/messages?part=snippet', { method: 'POST', headers: { Authorization: 'Bearer ' + await chatKey(), 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(8000),
     body: JSON.stringify({ snippet: { liveChatId: chatId, type: 'textMessageEvent', textMessageDetails: { messageText: text.slice(0, 190) } } }) });
   if (!r.ok) throw new Error('chat answer: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 120));
 }
@@ -46,14 +55,15 @@ async function chat(get, id, chatId, out) {
   const day = new Date(Date.now() - 8 * 3600e3).toISOString().slice(0, 10); if (!c.use || c.use.day !== day) c.use = { day, reads: 0, said: 0 };   // the quota day of YouTube; the uploads must never run out of quota
   st.n = (st.n || 0) + 1; if (out.now > 0 || (st.views !== undefined && out.views > st.views)) st.seen = Date.now(); st.views = out.views;   // YouTube often says 0 watching while somebody is there
   const busy = Date.now() - (st.seen || 0) < 6 * 60000;
-  if (c.use.reads < 260 && (busy || st.n % 10 === 1)) {
+  const own_ = !!process.env.YT_CHAT_TOKEN; if (own_) get = chatGet;
+  if (c.use.reads < (own_ ? 1100 : 260) && (busy || st.n % (own_ ? 2 : 10) === 1)) {
     c.use.reads++;
     const r = await get('liveChat/messages?part=snippet,authorDetails&maxResults=200&liveChatId=' + encodeURIComponent(chatId) + (st.page ? '&pageToken=' + st.page : ''), true); st.page = r.nextPageToken || st.page;
     const all = (r.items || []).filter(m => m.snippet && m.authorDetails), at = m => Date.parse(m.snippet.publishedAt), mine = all.filter(m => m.authorDetails.isChatOwner), ask = {};
     for (const m of all) {
       const t = String(m.snippet.displayMessage || '').toLowerCase().slice(0, 200), n = String(m.authorDetails.displayName || '').replace(/[^A-Za-z0-9_.@ -]/g, '').trim().slice(0, 22), e = (WORD.find(w => w[1].test(t)) || [])[0], own = m.authorDetails.isChatOwner;
       if (n.replace(/[^A-Za-z0-9]/g, '').length < 2 || BAD.test(n) || own && !e) continue;
-      if (!own) { st.seen = Math.max(st.seen || 0, at(m)); if (m.snippet.type === 'textMessageEvent' && Date.now() - at(m) < 8 * 60000) ask[n] = [t, e, at(m)]; }
+      if (!own) { st.seen = Math.max(st.seen || 0, at(m)); if (m.snippet.type === 'textMessageEvent' && Date.now() - at(m) < 10 * 60000) ask[n] = [t, e, at(m)]; }
       if (!e) { if (!BAD.test(t) && !HELP.test(t) && !c.people.some(p => p.n === n)) { c.hello = c.hello.filter(p => p.n !== n); c.hello.unshift({ n, t: at(m) }); } continue; }   // wrote, but no empire: the board says hello to the name
       c.hello = c.hello.filter(p => p.n !== n);
       c.people = c.people.filter(p => p.n !== n); c.people.unshift({ n, e, t: at(m) });
