@@ -1,0 +1,28 @@
+name: Live check
+# Which lives exist and which of the three streams is active, read with the chat login (own quota). Prints no login data and no stream keys, changes nothing.
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          T: ${{ secrets.YT_CHAT_TOKEN }}
+          I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com
+          S: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+        run: |
+          cat > c.js <<'E'
+          (async () => {
+            const e = process.env; if (!e.S) return console.log('RESULT: secret YT_CHAT_CLIENT_SECRET is missing'); if (!e.T) return console.log('RESULT: secret YT_CHAT_TOKEN is missing');
+            const k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.I, client_secret: e.S, refresh_token: e.T.trim(), grant_type: 'refresh_token' }) })).json();
+            if (!k.access_token) return console.log('RESULT: login refused:', k.error);
+            const g = async p => (await fetch('https://www.googleapis.com/youtube/v3/' + p, { headers: { Authorization: 'Bearer ' + k.access_token } })).json();
+            // never part=cdn: that would contain the stream keys
+            const l = await g('liveBroadcasts?part=id,snippet,status,contentDetails&mine=true&maxResults=8'), s = await g('liveStreams?part=id,snippet,status&mine=true');
+            if (l.error) return console.log('RESULT:', l.error.message.slice(0, 150));
+            console.log('RESULT:', new Date().toISOString(), JSON.stringify(l.items.map(x => [x.id, x.status.lifeCycleStatus, x.snippet.scheduledStartTime, x.snippet.actualStartTime, x.contentDetails.boundStreamId && x.contentDetails.boundStreamId.slice(-5)])), JSON.stringify(s.items.map(x => [x.snippet.title, x.id.slice(-5), x.status.streamStatus, (x.status.healthStatus || {}).status])));
+          })();
+          E
+          node c.js
