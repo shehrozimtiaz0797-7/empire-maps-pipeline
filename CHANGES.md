@@ -1,5 +1,7 @@
 # Changes
 
+- 29 Dec 2026 (owner: "hn sai hai"): fast start (src/fast.js, src/fast.py, src/fast-scripts.json) for the 02:50 and 12:50 MY runs from 30 Dec. Studio: 70-78% swiped the slow start away. FAST=off in daily-shorts.yml switches it off. The other two runs stay the old way for comparison until 1 Jan.
+
 ## 2026-12-28 (19:30 MY) Growth task: Dutch and Maurya whole stories first (no slot, time or style change)
 - Numbers (stats 11:07 UTC): 99,932 views, 304 subs (27 Dec 11:13 UTC: 98,311 / 301; +1,621 / +3). Today's 3 uploads OK, all whole stories:
   Songhai full 932 / 12 h (best Short of the week), Mali full 29 / 8 h, Golden Horde public 11:00 UTC. Frankish full 889 / 19 h.
