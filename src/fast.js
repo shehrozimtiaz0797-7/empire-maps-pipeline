@@ -22,11 +22,10 @@ async function plan(script) {
   const a = JSON.parse((await run(PYTHON(), [path.join(ROOT, 'src', 'fast.py'), 'areas', f])).trim().split('\n').pop());
   const ys = script.years.filter(y => a[y] > 0); if (ys.length < 3) throw new Error('fewer than 3 maps');
   const peak = ys.reduce((m, y) => (a[y] > a[m] ? y : m), ys[0]), first = ys[0], last = ys[ys.length - 1];
-  const gone = a[last] < 0.5 * a[peak], rise = a[first] < 0.5 * a[peak];
-  if (!gone && !rise) throw new Error('the map changes too little');
+  const gone = a[last] < 0.6 * a[peak], rise = !gone && a[first] < 0.75 * a[peak], flat = !gone && !rise;   // flat: the map changes little, the second sentence is a twist on the same map
   const brk = gone ? last : first;
   // maps that hardly change are boring: keep the first, the peak, the last and the biggest changes, 5 at most
-  let use = (gone ? ys : ys.slice(1)).slice(); const must = new Set([use[0], peak, last]);
+  let use = (gone || flat ? ys : ys.slice(1)).slice(); const must = new Set([use[0], peak, last]);
   const change = y => { const i = ys.indexOf(y); return i > 0 ? Math.abs(a[y] - a[ys[i - 1]]) : 1e9; };
   while (use.length > 2) {
     const c = use.filter(y => !must.has(y)).sort((x, y) => change(x) - change(y))[0];
@@ -34,24 +33,25 @@ async function plan(script) {
     use = use.filter(y => y !== c);
   }
   if (gone && use[0] === peak && use.length > 2) use = use.slice(1);      // a story of the fall: the peak was just on screen
-  return { a, peak, brk, use, gone };
+  return { a, peak, brk, use, gone, flat };
 }
 
 function prompt(s, p, note) {
+  const small = p.a[p.brk] / p.a[p.peak] < 0.35;
   const m = v => `${v >= 1 ? v.toFixed(1) : v.toFixed(2)} million km2`;
   return `You write a 20-second animated map Short about ${s.topic.name} for viewers aged 13-40 worldwide who swipe away in 1 second. Very simple, punchy spoken English.
 What the screen shows, in order:
 - second 0: the map of ${yt(p.peak)}, the empire at its biggest (${m(p.a[p.peak])}), glowing. You say "hook1".
-- second 2: ${p.gone ? `it breaks apart to the map of ${yt(p.brk)} (${m(p.a[p.brk])})` : `it shrinks back to where it began, the map of ${yt(p.brk)} (${m(p.a[p.brk])})`}. You say "hook2".
+- second 2: ${p.flat ? `the map of ${yt(p.brk)} (${m(p.a[p.brk])}), almost the same size, the camera punches in` : p.gone ? `it breaks apart to the map of ${yt(p.brk)} (${m(p.a[p.brk])})` : `it shrinks back to where it began, the map of ${yt(p.brk)} (${m(p.a[p.brk])})`}. You say "hook2".
 - then the maps of ${p.use.map(y => `${yt(y)} (${m(p.a[y])})`).join(', ')}: one line each.
 Facts you may use (already checked): ${JSON.stringify(s.lines)}
 
 Return JSON:
 - "hook1": ONE sentence, 5 to 8 words, the most surprising TRUE thing about this empire, starting with "This" or a strong noun, without its name (e.g. "This empire ruled three continents.").
-- "hook2": ONE sentence, 3 to 6 words, that fits the ${p.gone ? 'collapse (e.g. "Then it was gone." only if nearly nothing was left, else "Then it fell apart.")' : 'tiny beginning (e.g. "It started as only this.")'}.
+- "hook2": ONE sentence, 3 to 6 words, that fits the ${p.flat ? 'twist: a true danger, enemy or surprise (e.g. "Then the Mongols came.")' : p.gone ? (small ? 'collapse (e.g. "Then it was gone.")' : 'loss of land (e.g. "Then it fell apart.")') : small ? 'tiny beginning (e.g. "It started as only this.")' : 'smaller beginning (e.g. "But it started smaller.")'}.
 - "screen1": two short pieces of on-screen text for hook1, each at most 15 letters (e.g. ["IT RULED", "3 CONTINENTS"]). "screen2": at most 18 letters for hook2 (e.g. "THEN IT WAS GONE").
 - "question": the title that stays on screen, two pieces of at most 20 letters each, a question that contains the empire's name (e.g. ["HOW DID THE OTTOMANS", "DISAPPEAR?"]).
-- "lines": exactly ${p.use.length} sentences, one per map above in that order, each ONE short sentence of 4 to 9 words, what happened that changed the map. The first one says the empire's name. Each line makes the viewer want the next one. At most two of them start with a year.${p.gone ? ' The last one ends on what was left, so that the video can start again.' : ' The last one lands on its biggest size, so that the video can start again.'}
+- "lines": exactly ${p.use.length} sentences, one per map above in that order, each ONE short sentence of 4 to 9 words, what happened that changed the map. The first one says the empire's name. Each line makes the viewer want the next one. At most two of them start with a year.${p.gone ? ' The last one ends on what was left, so that the video can start again.' : ' The last one lands strongly, so that the video can start again.'}
 - "markers": exactly ${p.use.length} lists, one per line, each with 0 or 1 real city or battle site named in or clearly meant by that line: {"name": "short name", "lat": number, "lon": number}.
 Only true, well-known history that fits the year of its map. No invented numbers, no exaggeration, no praise or hate of any people or religion, no question to the viewer, no "subscribe".${note ? `\nYour last answer was not usable: ${note}` : ''}
 Return ONLY the JSON.`;
