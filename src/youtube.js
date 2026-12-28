@@ -48,7 +48,7 @@ function publishAt() {
 async function addToPlaylist(token, videoId, angle) {
   try {
     const ids = JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', 'playlists.json'), 'utf8'));
-    const key = { rise: 'rise', full: 'rise', fall: 'fall', biggest: 'biggest', versus: 'versus', brands: 'brands' }[angle];
+    const key = { rise: 'rise', full: 'rise', fast: 'rise', fall: 'fall', biggest: 'biggest', versus: 'versus', brands: 'brands' }[angle];
     if (!key || !ids[key]) return;
     const r = await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet', {
       method: 'POST',
