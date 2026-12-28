@@ -99,6 +99,14 @@ def cards_ready():
     except Exception as e: log('no boards:', type(e).__name__, str(e)[:120]); return False
 
 
+def winner(w):
+    # who wins this war: from number 101 the winners take turns (war.new_sim), before that winners.json knows
+    n = os.path.basename(w)[4:7]
+    if n.isdigit() and int(n) > 100: return ['rome', 'caliphate', 'persia', 'ottoman', 'viking', 'russia', 'frank', 'egypt', 'carthage', 'byzantine', 'mongol', 'poland'][int(n) % 12]
+    try: return json.load(open('card/winners.json')).get(n)
+    except Exception: return None
+
+
 def teams():
     try:
         q = urllib.request.Request(CHAT, headers={'User-Agent': 'empire-live', 'Accept': 'application/vnd.github.raw+json'})
@@ -119,7 +127,7 @@ def boards(p, seq, ends):
         if wait > 0: time.sleep(min(wait, 5)); continue
         if wait > -30:
             try:
-                w = os.path.basename(seq[i])[4:7]; win = json.load(open('card/winners.json')).get(w); tm = teams(); f = os.path.abspath('cards/%d.ts' % (i % 6))
+                win = winner(seq[i]); tm = teams(); f = os.path.abspath('cards/%d.ts' % (i % 6))
                 card.build('card', f, win, tm, i // 2); link_to(i + 1, f); log('board', win, sum(map(len, tm.values())), 'names')
             except Exception as e: log('board failed:', type(e).__name__, str(e)[:120])
         i += 1
@@ -161,13 +169,12 @@ def send(slot, last):
 
     base = os.path.dirname(wars()[0])                # one live uses one folder only: the two folders have different picture settings
 
-    def pool(): return sorted(glob.glob(base + '/war-*.ts'))
+    def pool():                                      # the wars with comebacks (from 101) alone as soon as there are enough of them
+        w = sorted(glob.glob(base + '/war-*.ts')); n = [x for x in w if x[-7:-3] > '-100']; return n if len(n) >= 24 else w
 
     def choose():                                    # a war that was not on for a while
         r = pool(); m = max(1, len(r) * 2 // 3); c = [w for w in r if w not in last[-m:]] or r
-        try: who = json.load(open('card/winners.json'))
-        except Exception: who = {}
-        win = lambda w: who.get(os.path.basename(w)[4:7], w); near = {win(w) for w in last[-3:]}      # not the same winner again within three wars
+        win = lambda w: winner(w) or w; near = {win(w) for w in last[-3:]}      # not the same winner again within three wars
         w = random.choice([w for w in c if win(w) not in near] or [w for w in r if win(w) not in near and w not in last[-6:]] or c); last.append(w); del last[:-200]; return os.path.abspath(w)
 
     def link(i, w): os.symlink(w, 'q/next'); os.replace('q/next', 'q/%04d.ts' % i)
