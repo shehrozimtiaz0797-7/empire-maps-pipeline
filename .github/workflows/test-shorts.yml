@@ -1,0 +1,45 @@
+name: Test Shorts (guess, aura)
+# 29 Dec 2026, owner: "hn kar lo test": renders "Guess The Empire" and "Empire Aura" and uploads them as scheduled Shorts (game/tests.json). They are extra, the 4 daily map Shorts stay.
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: test-shorts}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm >/dev/null; pip -q install numpy opencv-python-headless pillow mido fonttools brotli
+          cp fonts/Poppins-*.ttf live/; mkdir -p game/v; unzip -oq game/voice-sample.zip -d game/v
+          mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 @fontsource/barlow-condensed >/dev/null && for f in *.tgz; do mkdir -p x && tar xzf $f -C x; done
+          cp x/package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png; cp x/package/example/img/earth-blue-marble.jpg $GITHUB_WORKSPACE/live/marble.jpg
+          python - <<'P'
+          import os
+          from fontTools.ttLib import TTFont
+          for w in (600, 700, 800):
+              t = TTFont('/tmp/n/x/package/files/barlow-condensed-latin-%d-normal.woff2' % w); t.flavor = None; t.save(os.environ['GITHUB_WORKSPACE'] + '/live/Barlow-%d.ttf' % w)
+          P
+      - run: |
+          python game/guess.py; python game/aura.py go
+          for f in guess aura; do ffprobe -v error -show_entries format=duration,size -of csv=p=0 $f.mp4; ffmpeg -v error -y -i $f.mp4 -vf "fps=1/2.4,scale=180:-2,tile=12x1" -frames:v 1 $f.jpg; done
+      - uses: actions/upload-artifact@v4
+        with: {name: films, path: "*.jpg", retention-days: 3}
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set -e
+          [ $(ffprobe -v error -show_entries format=duration -of csv=p=0 guess.mp4 | cut -d. -f1) = 29 ] && [ $(ffprobe -v error -show_entries format=duration -of csv=p=0 aura.mp4 | cut -d. -f1) = 14 ]
+          node game/upload.js guess.mp4 guess-1; node game/upload.js aura.mp4 aura-1
+      - if: always()
+        run: |
+          [ -f game/done.json ] || exit 0
+          cp game/done.json /tmp/done.json; git config user.name github-actions; git config user.email actions@github.com
+          for i in 1 2 3 4; do git fetch -q origin main; git reset -q --hard origin/main; cp /tmp/done.json game/done.json; git add game/done.json; git commit -qm "game: uploaded" || exit 0; git push -q origin HEAD:main && exit 0; sleep 4; done
