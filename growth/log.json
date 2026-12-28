@@ -1,637 +1,693 @@
 [
-  {
-    "date": "2026-12-16",
-    "time_utc": "15:15",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 60,
-      "total_views": 81270,
-      "median_views_by_format": {
-        "biggest_countries_sets": 922,
-        "biggest_all": 666,
-        "fall": 668,
-        "versus": 286,
-        "brands": 193,
-        "world": 76,
-        "rise": 82
-      },
-      "best_recent": {
-        "made_spain": 1013,
-        "world_roblox": 1027,
-        "made_taiwan": 916
-      },
-      "slot_effect_brands": {
-        "18:50UTC": [
-          194,
-          172,
-          1013,
-          916
-        ],
-        "04:50/14:50UTC": [
-          216,
-          131,
-          99,
-          847,
-          94,
-          124
-        ]
-      }
-    },
-    "decision": [
-      "add big_8 (Egypt/Fatimid, Iraq/Abbasid, Afghanistan/Durrani, Morocco/Almoravid)",
-      "add vs_roman_persia",
-      "versus slot 14:50 UTC -> 18:50 UTC"
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 60,
+   "total_views": 81270,
+   "median_views_by_format": {
+    "biggest_countries_sets": 922,
+    "biggest_all": 666,
+    "fall": 668,
+    "versus": 286,
+    "brands": 193,
+    "world": 76,
+    "rise": 82
+   },
+   "best_recent": {
+    "made_spain": 1013,
+    "world_roblox": 1027,
+    "made_taiwan": 916
+   },
+   "slot_effect_brands": {
+    "18:50UTC": [
+     194,
+     172,
+     1013,
+     916
     ],
-    "judge_on": "2026-12-19"
+    "04:50/14:50UTC": [
+     216,
+     131,
+     99,
+     847,
+     94,
+     124
+    ]
+   }
   },
-  {
-    "date": "2026-12-16",
-    "time_utc": "15:15",
-    "channel": "dastan-e-saltanat",
-    "numbers": {
-      "subs": 0,
-      "total_views": 9,
-      "ep1_views_4d": 9,
-      "ep2": "uploaded private, public flip scheduled 15:06 UTC by the daily episode task"
-    },
-    "decision": [
-      "PLAN order: Ep3 Mehmed Fateh 1453, Ep4 Suleman, Ep5 Selim, then Murad I",
-      "searchable title/thumbnail pattern"
-    ],
-    "judge_on": "2026-12-19"
+  "decision": [
+   "add big_8 (Egypt/Fatimid, Iraq/Abbasid, Afghanistan/Durrani, Morocco/Almoravid)",
+   "add vs_roman_persia",
+   "versus slot 14:50 UTC -> 18:50 UTC"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "dastan-e-saltanat",
+  "numbers": {
+   "subs": 0,
+   "total_views": 9,
+   "ep1_views_4d": 9,
+   "ep2": "uploaded private, public flip scheduled 15:06 UTC by the daily episode task"
   },
-  {
-    "date": "2026-12-16",
-    "time_utc": "15:15",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "parts_uploaded": 3,
-      "part1_public": "2026-12-16T15:00Z",
-      "views": 0
-    },
-    "decision": [
-      "no change: series started today, judge after ~6 parts"
-    ],
-    "judge_on": "2026-12-18"
+  "decision": [
+   "PLAN order: Ep3 Mehmed Fateh 1453, Ep4 Suleman, Ep5 Selim, then Murad I",
+   "searchable title/thumbnail pattern"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-16",
+  "time_utc": "15:15",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "parts_uploaded": 3,
+   "part1_public": "2026-12-16T15:00Z",
+   "views": 0
   },
-  {
-    "date": "2026-12-17",
-    "time_utc": "11:40",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 60,
-      "total_views": 82056,
-      "views_now": {
-        "made_finland_2d": 426,
-        "made_denmark_2d": 46,
-        "made_saudi_1.5d": 26,
-        "made_uae_1.3d": 15,
-        "made_malaysia_20h": 76,
-        "vs_roman_persia_16h": 35,
-        "world_whatsapp_3d": 142,
-        "world_netflix_2d": 63,
-        "world_discord_2d": 23,
-        "made_taiwan_3d": 915,
-        "made_spain_4d": 1015
-      },
-      "note": "last 2 days weak: 6 Shorts 15-76 views; big_8 and made_canada still private until 16:30/17:45 UTC"
-    },
-    "decision": [
-      "add big_9 (Belgium/Belgian Congo, Tajikistan/Samanid, Turkmenistan/Seljuk, Bangladesh/Bengal Sultanate)",
-      "biggest title 'Then vs Now', hook = most surprising country first, follow line 'Part N tomorrow' only when the next set exists, part number set in code"
-    ],
-    "judge_on": "2026-12-19"
+  "decision": [
+   "no change: series started today, judge after ~6 parts"
+  ],
+  "judge_on": "2026-12-18"
+ },
+ {
+  "date": "2026-12-17",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 60,
+   "total_views": 82056,
+   "views_now": {
+    "made_finland_2d": 426,
+    "made_denmark_2d": 46,
+    "made_saudi_1.5d": 26,
+    "made_uae_1.3d": 15,
+    "made_malaysia_20h": 76,
+    "vs_roman_persia_16h": 35,
+    "world_whatsapp_3d": 142,
+    "world_netflix_2d": 63,
+    "world_discord_2d": 23,
+    "made_taiwan_3d": 915,
+    "made_spain_4d": 1015
+   },
+   "note": "last 2 days weak: 6 Shorts 15-76 views; big_8 and made_canada still private until 16:30/17:45 UTC"
   },
-  {
-    "date": "2026-12-17",
-    "time_utc": "11:40",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 1,
-      "channel_views": 331,
-      "part1_20h": 353,
-      "part2_10h": 175,
-      "part3_6h": 109
-    },
-    "decision": [
-      "POV-style titles on parts 7-9 (test vs 4-6)",
-      "hand-written queue parts 14-15"
-    ],
-    "judge_on": "2026-12-19"
+  "decision": [
+   "add big_9 (Belgium/Belgian Congo, Tajikistan/Samanid, Turkmenistan/Seljuk, Bangladesh/Bengal Sultanate)",
+   "biggest title 'Then vs Now', hook = most surprising country first, follow line 'Part N tomorrow' only when the next set exists, part number set in code"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-17",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 1,
+   "channel_views": 331,
+   "part1_20h": 353,
+   "part2_10h": 175,
+   "part3_6h": 109
   },
-  {
-    "date": "2026-12-18",
-    "time_utc": "11:30",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 63,
-      "subs_yday": 60,
-      "total_views": 82743,
-      "total_views_yday": 82056,
-      "views_day": 687,
-      "views_now": {
-        "comedy_rome_persia_14h": 29,
-        "made_austria_16h": 66,
-        "big_8_part1_17h": 89,
-        "made_canada_19h": 5,
-        "made_malaysia_38h": 286,
-        "vs_roman_persia_40h": 48,
-        "made_finland_62h": 535,
-        "world_whatsapp_86h": 142
-      },
-      "note": "big_9/big_10 still private until 17:45/16:30 UTC; TRUE SIZE + new publish times added earlier today with the owner"
-    },
-    "decision": [
-      "no new Empire config change this run: owner and other sessions already changed publish times, versus pairs, big_10-13 and TRUE SIZE today; measure first",
-      "comedy queue refilled: 002 Napoleon vs Russia 1812 (Sat 19 Dec), 003 Constantinople 1453 (Tue 22), 004 Mongols vs Japan 1274/1281 (Thu 24)",
-      "comedy 001 at ~14 h: 29 views vs same-day map Shorts 66 / 89 / 5 -> judge at 24 h/48 h next runs"
-    ],
-    "judge_on": "2026-12-20"
+  "decision": [
+   "POV-style titles on parts 7-9 (test vs 4-6)",
+   "hand-written queue parts 14-15"
+  ],
+  "judge_on": "2026-12-19"
+ },
+ {
+  "date": "2026-12-18",
+  "time_utc": "11:30",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 63,
+   "subs_yday": 60,
+   "total_views": 82743,
+   "total_views_yday": 82056,
+   "views_day": 687,
+   "views_now": {
+    "comedy_rome_persia_14h": 29,
+    "made_austria_16h": 66,
+    "big_8_part1_17h": 89,
+    "made_canada_19h": 5,
+    "made_malaysia_38h": 286,
+    "vs_roman_persia_40h": 48,
+    "made_finland_62h": 535,
+    "world_whatsapp_86h": 142
+   },
+   "note": "big_9/big_10 still private until 17:45/16:30 UTC; TRUE SIZE + new publish times added earlier today with the owner"
   },
-  {
-    "date": "2026-12-18",
-    "time_utc": "11:30",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 2,
-      "subs_yday": 1,
-      "channel_views": 851,
-      "channel_views_yday": 331,
-      "views_now": {
-        "part1_44h": 356,
-        "part2_34h": 193,
-        "part3_30h": 102,
-        "part4_20h": 304,
-        "part5_10h": 171,
-        "part6_6h": 76
-      },
-      "note": "part 4-6 at same age as part 1-3: 304/171/76 vs 353/175/109 -> holding, slight dip on the 05:00 UTC slot (part 3 and 6 both weakest)"
-    },
-    "decision": [
-      "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
-    ],
-    "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
+  "decision": [
+   "no new Empire config change this run: owner and other sessions already changed publish times, versus pairs, big_10-13 and TRUE SIZE today; measure first",
+   "comedy queue refilled: 002 Napoleon vs Russia 1812 (Sat 19 Dec), 003 Constantinople 1453 (Tue 22), 004 Mongols vs Japan 1274/1281 (Thu 24)",
+   "comedy 001 at ~14 h: 29 views vs same-day map Shorts 66 / 89 / 5 -> judge at 24 h/48 h next runs"
+  ],
+  "judge_on": "2026-12-20"
+ },
+ {
+  "date": "2026-12-18",
+  "time_utc": "11:30",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 2,
+   "subs_yday": 1,
+   "channel_views": 851,
+   "channel_views_yday": 331,
+   "views_now": {
+    "part1_44h": 356,
+    "part2_34h": 193,
+    "part3_30h": 102,
+    "part4_20h": 304,
+    "part5_10h": 171,
+    "part6_6h": 76
+   },
+   "note": "part 4-6 at same age as part 1-3: 304/171/76 vs 353/175/109 -> holding, slight dip on the 05:00 UTC slot (part 3 and 6 both weakest)"
   },
-  {
-    "date": "2026-12-19",
-    "time_utc": "11:35",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 64,
-      "subs_yday": 63,
-      "total_views": 84258,
-      "total_views_yday": 82743,
-      "views_day": 1515,
-      "views_now": {
-        "vs_germany_french_12h": 392,
-        "big_9_17h": 223,
-        "big_10_19h": 141,
-        "big_11_8h": 56,
-        "made_brazil_19h": 9,
-        "comedy_rome_persia_38h": 50,
-        "big_1_41h": 268,
-        "truesize_1_0h": 0
-      }
-    },
-    "decision": [
-      "RIVALS + vs_austria_germany (1783/1815/1880/1914, checked in historical-basemaps)",
-      "biggest titles name the 4 countries (viral pattern)",
-      "TRUE SIZE 002/003 question titles (spec edit)",
-      "comedy: weak so far (50 at 38 h), keep test to 31 Dec; queue 002-004 = 3 unused"
-    ],
-    "judge_on": "2026-12-20 (TRUE SIZE Part 1 at 24 h, comedy 002 Napoleon)"
+  "decision": [
+   "hand-written queue parts 16-18 (escape arc) so the 21 Dec batch never depends on Gemini"
+  ],
+  "judge_on": "2026-12-19 (POV titles of parts 7-9 vs 4-6 at ~24 h)"
+ },
+ {
+  "date": "2026-12-19",
+  "time_utc": "11:35",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 64,
+   "subs_yday": 63,
+   "total_views": 84258,
+   "total_views_yday": 82743,
+   "views_day": 1515,
+   "views_now": {
+    "vs_germany_french_12h": 392,
+    "big_9_17h": 223,
+    "big_10_19h": 141,
+    "big_11_8h": 56,
+    "made_brazil_19h": 9,
+    "comedy_rome_persia_38h": 50,
+    "big_1_41h": 268,
+    "truesize_1_0h": 0
+   }
   },
-  {
-    "date": "2026-12-19",
-    "time_utc": "11:35",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 3,
-      "subs_yday": 2,
-      "channel_views": 1466,
-      "channel_views_yday": 851,
-      "views_now": {
-        "part1": 364,
-        "part2": 199,
-        "part3": 108,
-        "part4": 729,
-        "part5": 209,
-        "part6": 157
-      }
-    },
-    "decision": [
-      "dispatched nlh-daily by hand (schedule late, no Short for 30 h): Parts 7-10 uploaded for 13:00/23:00/01:00/03:00 UTC",
-      "hwriter THEMES + 4 trend themes"
-    ],
-    "judge_on": "2026-12-20 (Parts 7-10 at ~24 h vs 4-6)"
+  "decision": [
+   "RIVALS + vs_austria_germany (1783/1815/1880/1914, checked in historical-basemaps)",
+   "biggest titles name the 4 countries (viral pattern)",
+   "TRUE SIZE 002/003 question titles (spec edit)",
+   "comedy: weak so far (50 at 38 h), keep test to 31 Dec; queue 002-004 = 3 unused"
+  ],
+  "judge_on": "2026-12-20 (TRUE SIZE Part 1 at 24 h, comedy 002 Napoleon)"
+ },
+ {
+  "date": "2026-12-19",
+  "time_utc": "11:35",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 3,
+   "subs_yday": 2,
+   "channel_views": 1466,
+   "channel_views_yday": 851,
+   "views_now": {
+    "part1": 364,
+    "part2": 199,
+    "part3": 108,
+    "part4": 729,
+    "part5": 209,
+    "part6": 157
+   }
   },
-  {
-    "date": "2026-12-20",
-    "time_utc": "11:30",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 66,
-      "subs_yday": 64,
-      "total_views": 88854,
-      "total_views_yday": 84258,
-      "views_day": 4596,
-      "views_now": {
-        "truesize_1_24h": 844,
-        "truesize_2_0h": 2,
-        "comedy_napoleon_19h": 783,
-        "vs_british_french_12h": 739,
-        "big_12_8h": 766,
-        "big_11_32h": 760,
-        "vs_germany_french_36h": 787,
-        "big_9_66h": 814,
-        "big_10_67h": 806,
-        "made_brazil_67h": 48,
-        "comedy_rome_persia_62h": 108
-      }
-    },
-    "decision": [
-      "TRUE SIZE judged at 24 h: 844 = best 24 h of the week -> queue 004-007 written (5 unused), ask owner about 2 a day",
-      "BIGGEST + big_14/15/16 (big_13 is the last set)",
-      "comedy: Napoleon 783 at 19 h (Rome-Persia 108) -> test continues, queue 003-004 unused (write 005 by 22 Dec)"
-    ],
-    "judge_on": "2026-12-21 (TRUE SIZE 1 at 48 h, TRUE SIZE 2 at 24 h, Napoleon at 48 h)"
+  "decision": [
+   "dispatched nlh-daily by hand (schedule late, no Short for 30 h): Parts 7-10 uploaded for 13:00/23:00/01:00/03:00 UTC",
+   "hwriter THEMES + 4 trend themes"
+  ],
+  "judge_on": "2026-12-20 (Parts 7-10 at ~24 h vs 4-6)"
+ },
+ {
+  "date": "2026-12-20",
+  "time_utc": "11:30",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 66,
+   "subs_yday": 64,
+   "total_views": 88854,
+   "total_views_yday": 84258,
+   "views_day": 4596,
+   "views_now": {
+    "truesize_1_24h": 844,
+    "truesize_2_0h": 2,
+    "comedy_napoleon_19h": 783,
+    "vs_british_french_12h": 739,
+    "big_12_8h": 766,
+    "big_11_32h": 760,
+    "vs_germany_french_36h": 787,
+    "big_9_66h": 814,
+    "big_10_67h": 806,
+    "made_brazil_67h": 48,
+    "comedy_rome_persia_62h": 108
+   }
   },
-  {
-    "date": "2026-12-20",
-    "time_utc": "11:30",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 4,
-      "subs_yday": 3,
-      "channel_views": 1865,
-      "channel_views_yday": 1466,
-      "views_now": {
-        "part7_22h": 246,
-        "part8_12h": 301,
-        "part9_10h": 650,
-        "part10_8h": 141,
-        "part4": 930,
-        "part6": 781
-      }
-    },
-    "decision": [
-      "nlh-daily dispatched by hand 11:27 UTC (GitHub ran the schedule 5-6 h late yesterday, after the 13:00 slot)",
-      "crons moved to 05:07 / 06:41 UTC",
-      "hwriter: 4 trend themes (family-member double, car on empty road, brother's room) + A/B choice ending in stories 2 and 4"
-    ],
-    "judge_on": "2026-12-21 (Parts 11-14 at ~24 h, choice endings vs twist-only)"
+  "decision": [
+   "TRUE SIZE judged at 24 h: 844 = best 24 h of the week -> queue 004-007 written (5 unused), ask owner about 2 a day",
+   "BIGGEST + big_14/15/16 (big_13 is the last set)",
+   "comedy: Napoleon 783 at 19 h (Rome-Persia 108) -> test continues, queue 003-004 unused (write 005 by 22 Dec)"
+  ],
+  "judge_on": "2026-12-21 (TRUE SIZE 1 at 48 h, TRUE SIZE 2 at 24 h, Napoleon at 48 h)"
+ },
+ {
+  "date": "2026-12-20",
+  "time_utc": "11:30",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 4,
+   "subs_yday": 3,
+   "channel_views": 1865,
+   "channel_views_yday": 1466,
+   "views_now": {
+    "part7_22h": 246,
+    "part8_12h": 301,
+    "part9_10h": 650,
+    "part10_8h": 141,
+    "part4": 930,
+    "part6": 781
+   }
   },
-  {
-    "date": "2026-12-21",
-    "time_utc": "11:40",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 66,
-      "subs_yday": 66,
-      "total_views": 92177,
-      "total_views_yday": 88854,
-      "views_day": 3323,
-      "views_now": {
-        "truesize_1_48h": 866,
-        "truesize_2_24h": 797,
-        "truesize_3_0h": 0,
-        "comedy_napoleon_43h": 793,
-        "comedy_rome_persia_86h": 109,
-        "vs_british_french_36h": 815,
-        "vs_austria_prussia_12h": 516,
-        "big_12_32h": 827,
-        "big_13_8h": 344,
-        "roman_superpower_19h": 162,
-        "made_brazil_91h": 68
-      }
-    },
-    "decision": [
-      "TRUE SIZE holds ~800 at 24 h (= best formats) -> 008 queued (5 unused); 2-a-day still waits for owner OK",
-      "comedy Napoleon 793 at 43 h -> test continues, 005 Hannibal queued (004/005 unused after Tue)",
-      "no code change: plateau ~800 per Short, look at hooks next"
-    ],
-    "judge_on": "2026-12-22 (TRUE SIZE 3 at 24 h, Austria-Prussia at 36 h, comedy 003 Constantinople at 24 h)"
+  "decision": [
+   "nlh-daily dispatched by hand 11:27 UTC (GitHub ran the schedule 5-6 h late yesterday, after the 13:00 slot)",
+   "crons moved to 05:07 / 06:41 UTC",
+   "hwriter: 4 trend themes (family-member double, car on empty road, brother's room) + A/B choice ending in stories 2 and 4"
+  ],
+  "judge_on": "2026-12-21 (Parts 11-14 at ~24 h, choice endings vs twist-only)"
+ },
+ {
+  "date": "2026-12-21",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 66,
+   "subs_yday": 66,
+   "total_views": 92177,
+   "total_views_yday": 88854,
+   "views_day": 3323,
+   "views_now": {
+    "truesize_1_48h": 866,
+    "truesize_2_24h": 797,
+    "truesize_3_0h": 0,
+    "comedy_napoleon_43h": 793,
+    "comedy_rome_persia_86h": 109,
+    "vs_british_french_36h": 815,
+    "vs_austria_prussia_12h": 516,
+    "big_12_32h": 827,
+    "big_13_8h": 344,
+    "roman_superpower_19h": 162,
+    "made_brazil_91h": 68
+   }
   },
-  {
-    "date": "2026-12-21",
-    "time_utc": "11:40",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 6,
-      "subs_yday": 4,
-      "channel_views": 4687,
-      "channel_views_yday": 1865,
-      "views_day": 2822,
-      "views_now": {
-        "part14_mom_cooking_8h": 709,
-        "part13_hotel_10h": 364,
-        "part12_winter_storm_12h": 91,
-        "part11_apartment_22h": 277,
-        "part10_babysitting_32h": 317,
-        "part9_front_door_34h": 855,
-        "part8_3am_call_36h": 634,
-        "part7_ward_b_46h": 182,
-        "part4_message": 934,
-        "part6_bell": 818
-      }
-    },
-    "decision": [
-      "no scheduled nlh-daily run fired today -> dispatched by hand 11:14 UTC, Parts 15-18 uploaded (13:00, 23:00, 01:00, 03:00 UTC)",
-      "nlh-daily: + 2 backup crons 08:19 / 09:47 UTC",
-      "hwriter: 2 of 4 stories from HOT themes (home / family double / phone / door) + 5 trend themes"
-    ],
-    "judge_on": "2026-12-22 (Parts 15-18, family-double vs other themes)"
+  "decision": [
+   "TRUE SIZE holds ~800 at 24 h (= best formats) -> 008 queued (5 unused); 2-a-day still waits for owner OK",
+   "comedy Napoleon 793 at 43 h -> test continues, 005 Hannibal queued (004/005 unused after Tue)",
+   "no code change: plateau ~800 per Short, look at hooks next"
+  ],
+  "judge_on": "2026-12-22 (TRUE SIZE 3 at 24 h, Austria-Prussia at 36 h, comedy 003 Constantinople at 24 h)"
+ },
+ {
+  "date": "2026-12-21",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 6,
+   "subs_yday": 4,
+   "channel_views": 4687,
+   "channel_views_yday": 1865,
+   "views_day": 2822,
+   "views_now": {
+    "part14_mom_cooking_8h": 709,
+    "part13_hotel_10h": 364,
+    "part12_winter_storm_12h": 91,
+    "part11_apartment_22h": 277,
+    "part10_babysitting_32h": 317,
+    "part9_front_door_34h": 855,
+    "part8_3am_call_36h": 634,
+    "part7_ward_b_46h": 182,
+    "part4_message": 934,
+    "part6_bell": 818
+   }
   },
-  {
-    "date": "2026-12-22",
-    "time_utc": "11:25",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 121,
-      "subs_yday": 66,
-      "total_views": 94377,
-      "total_views_yday": 92177,
-      "views_day": 2200,
-      "views_now": {
-        "truesize_1_72h": 915,
-        "truesize_2_48h": 796,
-        "truesize_3_24h": 79,
-        "truesize_4_0h": 0,
-        "comedy_napoleon_67h": 793,
-        "vs_austria_prussia_36h": 892,
-        "vs_british_french_60h": 822,
-        "big_12_56h": 968,
-        "big_13_32h": 673,
-        "big_14_8h": 28,
-        "roman_rise_43h": 219,
-        "ottoman_rise_19h": 130,
-        "aksum_rise_12h": 12
-      }
-    },
-    "decision": [
-      "TRUE SIZE 3 flopped at 24 h (79) while 1-2 held ~800: trend this week is many-countries-vs-one ('How many countries fit', 300K-3.4M) -> group spec eu1 (India vs 6 European countries) moved to the front as Part 5, 005-008 renumbered",
-      "comedy 003 Constantinople tonight; 004/005 unused after it",
-      "rise fillers weak (12-219): next test is replacing them"
-    ],
-    "judge_on": "2026-12-23 (TRUE SIZE 4 at 24 h, Peak Empires 14 at 32 h, comedy 003 at 24 h); 2026-12-24 (eu1 at 24 h)"
+  "decision": [
+   "no scheduled nlh-daily run fired today -> dispatched by hand 11:14 UTC, Parts 15-18 uploaded (13:00, 23:00, 01:00, 03:00 UTC)",
+   "nlh-daily: + 2 backup crons 08:19 / 09:47 UTC",
+   "hwriter: 2 of 4 stories from HOT themes (home / family double / phone / door) + 5 trend themes"
+  ],
+  "judge_on": "2026-12-22 (Parts 15-18, family-double vs other themes)"
+ },
+ {
+  "date": "2026-12-22",
+  "time_utc": "11:25",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 121,
+   "subs_yday": 66,
+   "total_views": 94377,
+   "total_views_yday": 92177,
+   "views_day": 2200,
+   "views_now": {
+    "truesize_1_72h": 915,
+    "truesize_2_48h": 796,
+    "truesize_3_24h": 79,
+    "truesize_4_0h": 0,
+    "comedy_napoleon_67h": 793,
+    "vs_austria_prussia_36h": 892,
+    "vs_british_french_60h": 822,
+    "big_12_56h": 968,
+    "big_13_32h": 673,
+    "big_14_8h": 28,
+    "roman_rise_43h": 219,
+    "ottoman_rise_19h": 130,
+    "aksum_rise_12h": 12
+   }
   },
-  {
-    "date": "2026-12-22",
-    "time_utc": "11:25",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 10,
-      "subs_yday": 6,
-      "channel_views": 6749,
-      "channel_views_yday": 4687,
-      "views_day": 2062,
-      "views_now": {
-        "part14_mom_cooking_32h": 735,
-        "part15_mom_kitchen_22h": 642,
-        "part16_mom_window_12h": 620,
-        "part13_hotel_34h": 440,
-        "part17_holding_hands_10h": 210,
-        "part18_neighbor_8h": 211
-      }
-    },
-    "decision": [
-      "no scheduled nlh-daily run today again -> dispatched by hand 11:14 UTC (Parts 19-22)",
-      "hwriter: 4 trend themes (2 Mom doubles into HOT)",
-      "Christmas week 23-26 Dec: 1 of 4 stories is a Christmas story"
-    ],
-    "judge_on": "2026-12-23 (Parts 19-22, Mom-double vs other)"
+  "decision": [
+   "TRUE SIZE 3 flopped at 24 h (79) while 1-2 held ~800: trend this week is many-countries-vs-one ('How many countries fit', 300K-3.4M) -> group spec eu1 (India vs 6 European countries) moved to the front as Part 5, 005-008 renumbered",
+   "comedy 003 Constantinople tonight; 004/005 unused after it",
+   "rise fillers weak (12-219): next test is replacing them"
+  ],
+  "judge_on": "2026-12-23 (TRUE SIZE 4 at 24 h, Peak Empires 14 at 32 h, comedy 003 at 24 h); 2026-12-24 (eu1 at 24 h)"
+ },
+ {
+  "date": "2026-12-22",
+  "time_utc": "11:25",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 10,
+   "subs_yday": 6,
+   "channel_views": 6749,
+   "channel_views_yday": 4687,
+   "views_day": 2062,
+   "views_now": {
+    "part14_mom_cooking_32h": 735,
+    "part15_mom_kitchen_22h": 642,
+    "part16_mom_window_12h": 620,
+    "part13_hotel_34h": 440,
+    "part17_holding_hands_10h": 210,
+    "part18_neighbor_8h": 211
+   }
   },
-  {
-    "date": "2026-12-23",
-    "time_utc": "11:40",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 191,
-      "subs_yday": 121,
-      "total_views": 94971,
-      "total_views_yday": 94377,
-      "views_day": 594,
-      "views_now": {
-        "truesize_4_brazil_usa_24h": 50,
-        "truesize_3_algeria_48h": 90,
-        "truesize_2_72h": 798,
-        "peak_empires_14_32h": 122,
-        "peak_empires_13_56h": 721,
-        "comedy_003_constantinople_19h": 41,
-        "mongol_long_14h": 67,
-        "ottoman_rise_43h": 259,
-        "aksum_rise_36h": 25,
-        "vs_austria_prussia_60h": 913
-      }
-    },
-    "decision": [
-      "channel-wide drop since 21 Dec: every Short after 21 Dec 03:00 UTC is 25-260 (before ~800); not one format",
-      "TRUE SIZE single pairs Part 3/4 flopped (90/50) -> trend-backed group spec eu2 (Russia/Canada/Brazil/Australia vs the 6-country group) moved to the front as Part 6; 005-008 renumbered to Parts 7-10",
-      "comedy 003 41 at 19 h (Napoleon 793): weak again; 004 Thu, 005 Sat queued; 006 needed tomorrow"
-    ],
-    "judge_on": "2026-12-24 (eu1 Part 5 at 24 h, Peak Empires 15, comedy 003 at 48 h); 2026-12-25 (eu2 Part 6 at 24 h)"
+  "decision": [
+   "no scheduled nlh-daily run today again -> dispatched by hand 11:14 UTC (Parts 19-22)",
+   "hwriter: 4 trend themes (2 Mom doubles into HOT)",
+   "Christmas week 23-26 Dec: 1 of 4 stories is a Christmas story"
+  ],
+  "judge_on": "2026-12-23 (Parts 19-22, Mom-double vs other)"
+ },
+ {
+  "date": "2026-12-23",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 191,
+   "subs_yday": 121,
+   "total_views": 94971,
+   "total_views_yday": 94377,
+   "views_day": 594,
+   "views_now": {
+    "truesize_4_brazil_usa_24h": 50,
+    "truesize_3_algeria_48h": 90,
+    "truesize_2_72h": 798,
+    "peak_empires_14_32h": 122,
+    "peak_empires_13_56h": 721,
+    "comedy_003_constantinople_19h": 41,
+    "mongol_long_14h": 67,
+    "ottoman_rise_43h": 259,
+    "aksum_rise_36h": 25,
+    "vs_austria_prussia_60h": 913
+   }
   },
-  {
-    "date": "2026-12-23",
-    "time_utc": "11:40",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 10,
-      "subs_yday": 10,
-      "channel_views": 8778,
-      "channel_views_yday": 6749,
-      "views_day": 2029,
-      "views_now": {
-        "part19_brother_22h": 317,
-        "part20_photo_mom_12h": 327,
-        "part21_mom_door_10h": 239,
-        "part22_mom_blink_8h": 78,
-        "part14_mom_cooking_56h": 944,
-        "part15_kitchen_46h": 680,
-        "part16_window_36h": 628
-      }
-    },
-    "decision": [
-      "no nlh-daily run yet today by 11:14 UTC (yesterday GitHub ran the crons at 12:36+ UTC) -> dispatched by hand 11:14 UTC for Parts 23-26",
-      "hwriter: +4 trend Christmas themes; 24-25 Dec 1 HOT + 2 Christmas + 1 other"
-    ],
-    "judge_on": "2026-12-24 (Parts 23-26, first Christmas story)"
+  "decision": [
+   "channel-wide drop since 21 Dec: every Short after 21 Dec 03:00 UTC is 25-260 (before ~800); not one format",
+   "TRUE SIZE single pairs Part 3/4 flopped (90/50) -> trend-backed group spec eu2 (Russia/Canada/Brazil/Australia vs the 6-country group) moved to the front as Part 6; 005-008 renumbered to Parts 7-10",
+   "comedy 003 41 at 19 h (Napoleon 793): weak again; 004 Thu, 005 Sat queued; 006 needed tomorrow"
+  ],
+  "judge_on": "2026-12-24 (eu1 Part 5 at 24 h, Peak Empires 15, comedy 003 at 48 h); 2026-12-25 (eu2 Part 6 at 24 h)"
+ },
+ {
+  "date": "2026-12-23",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 10,
+   "subs_yday": 10,
+   "channel_views": 8778,
+   "channel_views_yday": 6749,
+   "views_day": 2029,
+   "views_now": {
+    "part19_brother_22h": 317,
+    "part20_photo_mom_12h": 327,
+    "part21_mom_door_10h": 239,
+    "part22_mom_blink_8h": 78,
+    "part14_mom_cooking_56h": 944,
+    "part15_kitchen_46h": 680,
+    "part16_window_36h": 628
+   }
   },
-  {
-    "date": "2026-12-24",
-    "time_utc": "11:45",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 234,
-      "subs_yday": 191,
-      "total_views": 95581,
-      "total_views_yday": 94971,
-      "views_day": 610,
-      "views_now": {
-        "truesize_5_india_vs_6eu_20h": 54,
-        "truesize_4_brazil_usa_48h": 54,
-        "truesize_3_algeria_72h": 91,
-        "peak_empires_15_22h": 61,
-        "peak_empires_14_56h": 151,
-        "peak_empires_13_80h": 720,
-        "comedy_003_ottomans_byzantium_43h": 206,
-        "ottoman_rise_67h": 288,
-        "mongol_long_38h": 130,
-        "khazar_14h": 95,
-        "british_18h": 4
-      }
-    },
-    "decision": [
-      "drop since 21 Dec continues on every format (TRUE SIZE Part 5 group-vs-one 54 at 20 h, Peak Empires 15 61 at 22 h); TRUE SIZE is NOT beating the other formats now -> no 2-a-day suggestion, keep 1 a day",
-      "TRUE SIZE queue: Indonesia vs Mongolia moved to Part 7 (25 Dec), Turkey vs Germany to Part 8 (Indonesian map Shorts are the biggest this week, 4.7M); 4 unused specs remain",
-      "comedy 006 Napoleon returns from Elba 1815 written (Napoleon 1812 = best comedy 793); 004 Mongols-Japan tonight, 005 Sat, 006 next Tue",
-      "today's 2 Shorts scheduled 13:00 / 15:00 UTC (uploaded before the owner's 09:06 UTC return to 7/11/19/00 MY); not touched"
-    ],
-    "judge_on": "2026-12-25 (TRUE SIZE 6 eu2 at 24 h, comedy 004 at 24 h); 2026-12-26 (TRUE SIZE 7 Indonesia at 24 h)"
+  "decision": [
+   "no nlh-daily run yet today by 11:14 UTC (yesterday GitHub ran the crons at 12:36+ UTC) -> dispatched by hand 11:14 UTC for Parts 23-26",
+   "hwriter: +4 trend Christmas themes; 24-25 Dec 1 HOT + 2 Christmas + 1 other"
+  ],
+  "judge_on": "2026-12-24 (Parts 23-26, first Christmas story)"
+ },
+ {
+  "date": "2026-12-24",
+  "time_utc": "11:45",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 234,
+   "subs_yday": 191,
+   "total_views": 95581,
+   "total_views_yday": 94971,
+   "views_day": 610,
+   "views_now": {
+    "truesize_5_india_vs_6eu_20h": 54,
+    "truesize_4_brazil_usa_48h": 54,
+    "truesize_3_algeria_72h": 91,
+    "peak_empires_15_22h": 61,
+    "peak_empires_14_56h": 151,
+    "peak_empires_13_80h": 720,
+    "comedy_003_ottomans_byzantium_43h": 206,
+    "ottoman_rise_67h": 288,
+    "mongol_long_38h": 130,
+    "khazar_14h": 95,
+    "british_18h": 4
+   }
   },
-  {
-    "date": "2026-12-24",
-    "time_utc": "11:45",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 11,
-      "subs_yday": 10,
-      "channel_views": 9786,
-      "channel_views_yday": 8778,
-      "views_day": 1008,
-      "views_now": {
-        "part23_car_forest_22h": 197,
-        "part24_mom_kitchen_12h": 33,
-        "part25_christmas_eve_10h": 64,
-        "part26_basement_8h": 89,
-        "part19_brother_46h": 353,
-        "part20_photo_mom_36h": 303,
-        "part14_mom_cooking_80h": 941
-      }
-    },
-    "decision": [
-      "no nlh-daily schedule fired today (05:07/06:41/08:19/09:47 UTC) -> dispatched by hand 11:15 UTC for Parts 27-30",
-      "views per day halved (+1,008 vs +2,029); new Parts 30-200: hwriter A/B test - stories 1 and 3 get rule-warning titles ('Never...' / 'If your X ever... DON'T...'), 2 and 4 keep POV",
-      "hwriter HOT + 3 original rule themes (closet note, babysitting rules, TV at 3 AM)"
-    ],
-    "judge_on": "2026-12-26 (first rule-title batch, 25 Dec run) vs POV titles at 24 h"
+  "decision": [
+   "drop since 21 Dec continues on every format (TRUE SIZE Part 5 group-vs-one 54 at 20 h, Peak Empires 15 61 at 22 h); TRUE SIZE is NOT beating the other formats now -> no 2-a-day suggestion, keep 1 a day",
+   "TRUE SIZE queue: Indonesia vs Mongolia moved to Part 7 (25 Dec), Turkey vs Germany to Part 8 (Indonesian map Shorts are the biggest this week, 4.7M); 4 unused specs remain",
+   "comedy 006 Napoleon returns from Elba 1815 written (Napoleon 1812 = best comedy 793); 004 Mongols-Japan tonight, 005 Sat, 006 next Tue",
+   "today's 2 Shorts scheduled 13:00 / 15:00 UTC (uploaded before the owner's 09:06 UTC return to 7/11/19/00 MY); not touched"
+  ],
+  "judge_on": "2026-12-25 (TRUE SIZE 6 eu2 at 24 h, comedy 004 at 24 h); 2026-12-26 (TRUE SIZE 7 Indonesia at 24 h)"
+ },
+ {
+  "date": "2026-12-24",
+  "time_utc": "11:45",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 11,
+   "subs_yday": 10,
+   "channel_views": 9786,
+   "channel_views_yday": 8778,
+   "views_day": 1008,
+   "views_now": {
+    "part23_car_forest_22h": 197,
+    "part24_mom_kitchen_12h": 33,
+    "part25_christmas_eve_10h": 64,
+    "part26_basement_8h": 89,
+    "part19_brother_46h": 353,
+    "part20_photo_mom_36h": 303,
+    "part14_mom_cooking_80h": 941
+   }
   },
-  {
-    "date": "2026-12-26",
-    "time_utc": "11:50",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 299,
-      "subs_25dec_0235utc": 251,
-      "subs_24dec": 234,
-      "total_views": 97319,
-      "total_views_25dec_0235utc": 95797,
-      "total_views_24dec": 95581,
-      "views_now": {
-        "vs_usa_spanish_12h": 127,
-        "collage_louisiana_8h": 35,
-        "engraving_carthage_0h": 0,
-        "engraving_poland_24h": 246,
-        "rise_japan_19h": 53,
-        "rise_khmer_32h": 157,
-        "rise_spanish_36h": 75,
-        "comedy_mongols_japan_43h": 392,
-        "truesize_eu2_44h": 320,
-        "big_16_46h": 157
-      }
-    },
-    "decision": [
-      "all 3 uploads today OK (versus 02:50, collage 08:50, engraving 12:50); owner set 2 old + 2 new a day at 19:40 MY (comedy paused)",
-      "engraving Poland 246 at 24 h beats rise/versus Shorts of the same age; 1 data point, keep 1 a day",
-      "6 new specs: world 004 drive left, 005 US dollar; queue 004 Pig War, 002b Samoa skipped day (30 Dec), 006 Pheasant Island; engraving 007 Baltic states (trend 4.0M)",
-      "cutouts.py pig picture; engine.html erase limited to its own map"
-    ],
-    "judge_on": "2026-12-27 (collage Louisiana and engraving Carthage at 24 h, first world collage at 11 AM MY)"
+  "decision": [
+   "no nlh-daily schedule fired today (05:07/06:41/08:19/09:47 UTC) -> dispatched by hand 11:15 UTC for Parts 27-30",
+   "views per day halved (+1,008 vs +2,029); new Parts 30-200: hwriter A/B test - stories 1 and 3 get rule-warning titles ('Never...' / 'If your X ever... DON'T...'), 2 and 4 keep POV",
+   "hwriter HOT + 3 original rule themes (closet note, babysitting rules, TV at 3 AM)"
+  ],
+  "judge_on": "2026-12-26 (first rule-title batch, 25 Dec run) vs POV titles at 24 h"
+ },
+ {
+  "date": "2026-12-26",
+  "time_utc": "11:50",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 299,
+   "subs_25dec_0235utc": 251,
+   "subs_24dec": 234,
+   "total_views": 97319,
+   "total_views_25dec_0235utc": 95797,
+   "total_views_24dec": 95581,
+   "views_now": {
+    "vs_usa_spanish_12h": 127,
+    "collage_louisiana_8h": 35,
+    "engraving_carthage_0h": 0,
+    "engraving_poland_24h": 246,
+    "rise_japan_19h": 53,
+    "rise_khmer_32h": 157,
+    "rise_spanish_36h": 75,
+    "comedy_mongols_japan_43h": 392,
+    "truesize_eu2_44h": 320,
+    "big_16_46h": 157
+   }
   },
-  {
-    "date": "2026-12-26",
-    "time_utc": "11:50",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 15,
-      "subs_24dec": 11,
-      "channel_views": 11072,
-      "channel_views_24dec": 9786,
-      "views_now": {
-        "part31_pov_peephole_22h": 344,
-        "part32_rule_basement_12h": 11,
-        "part33_rule_midnight_song_10h": 61,
-        "part34_rule_carolers_8h": 36,
-        "part29_mirror_34h": 226,
-        "part28_carolers_36h": 222
-      }
-    },
-    "decision": [
-      "no nlh-daily run by 11:20 UTC -> dispatched by hand (count 4)",
-      "rule-warning titles not better than POV so far; judge 27 Dec",
-      "hwriter NEWYEAR themes 27 Dec - 1 Jan"
-    ],
-    "judge_on": "2026-12-27"
+  "decision": [
+   "all 3 uploads today OK (versus 02:50, collage 08:50, engraving 12:50); owner set 2 old + 2 new a day at 19:40 MY (comedy paused)",
+   "engraving Poland 246 at 24 h beats rise/versus Shorts of the same age; 1 data point, keep 1 a day",
+   "6 new specs: world 004 drive left, 005 US dollar; queue 004 Pig War, 002b Samoa skipped day (30 Dec), 006 Pheasant Island; engraving 007 Baltic states (trend 4.0M)",
+   "cutouts.py pig picture; engine.html erase limited to its own map"
+  ],
+  "judge_on": "2026-12-27 (collage Louisiana and engraving Carthage at 24 h, first world collage at 11 AM MY)"
+ },
+ {
+  "date": "2026-12-26",
+  "time_utc": "11:50",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 15,
+   "subs_24dec": 11,
+   "channel_views": 11072,
+   "channel_views_24dec": 9786,
+   "views_now": {
+    "part31_pov_peephole_22h": 344,
+    "part32_rule_basement_12h": 11,
+    "part33_rule_midnight_song_10h": 61,
+    "part34_rule_carolers_8h": 36,
+    "part29_mirror_34h": 226,
+    "part28_carolers_36h": 222
+   }
   },
-  {
-    "date": "2026-12-27",
-    "time_utc": "11:40",
-    "channel": "empire-maps",
-    "numbers": {
-      "subs": 301,
-      "subs_yday": 299,
-      "total_views": 98311,
-      "total_views_yday": 97319,
-      "views_day": 992,
-      "views_now": {
-        "world_no_rivers_collage_8h": 20,
-        "engraving_austria_hungary_0h": 0,
-        "swedish_full_12h": 39,
-        "delhi_full_19h": 54,
-        "engraving_carthage_24h": 13,
-        "collage_louisiana_32h": 48,
-        "vs_usa_spanish_36h": 170,
-        "japan_rise_43h": 98,
-        "engraving_poland_48h": 392,
-        "khmer_rise_56h": 175
-      }
-    },
-    "decision": [
-      "all 3 uploads so far today OK (02:50 old-style Swedish full, 08:50 collage world no rivers, 12:50 engraving Austria-Hungary); 22:50 still to come",
-      "new formats mixed: engraving Poland 392/48h is the best Short of the week, but Carthage only 13/24h and collage Louisiana 48/32h are below old-style Delhi 54/19h and versus 170/36h; too few to judge (1-3 each)",
-      "engraving 003b Indonesia (Dutch East Indies 1619-1949) from the 2.5M 'Netherlands became Indonesia' trend, next in line (28 Dec 7 PM); engraving/geo.py fix for empty change pieces",
-      "collage world 006 countries with more than one capital (GeoGlobeTales-style odd fact; Malaysia/Putrajaya inside)",
-      "'Empire Maps Live Stream' (E3az_WRqYP0) seen in stats at 10:46 UTC: made by the live/ task, not by this task; not touched"
-    ],
-    "judge_on": "2026-12-28 (engraving Austria-Hungary and world collage at 24 h; 3 retitled Shorts at 16:15 MY)"
+  "decision": [
+   "no nlh-daily run by 11:20 UTC -> dispatched by hand (count 4)",
+   "rule-warning titles not better than POV so far; judge 27 Dec",
+   "hwriter NEWYEAR themes 27 Dec - 1 Jan"
+  ],
+  "judge_on": "2026-12-27"
+ },
+ {
+  "date": "2026-12-27",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 301,
+   "subs_yday": 299,
+   "total_views": 98311,
+   "total_views_yday": 97319,
+   "views_day": 992,
+   "views_now": {
+    "world_no_rivers_collage_8h": 20,
+    "engraving_austria_hungary_0h": 0,
+    "swedish_full_12h": 39,
+    "delhi_full_19h": 54,
+    "engraving_carthage_24h": 13,
+    "collage_louisiana_32h": 48,
+    "vs_usa_spanish_36h": 170,
+    "japan_rise_43h": 98,
+    "engraving_poland_48h": 392,
+    "khmer_rise_56h": 175
+   }
   },
-  {
-    "date": "2026-12-27",
-    "time_utc": "11:40",
-    "channel": "nobody-leaves",
-    "numbers": {
-      "subs": 15,
-      "subs_yday": 15,
-      "channel_views": 11540,
-      "channel_views_yday": 11072,
-      "views_day": 468,
-      "views_now": {
-        "part31_pov_peephole_46h": 406,
-        "part32_rule_basement_36h": 78,
-        "part33_rule_midnight_song_34h": 63,
-        "part34_rule_carolers_32h": 71,
-        "part35_rule_photos_22h": 42,
-        "part36_pov_dad_rule_12h": 150,
-        "part37_plain_grandpa_10h": 1,
-        "part38_plain_blizzard_8h": 12
-      }
-    },
-    "decision": [
-      "no scheduled nlh-daily run by 11:14 UTC again: dispatched by hand (count 4) -> Parts 39-42 scheduled 13:00/23:00/01:00/03:00 UTC",
-      "title A/B ended: POV titles 150-406, rule-warning / plain titles 1-78 at the same age -> hwriter: all titles POV from 28 Dec batch",
-      "Part 41 title went out cut mid-word ('...at the end of th'): retitled 'POV: You booked the cheapest hotel room in town' before it is public; hwriter now cuts at a word",
-      "4 original town-rule / fake-rule themes from trends (TOWN RULES 915K, 'In this town...' 118K)"
-    ],
-    "judge_on": "2026-12-28 (Parts 39-42; first all-POV batch on 28 Dec)"
-  }
+  "decision": [
+   "all 3 uploads so far today OK (02:50 old-style Swedish full, 08:50 collage world no rivers, 12:50 engraving Austria-Hungary); 22:50 still to come",
+   "new formats mixed: engraving Poland 392/48h is the best Short of the week, but Carthage only 13/24h and collage Louisiana 48/32h are below old-style Delhi 54/19h and versus 170/36h; too few to judge (1-3 each)",
+   "engraving 003b Indonesia (Dutch East Indies 1619-1949) from the 2.5M 'Netherlands became Indonesia' trend, next in line (28 Dec 7 PM); engraving/geo.py fix for empty change pieces",
+   "collage world 006 countries with more than one capital (GeoGlobeTales-style odd fact; Malaysia/Putrajaya inside)",
+   "'Empire Maps Live Stream' (E3az_WRqYP0) seen in stats at 10:46 UTC: made by the live/ task, not by this task; not touched"
+  ],
+  "judge_on": "2026-12-28 (engraving Austria-Hungary and world collage at 24 h; 3 retitled Shorts at 16:15 MY)"
+ },
+ {
+  "date": "2026-12-27",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 15,
+   "subs_yday": 15,
+   "channel_views": 11540,
+   "channel_views_yday": 11072,
+   "views_day": 468,
+   "views_now": {
+    "part31_pov_peephole_46h": 406,
+    "part32_rule_basement_36h": 78,
+    "part33_rule_midnight_song_34h": 63,
+    "part34_rule_carolers_32h": 71,
+    "part35_rule_photos_22h": 42,
+    "part36_pov_dad_rule_12h": 150,
+    "part37_plain_grandpa_10h": 1,
+    "part38_plain_blizzard_8h": 12
+   }
+  },
+  "decision": [
+   "no scheduled nlh-daily run by 11:14 UTC again: dispatched by hand (count 4) -> Parts 39-42 scheduled 13:00/23:00/01:00/03:00 UTC",
+   "title A/B ended: POV titles 150-406, rule-warning / plain titles 1-78 at the same age -> hwriter: all titles POV from 28 Dec batch",
+   "Part 41 title went out cut mid-word ('...at the end of th'): retitled 'POV: You booked the cheapest hotel room in town' before it is public; hwriter now cuts at a word",
+   "4 original town-rule / fake-rule themes from trends (TOWN RULES 915K, 'In this town...' 118K)"
+  ],
+  "judge_on": "2026-12-28 (Parts 39-42; first all-POV batch on 28 Dec)"
+ },
+ {
+  "date": "2026-12-28",
+  "time_utc": "11:20",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 304,
+   "subs_yday": 301,
+   "total_views": 99932,
+   "total_views_yday": 98311,
+   "views_day": 1621,
+   "views_now": {
+    "songhai_full_12h": 932,
+    "carolingian_full_19h": 889,
+    "mali_full_8h": 29,
+    "golden_horde_full_0h": 0,
+    "swedish_full_36h": 48,
+    "delhi_full_43h": 107,
+    "engraving_austria_hungary_24h": 186,
+    "world_no_rivers_collage_32h": 57,
+    "engraving_carthage_48h": 39,
+    "collage_louisiana_56h": 62,
+    "engraving_poland_72h": 410
+   }
+  },
+  "decision": [
+   "all 3 uploads so far today OK (Songhai, Mali, Golden Horde whole stories); 22:50 next",
+   "MORE reordered: dutch, maurya first (trend), carthage last",
+   "whole stories: 932/889 vs 29 - strong but uneven; compare on 31 Dec"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "time_utc": "11:20",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 15,
+   "subs_yday": 15,
+   "channel_views": 11872,
+   "channel_views_yday": 11540,
+   "views_day": 332,
+   "views_now": {
+    "part31_pov_peephole_70h": 406,
+    "part36_pov_dad_36h": 202,
+    "part37_plain_34h": 3,
+    "part38_plain_32h": 11,
+    "part39_newyear_22h": 30,
+    "part40_pov_woods_12h": 30,
+    "part41_pov_hotel_10h": 3,
+    "part42_xmas_footsteps_8h": 16
+   }
+  },
+  "decision": [
+   "no scheduled nlh-daily by 11:14 UTC: dispatched by hand (count 4)",
+   "hwriter HOT +4 trend themes"
+  ]
+ }
 ]
