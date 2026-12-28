@@ -1,10 +1,11 @@
 """Empire War LIVE, runs on the owner's small server (server2.sh). Reads live/plan.json: sends a slot to YouTube with its stream key, and nothing outside a slot.
 Downloads new wars (release live-v3) in the background and mixes them in while the live runs. Never prints a stream key."""
-import datetime, glob, json, os, random, subprocess, threading, time, urllib.request
+import datetime, glob, importlib, json, os, random, subprocess, threading, time, urllib.request
 D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D)
 R = 'shehrozimtiaz0797-7/empire-maps-pipeline'; SERVER = os.environ.get('SERVER', 'rtmps://a.rtmps.youtube.com/live2')
 PLAN = os.environ.get('PLAN', 'https://raw.githubusercontent.com/%s/main/live/plan.json' % R)
 LIST = os.environ.get('LIST', 'https://api.github.com/repos/%s/releases/tags/live-v4' % R)
+LISTV = os.environ.get('LISTV', 'https://api.github.com/repos/%s/releases/tags/live-v5' % R)   # standing pictures (1080x1920) for the Shorts feed, made by war-vert.yml; a slot with "style": "v" plays them
 MIN = int(os.environ.get('MIN', 4))
 
 
@@ -45,10 +46,11 @@ def now_slot(p):
     for s in p['slots']:
         a = datetime.datetime.fromisoformat(s['start'].replace('Z', '+00:00')).timestamp()
         b = a + 60 * min(715, float(s.get('minutes', 710)))      # never 12 hours: a longer live may not be saved
-        if a <= t < b - 30: return s['start'], str(s.get('key', 'a')), b
+        if a <= t < b - 30: return s['start'], str(s.get('key', 'a')), b, 'v' if s.get('style') == 'v' and len(wars('v')) >= MIN else ''
 
 
-def wars():
+def wars(v=''):
+    if v: return sorted(glob.glob('warsv/war-*.ts'))
     # wars4: the same wars in the picture settings of this server's ffmpeg, so that the boards fit between them (war-boards.yml); wars: the first copies, only until wars4 is filled
     w = sorted(glob.glob('wars4/war-*.ts')); return w if len(w) >= MIN else sorted(glob.glob('wars/war-*.ts'))
 
@@ -63,9 +65,10 @@ def head(f):
     return b[:200]
 
 
-def cards_ok():
+def cards_ok(v=''):
     try: import PIL  # noqa
     except ImportError: return False
+    if v: return CARDON and os.path.exists('cardsv/empty.ts') and os.path.exists('cardv.py') and os.path.exists('cardsv/ok')
     return CARDON and len(glob.glob('wars4/war-*.ts')) >= MIN and os.path.exists('cards/empty.ts') and os.path.exists('card.py') and os.path.exists('cards/ok')
 
 
@@ -76,9 +79,11 @@ def cards_later():
     now = cards_ready()
     if now and not before:
         log('boards ready, one restart'); [q.terminate() for q in RUN]; time.sleep(2); os._exit(0)
+    while len(wars('v')) < MIN: time.sleep(20)
+    log('standing boards', 'ready' if cards_ready('v') else 'off')
 
 
-def cards_ready():
+def cards_ready(v=''):
     # first use on this server: Pillow and the board files; any problem = the live simply runs without boards
     if not CARDON: return False
     try:
@@ -90,12 +95,13 @@ def cards_ready():
             if subprocess.run(['curl', '-fsSL', '-o', 'card.zip', a[0]['browser_download_url']]).returncode == 0:
                 import zipfile
                 os.makedirs('card', exist_ok=True); zipfile.ZipFile('card.zip').extractall('card'); open('card/id', 'w').write(mark)
-        subprocess.run(['curl', '-fsSL', '--max-time', '30', '-o', 'card_new.py', os.environ.get('CARDPY', 'https://raw.githubusercontent.com/%s/main/live/card.py' % R)], check=True); os.replace('card_new.py', 'card.py')
-        import card
-        os.makedirs('cards', exist_ok=True); card.build('card', os.path.abspath('cards/new.ts'), None, {}, 0); w = wars()
-        if not w or not head('cards/new.ts') or head('cards/new.ts') != head(w[0]):
-            log('boards off: other picture settings than the wars'); os.path.exists('cards/ok') and os.replace('cards/ok', 'cards/not_ok'); return False
-        os.replace('cards/new.ts', 'cards/empty.ts'); open('cards/ok', 'w').write('1'); return True
+        m = 'card' + v; c = 'cards' + v
+        subprocess.run(['curl', '-fsSL', '--max-time', '30', '-o', m + '_new.py', os.environ.get('CARDPY', 'https://raw.githubusercontent.com/%s/main/live/' % R + 'card.py').replace('card.py', m + '.py')], check=True); os.replace(m + '_new.py', m + '.py')
+        card = importlib.import_module(m)
+        os.makedirs(c, exist_ok=True); card.build('card', os.path.abspath(c + '/new.ts'), None, {}, 0); w = wars(v)
+        if not w or not head(c + '/new.ts') or head(c + '/new.ts') != head(w[0]):
+            log('boards off: other picture settings than the wars'); os.path.exists(c + '/ok') and os.replace(c + '/ok', c + '/not_ok'); return False
+        os.replace(c + '/new.ts', c + '/empty.ts'); open(c + '/ok', 'w').write('1'); return True
     except Exception as e: log('no boards:', type(e).__name__, str(e)[:120]); return False
 
 
@@ -113,13 +119,14 @@ def teams():
         with urllib.request.urlopen(q, timeout=20) as r: c = json.loads(r.read().decode())
         t = {}
         for p in c.get('people', []): t.setdefault(p['e'], []).append(p['n'])
+        if c.get('hello'): t['_hello'] = [p['n'] for p in c['hello']]      # wrote something else in the chat: the board says hello
         return t
     except Exception as e: log('chat not readable:', type(e).__name__); return {}
 
 
-def boards(p, seq, ends):
+def boards(p, seq, ends, v=''):
     # while the live runs: about 35 s before a war ends make the board that follows it. seq[i] = war file or None (board); ends[i] = second at which it ends
-    import card
+    card = importlib.import_module('card' + v)
     t0 = time.time(); i = 0
     while p.poll() is None and i < len(seq) - 1:
         if seq[i] is None: i += 1; continue
@@ -127,7 +134,7 @@ def boards(p, seq, ends):
         if wait > 0: time.sleep(min(wait, 5)); continue
         if wait > -30:
             try:
-                win = winner(seq[i]); tm = teams(); f = os.path.abspath('cards/%d.ts' % (i % 6))
+                win = winner(seq[i]); tm = teams(); f = os.path.abspath('cards%s/%d.ts' % (v, i % 6))
                 card.build('card', f, win, tm, i // 2); link_to(i + 1, f); log('board', win, sum(map(len, tm.values())), 'names')
             except Exception as e: log('board failed:', type(e).__name__, str(e)[:120])
         i += 1
@@ -146,28 +153,33 @@ def length(f):
     return LEN[f]
 
 
+def vert():
+    try: return fetch(LISTV).get('assets', [])
+    except Exception: return []
+
+
 def getter():
     while True:
         try:
-            have = {os.path.basename(w) for w in glob.glob('wars4/war-*.ts')}
-            for a in fetch(LIST).get('assets', []):
+            for a, d in [(a, 'wars4') for a in fetch(LIST).get('assets', [])] + [(a, 'warsv') for a in vert()]:
+                have = {os.path.basename(w) for w in glob.glob(d + '/war-*.ts')}
                 if not (a['name'].startswith('war-') and a['name'].endswith('.ts') and a.get('state') == 'uploaded') or a['name'] in have: continue
                 st = os.statvfs('.')
                 if st.f_bavail * st.f_frsize < a['size'] + 2e9: log('disk nearly full, no more wars'); break
-                f = 'wars4/' + a['name'] + '.part'
+                f = d + '/' + a['name'] + '.part'
                 ok = subprocess.run(['curl', '-fsSL', '--limit-rate', '20M', '-o', f, a['browser_download_url']]).returncode == 0
-                if ok and os.path.getsize(f) == a['size']: os.replace(f, 'wars4/' + a['name']); log('new war', a['name'])
+                if ok and os.path.getsize(f) == a['size']: os.replace(f, d + '/' + a['name']); log('new war', a['name'])
         except Exception as e: log('list not readable:', type(e).__name__)
         time.sleep(300)
 
 
 def send(slot, last):
-    start, k, end = slot; kf = 'keys/' + k
+    start, k, end, v = slot; kf = 'keys/' + k
     key = open(kf).read().strip() if k in ('a', 'b', 'c') and os.path.exists(kf) else ''
     if len(key) < 10: log('no stream key', k); time.sleep(30); return
     os.makedirs('q', exist_ok=True)
 
-    base = os.path.dirname(wars()[0])                # one live uses one folder only: the two folders have different picture settings
+    base = os.path.dirname(wars(v)[0])                # one live uses one folder only: the two folders have different picture settings
 
     def pool():                                      # the wars with comebacks (from 101) alone as soon as there are enough of them
         w = sorted(glob.glob(base + '/war-*.ts')); n = [x for x in w if x[-7:-3] > '-100']; return n if len(n) >= 24 else w
@@ -179,8 +191,8 @@ def send(slot, last):
 
     def link(i, w): os.symlink(w, 'q/next'); os.replace('q/next', 'q/%04d.ts' % i)
     # q/0000.ts, 0001.ts ... are links: ffmpeg opens them one by one, so a later link can still get a newly downloaded war
-    has = cards_ok(); step = 2 if has else 1; empty = os.path.abspath('cards/empty.ts')
-    n = (int((end - time.time()) / 120) + 3) * step; seq = [None] * n
+    has = cards_ok(v); step = 2 if has else 1; empty = os.path.abspath('cards%s/empty.ts' % v); short = 55 if v else 120
+    n = (int((end - time.time()) / short) + 3) * step; seq = [None] * n
     for x in ('q/next', 'q/nextb'):
         if os.path.islink(x): os.unlink(x)
 
@@ -190,7 +202,7 @@ def send(slot, last):
             else: seq[i] = choose(); link(i, seq[i])
     fill(0); ends = lambda i: sum(12. if seq[q] is None else length(seq[q]) for q in range(i + 1))
     with open('q/list.txt', 'w') as f: f.write('ffconcat version 1.0\n' + ''.join("file '%04d.ts'\n" % i for i in range(n)))
-    log('LIVE slot', start, 'key', k, 'until', time.strftime('%H:%M UTC', time.gmtime(end)), len(wars()), 'wars')
+    log('LIVE slot', start, 'key', k, 'until', time.strftime('%H:%M UTC', time.gmtime(end)), len(wars(v)), 'wars', 'standing' if v else '')
     p = subprocess.Popen(['ffmpeg', '-hide_banner', '-nostdin', '-loglevel', 'error', '-re', '-f', 'concat', '-safe', '0', '-i', 'q/list.txt', '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy',
                           # the sound is made new as ONE even stream: copied sound came 1 ms after its neighbour where two wars meet, and YouTube then crackled until the end of the live
                           '-af', 'aresample=async=1:min_hard_comp=0.008:first_pts=0', '-c:a', 'aac', '-aac_coder', 'twoloop', '-b:a', '320k', '-ar', '48000', '-ac', '2',
@@ -200,12 +212,12 @@ def send(slot, last):
     def reader():
         for l in p.stderr: err.append(l.replace(key, '***').strip()[:200]); del err[:-20]
     threading.Thread(target=reader, daemon=True).start()
-    if has: threading.Thread(target=boards, args=(p, seq, ends), daemon=True).start()
+    if has: threading.Thread(target=boards, args=(p, seq, ends, v), daemon=True).start()
     known = set(pool()); t0 = time.time(); bad = 0
     while p.poll() is None:
         time.sleep(45); new = [w for w in pool() if w not in known]
         if new:                                      # new wars take places that are surely not open yet (a war is longer than 2.5 minutes)
-            known.update(new); i0 = (int((time.time() - t0) / 150) + 3) * step
+            known.update(new); i0 = (int((time.time() - t0) / (short * 1.25)) + 3) * step
             fill(i0)
             log('mixed in', len(new), 'new wars, now', len(known))
         pl = plan(); again(pl); s = now_slot(pl); bad = bad + 1 if s is None or s[:2] != (start, k) else 0
@@ -214,11 +226,11 @@ def send(slot, last):
 
 
 if __name__ == '__main__':
-    os.makedirs('wars', exist_ok=True); os.makedirs('wars4', exist_ok=True); os.makedirs('keys', exist_ok=True)
+    os.makedirs('wars', exist_ok=True); os.makedirs('wars4', exist_ok=True); os.makedirs('warsv', exist_ok=True); os.makedirs('keys', exist_ok=True)
     threading.Thread(target=getter, daemon=True).start(); last = []; idle = 0; threading.Thread(target=cards_later, daemon=True).start(); log('ready, keys:', ' '.join(sorted(os.listdir('keys'))))
     while True:
         pl = plan(); again(pl); s = now_slot(pl)
-        if s and len(wars()) >= MIN: send(s, last); idle = 0; time.sleep(6)
+        if s and len(wars(s[3])) >= MIN: send(s, last); idle = 0; time.sleep(6)
         else:
             idle += 1
             if idle % 30 == 1: log('waiting', 'for wars, have %d' % len(wars()) if s else 'for the next slot')
