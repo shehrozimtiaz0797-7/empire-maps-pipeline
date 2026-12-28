@@ -224,7 +224,7 @@ function worldTurn() {
 }
 
 // 26 Dec (owner): "2 old and 2 new daily / purny wo dekhna jinke view zada hai 1000+ wo use karna old style". The two old-style slots
-// (02:50, 22:50 and since 28 Dec also 08:50 MY, public 7 AM, 12 AM and 11 AM) tell the empires whose Short reached 1,000 views (order = best views, 26 Dec numbers).
+// (since 28 Dec all four: 02:50, 08:50, 12:50, 22:50 MY) tell the empires whose Short reached 1,000 views (order = best views, 26 Dec numbers).
 // The SAME story told again is barely shown (Rome 2,513 -> 232, British 1,492 -> 9), a different story of the same empire does better
 // (Roman full 1,430, Ottoman full 1,489). So: first a story (full / fall) this empire never had, then the rise that rested longest.
 const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing', 'british', 'poland', 'spanish', 'germany', 'mughal', 'byzantine', 'russian', 'swedish', 'khmer', 'usa', 'portuguese', 'holy_roman', 'french', 'carolingian', 'songhai'];
@@ -232,7 +232,7 @@ const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing',
 // (angle full) that were never told, after those of HITS. Checked: every name exists in every one of its years.
 const MORE = ['mali', 'golden_horde', 'safavid', 'venice', 'maurya', 'vijayanagara', 'ethiopia', 'chola', 'srivijaya', 'mamluk', 'hittite', 'dutch', 'axum', 'ghana_empire', 'carthage'];
 function hitTurn() {
-  if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15, 0, 1].includes(new Date().getUTCHours())) return null;
+  if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15, 0, 1, 4, 5].includes(new Date().getUTCHours())) return null;
   const same = id => (id === 'byz_ott' ? 'ottoman' : id), H = readHistory(), last = {}, did = {};
   for (const x of H) { const k = same(x.topic); last[k] = Math.max(last[k] || 0, Date.parse(x.date) || 0); (did[k] = did[k] || []).push(x.angle); }
   const days = id => (Date.now() - (last[id] || 0)) / 86400000;
@@ -244,7 +244,9 @@ function hitTurn() {
   }
   const old = L.filter(t => days(t.id) >= 21).sort((p, q) => last[p.id] - last[q.id]);
   for (const t of old) { const x = riseOf(t, (did[t.id] || []).filter(q => q === 'rise').length); if (x) return x; }
-  return null;
+  // 28 Dec: when all of these are used up, the whole story that rested longest (30 days or more), so that the slot never falls back to another format
+  const again = L.concat(list(MORE)).filter(t => days(t.id) >= 30 && angles(t).some(q => q.angle === 'full' && q.years.length >= 4)).sort((p, q) => last[p.id] - last[q.id])[0];
+  return again ? { topic: again, ...angles(again).find(q => q.angle === 'full') } : null;
 }
 
 function pickTopic(wanted) {
