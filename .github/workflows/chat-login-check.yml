@@ -10,12 +10,12 @@ jobs:
     steps:
       - env:
           T: ${{ secrets.YT_CHAT_TOKEN }}
-          I: ${{ secrets.YT_CHAT_CLIENT_ID || secrets.YT_CLIENT_ID }}
-          S: ${{ secrets.YT_CHAT_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+          I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com
+          S: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
         run: |
           cat > c.js <<'E'
           (async () => {
-            const e = process.env; if (!e.T) return console.log('RESULT: secret YT_CHAT_TOKEN is missing');
+            const e = process.env; if (!e.S) return console.log('RESULT: secret YT_CHAT_CLIENT_SECRET is missing'); if (!e.T) return console.log('RESULT: secret YT_CHAT_TOKEN is missing');
             const k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.I, client_secret: e.S, refresh_token: e.T.trim(), grant_type: 'refresh_token' }) })).json();
             if (!k.access_token) return console.log('RESULT: login refused:', k.error);
             const c = await (await fetch('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true', { headers: { Authorization: 'Bearer ' + k.access_token } })).json();
