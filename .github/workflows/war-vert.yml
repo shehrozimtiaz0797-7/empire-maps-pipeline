@@ -25,7 +25,7 @@ jobs:
           pip -q install --break-system-packages numpy opencv-python-headless pillow edge-tts mido fonttools brotli cairocffi
       - uses: actions/checkout@v4
       - run: |
-          mkdir -p voice; unzip -oq live/war-voice.zip -d voice; ls voice | wc -l
+          python3 live/make_warv.py; mkdir -p voice; unzip -oq live/war-voice.zip -d voice; ls voice | wc -l
           cp fonts/Poppins-*.ttf live/; gcc -O3 -march=native -shared -fPIC live/war.c -o live/war.so
           mkdir -p /tmp/n && cd /tmp/n && npm pack three-globe@2.45.7 @fontsource/barlow-condensed >/dev/null && for f in *.tgz; do mkdir -p x && tar xzf $f -C x; done
           cp x/package/example/img/earth-topology.png $GITHUB_WORKSPACE/live/topo.png; cp x/package/example/img/earth-blue-marble.jpg $GITHUB_WORKSPACE/live/marble.jpg
