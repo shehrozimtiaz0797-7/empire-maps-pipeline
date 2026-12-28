@@ -17,15 +17,19 @@ const BAD = /fuck|shit|bitch|cunt|nigg|fag|rape|porn|sex|nazi|hitler|kill|dick|c
 async function chat(get, id, chatId, out) {
   const F = 'now-out/chat.json', S = 'chat-state.json', read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (_) { return {}; } };
   let c = read(F), st = read(S); if (c.video !== id) { c = { video: id, people: [] }; st = {}; }
-  st.n = (st.n || 0) + 1; if (out.now > 0) st.seen = Date.now();
+  c.hello = c.hello || [];
+  st.n = (st.n || 0) + 1; if (out.now > 0 || (st.views !== undefined && out.views > st.views)) st.seen = Date.now(); st.views = out.views;   // YouTube often says 0 watching while somebody is there
   if (st.n % 3 === 1 && Date.now() - (st.seen || 0) < 6 * 60000) {
     const r = await get('liveChat/messages?part=snippet,authorDetails&maxResults=200&liveChatId=' + encodeURIComponent(chatId) + (st.page ? '&pageToken=' + st.page : ''), true); st.page = r.nextPageToken || st.page;
     for (const m of r.items || []) {
       const t = String((m.snippet || {}).displayMessage || '').toLowerCase().slice(0, 200), n = String((m.authorDetails || {}).displayName || '').replace(/[^A-Za-z0-9_.@ -]/g, '').trim().slice(0, 22), e = (WORD.find(w => w[1].test(t)) || [])[0];
-      if (!e || n.replace(/[^A-Za-z0-9]/g, '').length < 2 || BAD.test(n)) continue;
+      if (n.replace(/[^A-Za-z0-9]/g, '').length < 2 || BAD.test(n) || (m.authorDetails || {}).isChatOwner && !e) continue;
+      if (!e) { if (!BAD.test(t) && !c.people.some(p => p.n === n)) { c.hello = c.hello.filter(p => p.n !== n); c.hello.unshift({ n, t: Date.parse(m.snippet.publishedAt) }); } continue; }   // wrote, but no empire: the board says hello to the name
+      c.hello = c.hello.filter(p => p.n !== n);
       c.people = c.people.filter(p => p.n !== n); c.people.unshift({ n, e, t: Date.parse(m.snippet.publishedAt) });
     }
   }
+  c.hello = c.hello.filter(p => Date.now() - p.t < 15 * 60000).slice(0, 5);
   c.people = c.people.filter(p => Date.now() - p.t < 45 * 60000).slice(0, 80); c.at = new Date().toISOString(); fs.writeFileSync(F, JSON.stringify(c)); fs.writeFileSync(S, JSON.stringify(st)); console.log('chat', c.people.length, 'fighters');
 }
 
