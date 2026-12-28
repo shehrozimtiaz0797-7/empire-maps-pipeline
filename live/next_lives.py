@@ -47,7 +47,7 @@ def lives(dry=False):
         call('YOUTUBE_BIND_LIVE_BROADCAST', {'id': vid, 'part': 'id,status', 'streamId': SID[k]}, YT)
         try: call('YOUTUBE_UPDATE_THUMBNAIL', {'videoId': vid, 'thumbnailUrl': THUMB}, YT)
         except Exception as e: print('thumbnail not set', vid, e)
-        made.append({'start': iso(t), 'minutes': 710, 'key': k, 'video': vid}); print('made', made[-1])
+        made.append({'start': iso(t), 'minutes': 710, 'key': k, 'video': vid, **({'style': plan['style']} if plan.get('style') else {})}); print('made', made[-1])
     if made:
         plan, sha = read_plan(); had = {s['start'] for s in plan['slots']}
         plan['slots'] = [s for s in plan['slots'] + [m for m in made if m['start'] not in had] if ts(s['start']) > now - 36 * 3600]
