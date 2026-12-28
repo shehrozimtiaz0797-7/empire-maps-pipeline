@@ -35,7 +35,7 @@ def lives(dry=False):
             if not dry: call('YOUTUBE_BIND_LIVE_BROADCAST', {'id': b['id'], 'part': 'id,status'}, YT)
     last = max(plan['slots'], key=lambda s: ts(s['start']))
     t, k = ts(last['start']), last['key']
-    while t < now + 20 * 3600:
+    while t < now + 14 * 3600:   # at 16:08 this makes two lives, at 21:08 none if the first run worked
         t += 12 * 3600; k = AFTER[k]
         if t < now + 600: continue
         if SID[k] in active: print('PROBLEM: key', k, 'is active now, run again later'); break
