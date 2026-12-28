@@ -10,6 +10,7 @@ E = [('rome', 'ROME', (206, 48, 48)), ('ottoman', 'OTTOMANS', (20, 150, 92)), ('
 
 def picture(d, winner, teams):
     F = lambda s, w=800: ImageFont.truetype('%s/Barlow-%d.ttf' % (d, w), s)
+    teams = dict(teams); hello = teams.pop('_hello', [])
     im = Image.open(d + '/base.png').convert('RGB'); g = ImageDraw.Draw(im, 'RGBA')
 
     def fit(t, w, s, wt=700):
@@ -22,7 +23,7 @@ def picture(d, winner, teams):
         s = Image.open('%s/big_%s.png' % (d, winner)).convert('RGBA'); im.paste(s, (int(x), 26), s); g.text((x + 180, 112), t, font=f, fill=(255, 222, 70), anchor='lm', stroke_width=9, stroke_fill=(8, 8, 18))
     else: g.text((W / 2, 112), 'PICK YOUR EMPIRE!', font=F(128), fill=(255, 222, 70), anchor='mm', stroke_width=9, stroke_fill=(8, 8, 18))
     n = sum(len(v) for v in teams.values())
-    g.text((W / 2, 222), 'FIGHTERS FROM THE CHAT' if n else 'TYPE ONE WORD IN THE CHAT AND YOUR NAME APPEARS HERE', font=F(50, 700), fill=(255, 255, 255), anchor='mm', stroke_width=5, stroke_fill=(8, 8, 18))
+    g.text((W / 2, 222), 'HELLO %s! PICK AN EMPIRE' % hello[0] if hello else 'FIGHTERS FROM THE CHAT' if n else 'TYPE ONE WORD IN THE CHAT AND YOUR NAME APPEARS HERE', font=F(50, 700), fill=(255, 255, 255), anchor='mm', stroke_width=5, stroke_fill=(8, 8, 18))
     tw, th, gap = 440, 206, 22; x0 = (W - 4 * tw - 3 * gap) // 2; y0 = 272
     for i, (k, name, c) in enumerate(E):
         x, y = x0 + i % 4 * (tw + gap), y0 + i // 4 * (th + gap); v = teams.get(k, []); on = bool(v) or not n
