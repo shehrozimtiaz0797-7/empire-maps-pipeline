@@ -69,12 +69,16 @@ function cleanup() {
 }
 
 (async () => {
-  let script = SAMPLE ? sampleScript() : env('SCRIPT_FILE') ? fileScript(env('SCRIPT_FILE')) : await writeScript(arg('--topic'));
   // 29 Dec 2026 (owner OK on the sample): fast start for two of the four daily Shorts (src/fast.js); any problem = the old way
-  const fast = SAMPLE || script.file ? null : require('./src/fast');
-  if (fast && fast.on()) {
-    try { script = await fast.shorten(script); process.env.VOICE_PACE = env('FAST_PACE', '1.1'); } catch (e) { log(`Fast start not possible (${String(e.message).slice(0, 200)}): the old way`); }
+  const fast = SAMPLE || env('SCRIPT_FILE') ? null : require('./src/fast'), fastNow = !!fast && fast.on();
+  let hand = null;
+  if (fastNow) { try { hand = fast.hand(readHistory(), arg('--topic')); } catch (e) { log(`Hand-written story not usable: ${String(e.message).slice(0, 200)}`); } }
+  let script = SAMPLE ? sampleScript() : env('SCRIPT_FILE') ? fileScript(env('SCRIPT_FILE')) : hand || await writeScript(arg('--topic'));
+  if (hand) log(`Fast start, hand-written: ${hand.topic.id} | ${hand.lines.join(' ')}`);
+  if (fastNow && !hand) {
+    try { script = await fast.shorten(script); } catch (e) { log(`Fast start not possible (${String(e.message).slice(0, 200)}): the old way`); }
   }
+  if (script.fast) process.env.VOICE_PACE = env('FAST_PACE', '1.1');
   const n = new Date(), p = v => String(v).padStart(2, '0');
   const dir = path.join(ROOT, 'output', `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}_${p(n.getHours())}-${p(n.getMinutes())}_${slugify(script.topic.id + '-' + script.angle)}`);
   fs.mkdirSync(dir, { recursive: true });
