@@ -1,0 +1,395 @@
+[
+ {
+  "id": "ottoman",
+  "peak": 1600,
+  "brk": 1920,
+  "hook1": "This empire ruled three continents.",
+  "hook2": "Then it was gone.",
+  "screen1": [
+   "IT RULED",
+   "3 CONTINENTS"
+  ],
+  "screen2": "THEN IT WAS GONE",
+  "question": [
+   "HOW DID THE OTTOMANS",
+   "DISAPPEAR?"
+  ],
+  "years": [
+   1400,
+   1492,
+   1530,
+   1600,
+   1800,
+   1914,
+   1920
+  ],
+  "lines": [
+   "In 1400, it was only this.",
+   "Then Constantinople fell.",
+   "Egypt, Syria and Iraq became Ottoman.",
+   "Its armies reached the walls of Vienna.",
+   "Then Russia and Austria took piece after piece.",
+   "In 1914, it joined the losing side of a world war.",
+   "Six years later, this was all that was left."
+  ],
+  "markers": [
+   [],
+   [
+    {
+     "name": "Constantinople",
+     "lat": 41.01,
+     "lon": 28.98
+    }
+   ],
+   [
+    {
+     "name": "Cairo",
+     "lat": 30.04,
+     "lon": 31.24
+    }
+   ],
+   [
+    {
+     "name": "Vienna",
+     "lat": 48.21,
+     "lon": 16.37
+    }
+   ],
+   [],
+   [],
+   [
+    {
+     "name": "Ankara",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  ],
+  "title": "How the Ottoman Empire Lost 3 Continents 🔥",
+  "description": "Ottoman Empire expansion map: from a small state in 1400 to three continents, and down to almost nothing by 1920.",
+  "tags": [
+   "ottoman empire",
+   "ottoman empire map history",
+   "ottoman empire expansion map",
+   "rise and fall of the ottoman empire",
+   "history of empires",
+   "empire map"
+  ]
+ },
+ {
+  "id": "carthage",
+  "peak": -323,
+  "brk": -200,
+  "hook1": "This city was Rome's worst nightmare.",
+  "hook2": "Then Rome took everything.",
+  "screen1": [
+   "ROME'S WORST",
+   "NIGHTMARE"
+  ],
+  "screen2": "THEN ROME WON",
+  "question": [
+   "WHAT DID ROME DO",
+   "TO CARTHAGE?"
+  ],
+  "years": [
+   -500,
+   -323,
+   -300,
+   -200,
+   -200
+  ],
+  "lines": [
+   "In 500 BC, Carthage controlled the western sea.",
+   "Its merchants grew rich on Spanish silver.",
+   "Then a new power rose across the water.",
+   "Hannibal crossed the Alps, and still lost.",
+   "Rome left Carthage with only this."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Carthage",
+     "lat": 36.85,
+     "lon": 10.32
+    }
+   ],
+   [],
+   [
+    {
+     "name": "Rome",
+     "lat": 41.9,
+     "lon": 12.5
+    }
+   ],
+   [],
+   [
+    {
+     "name": "Carthage",
+     "lat": 36.85,
+     "lon": 10.32
+    }
+   ]
+  ],
+  "title": "How Carthage Lost Everything to Rome 🔥",
+  "description": "Carthaginian Empire at its greatest extent, and what was left after Hannibal lost the war against Rome.",
+  "tags": [
+   "carthage",
+   "carthaginian empire map",
+   "hannibal",
+   "punic wars",
+   "rome vs carthage",
+   "ancient empires",
+   "empire map"
+  ]
+ },
+ {
+  "id": "byzantine",
+  "peak": 600,
+  "brk": 1400,
+  "hook1": "Half of Rome refused to die.",
+  "hook2": "It ended as only this.",
+  "screen1": [
+   "HALF OF ROME",
+   "REFUSED TO DIE"
+  ],
+  "screen2": "IT ENDED LIKE THIS",
+  "question": [
+   "HOW DID BYZANTIUM",
+   "SHRINK TO THIS?"
+  ],
+  "years": [
+   500,
+   600,
+   700,
+   1300,
+   1400
+  ],
+  "lines": [
+   "When Rome fell, Constantinople lived on.",
+   "Emperor Justinian took back Italy and North Africa.",
+   "Then Arab armies took Syria and Egypt.",
+   "Then crusaders looted Constantinople itself.",
+   "By 1400, this was all that was left."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Constantinople",
+     "lat": 41.01,
+     "lon": 28.98
+    }
+   ],
+   [
+    {
+     "name": "Rome",
+     "lat": 41.9,
+     "lon": 12.5
+    }
+   ],
+   [
+    {
+     "name": "Alexandria",
+     "lat": 31.2,
+     "lon": 29.92
+    }
+   ],
+   [
+    {
+     "name": "Constantinople",
+     "lat": 41.01,
+     "lon": 28.98
+    }
+   ],
+   []
+  ],
+  "title": "How the Byzantine Empire Slowly Vanished 🏛️",
+  "description": "Byzantine Empire at its greatest extent under Justinian, and how it shrank century after century.",
+  "tags": [
+   "byzantine empire",
+   "byzantine empire map history",
+   "eastern roman empire",
+   "constantinople",
+   "justinian",
+   "history of empires",
+   "empire map"
+  ]
+ },
+ {
+  "id": "chola",
+  "peak": 1000,
+  "brk": 900,
+  "hook1": "This Indian empire sent warships to Indonesia.",
+  "hook2": "It started as only this.",
+  "screen1": [
+   "INDIA'S WARSHIPS",
+   "REACHED INDONESIA"
+  ],
+  "screen2": "IT STARTED TINY",
+  "question": [
+   "HOW DID THE CHOLAS",
+   "RULE THE SEA?"
+  ],
+  "years": [
+   1000,
+   1000,
+   1100,
+   1200
+  ],
+  "lines": [
+   "Raja Raja Chola took almost all of south India.",
+   "His fleet even took northern Sri Lanka.",
+   "His son sent warships across the open ocean.",
+   "Their giant temples still stand, a thousand years later."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Thanjavur",
+     "lat": 10.78,
+     "lon": 79.13
+    }
+   ],
+   [
+    {
+     "name": "Anuradhapura",
+     "lat": 8.31,
+     "lon": 80.4
+    }
+   ],
+   [],
+   [
+    {
+     "name": "Thanjavur",
+     "lat": 10.78,
+     "lon": 79.13
+    }
+   ]
+  ],
+  "title": "How the Chola Empire Sent Warships Across the Ocean 🌊",
+  "description": "Chola Empire expansion map: how a small kingdom in south India became a sea power.",
+  "tags": [
+   "chola empire",
+   "chola dynasty",
+   "chola empire map history",
+   "raja raja chola",
+   "rajendra chola",
+   "indian history",
+   "empire map"
+  ]
+ },
+ {
+  "id": "timurid",
+  "peak": 1400,
+  "brk": 1500,
+  "hook1": "One man conquered all of this.",
+  "hook2": "His heirs lost most of it.",
+  "screen1": [
+   "ONE MAN TOOK",
+   "ALL OF THIS"
+  ],
+  "screen2": "HIS HEIRS LOST IT",
+  "question": [
+   "WHO WAS TIMUR",
+   "THE CONQUEROR?"
+  ],
+  "years": [
+   1400,
+   1400,
+   1492,
+   1500
+  ],
+  "lines": [
+   "Timur limped, and kings still feared him.",
+   "In 1402, he captured the Ottoman sultan alive.",
+   "But his heirs fought each other for decades.",
+   "By 1500, only this much was left."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Samarkand",
+     "lat": 39.65,
+     "lon": 66.96
+    }
+   ],
+   [
+    {
+     "name": "Ankara",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ],
+   [],
+   [
+    {
+     "name": "Samarkand",
+     "lat": 39.65,
+     "lon": 66.96
+    }
+   ]
+  ],
+  "title": "How Timur Built an Empire in One Lifetime 🐎",
+  "description": "Timurid Empire at its greatest extent around 1400, and how fast his heirs lost it.",
+  "tags": [
+   "timurid empire",
+   "timur",
+   "tamerlane",
+   "timurid empire map history",
+   "history of empires",
+   "empire map"
+  ]
+ },
+ {
+  "id": "portuguese",
+  "peak": 1800,
+  "brk": 1400,
+  "hook1": "This tiny country claimed half the world.",
+  "hook2": "At home, it was only this.",
+  "screen1": [
+   "A TINY COUNTRY",
+   "CLAIMED HALF EARTH"
+  ],
+  "screen2": "IT STARTED TINY",
+  "question": [
+   "HOW DID PORTUGAL",
+   "GET SO BIG?"
+  ],
+  "years": [
+   1600,
+   1700,
+   1800,
+   1914,
+   1945
+  ],
+  "lines": [
+   "Its sailors went around Africa to find spices.",
+   "Brazil made it rich, on the backs of slaves.",
+   "By 1800, the colony dwarfed the country.",
+   "Then Brazil walked away with its own crown.",
+   "In 1945, it still held huge parts of Africa."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Lisbon",
+     "lat": 38.72,
+     "lon": -9.14
+    }
+   ],
+   [],
+   [],
+   [],
+   []
+  ],
+  "title": "How Tiny Portugal Claimed Half the World 🌍",
+  "description": "Portuguese Empire expansion map: from a small kingdom in Europe to Brazil and Africa.",
+  "tags": [
+   "portuguese empire",
+   "portuguese empire map history",
+   "portugal history",
+   "history of brazil",
+   "colonial empires",
+   "empire map"
+  ]
+ }
+]
