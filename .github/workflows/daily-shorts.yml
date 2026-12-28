@@ -28,6 +28,10 @@ on:
         description: "true = make the next COLLAGE story now, world = the next world question (test)"
         required: false
         default: "false"
+      fast:
+        description: "force = fast start (src/fast.js) now, off = never, empty = by the slot"
+        required: false
+        default: ""
       comedy:
         description: "Make the next Empire Comedy Short (map + stickman skit) instead of a map Short"
         type: boolean
@@ -107,6 +111,7 @@ jobs:
       - name: Install drawing and music tools
         run: |
           pip install -q pillow numpy
+          pip install -q opencv-python-headless || true   # 29 Dec: fast start (src/fast.py); without it the old way is used
           # 26 Dec: instruments for music/tunes.py. If this fails the old music is used, the video is never lost.
           pip install -q mido || true
           for i in 1 2 3; do timeout 240 sudo apt-get install -y -qq fluidsynth fluid-soundfont-gm > /dev/null && break; sleep 8; done || true
@@ -118,6 +123,7 @@ jobs:
       - name: Make and upload a Short
         env:
           TOPIC: ${{ inputs.topic }}
+          FAST: ${{ inputs.fast }}
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
           TRUESIZE_FORCE: ${{ inputs.truesize }}
