@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-28 (11:20 MY) ALL FOUR Shorts in the old map style (OVERRIDES every older slot plan, also the one of 05:20)
+- Owner: "great isi format and style par agy b hu sari videos yehi use karo jo 882 and 894 wala hai" (Frankish 882 / 11 h, Songhai 894 / 4 h; engraving Austria-Hungary 141, collage 40).
+- 7 AM, 11 AM, 7 PM, 12 AM: src/script.js hitTurn (whole story of one empire first). Times and 4 a day unchanged. Applies from the 12:50 run of 28 Dec.
+- PAUSED: collage (COLLAGE_ON), engraving (ENGRAVING_ON), TRUE SIZE (TRUESIZE_ON), comedy. Do not switch any of them on without asking the owner. No new specs for them.
+- GROWTH MANAGER, new daily job: keep at least 12 stories in stock for hitTurn. Whole stories (4+ years in topics.json) that were never told come first; add new empires
+  to topics.json and to MORE only after checking that every name exists in every year of historical-basemaps. Look at the style of the title too: "How the X Empire ...".
+
 ## 2026-12-28 (05:20 MY) 3 old-style map stories + 1 engraving a day (OVERRIDES "2 old + 2 new" and every older slot plan)
 - Owner, about "How the Frankish Empire Forged Medieval Europe" (angle full, 863 views in 5 h): "ye jis style or format par bani wo acha hai isi par bani chaye".
 - 7 AM, 11 AM and 12 AM = OLD map Short, whole story of one empire (src/script.js hitTurn, new list MORE: 16 whole stories never told, every map
