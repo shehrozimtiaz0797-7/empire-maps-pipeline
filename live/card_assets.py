@@ -20,7 +20,9 @@ for q in (1, 2, 3):
 for f in ('m.wav', 'r.wav'): os.remove(f'{out}/{f}')
 win = {}
 for s in filter(None, nums.split(',')):   # the same choice of seed as war.make()
-    num = int(s); fr_ = int(np.random.default_rng(num).integers(5400, 6700)); best = None
+    num = int(s)
+    if num > 100: win['%03d' % num] = W.E[[0, 9, 4, 2, 8, 11, 7, 5, 1, 6, 3, 10][num % 12]][0]; continue   # as in war.new_sim()
+    fr_ = int(np.random.default_rng(num).integers(5400, 6700)); best = None
     for q in range(9):
         r = W.trial(num * 100 + q, fr_)
         if r[0]: best = r; break
