@@ -103,8 +103,10 @@ jobs:
           node-version: "22"
       - name: Install FFmpeg
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          # 29 Dec: GitHub's package server hung for 13 minutes twice in one night; give up on a dead connection after 20 s and try again
+          O="-o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=4"
+          for i in 1 2 3 4; do timeout 150 sudo apt-get update -qq $O || true; timeout 240 sudo apt-get install -y -qq $O ffmpeg > /dev/null && break; sleep 8; done
+          which ffmpeg
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -114,7 +116,7 @@ jobs:
           pip install -q opencv-python-headless || true   # 29 Dec: fast start (src/fast.py); without it the old way is used
           # 26 Dec: instruments for music/tunes.py. If this fails the old music is used, the video is never lost.
           pip install -q mido || true
-          for i in 1 2 3; do timeout 240 sudo apt-get install -y -qq fluidsynth fluid-soundfont-gm > /dev/null && break; sleep 8; done || true
+          for i in 1 2 3; do timeout 200 sudo apt-get install -y -qq -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=4 fluidsynth fluid-soundfont-gm > /dev/null && break; sleep 8; done || true
       - name: Keep the border maps between runs
         uses: actions/cache@v4
         with:
