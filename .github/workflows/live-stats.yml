@@ -25,7 +25,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       YT_CHAT_TOKEN: ${{ secrets.YT_CHAT_TOKEN }}   # 28 Dec: answers in the live chat (now.js); without it only reading
-      YT_CHAT_CLIENT_ID: ${{ secrets.YT_CHAT_CLIENT_ID }}
+      YT_CHAT_CLIENT_ID: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com   # public app number, not a secret
       YT_CHAT_CLIENT_SECRET: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
