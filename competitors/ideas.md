@@ -1,5 +1,26 @@
 # Ideas from competitors (newest on top)
 
+## 2026-12-29
+Judged by title, description, length and views; the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Nothing new that fits us. The one new hit is History on Maps, "World War II in Europe ... in 60 Seconds" 3.2x in a day (212K), but the same format with the Winter War stayed at 1.0x: the big name carries it, not the format. MrSpherical's Poland (5.2x) and Soviet speedruns (3.0x) are the known series.
+- Idea for 31 December or 1 January (collage world): "It is 2027 here. In this country it is still 2019, and the year has 13 months." Two calendars side by side in the first second, Ethiopia at the end. Two sources agree on 7-8 years behind, and new year on 11 September; the 13 months come from one of them. Writer: check the exact year number for 1 January 2027 again.
+**Nobody Leaves**
+- Nothing new: no hit above 2x. The New Year collection of Mr. Nightmare is too fresh (half a day) to judge.
+- Idea from the phone pattern below (animated, no phone chat): the night clerk of an empty hotel gets a complaint about noise from room 12, sent by room 12, and the key of room 12 hangs behind him. Own building, own ending.
+**Would You Survive?**
+- NEW: Fake Text Horror, a hotel desk complains about calls from the room the person is alone in: 5.1x in 2 days, only 18 seconds. Small numbers (1.1K), but its second hit of this kind after the tracker (4.9x). Both: somebody neutral (a desk, a device) states a fact that puts a second person in YOUR room. "The lock was opened" or "the boss saw somebody" stayed at 0.7-1.0x.
+- Would You Survive? (choice): "Which water?" is weak so far (0.2x after about 10 hours); the ski test is now 1.5x (31K).
+- Idea (phone story, under 25 s): the taxi app writes "Your driver is waiting for the second passenger. She says she is with you." You are alone at the kerb. A: get in. B: walk back inside. The clue: the passenger count on the booking has been 2 since the first message.
+**Blocky Nightmares**
+- Fibblox's old hit with the ice cream truck jumped to 17.3x (755K after 19 days), but its new video with the same truck has only 6K, and its last five videos are at 0.1-0.6x. A sequel to a hit does not inherit its views: every episode needs its own rule.
+- The FatCat: "everyone has 7 shadows, I have 8" 1.1x after 21 hours (178 s); "12 statues, tonight I count 13" only 7K. Too early for a verdict; one extra thing alone is not enough, the normal rule of the place has to be strange first.
+- Idea for the town: every house is allowed exactly four lit windows after 9 PM, and everybody counts. Tonight your own house has five. Show the five windows in the first second; the clue is which curtain moves.
+**Stick Happens**
+- Nothing new from the people channels: joshiiwuh has been silent since 24 Dec, The Land Of Boggs is at 0.4-0.9x now that Christmas is over. So Christmas jokes are finished: only New Year until 1 January, then "first day back" (see 28 Dec).
+- Idea: Dave leaves the New Year party "in five minutes" and says goodbye to everybody; Kevin waits at the door in his coat, and the next picture is breakfast. (The long goodbye is an everyday family moment; Survival Animated has it as a town-size joke at its normal level.)
+**List**: added Survival Animated (English, blocky family comedy with one silly rule, steady 10-15K), Roblox Shortzzz (English, strange town rules, 1.5-31K; skip its anime and celebrity videos) and Scary Story Time (English phone and smart-home horror Shorts, about 0.5-1.4K). Looked at and not taken: AI Story Town and SilentCaseLab (mostly under 100 views), Texty Stories (long videos, 200-700 views), and several that stopped or are not in English. Animated horror in English is still thin.
+
 ## 2026-12-28 (Monday)
 Judged by title, description, length type and views; the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
