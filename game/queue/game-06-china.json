@@ -1,0 +1,79 @@
+{
+ "id": "game-06-china",
+ "title": "Which Chinese Dynasty Is This? 🐉 5 Maps #shorts",
+ "h1": "WHICH",
+ "h2": "DYNASTY?",
+ "h3": "CHINA, 5 MAPS",
+ "hd": "WHICH DYNASTY?",
+ "say": "China changed shape again and again. Which dynasty is this?",
+ "end": "Which dynasty was the greatest? Tell me why.",
+ "description": "Qing, Ming, Tang, Song and Sui: the same land, five very different maps. Which dynasty was the greatest, and why?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#china #history #quiz #maps",
+ "tags": [
+  "chinese dynasties",
+  "qing dynasty",
+  "ming dynasty",
+  "tang dynasty",
+  "song dynasty",
+  "sui dynasty",
+  "china history quiz",
+  "map quiz"
+ ],
+ "voice": "en-US-BrianNeural",
+ "rounds": [
+  {
+   "empire": "qing",
+   "year": 1800,
+   "options": [
+    "HAN DYNASTY",
+    "QING DYNASTY",
+    "SONG DYNASTY"
+   ],
+   "answer": 1,
+   "fact": "THE LAST DYNASTY OF CHINA"
+  },
+  {
+   "empire": "ming",
+   "year": 1530,
+   "options": [
+    "MING DYNASTY",
+    "QING DYNASTY",
+    "JIN DYNASTY"
+   ],
+   "answer": 0,
+   "fact": "MOST OF TODAY'S GREAT WALL IS MING"
+  },
+  {
+   "empire": "song",
+   "year": 1100,
+   "options": [
+    "TANG DYNASTY",
+    "YUAN DYNASTY",
+    "SONG DYNASTY"
+   ],
+   "answer": 2,
+   "fact": "IT ISSUED THE FIRST STATE PAPER MONEY"
+  },
+  {
+   "empire": "tang",
+   "year": 800,
+   "options": [
+    "TANG DYNASTY",
+    "MING DYNASTY",
+    "HAN DYNASTY"
+   ],
+   "answer": 0,
+   "fact": "ITS CAPITAL WAS CHANG'AN"
+  },
+  {
+   "empire": "sui",
+   "year": 600,
+   "options": [
+    "QIN DYNASTY",
+    "SUI DYNASTY",
+    "LIAO DYNASTY"
+   ],
+   "answer": 1,
+   "fact": "IT LASTED LESS THAN 40 YEARS"
+  }
+ ]
+}
