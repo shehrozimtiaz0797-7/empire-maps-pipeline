@@ -185,7 +185,7 @@ jobs:
           if [ -n "$EN" ]; then
             echo "Engraving: $EN"
             mkdir -p output/engraving logs
-            if pip install -q edge-tts scipy shapely pyproj && (cd engraving && npm i --silent --no-audit --no-fund) && timeout 1200 python engraving/make.py "$EN" output/engraving/final.mp4 > logs/pipeline.log 2>&1; then
+            if pip install -q edge-tts scipy shapely pyproj && (cd engraving && npm i --silent --no-audit --no-fund) && GVOICE_NAME=Orus timeout 1200 python engraving/make.py "$EN" output/engraving/final.mp4 > logs/pipeline.log 2>&1; then
               tail -3 logs/pipeline.log
               rm -rf output/engraving/work
               if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
