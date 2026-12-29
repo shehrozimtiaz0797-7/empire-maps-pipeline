@@ -169,6 +169,7 @@ jobs:
             for F in ofl/abrilfatface/AbrilFatface-Regular ofl/anton/Anton-Regular apache/specialelite/SpecialElite-Regular ofl/imfellenglish/IMFeENrm28P ofl/rye/Rye-Regular ofl/alfaslabone/AlfaSlabOne-Regular; do curl -fsSL --retry 6 --retry-all-errors -o ~/.fonts/$(basename $F).ttf https://github.com/google/fonts/raw/main/$F.ttf || true; done
             fc-cache -f; N=$(fc-list | grep -ciE "abril|anton|special elite|fell|rye|alfa slab"); echo "fonts $N"
             if [ "$N" -ge 6 ] && pip install -q edge-tts scipy shapely cairocffi opencv-python-headless && timeout 1500 python collage/make.py "$CO" output/collage/final.mp4 > logs/pipeline.log 2>&1; then
+              grep -hE "emini voice|voice retry" logs/pipeline.log || true
               tail -4 logs/pipeline.log
               rm -rf output/collage/work
               if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
@@ -186,6 +187,7 @@ jobs:
             echo "Engraving: $EN"
             mkdir -p output/engraving logs
             if pip install -q edge-tts scipy shapely pyproj && (cd engraving && npm i --silent --no-audit --no-fund) && GVOICE_NAME=Orus timeout 1200 python engraving/make.py "$EN" output/engraving/final.mp4 > logs/pipeline.log 2>&1; then
+              grep -hE "emini voice|voice retry" logs/pipeline.log || true
               tail -3 logs/pipeline.log
               rm -rf output/engraving/work
               if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
