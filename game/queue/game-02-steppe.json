@@ -1,0 +1,79 @@
+{
+ "id": "game-02-steppe",
+ "title": "5 Horse Empires of the Steppe. Name Them! 🏹 #shorts",
+ "h1": "WHO RULED",
+ "h2": "THE STEPPE?",
+ "h3": "5 HORSE EMPIRES",
+ "hd": "KINGS OF THE STEPPE",
+ "say": "These empires were built on horseback. Name all five.",
+ "end": "Which one surprised you?",
+ "description": "From the Golden Horde to the Göktürks: five empires of the great steppe on the map. Which one surprised you?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#mongols #history #quiz #maps",
+ "tags": [
+  "mongol empire",
+  "golden horde",
+  "ilkhanate",
+  "khazars",
+  "gokturks",
+  "steppe empires",
+  "history quiz",
+  "guess the empire"
+ ],
+ "voice": "en-US-BrianNeural",
+ "rounds": [
+  {
+   "empire": "golden_horde",
+   "year": 1279,
+   "options": [
+    "GOLDEN HORDE",
+    "HUNS",
+    "SCYTHIANS"
+   ],
+   "answer": 0,
+   "fact": "MOSCOW PAID IT TRIBUTE"
+  },
+  {
+   "empire": "ilkhanate",
+   "year": 1300,
+   "options": [
+    "TIMURID EMPIRE",
+    "ILKHANATE",
+    "SELJUK EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "MONGOLS WHO RULED PERSIA"
+  },
+  {
+   "empire": "timurid",
+   "year": 1400,
+   "options": [
+    "UZBEK KHANATE",
+    "CHAGATAI KHANATE",
+    "TIMURID EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "ITS CAPITAL WAS SAMARKAND"
+  },
+  {
+   "empire": "khazar",
+   "year": 900,
+   "options": [
+    "KHAZARS",
+    "AVARS",
+    "PECHENEGS"
+   ],
+   "answer": 0,
+   "fact": "THE CASPIAN IS NAMED AFTER THEM IN TURKISH"
+  },
+  {
+   "empire": "gokturk",
+   "year": 600,
+   "options": [
+    "UYGHURS",
+    "GOKTURKS",
+    "XIONGNU"
+   ],
+   "answer": 1,
+   "fact": "FIRST STATE TO USE THE NAME \"TURK\""
+  }
+ ]
+}
