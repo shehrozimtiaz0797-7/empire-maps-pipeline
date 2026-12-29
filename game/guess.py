@@ -25,7 +25,7 @@ def snd():
         for q in range(3):add(fx,tick((880,880,1175)[q]),a+CNT+q*st,.8);add(fx,tick(660),a+CNT+(q+.5)*st,.35)
         add(fx,ding(),a+REV,.62);add(fx,whoosh(.5),a+REV+.12,.45);add(fx,thud(),a+REV+.42,.6)
     add(fx,thud(),0,.9);add(fx,ding(),T0+5*RD+.4,.5);v=v[:n];fx=fx[:n]
-    tunes.make(DUR+6,'m.wav',drop=8,hit=24,pick=sum(map(ord,SP['id']))%8,start2=8);m=rd('m.wav',2)[4*SR:4*SR+n];m=np.pad(m,((0,n-len(m)),(0,0)))
+    tunes.make(DUR+6,'m.wav',drop=8,hit=DUR+1.6,pick=sum(map(ord,SP['id']))%8,start2=8);m=rd('m.wav',2)[4*SR:4*SR+n];m=np.pad(m,((0,n-len(m)),(0,0)))
     z=under(v,m,SR,-21,-13)+v[:,None]+fx[:,None]*.55;z[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR))[:,None];z*=.85/abs(z).max()
     with wave.open('a.wav','wb') as f:f.setnchannels(2);f.setsampwidth(2);f.setframerate(SR);f.writeframes((z*32000).astype('<i2').tobytes())
 def part(a):
