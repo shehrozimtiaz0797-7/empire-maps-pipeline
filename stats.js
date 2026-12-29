@@ -17,13 +17,17 @@ async function liveNumbers(get) {
   const old = Object.fromEntries(((PREV && PREV.streams) || []).map(x => [x.id, x])), now = Date.now();
   const mine = (await get('liveBroadcasts?part=id&mine=true&broadcastType=all&maxResults=10')).items.map(x => x.id);
   const ids = [...new Set([...mine, ...Object.keys(old).slice(0, 20)])].slice(0, 40);
+  const found = new Set();
   if (ids.length) for (const v of (await get('videos?part=snippet,statistics,liveStreamingDetails,status&id=' + ids.join(','))).items) {
+    found.add(v.id);
     const d = v.liveStreamingDetails || {}; if (!d.actualStartTime) continue;                      // not started yet
     const o = old[v.id] || { id: v.id, peak: 0, minutes: 0 }, on = !d.actualEndTime, w = on ? Number(d.concurrentViewers || 0) : 0;
     if (on) { const gap = o.seen ? Math.min(15, (now - o.seen) / 60000) : 0; o.minutes = Math.round((o.minutes + gap * ((o.now || 0) + w) / 2) * 10) / 10; o.seen = now; }
     old[v.id] = Object.assign(o, { title: v.snippet.title, start: d.actualStartTime, end: d.actualEndTime || null, now: w, peak: Math.max(o.peak, w),
       views: Number(v.statistics.viewCount || 0), likes: Number(v.statistics.likeCount || 0), comments: Number(v.statistics.commentCount || 0), public: v.status.privacyStatus === 'public' });
   }
+  // 29 Dec: a live that was deleted on YouTube comes back with no answer at all and stayed "LIVE NOW" for ever: it ended when we last saw it
+  if (found.size) for (const id of ids) if (old[id] && !old[id].end && !found.has(id)) Object.assign(old[id], { end: new Date(old[id].seen || now).toISOString(), now: 0, public: false, gone: true });
   try {   // the highest number the once-a-minute check (now.js) saw since the last round
     const q = JSON.parse(fs.readFileSync('now-out/now.json', 'utf8')).streams || {}; for (const k in q) if (old[k]) old[k].peak = Math.max(old[k].peak || 0, q[k].peak || 0);
   } catch (_) {}
