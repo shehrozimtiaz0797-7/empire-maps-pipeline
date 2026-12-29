@@ -12,7 +12,8 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.run_id }}" }
     steps:
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          O="-o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=4"
+          for i in 1 2 3 4; do timeout 90 sudo apt-get update -qq $O || true; timeout 200 sudo apt-get install -y -qq $O ffmpeg > /dev/null && break; sleep 5; done
           gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D a
           F=$(find a -name final.mp4 | head -1); mkdir o
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration,size -of compact "$F" | tee o/info.txt
