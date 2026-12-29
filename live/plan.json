@@ -1,5 +1,5 @@
 {
- "stop": false,
+ "stop": true,
  "slots": [
   {
    "start": "2026-12-28T05:55:00Z",
