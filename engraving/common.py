@@ -22,6 +22,11 @@ def fake(text):
 def speak(lines, out, voice=None, rate='+6%'):
     """-> [{text, words, mp3 path}]"""
     r = []
+    if os.environ.get('GEMINI_API_KEY') and not os.environ.get('FAKE_TTS') and os.environ.get('GVOICE') != 'off':   # 30 Dec 2026 (owner OK): Gemini voice, Edge only if it fails
+        try:
+            import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src')); import gvoice
+            return gvoice.speak(lines, out, os.environ.get('GVOICE_NAME') or 'Charon', 1.06)
+        except Exception as e: print('Gemini voice not used:', str(e)[:200])
     for i, t in enumerate(lines):
         for k in range(4):
             try: a, w = fake(t) if os.environ.get('FAKE_TTS') else asyncio.run(_tts(t, voice or VOICE, rate)); break
