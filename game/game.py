@@ -8,18 +8,23 @@ W,H,FPS,SR=1080,1920,30,48000
 F=lambda s,w=800:ImageFont.truetype(L+f'Barlow-{w}.ttf',s)
 G=(255,214,40);DK=(10,12,24)
 # (year, names on the map, label on the map, options, right one, level, colour, zoom out factor)
-R=[(100,['Roman Empire'],'ROMAN EMPIRE',['MALI EMPIRE','ROMAN EMPIRE','INCA EMPIRE'],1,'EASY',(214,52,48),1.12),
-   (1600,['Ottoman Empire'],'OTTOMAN EMPIRE',['OTTOMAN EMPIRE','SAFAVID EMPIRE','MONGOL EMPIRE'],0,'MEDIUM',(22,170,104),1.12),
-   (-500,['Achaemenid Empire'],'PERSIAN EMPIRE',['ASSYRIAN EMPIRE','GUPTA EMPIRE','PERSIAN EMPIRE'],2,'HARD',(28,168,205),1.12),
-   (1200,['Srivijaya Empire'],'SRIVIJAYA',['KHMER EMPIRE','SRIVIJAYA','MAJAPAHIT'],1,'EXPERT',(240,140,40),1.9),
-   (100,['Kushan Empire'],'KUSHAN EMPIRE',['KUSHAN EMPIRE','MAURYA EMPIRE','PARTHIAN EMPIRE'],0,'IMPOSSIBLE',(176,84,226),1.75)]
-T0=1.9;RD=5.0;ASK=.35;CNT=.95;REV=CNT+2.55;END=2.1;DUR=T0+5*RD+END      # inside a round: tiles land, 3-2-1 from CNT, answer at REV
+# 30 Dec 2026 (owner: one game a day): every game is a file in game/queue with its own subject, hook, voice and a fact for each answer
+from empires import E
+SP=json.load(open(os.environ.get('GAME_SPEC',D+'queue/game-01-europe.json')))
+MORE={'mali':['Mali'],'songhai':['Songhai'],'gokturk':['Göktürks'],'delhi':['Sultanate of Delhi'],'austria_hungary':['Austro-Hungarian Empire','Austria Hungary'],'poland_lithuania':['Poland-Lithuania','Polish–Lithuanian Commonwealth'],'tiwanaku':['Tiahuanaco Empire'],'wari':['Huari Empire']}
+LVL=['EASY','MEDIUM','HARD','EXPERT','IMPOSSIBLE'];COL=[(214,52,48),(22,170,104),(28,168,205),(240,140,40),(176,84,226),(226,70,140),(235,190,40)]
+def rnd(i,q):
+    ns=MORE.get(q['empire']) or E[q['empire']]['names'];a=quiz.area(quiz.grid([f for f in quiz.feats(q['year']) if quiz.mine(f,ns)]))/1e6
+    if a<.05:raise SystemExit('not on the map: %s %s'%(q['empire'],q['year']))
+    return (q['year'],ns,q['options'][q['answer']],q['options'],q['answer'],LVL[i],COL[(i+sum(map(ord,SP['id'])))%7],1.12 if a>3 else 1.35 if a>1.5 else 1.8,q['fact'])
+R=[rnd(i,q) for i,q in enumerate(SP['rounds'])]
+T0=1.9;RD=5.6;ASK=.35;CNT=.95;REV=CNT+2.55;END=3.0;DUR=T0+5*RD+END      # inside a round: tiles land, 3-2-1 from CNT, answer at REV
 marble=cv2.cvtColor(cv2.imread(L+'marble.jpg'),cv2.COLOR_BGR2RGB);topo=cv2.imread(L+'topo.png',0)
 CX,CY=W/2,690
 def ease(x):x=min(max(x,0),1);return 1-(1-x)**3
 def back(x):x=min(max(x,0),1);return 1+2.7*(x-1)**3+1.7*(x-1)**2
 def layer(r):
-    y,ns,_,_,_,_,col,zo=r;S=1.12;w,h=int(W*S),int(H*S);fs=quiz.feats(y);me=[f for f in fs if quiz.mine(f,ns)];m=quiz.grid(me);yy,xx=np.where(m)
+    y,ns,_,_,_,_,col,zo,_=r;S=1.12;w,h=int(W*S),int(H*S);fs=quiz.feats(y);me=[f for f in fs if quiz.mine(f,ns)];m=quiz.grid(me);yy,xx=np.where(m)
     lo,hi=xx.min()/10-180,xx.max()/10-180;b,t=90-yy.max()/10,90-yy.min()/10;lat=(b+t)/2;lon=(lo+hi)/2;c=math.cos(math.radians(lat))
     ppd=min(960/((hi-lo)*c),690/(t-b))/zo;cx,cy=w/2,CY*S                      # pixels per degree
     X,Y=np.meshgrid(np.arange(w,dtype=np.float32),np.arange(h,dtype=np.float32));LO=(X-cx)/(ppd*c)+lon;LA=lat-(Y-cy)/ppd
@@ -56,7 +61,10 @@ def tile(t,k,letter):      # k: 0 question, 1 right, 2 wrong
     bg,ol,tx=[((24,34,66,245),(120,150,220,255),(255,255,255)),((28,178,92,255),(210,255,220,255),(255,255,255)),((150,36,40,255),(255,140,130,255),(255,225,225))][k]
     def d(g):
         g.rounded_rectangle((6,6,894,122),30,fill=bg,outline=ol,width=6);g.ellipse((26,22,110,106),fill=G if k==0 else (255,255,255,255))
-        g.text((68,64),letter if k==0 else ('\u2713' if False else letter),font=F(66),fill=DK,anchor='mm');f=F(74);g.text((500,64),t,font=f,fill=tx,anchor='mm')
+        g.text((68,64),letter if k==0 else (letter),font=F(66),fill=DK,anchor='mm');f=F(74)
+        k_=74
+        while f.getlength(t)>740:k_-=2;f=F(k_)
+        g.text((500,64),t,font=f,fill=tx,anchor='mm')
     return spr(d,900,128)
 def ring(n,fr):
     def d(g):
@@ -67,9 +75,9 @@ def pill(t,c):
 LV={'EASY':(110,220,120),'MEDIUM':(255,214,40),'HARD':(255,150,40),'EXPERT':(255,96,70),'IMPOSSIBLE':(214,110,255)}
 LAY=[layer(r) for r in R]
 TI=[[ [tile(o,k,'ABC'[i]) for k in range(3)] for i,o in enumerate(r[3])] for r in R]
-PIL=[pill(f'{i+1}/5  {r[5]}',LV[r[5]]) for i,r in enumerate(R)];YR=[text(('500 BC' if r[0]<0 else f'{r[0]} AD'),70,(255,236,170),6) for r in R]
-NM=[text(r[2],150,G,11) for r in R];H1=text('GUESS THE',170,(255,255,255),12);H2=text('EMPIRE',230,G,14);H3=text('CAN YOU GET 5 / 5 ?',96,(255,255,255),9)
-E1=text('YOUR SCORE?',170,G,13);E2=text('COMMENT  ? / 5',118,(255,255,255),10);HD=text('GUESS THE EMPIRE',84,(255,255,255),8)
+PIL=[pill(f'{i+1}/5  {r[5]}',LV[r[5]]) for i,r in enumerate(R)];YR=[text((f'{-r[0]} BC' if r[0]<0 else f'{r[0]} AD'),70,(255,236,170),6) for r in R]
+NM=[text(r[2],150,G,11) for r in R];H1=text(SP['h1'],170,(255,255,255),12);H2=text(SP['h2'],230,G,14);H3=text(SP['h3'],96,(255,255,255),9);FA=[text(r[8],58,(255,255,255),7,600,960) for r in R]
+E1=text('YOUR SCORE?',170,G,13);E2=text('COMMENT  ? / 5',118,(255,255,255),10);HD=text(SP['hd'],84,(255,255,255),8)
 DOT=[spr(lambda g,c=c:g.ellipse((3,3,37,37),fill=c),40,40) for c in((60,74,110,255),(90,220,120,255),(255,214,40,255))]
 def bg(i,on,z,dx=0,dy=0):
     a=LAY[i][1] if on>=1 else LAY[i][0] if on<=0 else cv2.addWeighted(LAY[i][1],on,LAY[i][0],1-on,0);h,w=a.shape[:2];s=z/1.12;cy=CY*1.12
@@ -95,7 +103,7 @@ def frame(t):
         if CNT<=u<REV:
             v=(u-CNT)/((REV-CNT)/3);n=3-int(v);w=v%1;put(f,ring(n,1-(u-CNT)/(REV-CNT)),W/2,985,1+.22*(1-ease(w/.25)))
         if rv>0:
-            put(f,NM[i],W/2,985,back(rv/.28))
+            put(f,NM[i],W/2,945,back(rv/.28));put(f,FA[i],W/2,1062,back((rv-.3)/.25) if rv>.3 else 0)
             if rv<.16:f=cv2.addWeighted(f,1,np.full_like(f,255),.42*(1-rv/.16),0)
         for q in range(5):put(f,DOT[1 if q<i or (q==i and rv>0) else 2 if q==i else 0],W/2+(q-2)*56,1572,1)
         if u>RD-.12:f=cv2.addWeighted(f,1,np.full_like(f,255),.35*(u-RD+.12)/.12,0)
