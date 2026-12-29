@@ -1,0 +1,79 @@
+{
+ "id": "game-04-india",
+ "title": "Who Ruled India? Name All 5 🐘 #shorts",
+ "h1": "WHO RULED",
+ "h2": "INDIA?",
+ "h3": "5 MAPS, 2,000 YEARS",
+ "hd": "WHO RULED INDIA?",
+ "say": "Who ruled India? Five maps, two thousand years.",
+ "end": "Which one should get its own video?",
+ "description": "Mughals, Mauryas, Guptas, the Delhi Sultanate and Vijayanagara. Which one should get its own video?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#india #indianhistory #quiz #maps",
+ "tags": [
+  "indian history",
+  "mughal empire",
+  "maurya empire",
+  "gupta empire",
+  "delhi sultanate",
+  "vijayanagara empire",
+  "india quiz",
+  "map quiz"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rounds": [
+  {
+   "empire": "mughal",
+   "year": 1700,
+   "options": [
+    "MUGHAL EMPIRE",
+    "BRITISH RAJ",
+    "CHOLA EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "IT BUILT THE TAJ MAHAL"
+  },
+  {
+   "empire": "maurya",
+   "year": -200,
+   "options": [
+    "MARATHA EMPIRE",
+    "KUSHAN EMPIRE",
+    "MAURYA EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "ASHOKA'S LIONS ARE INDIA'S EMBLEM"
+  },
+  {
+   "empire": "delhi",
+   "year": 1300,
+   "options": [
+    "SIKH EMPIRE",
+    "DELHI SULTANATE",
+    "GUPTA EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "IT PUSHED BACK MONGOL RAIDS"
+  },
+  {
+   "empire": "gupta",
+   "year": 400,
+   "options": [
+    "GUPTA EMPIRE",
+    "PALA EMPIRE",
+    "MUGHAL EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "OFTEN CALLED INDIA'S GOLDEN AGE"
+  },
+  {
+   "empire": "vijayanagara",
+   "year": 1500,
+   "options": [
+    "PANDYA KINGDOM",
+    "VIJAYANAGARA",
+    "CHERA KINGDOM"
+   ],
+   "answer": 1,
+   "fact": "ITS RUINS STAND AT HAMPI"
+  }
+ ]
+}
