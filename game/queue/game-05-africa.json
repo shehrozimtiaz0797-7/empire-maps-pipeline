@@ -1,0 +1,80 @@
+{
+ "id": "game-05-africa",
+ "title": "Can You Name These 5 African Empires? 🌍 #shorts",
+ "h1": "5 EMPIRES OF",
+ "h2": "AFRICA",
+ "h3": "CAN YOU NAME ALL 5?",
+ "hd": "EMPIRES OF AFRICA",
+ "say": "Five empires of Africa. How many do you know?",
+ "end": "How many did you get? Tell me the hardest one.",
+ "description": "Carthage, Mali, Aksum, Songhai and Ghana: five African empires on the map, three seconds each. Which one did you not know?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#africa #history #quiz #maps",
+ "tags": [
+  "african empires",
+  "africa history",
+  "mali empire",
+  "songhai empire",
+  "kingdom of aksum",
+  "carthage",
+  "history quiz",
+  "map quiz",
+  "guess the empire"
+ ],
+ "voice": "en-US-ChristopherNeural",
+ "rounds": [
+  {
+   "empire": "carthage",
+   "year": -500,
+   "options": [
+    "CARTHAGE",
+    "ANCIENT EGYPT",
+    "NUMIDIA"
+   ],
+   "answer": 0,
+   "fact": "HANNIBAL CAME FROM HERE"
+  },
+  {
+   "empire": "mali",
+   "year": 1400,
+   "options": [
+    "ZULU KINGDOM",
+    "MALI EMPIRE",
+    "KONGO KINGDOM"
+   ],
+   "answer": 1,
+   "fact": "MANSA MUSA'S LAND OF GOLD"
+  },
+  {
+   "empire": "aksum",
+   "year": 500,
+   "options": [
+    "NUBIA",
+    "GREAT ZIMBABWE",
+    "AKSUM"
+   ],
+   "answer": 2,
+   "fact": "IT MADE ITS OWN GOLD COINS"
+  },
+  {
+   "empire": "songhai",
+   "year": 1530,
+   "options": [
+    "SONGHAI EMPIRE",
+    "ASANTE EMPIRE",
+    "BENIN EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "TIMBUKTU WAS ITS CITY OF BOOKS"
+  },
+  {
+   "empire": "ghana",
+   "year": 900,
+   "options": [
+    "KANEM EMPIRE",
+    "GHANA EMPIRE",
+    "OYO EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "IT WAS NOT IN TODAY'S GHANA"
+  }
+ ]
+}
