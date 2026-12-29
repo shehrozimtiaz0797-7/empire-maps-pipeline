@@ -1,0 +1,79 @@
+{
+ "id": "game-07-persia",
+ "title": "One Land, 5 Empires: Who Ruled Persia? 🦁 #shorts",
+ "h1": "WHO RULED",
+ "h2": "PERSIA?",
+ "h3": "ONE LAND, 5 RULERS",
+ "hd": "WHO RULED PERSIA?",
+ "say": "One land, five empires. Who ruled Persia?",
+ "end": "Which of them was the strongest?",
+ "description": "Achaemenids, Safavids, Sasanians, Parthians and the Ilkhanate: one land, five empires. Which was the strongest?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#persia #iran #history #quiz",
+ "tags": [
+  "persian empire",
+  "achaemenid empire",
+  "sasanian empire",
+  "safavid empire",
+  "parthian empire",
+  "history of iran",
+  "history quiz",
+  "map quiz"
+ ],
+ "voice": "en-GB-RyanNeural",
+ "rounds": [
+  {
+   "empire": "achaemenid",
+   "year": -500,
+   "options": [
+    "ACHAEMENID EMPIRE",
+    "ABBASID CALIPHATE",
+    "ROMAN EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "CYRUS THE GREAT FOUNDED IT"
+  },
+  {
+   "empire": "safavid",
+   "year": 1650,
+   "options": [
+    "QAJAR IRAN",
+    "SASANIAN EMPIRE",
+    "SAFAVID EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "ISFAHAN BECAME ITS CAPITAL"
+  },
+  {
+   "empire": "ilkhanate",
+   "year": 1300,
+   "options": [
+    "SELJUK EMPIRE",
+    "ILKHANATE",
+    "OTTOMAN EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "A GRANDSON OF GENGHIS FOUNDED IT"
+  },
+  {
+   "empire": "sasanian",
+   "year": 500,
+   "options": [
+    "SASANIAN EMPIRE",
+    "PARTHIAN EMPIRE",
+    "TIMURID EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "ROME'S GREAT RIVAL FOR 400 YEARS"
+  },
+  {
+   "empire": "parthian",
+   "year": 100,
+   "options": [
+    "MEDIAN EMPIRE",
+    "PARTHIAN EMPIRE",
+    "SELEUCID EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "IT RULED FOR MORE THAN 400 YEARS"
+  }
+ ]
+}
