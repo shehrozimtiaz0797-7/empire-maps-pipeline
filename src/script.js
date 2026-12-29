@@ -232,7 +232,10 @@ const HITS = ['roman', 'austria', 'mongol', 'delhi', 'ottoman', 'japan', 'qing',
 // (angle full) that were never told, after those of HITS. Checked: every name exists in every one of its years.
 // 28 Dec 19:30 MY (growth task): order by trend + audience size. 'How the Netherlands Accidentally Became Indonesia' 2.5M (Shorts since 20 Dec),
 // India map Shorts 945K / 432K this week, while Mali full had 29 views in 8 h and Axum rise 34 in 7 days. Carthage last (engraving told it 26 Dec).
-const MORE = ['mali', 'golden_horde', 'dutch', 'maurya', 'safavid', 'vijayanagara', 'chola', 'venice', 'ethiopia', 'srivijaya', 'mamluk', 'hittite', 'axum', 'ghana_empire', 'carthage'];
+// 29 Dec 19:30 MY (growth task): mamluk first (Shorts since 22 Dec: "1 vs 24: The Ottoman Empire's Impossible War" 495K, "Mongol Empire" 291K,
+// "Umayyad Caliphate" 237K; the Mamluks stopped the Mongols at Ain Jalut). chola moved back: src/fast-scripts.json tells Chola from 30 Dec,
+// and the same empire twice in two days is barely shown.
+const MORE = ['mali', 'golden_horde', 'dutch', 'maurya', 'safavid', 'vijayanagara', 'mamluk', 'venice', 'ethiopia', 'srivijaya', 'hittite', 'axum', 'ghana_empire', 'chola', 'carthage'];
 function hitTurn() {
   if (process.env.FORCE_HIT !== '1' && ![18, 19, 14, 15, 0, 1, 4, 5].includes(new Date().getUTCHours())) return null;
   const same = id => (id === 'byz_ott' ? 'ottoman' : id), H = readHistory(), last = {}, did = {};

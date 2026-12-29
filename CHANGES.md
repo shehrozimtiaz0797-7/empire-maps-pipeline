@@ -1,5 +1,21 @@
 # Changes
 
+## 2026-12-29 (19:30 MY) Growth task: Mamluk next, Chola later (no slot, time or style change)
+- Numbers (stats 11:11 UTC): 101,339 views, 306 subs (28 Dec 11:07 UTC: 99,932 / 304; +1,407 / +2). Today's uploads OK: Maurya (7 AM),
+  Safavid (11 AM), Vijayanagara (7 PM, public 11:00 UTC); 12 AM run tonight. Whole stories at the same age are very uneven:
+  Frankish 1,099 / 43 h and Songhai 1,006 / 36 h, but Mali 37 / 32 h, Golden Horde 45 / 24 h, Dutch 57 / 19 h, Maurya 51 / 12 h,
+  Safavid 14 / 8 h. Older formats at 2-4 days: engraving Poland 412, Austria-Hungary 222, Carthage 45; collage no rivers 80, Louisiana 63.
+  The quiz test "Can You Guess All 5 Empires?" (game/, not this task) has 254 views in 4 h, the best start of the day.
+- Trend research (YouTube Shorts since 22 Dec, by views): "EVERY COUNTRY IN EUROPE GOT THEIR EMPIRE BACK" 7.8M, "I Bet You Can't Visit
+  All 48 States Without Repeating One" 5.6M, "13 countries of Europe in Argentina?" (Spanish) 5.1M, Moon / Sun true size 1.8-2.2M,
+  "What If Every Country With US in Its Name Joined America" 2.5M, "HOW OLD WERE EMPIRES?" 871K, "Which Country INVENTED Santa Claus?" 550K,
+  "1 vs 24: The Ottoman Empire's Impossible War" 495K, "Mongol Empire" 291K, "Umayyad Caliphate" 237K, "Why Isn't Korea Part of China?" 235K.
+  Google Trends: only the Philippines page could be read (sport, lotto, Japan snow, New Year); the other countries were not reachable.
+- src/script.js MORE: mamluk first (Ottoman / Mongol / Umayyad trends; the Mamluks stopped the Mongols at Ain Jalut), chola moved back
+  because src/fast-scripts.json tells Chola from 30 Dec. Simulated stock: 10 whole stories never told, then the falls of British,
+  Byzantine, Delhi and rises: 20+ in stock, above 12. Checked in historical-basemaps: Abbasid, Seljuk, Fatimid, Ghaznavid, Samanid each
+  have fewer than 4 years under one name, so they cannot be whole stories yet.
+
 - 29 Dec 2026 (owner: "hn sai hai"): fast start (src/fast.js, src/fast.py, src/fast-scripts.json) for the 02:50 and 12:50 MY runs from 30 Dec. Studio: 70-78% swiped the slow start away. FAST=off in daily-shorts.yml switches it off. The other two runs stay the old way for comparison until 1 Jan.
 
 ## 2026-12-28 (19:30 MY) Growth task: Dutch and Maurya whole stories first (no slot, time or style change)

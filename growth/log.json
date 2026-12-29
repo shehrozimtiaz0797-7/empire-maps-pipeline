@@ -689,5 +689,62 @@
    "no scheduled nlh-daily by 11:14 UTC: dispatched by hand (count 4)",
    "hwriter HOT +4 trend themes"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "time_utc": "11:30",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 306,
+   "subs_yday": 304,
+   "total_views": 101339,
+   "total_views_yday": 99932,
+   "views_day": 1407,
+   "views_now": {
+    "carolingian_full_43h": 1099,
+    "songhai_full_36h": 1006,
+    "mali_full_32h": 37,
+    "golden_horde_full_24h": 45,
+    "dutch_full_19h": 57,
+    "maurya_full_12h": 51,
+    "safavid_full_8h": 14,
+    "engraving_poland_96h": 412,
+    "engraving_austria_hungary_48h": 222,
+    "engraving_carthage_72h": 45,
+    "collage_no_rivers_56h": 80,
+    "collage_louisiana_80h": 63,
+    "game_guess5_4h": 254
+   }
+  },
+  "decision": [
+   "all 3 uploads so far today OK (Maurya, Safavid, Vijayanagara); 22:50 next",
+   "MORE: mamluk first (Ottoman/Mongol/Umayyad trends), chola back (fast start tells Chola)",
+   "whole stories: 2 hits (1,099 / 1,006) then 14-57: not proven; compare on 31 Dec"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "time_utc": "11:30",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 15,
+   "subs_yday": 15,
+   "channel_views": 12028,
+   "channel_views_yday": 11872,
+   "views_day": 156,
+   "views_now": {
+    "part36_pov_dad_60h": 219,
+    "part42_xmas_footsteps_32h": 62,
+    "part43_basement_22h": 16,
+    "part44_floor13_12h": 8,
+    "part45_hat_10h": 7,
+    "part46_bed_8h": 4
+   }
+  },
+  "decision": [
+   "no scheduled nlh-daily by 11:14 UTC: dispatched by hand; failed in Edge voices (1006), dispatched again",
+   "hwriter HOT +5 trend themes",
+   "ask owner: drop '(Part N)' from standalone titles?"
+  ]
  }
 ]
