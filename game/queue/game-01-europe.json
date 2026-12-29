@@ -1,0 +1,79 @@
+{
+ "id": "game-01-europe",
+ "title": "Europe's Map Used to Look Like THIS 😳 Guess All 5 #shorts",
+ "h1": "EUROPE'S",
+ "h2": "LOST GIANTS",
+ "h3": "CAN YOU NAME THEM?",
+ "hd": "LOST GIANTS OF EUROPE",
+ "say": "None of these exist on a map of Europe today. Name them.",
+ "end": "Which one would change Europe most if it came back?",
+ "description": "Austria-Hungary, Poland-Lithuania, the Byzantines, Kievan Rus and the Holy Roman Empire: five giants of Europe that are gone.\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#europe #history #quiz #maps",
+ "tags": [
+  "europe history",
+  "austria hungary",
+  "polish lithuanian commonwealth",
+  "byzantine empire",
+  "kievan rus",
+  "holy roman empire",
+  "europe map quiz",
+  "history quiz"
+ ],
+ "voice": "en-US-ChristopherNeural",
+ "rounds": [
+  {
+   "empire": "austria_hungary",
+   "year": 1914,
+   "options": [
+    "AUSTRIA-HUNGARY",
+    "PRUSSIA",
+    "YUGOSLAVIA"
+   ],
+   "answer": 0,
+   "fact": "TODAY IT IS SPLIT AMONG MANY STATES"
+  },
+  {
+   "empire": "byzantine",
+   "year": 600,
+   "options": [
+    "WESTERN ROME",
+    "OTTOMAN EMPIRE",
+    "BYZANTINE EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "ITS PEOPLE CALLED THEMSELVES ROMANS"
+  },
+  {
+   "empire": "poland_lithuania",
+   "year": 1600,
+   "options": [
+    "SWEDISH EMPIRE",
+    "POLAND-LITHUANIA",
+    "TEUTONIC ORDER"
+   ],
+   "answer": 1,
+   "fact": "ITS NOBLES ELECTED THE KING"
+  },
+  {
+   "empire": "hre",
+   "year": 1000,
+   "options": [
+    "HOLY ROMAN EMPIRE",
+    "GERMAN EMPIRE",
+    "CONFEDERATION OF THE RHINE"
+   ],
+   "answer": 0,
+   "fact": "NAPOLEON ENDED IT IN 1806"
+  },
+  {
+   "empire": "kievan",
+   "year": 1000,
+   "options": [
+    "TSARDOM OF RUSSIA",
+    "KIEVAN RUS",
+    "GOLDEN HORDE"
+   ],
+   "answer": 1,
+   "fact": "IT BECAME CHRISTIAN IN 988"
+  }
+ ]
+}
