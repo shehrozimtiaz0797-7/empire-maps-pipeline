@@ -1,0 +1,79 @@
+{
+ "id": "game-08-america",
+ "title": "5 American Empires Before Columbus. Name Them! 🦙 #shorts",
+ "h1": "BEFORE",
+ "h2": "COLUMBUS",
+ "h3": "5 EMPIRES OF AMERICA",
+ "hd": "BEFORE COLUMBUS",
+ "say": "Before Columbus, America had its own empires. Name five.",
+ "end": "Which one had you never heard of?",
+ "description": "Inca, Aztec, Chimú, Tiwanaku and Wari: five powers of the Americas before Europe arrived. Which one was new to you?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#inca #aztec #history #quiz",
+ "tags": [
+  "inca empire",
+  "aztec empire",
+  "pre columbian history",
+  "wari empire",
+  "tiwanaku",
+  "chimu",
+  "america history quiz",
+  "map quiz"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rounds": [
+  {
+   "empire": "inca",
+   "year": 1500,
+   "options": [
+    "INCA EMPIRE",
+    "MAYA CITIES",
+    "GRAN COLOMBIA"
+   ],
+   "answer": 0,
+   "fact": "IT KEPT RECORDS IN KNOTTED STRINGS"
+  },
+  {
+   "empire": "aztec",
+   "year": 1500,
+   "options": [
+    "OLMECS",
+    "AZTEC EMPIRE",
+    "NEW SPAIN"
+   ],
+   "answer": 1,
+   "fact": "ITS CAPITAL IS NOW MEXICO CITY"
+  },
+  {
+   "empire": "chimu",
+   "year": 1400,
+   "options": [
+    "MOCHE",
+    "NAZCA",
+    "CHIMU EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "IT BUILT A GIANT CITY OF MUD BRICK"
+  },
+  {
+   "empire": "tiwanaku",
+   "year": 800,
+   "options": [
+    "TIWANAKU",
+    "AZTEC EMPIRE",
+    "MUISCA"
+   ],
+   "answer": 0,
+   "fact": "IT GREW BESIDE LAKE TITICACA"
+  },
+  {
+   "empire": "wari",
+   "year": 800,
+   "options": [
+    "PARACAS",
+    "WARI EMPIRE",
+    "INCA EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "IT BUILT ROADS BEFORE THE INCA"
+  }
+ ]
+}
