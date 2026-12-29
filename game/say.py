@@ -21,4 +21,11 @@ async def main():
             if not await one(k, t, voice): break
         else: print('voice', voice); return
     sys.exit('no voice')
+if os.environ.get('GEMINI_API_KEY') and os.environ.get('GVOICE') != 'off':      # 30 Dec 2026: Gemini first, the free Edge voice only if that fails
+    try:
+        sys.path.insert(0, os.path.join(D, '..', 'src')); import gvoice, subprocess, tempfile
+        K = ['hook', 'r1'] + [k for i in range(2, 6) for k in ('l%d' % i, 'r%d' % i)] + ['end']; t = tempfile.mkdtemp()
+        for k, l in zip(K, gvoice.speak([T[k] for k in K], t, SP.get('gvoice', 'Puck'), 1.12)): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', l['mp3'], '-b:a', '192k', f'{V}/{k}.mp3'], check=True)
+        sys.exit(0)
+    except Exception as e: print('Gemini voice not used:', str(e)[:200])
 asyncio.run(main())
