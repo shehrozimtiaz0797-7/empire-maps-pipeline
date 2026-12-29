@@ -1,0 +1,79 @@
+{
+ "id": "game-03-ancient",
+ "title": "5 Ancient Empires. 3 Seconds Each. ⏳ #shorts",
+ "h1": "YOU HAVE",
+ "h2": "3 SECONDS",
+ "h3": "5 ANCIENT EMPIRES",
+ "hd": "ANCIENT EMPIRES",
+ "say": "Five ancient empires. Three seconds each. Go!",
+ "end": "Did you beat the clock? Comment your score.",
+ "description": "Alexander, Han China, the Mauryas, the Parthians and the Seleucids. Did you beat the clock?\n\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Earth pictures: NASA. Voice: AI.\n\n#ancienthistory #quiz #maps #history",
+ "tags": [
+  "ancient empires",
+  "alexander the great",
+  "han dynasty",
+  "maurya empire",
+  "parthian empire",
+  "seleucid empire",
+  "ancient history quiz",
+  "map quiz"
+ ],
+ "voice": "en-GB-RyanNeural",
+ "rounds": [
+  {
+   "empire": "alexander",
+   "year": -323,
+   "options": [
+    "ROMAN EMPIRE",
+    "EMPIRE OF ALEXANDER",
+    "HITTITE EMPIRE"
+   ],
+   "answer": 1,
+   "fact": "HE WAS KING AT 20, DEAD AT 32"
+  },
+  {
+   "empire": "han",
+   "year": 200,
+   "options": [
+    "HAN CHINA",
+    "TANG CHINA",
+    "MING CHINA"
+   ],
+   "answer": 0,
+   "fact": "PAPER WAS DEVELOPED IN ITS TIME"
+  },
+  {
+   "empire": "maurya",
+   "year": -200,
+   "options": [
+    "GUPTA EMPIRE",
+    "CHOLA EMPIRE",
+    "MAURYA EMPIRE"
+   ],
+   "answer": 2,
+   "fact": "ASHOKA GAVE UP WAR AFTER KALINGA"
+  },
+  {
+   "empire": "parthian",
+   "year": 200,
+   "options": [
+    "PARTHIAN EMPIRE",
+    "OTTOMAN EMPIRE",
+    "MEDIAN EMPIRE"
+   ],
+   "answer": 0,
+   "fact": "ITS HORSE ARCHERS BEAT A ROMAN ARMY"
+  },
+  {
+   "empire": "seleucid",
+   "year": -200,
+   "options": [
+    "BACTRIA",
+    "SELEUCID EMPIRE",
+    "PTOLEMAIC EGYPT"
+   ],
+   "answer": 1,
+   "fact": "IT GOT 500 WAR ELEPHANTS FOR LAND"
+  }
+ ]
+}
