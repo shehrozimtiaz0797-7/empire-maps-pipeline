@@ -7,7 +7,7 @@ P = 'VdXw8lLp-Ap4OQR_S2LmRA'
 SID = {'a': P + '1798368370301735', 'b': P + '1798392378225598', 'c': P + '1798393277379622'}
 AFTER = {'a': 'b', 'b': 'c', 'c': 'a'}
 TITLE = 'EMPIRE WAR LIVE \u2694\ufe0f 12 Empires, Only One Survives!'
-THUMB = 'https://i.ytimg.com/vi/6H0qpQug3vc/maxresdefault.jpg'
+THUMB = 'https://raw.githubusercontent.com/shehrozimtiaz0797-7/empire-maps-pipeline/main/live/thumb.jpg'
 ts = lambda s: calendar.timegm(time.strptime(s[:19], '%Y-%m-%dT%H:%M:%S'))
 iso = lambda t: time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t))
 
