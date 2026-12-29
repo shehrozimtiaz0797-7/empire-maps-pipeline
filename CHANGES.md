@@ -3,7 +3,10 @@
 - 30 Dec 2026 (owner: "Roz ki 4 mein se 1 game video ho"): GAME (game/, "Guess the empire" with a new subject every day) in the 08:50 MY run, public 11 AM. Specs in game/queue
   (8 written: Europe, steppe, ancient, India, Africa, China, Persia, Americas = until 6 January). A problem = a normal map Short. GAME=off (input `game`) switches it off.
   Why: YouTube's "inauthentic content" rule (same template again and again) before he applies for monetization, so the 4 daily Shorts must differ clearly in format, title and hook.
-  7 PM (question about today's world) and 12 AM (one event) are waiting for his OK on the samples: do not switch them on before that. No sub4sub, no loops of old videos.
+  He also said ok to the samples: 12:50 MY run (public 7 PM) = question about today's world (collage/world, 5 unused); 22:50 run (public 12 AM) = one event, collage/queue and engraving/queue
+  in turns (5 + 5 unused). 02:50 run (7 AM) = empire story with the fast start. An empty queue or a problem = a normal map Short. Test for 7 days (until 6 January), then compare views.
+  STOCK: keep at least 5 unused in game/queue, collage/world, collage/queue, engraving/queue. Every fact with 2 sources. Voice of all of them: Gemini (src/gvoice.py), Edge only if Gemini fails.
+  No sub4sub, no loops of old videos.
 
 ## 2026-12-29 (19:30 MY) Growth task: Mamluk next, Chola later (no slot, time or style change)
 - Numbers (stats 11:11 UTC): 101,339 views, 306 subs (28 Dec 11:07 UTC: 99,932 / 304; +1,407 / +2). Today's uploads OK: Maurya (7 AM),
