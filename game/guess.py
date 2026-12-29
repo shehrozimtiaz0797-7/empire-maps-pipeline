@@ -1,4 +1,4 @@
-"""python game/guess.py -> guess.mp4 (29 seconds, voices from game/voice-sample.zip in game/v)"""
+"""GAME_SPEC=game/queue/x.json python game/guess.py -> guess.mp4 (33 seconds; the voice is made by game/say.py into game/v)"""
 import sys;sys.argv=['x','no']
 from game import *
 import multiprocessing as mp
@@ -11,7 +11,7 @@ def snd():
     def add(b,x,t,g=1):i=int(t*SR);k=min(len(x),len(b)-i);b[i:i+k]+=x[:k]*g
     def vo(k,t):
         x=rd(D+f'v/{k}.mp3');q=np.where(abs(x)>.012)[0];x=x[q[0]:q[-1]+1500];x*=.17/np.sqrt((x[abs(x)>.012]**2).mean());add(v,x,t);return len(x)/SR
-    print('hook',vo('hook',.02),[ (round(vo(f'l{i+1}',T0+i*RD+.30),2),round(vo(f'r{i+1}',T0+i*RD+REV+.10),2)) for i in range(5)],vo('end',T0+5*RD+.05))
+    print('hook',vo('hook',.02),[ (round(vo(f'l{i+1}',T0+i*RD+.30),2) if i else 0,round(vo(f'r{i+1}',T0+i*RD+REV+.10),2)) for i in range(5)],vo('end',T0+5*RD+.05))
     E_=lambda d:np.arange(int(d*SR))/SR
     def tick(f):t=E_(.13);return np.sin(2*np.pi*f*t)*np.exp(-t*38)*.5
     def ding():t=E_(.9);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*5)*a for f,a in((1046,.30),(1318,.22),(1568,.22),(2093,.12)))
@@ -25,7 +25,7 @@ def snd():
         for q in range(3):add(fx,tick((880,880,1175)[q]),a+CNT+q*st,.8);add(fx,tick(660),a+CNT+(q+.5)*st,.35)
         add(fx,ding(),a+REV,.62);add(fx,whoosh(.5),a+REV+.12,.45);add(fx,thud(),a+REV+.42,.6)
     add(fx,thud(),0,.9);add(fx,ding(),T0+5*RD+.4,.5);v=v[:n];fx=fx[:n]
-    tunes.make(DUR+6,'m.wav',drop=8,hit=24,pick=6,start2=8);m=rd('m.wav',2)[4*SR:4*SR+n];m=np.pad(m,((0,n-len(m)),(0,0)))
+    tunes.make(DUR+6,'m.wav',drop=8,hit=24,pick=sum(map(ord,SP['id']))%8,start2=8);m=rd('m.wav',2)[4*SR:4*SR+n];m=np.pad(m,((0,n-len(m)),(0,0)))
     z=under(v,m,SR,-21,-13)+v[:,None]+fx[:,None]*.55;z[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR))[:,None];z*=.85/abs(z).max()
     with wave.open('a.wav','wb') as f:f.setnchannels(2);f.setsampwidth(2);f.setframerate(SR);f.writeframes((z*32000).astype('<i2').tobytes())
 def part(a):
