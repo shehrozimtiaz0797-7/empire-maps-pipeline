@@ -1,0 +1,13 @@
+name: Voice for a style sample
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q --break-system-packages edge-tts && python3 tools/sample_voice.py
+          cd sv; git init -q -b sample-voice; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm voice
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sample-voice
