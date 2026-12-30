@@ -1,0 +1,43 @@
+name: Zikr daily
+# Fills the next 38 hours of Zikr Minute (Pakistan 7 AM, 1 PM, 6 PM, 10 PM). Three starts a day; a start with nothing to do ends at once.
+on:
+  schedule:
+    - cron: "37 6 * * *"
+    - cron: "37 10 * * *"
+    - cron: "37 20 * * *"
+  workflow_dispatch:
+    inputs:
+      most: {description: "most films in this run", default: "4"}
+      item: {description: "take this item first (part of its name)", default: ""}
+      dry: {description: "yes = make the film, do not upload", default: "no"}
+permissions: {contents: write}
+concurrency: {group: zikr-daily}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ZIKR_CLIENT_ID: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com   # public app number, not a secret
+      ZIKR_CLIENT_SECRET: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+      ZIKR_YT_REFRESH_TOKEN: ${{ secrets.ZIKR_YT_REFRESH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      DRY: ${{ inputs.dry }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          for i in 1 2 3 4; do timeout 90 sudo apt-get update -qq -o Acquire::http::Timeout=20 || true; timeout 200 sudo apt-get install -y -qq -o Acquire::http::Timeout=20 ffmpeg libraqm0 > /dev/null && break; sleep 5; done
+          pip install -q --break-system-packages numpy pillow opencv-python-headless edge-tts
+          mkdir -p fonts voice plates; for f in amiri/Amiri-Bold poppins/Poppins-Bold poppins/Poppins-Medium; do curl -sfL --retry 4 -o fonts/$(basename $f).ttf https://raw.githubusercontent.com/google/fonts/main/ofl/$f.ttf; done
+          curl -sfL --retry 4 https://codeload.github.com/${{ github.repository }}/tar.gz/refs/heads/zikr-plates | tar -xz --strip 1 -C plates
+          for i in 0 1 2 3 4 5 6 7; do curl -sfL --retry 3 -o voice/l$i.wav https://raw.githubusercontent.com/${{ github.repository }}/3a7a8286fedd62cbd430ac59dd9151b335e12e52/l$i.wav; done
+          ls plates | wc -l; python3 -c "from PIL import features; assert features.check('raqm'), 'no Arabic shaping'"
+      - run: python3 zikr/daily.py "${{ inputs.most }}" "${{ inputs.item }}"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: films, path: out, retention-days: 7, if-no-files-found: ignore}
+      - if: always()
+        run: |
+          [ -d out ] || exit 0; mkdir -p sh; for f in out/*.mp4; do n=$(basename $f .mp4); cp out/$n.jpg sh/ || true; ffmpeg -v error -y -i $f -vf scale=360:-2 -crf 30 -c:a aac -b:a 64k sh/$n.mp4; done
+          cd sh; git init -q -b zikr-see; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "last films, small"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" zikr-see
