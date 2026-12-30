@@ -5,7 +5,7 @@ jobs:
   go:
     runs-on: ubuntu-latest
     timeout-minutes: 4
-    env: {I: "${{ secrets.YT_CLIENT_ID }}", S: "${{ secrets.YT_CLIENT_SECRET }}", R: "${{ secrets.ZIKR_YT_REFRESH_TOKEN }}"}
+    env: {I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com, S: "${{ secrets.YT_CHAT_CLIENT_SECRET }}", R: "${{ secrets.ZIKR_YT_REFRESH_TOKEN }}"}
     steps:
       - run: |
           python3 - <<'E'
