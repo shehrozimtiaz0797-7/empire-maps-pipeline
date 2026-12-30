@@ -1,0 +1,45 @@
+name: Zikr plates
+# Renders the 3D scenes of Zikr Minute once (zikr/scenes.py) and keeps them as JPG on branch zikr-plates. Runs again only when a scene is added.
+on:
+  workflow_dispatch:
+    inputs:
+      scenes: {description: "JSON list of scene names", default: '["arch","arch-dawn","sea","palm","desert","lamps","mihrab","beads","beads-green","beads-pearl","beads-black","beads-blue","scale-1","scale-2"]'}
+permissions: {contents: write}
+concurrency: {group: zikr-plates}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy: {fail-fast: false, max-parallel: 7, matrix: {s: "${{ fromJSON(inputs.scenes) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - env: {S: "${{ matrix.s }}"}
+        run: |
+          for i in 1 2 3; do timeout 120 sudo apt-get update -qq || true; timeout 200 sudo apt-get install -y -qq ffmpeg libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null && break; sleep 5; done
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          mkdir png jpg
+          case "$S" in
+            scale-1) python zikr/scenes.py scale 0 20 24 1080 png ;;
+            scale-2) python zikr/scenes.py scale 20 40 24 1080 png ;;
+            beads*) python zikr/scenes.py $S 0 16 28 1080 png ;;
+            sea) python zikr/scenes.py sea 0 24 24 1080 png ;;
+            *) python zikr/scenes.py $S 0 1 90 1080 png ;;
+          esac 2>&1 | grep -vE "^Fra:|^Saved|^ Time|^$|Deprecat|use_nodes" | tail -5
+          for f in png/*.png; do ffmpeg -v error -y -i $f -q:v 2 -pix_fmt yuvj444p jpg/$(basename $f .png).jpg; done; ls -la jpg | tail -3
+      - uses: actions/upload-artifact@v4
+        with: {name: "p-${{ matrix.s }}", path: jpg, retention-days: 5}
+  keep:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: new, merge-multiple: true}
+      - run: |
+          mkdir all; git fetch -q --depth 1 origin zikr-plates && git archive FETCH_HEAD | tar -x -C all || echo "first time"
+          cp new/*.jpg all/; ls all | wc -l; cd all; git init -q -b zikr-plates; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "Zikr plates"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" zikr-plates
