@@ -1,6 +1,6 @@
 """Zikr Minute: films that are public on YouTube also go to the Facebook page and Instagram. Run INSIDE the Composio workbench:
 g = {'run_composio_tool': run_composio_tool, 'proxy_execute': proxy_execute}; exec(src, g); g['one']()   # one film per call (up to 3 minutes); again until it prints NOTHING DUE
-Ledger: zikr/social.json {item: {at, tt, fb, ig, fails}}; "tt" is written by zikr-tiktok.yml in blocky-nightmares."""
+Ledger: zikr/social.json {item: {at, fb, ig, fails}}. TikTok: zikr-tiktok.yml in blocky-nightmares."""
 import base64, datetime as dt, json, urllib.request
 R = '/repos/shehrozimtiaz0797-7/empire-maps-pipeline'; PAGE, IG = '1491444164062401', '29570111635981217'; FB_ACC, IG_ACC = 'zikr-fb', 'zikr-ig'
 TAGS = '#zikr #dua #islamicreminder #subhanallah #hadith #azkar #reels'
