@@ -1,5 +1,30 @@
 # Ideas from competitors (newest on top)
 
+## 2026-12-30
+Judged by title, description and views (length where the page gave it); the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Nothing new that fits us: the 60-second World War II map went on to 4.3x (298K), and the other movers are wars or politics.
+- Our own feed: the short quiz "Can You Guess All 5 Empires?" has 515 views after a day, the "How the ... Empire ..." videos of the same days 23-89. Early, but the question beats the statement.
+- Idea for the first working week (collage world): "In this country the weekend is cut in half." A week of seven tiles with two holes that do not touch, the answer (Brunei: Friday and Sunday off) at the end. Two sources give Friday and Sunday; that Saturday is a working day comes from only one. Writer: check it again.
+**Nobody Leaves**
+- NEW, the strongest of today: Couple of Horrorz (new on the list, English horror Shorts, usually about 60K): of its last 15 videos the two best are both "follow the rules" at Christmas, 6x (360K, 12 days) and 3x (191K, 7 days). The other 13 stayed at 17-92K. Pattern: a short list of rules tied to ONE night everybody knows. (Length and picture style could not be checked.)
+- The same in our own feed: "Never ignore Dad's bedtime rule" has 218 views, the other 14 have 1-67. Small numbers, but the same direction.
+- Idea for 31 December: "Rule of our building on New Year's Eve: count down out loud, but stop at two." A new family counts to the end, and from the empty flat upstairs somebody says "zero" with them.
+- Idea for January: a night porter gets a card with four rules, the fourth crossed out by hand. He keeps the three, and finds out who crossed it out. Own rules, own place.
+**Would You Survive?**
+- Would You Survive? (choice): "Which water? 1, 2 or 3?" was at 3.5K yesterday morning and is at 36K now (1.4x, 19 seconds); the ski test 1.8x (48K). So do not call a video dead after 10 hours. Pattern: a real danger, three things to choose from, the clue in the picture from the first second, and a true safety fact behind it.
+- Fake Text Horror: a watch on the desk reports a racing heartbeat, 2.0x in half a day (18 seconds, only about 500 views). Third device alarm that works; the doorbell photo from inside the room failed (34 views).
+- Idea (phone story, real survival): your car is stuck in the snow, 3% battery and one bar of signal, both on the screen from the first second. A: call for help. B: text your location. The answer is the text. Writer: check the official advice first, also where emergency numbers accept texts.
+**Blocky Nightmares**
+- The FatCat: the street that runs on mother's scolding is now 9.0x (622K); "everyone has 7 shadows, I have 8" went from 1.1x to 1.9x (130K). In both the strange rule of the place comes first (seven suns, so seven shadows), and only then the break.
+- Fibblox's new "never come home late" (a double gets home first) has 7.6K after about 6 hours: too early. It is very near our 9 PM town, so keep our doubles different from it.
+- Our own feed: Parts 1-4 of the 9 PM town have 1.0-1.25K each, Parts 5-14 only 9-275. Many of them are another knock on another door: time for a new rule in the same town.
+- Idea for the town: the street lights burn only while somebody reads a bedtime story aloud, one house each night. Tonight the reader loses her voice, the lights go out one by one, and something in the dark goes on with the story.
+**Stick Happens**
+- Survival Animated: "Dad guarded the thermostat for 10 years" 2.6x (26K in 2 days, 53 seconds). Pattern: a tiny household habit treated as a duty for life. joshiiwuh is still silent.
+- Idea: Kevin guards the last slice of the New Year cake with a night shift, a torch and a logbook; Dave ate it on the first night and has been signing the logbook. From 2 January also "first day back" (see 28 Dec).
+**List**: added Couple of Horrorz (Nobody) and Textify (WYS: English texting horror, long videos, usually about 9K, every 2 days; it retells other people's stories, so topics only). Zack D. Films now counts only for Empire: its science and life stories filled the hit lists of Nobody and WYS. WYS has 10 channels, one too many: next, take one of the true-story collections off it. Next to add: Mort (animated horror, English, 45-335K). Looked at and not taken: Merrily Horror Animations (about one video a month), Thriller Teller (short films, irregular), several "In This Town" copies with 0-5 views.
+
 ## 2026-12-29
 Judged by title, description, length and views; the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
