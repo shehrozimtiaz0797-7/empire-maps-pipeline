@@ -94,6 +94,7 @@ async function main() {
   // Dastan-e-Saltanat stopped by the owner on 17 Dec 2026
   try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
   try { out.stick = await other('UCs1lPyPxwIF3Kk9BGd4ShmA', 'Stick Happens'); } catch (e) { console.error('stick stats: ' + e.message.slice(0, 200)); }
+  try { out.zikr = await other('UC-IBtw-YbeG_u8P9tfw_Uhg', 'Zikr Minute'); } catch (e) { console.error('zikr stats: ' + e.message.slice(0, 200)); }   // 30 Dec 2026
   try { out.live = await liveNumbers(get); } catch (e) { console.error('live stats: ' + e.message.slice(0, 200)); if (PREV) out.live = PREV; }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
