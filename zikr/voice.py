@@ -30,8 +30,32 @@ def hear(files):
         time.sleep(25 * (n + 1))
     return None
 
-def cut(x, texts, arabic):
-    keep = [bare(t) + (' ' * int(len(bare(t)) * .8) if a else '') for t, a in zip(texts, arabic)]; return gvoice.cut(x, keep)[0]
+def pieces(x):
+    """every bit of speech between two pauses: [(start, end)]"""
+    S = gvoice.STEP; n = len(x) // S; e = np.sqrt((x[:n * S].reshape(n, S) ** 2).mean(1)); on = e > max(.004, .06 * np.percentile(e, 95)); ix = np.where(on)[0]; out = []; a = p = ix[0]
+    gap = 20
+    while True:
+        out = []; a = p = ix[0]
+        for i in ix[1:]:
+            if i - p > gap: out.append((a / 100, (p + 1) / 100)); a = i
+            p = i
+        out.append((a / 100, (p + 1) / 100)); out = [q for q in out if q[1] - q[0] > .12]
+        if len(out) <= 34 or gap > 60: return out
+        gap += 6
+
+def match(heard, texts):
+    """which pieces, in order, make up each line -> [(first, last + 1)]"""
+    n, m = len(texts), len(heard); B = np.full((n + 1, m + 1), -1e9); B[0][0] = 0; F = {}
+    for i in range(n):
+        for j in range(m):
+            if B[i][j] < -1e8: continue
+            for k in range(j + 1, min(m, j + 8) + 1):
+                s = B[i][j] + like(texts[i], ' '.join(heard[j:k])) * (len(bare(texts[i])) + 4)
+                if s > B[i + 1][k]: B[i + 1][k] = s; F[i + 1, k] = j
+    if B[n][m] < -1e8: raise RuntimeError('too few pauses for the lines')
+    out = []; k = m
+    for i in range(n, 0, -1): out.append((F[i, k], k)); k = F[i, k]
+    return out[::-1]
 
 def save(x, a, b, p):
     y = x[int(max(0, a - .04) * gvoice.SR):int((b + .10) * gvoice.SR)].copy(); f = min(len(y) // 4, 240); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f)
@@ -58,16 +82,20 @@ def speak(L, out, voice='Charon', urgent=False):
     for n in range(3):
         todo = [i for i in range(len(L)) if i not in have]; tx = [T[i] for i in todo] + [PAD]
         try:
-            x = gvoice._ask('\n\n...\n\n'.join(tx), voice); seg = cut(x, tx, [A[i] for i in todo] + [False])
+            x = gvoice._ask('\n\n...\n\n'.join(tx), voice); pc = pieces(x); fp = [os.path.join(out, 'x%d.wav' % j) for j in range(len(pc))]
+            for (a, b), p in zip(pc, fp): save(x, a, b, p)
+            r = hear(fp)
+            if r is None: raise SystemExit
+            sp = match([h.get('text', '') for h in r], tx); seg = [(pc[a][0], pc[b - 1][1]) for a, b in sp]
+        except SystemExit: raise RuntimeError('nobody could listen to the voice')
         except RuntimeError as e:
             print('voice try', n + 1, e, flush=True)
             if 'HTTP 4' in str(e): break
             continue
-        for i, (a, b) in zip(todo, seg): save(x, a, b, P[i])
-        bad, r = judge([L[i] for i in todo], [P[i] for i in todo])
-        if bad is None: raise RuntimeError('nobody could listen to the voice')
         for j, i in enumerate(todo):
-            if j not in bad: have[i] = 1
+            a, b = sp[j]; h = ' '.join(q.get('text', '') for q in r[a:b]); s = like(L[i][2], h); fine = all(q.get('ok') is not False for q in r[a:b]); good = s >= .93 and fine if A[i] else s >= .80
+            print('HEARD', i, L[i][0], 'good' if good else 'BAD', round(s, 2), h, '|', ' '.join(q.get('note') or '' for q in r[a:b]), flush=True)
+            if good: save(x, *seg[j], P[i]); have[i] = 1
         if len(have) == len(L): print('voice Gemini', voice, 'ok', flush=True); return 'Gemini'
         # one or two wrong lines: only those are spoken again
     print('voice: Edge for the whole film', flush=True)
