@@ -14,6 +14,14 @@ def keep(slot, row):
         if sh('git', 'push', '-q', 'origin', 'HEAD:main').returncode == 0: return
     raise RuntimeError('state not saved: %s %s' % (slot, row))
 
+def film_url(name, path):
+    """the full film on its own branch, for Facebook, Instagram and TikTok; None = those three are left out"""
+    try:
+        p = 'pub/' + name; os.makedirs(p, exist_ok=True); sh('cp', path, p + '/film.mp4', check=True); g = lambda *a: sh('git', '-C', p, *a, check=True, capture_output=True, text=True).stdout.strip(); r = os.environ['GITHUB_REPOSITORY']
+        g('init', '-q', '-b', 'zikr-v/' + name); g('add', 'film.mp4'); g('-c', 'user.name=bot', '-c', 'user.email=bot@users.noreply.github.com', 'commit', '-qm', name)
+        g('push', '-qf', 'https://x-access-token:%s@github.com/%s.git' % (os.environ['PUSH'], r), 'zikr-v/' + name); return 'https://raw.githubusercontent.com/%s/%s/film.mp4' % (r, g('rev-parse', 'HEAD'))
+    except Exception as e: print('film branch not saved:', type(e).__name__, flush=True)
+
 def words(it):
     a = '\n'.join(x['ar'] + '\n' + x['tr'] for x in it['recite']); m = '\n'.join((x['big'] + ' ' + x.get('small', '')).strip() for x in it['meaning'])
     return '%s\n\n%s\n\nMatlab:\n%s\n\nHawala: %s\n\nMere saath parhiye, aur comment mein "%s" likhiye.\nRoz naye zikr ke liye Zikr Minute ko subscribe karein.\n\nAwaz aur manzar AI ki madad se banaye gaye hain. Ghalti nazar aaye to comment mein batayein.\n\n#zikr #dua #shorts' % (it['about'], a, m, it['hawala'], it['end']['c'])
@@ -42,7 +50,7 @@ def main(most=4, first=None, dry=False):
                 if abs(i - P['T']) > .3 or not 18 < i < 81: raise RuntimeError('film length %.1f' % i)
                 vid = 'dry' if dry else up.upload(tok, out, it['title'], words(it), list(dict.fromkeys(it['tags'] + BASE)), iso(t))
                 print('RESULT', iso(t), name, vid, '%.1f s' % i, 'voice', who, flush=True); titles.add(it['title']); done = True
-                if not dry: keep(iso(t), dict(item=name, id=vid, voice=who, seconds=round(i, 1)))
+                if not dry: keep(iso(t), dict(item=name, id=vid, voice=who, seconds=round(i, 1), title=it['title'], about=it['about'], hawala=it['hawala'], url=film_url(name, out)))
             except Exception as x: bad += 1; print('RESULT', name, 'left out:', type(x).__name__, x, flush=True); traceback.print_exc()
         if not done: miss |= t - now < dt.timedelta(hours=6); print('RESULT no film for', iso(t), flush=True)
     print('RESULT items left', len(stock)); sys.exit(1 if miss else 0)          # red only when an upload time of the next 6 hours is still empty
