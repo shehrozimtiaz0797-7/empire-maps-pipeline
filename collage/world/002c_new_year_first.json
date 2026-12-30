@@ -1,0 +1,645 @@
+{
+ "id": "world_new_year_first",
+ "title": "The First Place on Earth to See 2027 🎆 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "New Year arrives first on Kiritimati (Christmas Island) in Kiribati's Line Islands, at UTC+14: midnight there is 10:00 UTC on 31 December. The Chatham Islands of New Zealand follow 15 minutes later, then New Zealand, Tonga and Samoa at 11:00 UTC. Kiribati moved the date line east around 1995 (announced 23 December 1994) so all its islands share one day, just before the race to greet the year 2000. The last inhabited places are American Samoa and Niue (UTC-11), 25 hours after Kiritimati; uninhabited Baker and Howland Islands come an hour later.\n\nSources: National Geographic (New Year map: first and last countries), Mappr (New Year's Eve around the world), Wikipedia (Line Islands, Caroline Island).\n\nSubscribe for a new map story every day.\n\n#geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "new year",
+  "new year 2027",
+  "first country new year",
+  "kiribati",
+  "kiritimati",
+  "christmas island",
+  "international date line",
+  "time zones",
+  "samoa",
+  "tonga",
+  "new zealand",
+  "american samoa"
+ ],
+ "sheets": {
+  "pac": {
+   "ext": [
+    -180,
+    -60,
+    -147,
+    14
+   ],
+   "dots": [
+    [
+     -157.4,
+     1.87,
+     16
+    ],
+    [
+     -150.2,
+     -9.95,
+     8
+    ],
+    [
+     -159.4,
+     3.9,
+     8
+    ],
+    [
+     -160.4,
+     4.7,
+     7
+    ],
+    [
+     -171.7,
+     -2.8,
+     8
+    ],
+    [
+     -171.2,
+     -4.5,
+     6
+    ]
+   ],
+   "labels": [
+    [
+     -163,
+     -30,
+     "PACIFIC OCEAN",
+     110,
+     26,
+     0
+    ],
+    [
+     -166,
+     2,
+     "EQUATOR",
+     50,
+     10,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Kiribati"
+       ],
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Kiribati"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "New Zealand"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Kiribati"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "New Zealand",
+        "Tonga",
+        "Samoa"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Kiribati"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "New Zealand",
+        "Tonga",
+        "Samoa"
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "American Samoa",
+        "Niue"
+       ],
+       "color": "dark"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "One place sees the New Year before anywhere else on Earth. And it's not Japan.",
+   "sheet": "pac",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -165,
+      -20,
+      0.3
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      -164,
+      -18,
+      0.33
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": 0,
+     "y": 470,
+     "s": 0.72,
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "2027",
+     "at": "new",
+     "x": 540,
+     "y": 1150,
+     "size": 230,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "It's Kiribati, a country of tiny islands in the middle of the Pacific.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -159,
+      0,
+      0.75
+     ]
+    }
+   ],
+   "paint": {
+    "at": "kiribati",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -157.4,
+     1.87
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "kiribati",
+     "ll": [
+      -157.4,
+      1.87
+     ],
+     "r": [
+      120,
+      120
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Kiribati",
+     "at": "kiribati",
+     "ll": [
+      -157.4,
+      1.87
+     ],
+     "dy": -190,
+     "size": 110,
+     "rot": -0.04
+    }
+   ]
+  },
+  {
+   "say": "Its Line Islands are fourteen hours ahead of London.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "+14 HOURS",
+     "at": "fourteen",
+     "x": 540,
+     "y": 1150,
+     "size": 170
+    },
+    {
+     "type": "card",
+     "text": "Kiritimati",
+     "at": "line",
+     "ll": [
+      -157.4,
+      1.87
+     ],
+     "dx": 20,
+     "dy": 170,
+     "size": 80,
+     "rot": 0.04,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "Midnight on Kiritimati comes at ten in the morning in London.",
+   "drop": "midnight",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "00:00",
+     "at": "midnight",
+     "x": 540,
+     "y": 330,
+     "size": 200,
+     "style": "yellow"
+    },
+    {
+     "type": "card",
+     "text": "LONDON 10:00",
+     "at": "london",
+     "y": 1170,
+     "size": 100,
+     "style": "black",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "Fifteen minutes later, the Chatham Islands of New Zealand follow.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -174,
+      -38,
+      0.55
+     ]
+    }
+   ],
+   "paint": {
+    "at": "chatham",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -176.5,
+     -44
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "chatham",
+     "ll": [
+      -176.5,
+      -43.9
+     ],
+     "r": [
+      110,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Chatham Is.",
+     "at": "chatham",
+     "ll": [
+      -176.5,
+      -43.9
+     ],
+     "dx": 120,
+     "dy": -160,
+     "size": 84,
+     "rot": -0.03
+    },
+    {
+     "type": "tiles",
+     "text": "+15 MIN",
+     "at": "fifteen",
+     "x": 540,
+     "y": 330,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": "Then Tonga, Samoa and mainland New Zealand, all at once.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -172,
+      -20,
+      0.45
+     ]
+    }
+   ],
+   "paint": {
+    "at": "tonga",
+    "to": 3,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -173,
+     -17
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Tonga",
+     "at": "tonga",
+     "ll": [
+      -175.2,
+      -21.2
+     ],
+     "dx": -40,
+     "dy": 130,
+     "size": 84,
+     "rot": 0.03
+    },
+    {
+     "type": "card",
+     "text": "Samoa",
+     "at": "samoa",
+     "ll": [
+      -172.2,
+      -13.7
+     ],
+     "dy": -130,
+     "size": 84,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "+ NEW ZEALAND",
+     "at": "zealand",
+     "y": 1180,
+     "size": 96,
+     "style": "yellow",
+     "rot": 0.02
+    }
+   ]
+  },
+  {
+   "say": "But Kiribati was not always first. Its islands were split across the date line.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -169,
+      -7,
+      0.36
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "at": "split",
+     "pts": [
+      [
+       -179.2,
+       10
+      ],
+      [
+       -179.2,
+       -14
+      ]
+     ],
+     "w": 12
+    },
+    {
+     "type": "card",
+     "text": "old date line",
+     "at": "split",
+     "ll": [
+      -179.2,
+      -6
+     ],
+     "dx": 230,
+     "size": 70,
+     "rot": 0.04,
+     "style": "paper"
+    },
+    {
+     "type": "card",
+     "text": "two days",
+     "at": "split",
+     "y": 1150,
+     "size": 110,
+     "style": "red",
+     "rot": -0.03
+    }
+   ]
+  },
+  {
+   "say": "So around 1995, it pushed the line more than a thousand kilometres east.",
+   "items": [
+    {
+     "type": "arrow",
+     "at": "pushed",
+     "pts": [
+      [
+       -178.5,
+       1
+      ],
+      [
+       -152,
+       1
+      ]
+     ],
+     "bend": 0.12
+    },
+    {
+     "type": "tiles",
+     "text": "1995",
+     "at": "1995",
+     "x": 540,
+     "y": 330,
+     "size": 200
+    },
+    {
+     "type": "card",
+     "text": "1,000+ km",
+     "at": "thousand",
+     "ll": [
+      -165,
+      0
+     ],
+     "dy": 170,
+     "size": 90,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "Just in time to be the first to greet the year 2000.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2000",
+     "at": "2000",
+     "x": 540,
+     "y": 330,
+     "size": 220,
+     "style": "yellow"
+    },
+    {
+     "type": "pic",
+     "pic": "crown",
+     "at": "first",
+     "y": 1100,
+     "s": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The last people to get the New Year? American Samoa and Niue.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -170.3,
+      -16.5,
+      0.7
+     ]
+    }
+   ],
+   "paint": {
+    "at": "american",
+    "to": 4,
+    "dur": 1.6,
+    "reach": 1500,
+    "from": [
+     -170.3,
+     -16.5
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "American Samoa",
+     "at": "american",
+     "ll": [
+      -170.7,
+      -14.3
+     ],
+     "dx": 60,
+     "dy": -140,
+     "size": 80,
+     "rot": -0.03
+    },
+    {
+     "type": "card",
+     "text": "Niue",
+     "at": "niue",
+     "ll": [
+      -169.9,
+      -19.05
+     ],
+     "dx": 40,
+     "dy": 130,
+     "size": 84,
+     "rot": 0.03
+    }
+   ]
+  },
+  {
+   "say": "That is twenty-five hours after Kiritimati.",
+   "items": [
+    {
+     "type": "tiles",
+     "text": "25 HOURS",
+     "at": "hours",
+     "x": 540,
+     "y": 1150,
+     "size": 180
+    }
+   ]
+  },
+  {
+   "say": "Where will you be when it hits midnight?",
+   "hit": "midnight",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -165,
+      -20,
+      0.3
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "YOUR MIDNIGHT?",
+     "at": "midnight",
+     "x": 540,
+     "y": 380,
+     "size": 130
+    },
+    {
+     "type": "pic",
+     "pic": "watch",
+     "at": "where",
+     "y": 780,
+     "s": 0.6
+    }
+   ]
+  }
+ ]
+}

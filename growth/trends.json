@@ -619,5 +619,59 @@
   "channel": "both",
   "idea": "snow theme (horror)",
   "status": "done"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "'Which Countries Celebrate Christmas? World's Christmas Map' 2.95M; 'Pause on 2027 Which Country Will You Get?' 1.2M; 'Which Country Has the Scariest Santa Claus?' 1.1M",
+  "source": "YouTube search (Shorts since 23 Dec, by views)",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "holiday world question: who gets 2027 first (collage/world/002c)",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "'I Bet You Can't Visit All 48 States' 5.7M; 'Why Is Norway Digging a Tunnel for Ships?' 2.1M; Indonesian 'Terusan Khatulistiwa' 2.9M; 'Which country is shaped the most like Chile?' 980K",
+  "source": "YouTube search",
+  "region": "worldwide/ID",
+  "channel": "empire-maps",
+  "idea": "engineering/map oddity world questions (Norway ship tunnel) for later",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "'The German Empire Is HOW Many Countries Today?' 424K; 'The Last Ottoman Prince Paid $350 Rent in New York' 321K; 'There's Nothing We Can Do' falls of Ottoman/German/Mongol/Mughal 150-190K",
+  "source": "YouTube search",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "empire stories keep working; game subjects already cover them",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "Samoa skipped Friday 30 Dec 2011: 15th anniversary today",
+  "source": "EarthSky, NPR (spec 002b)",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "Samoa collage to tonight's 12 AM slot",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "Horror: 'Never Share Your 12 Grapes on New Year's Eve' 67K; 'It Got Inside on New Year's Eve (Part 2)' 59K; 'POV: You're Lost in the Snow and See THIS' 91K; 'POV: The Ocean Is Watching You' 298K; Indonesian choice POV 'Kamu Pilih Apa?' 1.07M; Malayalam well 2.2M",
+  "source": "YouTube search (Shorts since 23 Dec)",
+  "region": "worldwide/ID/IN",
+  "channel": "nobody-leaves",
+  "idea": "3 New Year themes (13th grape, clocks back to 11:59, same window in snow)",
+  "status": "done: hwriter NEWYEAR"
+ },
+ {
+  "date": "2026-12-30",
+  "trend": "Google Trends US daily: NBA/college football, 'electrical grid', 'gta 6 update leak'; other countries not readable",
+  "source": "trends.google.com daily geo=US",
+  "region": "US",
+  "channel": "both",
+  "idea": "none fit honestly",
+  "status": "noted"
  }
 ]

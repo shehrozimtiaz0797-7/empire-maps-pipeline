@@ -746,5 +746,60 @@
    "hwriter HOT +5 trend themes",
    "ask owner: drop '(Part N)' from standalone titles?"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 307,
+   "subs_yday": 306,
+   "total_views": 102553,
+   "total_views_yday": 101339,
+   "views_day": 1214,
+   "views_now": {
+    "ottoman_fast_12h": 70,
+    "game_europe_8h": 82,
+    "world_mcdonalds_0h": 0,
+    "game_guess5_28h": 519,
+    "aura_roman_22h": 106,
+    "mamluk_full_19h": 27,
+    "vijayanagara_full_24h": 46,
+    "safavid_full_32h": 32,
+    "maurya_full_36h": 59,
+    "dutch_full_43h": 89,
+    "golden_horde_full_48h": 78
+   }
+  },
+  "decision": [
+   "all 3 uploads so far today OK (Ottoman fast, game Europe, world McDonald's); 22:50 next",
+   "world question 002c New Year first (31 Dec 7 PM)",
+   "Samoa collage to front for tonight (anniversary 30 Dec)",
+   "game clearly best at same age (519/28h); compare all 4 kinds on 6 Jan"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 15,
+   "subs_yday": 15,
+   "channel_views": 12091,
+   "channel_views_yday": 12028,
+   "views_day": 63,
+   "views_now": {
+    "part47_shift_22h": 4,
+    "part48_storm_12h": 20,
+    "part49_engine_10h": 3,
+    "part50_static_8h": 14,
+    "part46_bed_32h": 16
+   }
+  },
+  "decision": [
+   "nlh-daily ran 06:20 UTC; Parts 51-54 scheduled",
+   "hwriter NEWYEAR +3 trend themes",
+   "ask owner again: drop '(Part N)'"
+  ]
  }
 ]

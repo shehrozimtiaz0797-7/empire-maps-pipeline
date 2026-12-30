@@ -1,5 +1,21 @@
 # Changes
 
+## 2026-12-30 (19:30 MY) Growth task: New Year world question, Samoa tonight (no slot, time or style change)
+- Numbers (stats 11:13 UTC): 102,553 views, 307 subs (29 Dec 11:11 UTC: 101,339 / 306; +1,214 / +1). Today's uploads OK:
+  Ottoman fast start (7 AM) 70 / 12 h, game Europe (11 AM) 82 / 8 h, world question McDonald's (7 PM, public 11:00 UTC); 12 AM run tonight.
+  Same age: the game "Can You Guess All 5 Empires?" 519 / 28 h is far ahead of every whole story (Mamluk 27 / 19 h, Vijayanagara
+  46 / 24 h, Safavid 32 / 32 h, Maurya 59 / 36 h, Dutch 89 / 43 h). Fast-start Ottoman 70 / 12 h vs Maurya 51 / 12 h (slow start).
+- Trend research (YouTube Shorts since 23 Dec, by views): "Which Countries Celebrate Christmas? World's Christmas Map" 2.95M,
+  "Pause on 2027 Which Country Will You Get?" 1.2M, "I Bet You Can't Visit All 48 States" 5.7M, "Why Is Norway Digging a Tunnel for
+  Ships?" 2.1M, Indonesian "Terusan Khatulistiwa" 2.9M, "The German Empire Is HOW Many Countries Today?" 424K, "The Last Ottoman
+  Prince Paid $350 Rent in New York" 321K, "There's Nothing We Can Do" fall-of-empire Shorts 150-190K. Google Trends US: sport only.
+- collage/world/002c_new_year_first.json (NEW, stills checked): "The First Place on Earth to See 2027" - Kiritimati UTC+14 at 10:00
+  UTC, Chatham +15 min, NZ/Tonga/Samoa 11:00 UTC, Kiribati's date-line move around 1995, American Samoa and Niue last (25 h).
+  Named 002c so the 12:50 MY run of 31 Dec takes it (public 7 PM MY = 11:00 UTC, the hour Kiribati is already in 2027).
+  Sources: National Geographic, Mappr, Wikipedia (Line Islands, Caroline Island). Unused world questions now 5.
+- collage/queue 002b_samoa_skipped_day.json renamed 001b_ so tonight's 12 AM event (16:00 UTC 30 Dec) is the Samoa story on the
+  15th anniversary of its deleted Friday, 30 Dec 2011 (the plan of 26 Dec; the slot change of 30 Dec had moved it back).
+
 - 30 Dec 2026 (owner: "Roz ki 4 mein se 1 game video ho"): GAME (game/, "Guess the empire" with a new subject every day) in the 08:50 MY run, public 11 AM. Specs in game/queue
   (8 written: Europe, steppe, ancient, India, Africa, China, Persia, Americas = until 6 January). A problem = a normal map Short. GAME=off (input `game`) switches it off.
   Why: YouTube's "inauthentic content" rule (same template again and again) before he applies for monetization, so the 4 daily Shorts must differ clearly in format, title and hook.
