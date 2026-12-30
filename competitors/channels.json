@@ -69,9 +69,7 @@
    "id": "UCvz84_Q0BbvZThy75mbd-Dg",
    "name": "Zack D. Films",
    "for": [
-    "empire",
-    "nobody",
-    "wys"
+    "empire"
    ]
   },
   {
@@ -220,6 +218,20 @@
    "for": [
     "wys",
     "nobody"
+   ]
+  },
+  {
+   "id": "UCtJeJRkKITAoi4KnjWp_ydw",
+   "name": "Couple of Horrorz",
+   "for": [
+    "nobody"
+   ]
+  },
+  {
+   "id": "UCeI90iCLm4RrNguS4WwNVVQ",
+   "name": "Textify",
+   "for": [
+    "wys"
    ]
   }
  ]
