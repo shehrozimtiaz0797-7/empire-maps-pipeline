@@ -5,7 +5,7 @@ SETS = {
   "This building has three cameras. Tonight, my screen shows four.", "Camera one. The hallway. Watch the doors.", "Camera two. The old nursery. That chair was facing the wall.",
   "Camera three. The stairs. Nobody is allowed on the stairs.", "He only moves when the picture breaks.", "And camera four?", "Camera four... is behind me."]),
  'blocky': (['en-US-BrianMultilingualNeural', 'en-US-BrianNeural', 'en-US-GuyNeural'], '+18%', '+4Hz', [
-  "Three dads came home tonight. Only one of them is real.", "Number one is smiling.", "Number two is waving.", "Number three is crying.", "Look at the floor. One of them has no shadow.",
+  "Dad and his brothers came home tonight. One of them is not human.", "Number one is smiling.", "Number two is waving.", "Number three is crying.", "Look at the floor. One of them has no shadow.",
   "Did you find him?", "It's number two. And now, he knows that you know."]),
 }
 async def go(name, voice, rate, pitch, L):
