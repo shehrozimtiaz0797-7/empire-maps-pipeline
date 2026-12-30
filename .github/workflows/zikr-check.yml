@@ -24,8 +24,8 @@ jobs:
               x=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,brandingSettings&mine=true',None,H)['items'][0]
               assert x['snippet'].get('customUrl','').lower()=='@zikrminute'
               ch=dict(x['brandingSettings']['channel'],description=open('zikr/description.txt',encoding='utf8').read().strip())
-              r=go('https://www.googleapis.com/youtube/v3/channels?part=brandingSettings',json.dumps({'id':x['id'],'brandingSettings':{'channel':ch}}).encode(),H,'PUT'); print('RESULT set',r.get('http','ok'),r.get('body',''))
+              r=go('https://www.googleapis.com/youtube/v3/channels?part=brandingSettings',json.dumps({'id':x['id'],'brandingSettings':{'channel':ch}}).encode(),H,'PUT'); print('RESULT set',r.get('http','ok'),r.get('body',''),json.dumps(r)[:700])
           c=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,status,brandingSettings&mine=true',None,{'Authorization':'Bearer '+a})
-          for x in c.get('items',[]): print('RESULT channel',x['id'],x['snippet']['title'],x['snippet'].get('customUrl'),x['statistics'],x['status'],json.dumps(x['brandingSettings'].get('channel',{}),ensure_ascii=True)[:900],'banner' ,bool(x['brandingSettings'].get('image')))
+          for x in c.get('items',[]): print('RESULT description now:',repr(x['snippet'].get('description'))[:200]); print('RESULT channel',x['id'],x['snippet']['title'],x['snippet'].get('customUrl'),x['statistics'],x['status'],json.dumps(x['brandingSettings'].get('channel',{}),ensure_ascii=True)[:900],'banner' ,bool(x['brandingSettings'].get('image')))
           if not c.get('items'): print('RESULT',c)
           E
