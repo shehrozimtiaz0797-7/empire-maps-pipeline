@@ -1,0 +1,569 @@
+# 001-do-kalime
+title: Do Kalime Jo Tarazu Mein Bohat Bhaari Hain | 30 Second Ka Zikr
+hook: 30 SECOND KA | ZIKR | Zara ruk jaiye…
+hook_ur: صرف تیس سیکنڈ کے لیے رک جائیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: دو کلمے زبان پر بہت ہلکے ہیں، | Do kalime | zabaan par bohat halke
+intro: مگر ترازو میں بہت بھاری، | BOHAT BHAARI | Tarazu mein | swap tilt
+intro: اور رحمٰن کو بہت پیارے ہیں۔ | BOHAT PYARE | Aur Rahman ko | swap
+source: Sahih al-Bukhari 6406
+recite: سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ | SubhanAllahi wa bihamdihi
+recite: سُبْحَانَ اللّٰهِ الْعَظِيمِ | SubhanAllahil Azeem
+times: 3
+meaning: اللہ پاک ہے، اپنی تعریف کے ساتھ۔ | Allah paak hai | apni tareef ke saath | 1
+meaning: اللہ پاک ہے، بڑی عظمت والا۔ | Allah paak hai | bari azmat wala | 2
+end: آپ نے پڑھا؟ کمنٹ میں سبحان اللہ لکھیے۔ | Aap ne parha? | Comment mein likhiye | SubhanAllah
+scenes: arch scale beads arch
+about: Do kalime zabaan par bohat halke hain, tarazu mein bohat bhaari hain, aur Rahman ko bohat pyare hain.
+hawala: Sahih al-Bukhari 6406, Sahih Muslim 2694
+verify: bukhari 6406
+tags: subhanallahi wa bihamdihi, subhanallahil azeem, subhanallah, do kalime, tasbeeh
+precut: l0.wav 0 - ; l1.wav 0 2.55 ; l1.wav 2.90 5.35 ; l1.wav 5.57 7.15 ; l1.wav 7.57 - ; l2.wav 0 - ; l3.wav 0 1.56 ; l3.wav 2.04 - ; l6.wav 0 2.55 ; l6.wav 3.42 - ; l7.wav 0 2.84
+
+# 002-subah-uthne-ki-dua
+title: Subah Aankh Khulte Hi Yeh Parhiye | So Kar Uthne Ki Dua
+hook: AANKH KHULTE HI | YEH PARHIYE | Subah ki pehli dua
+hook_ur: صبح آنکھ کھلتے ہی سب سے پہلے یہ پڑھیے۔
+intro: نیند سے جاگنا ایک نئی زندگی ہے۔ | Ek nayi zindagi | Neend se jaagna | swap
+intro: نبی کریم صلی اللہ علیہ وسلم جب جاگتے، | Nabi Kareem | jab jaagte | saw
+intro: تو یہ دعا پڑھتے تھے۔ | YEH DUA | parhte the
+source: Sahih al-Bukhari 6312
+recite: الْحَمْدُ لِلّٰهِ الَّذِي أَحْيَانَا | Alhamdu lillahil lazi ahyana
+recite: بَعْدَ مَا أَمَاتَنَا | ba'da ma amatana
+recite: وَإِلَيْهِ النُّشُورُ | wa ilaihin nushoor
+times: 1
+meaning: سب تعریف اللہ کے لیے، جس نے ہمیں موت کے بعد زندگی دی، | Sab tareef Allah ke liye | jis ne maut ke baad zindagi di
+meaning: اور اسی کی طرف لوٹ کر جانا ہے۔ | Usi ki taraf | laut kar jana hai | 3
+end: کل صبح یہ دعا یاد رکھیے گا۔ کمنٹ میں الحمدللہ لکھیے۔ | Kal subah yaad rakhiye | Comment mein likhiye | Alhamdulillah
+scenes: arch-dawn mihrab beads-pearl arch-dawn
+about: Nabi Kareem ﷺ neend se jaagte to yeh dua parhte the. Yahan neend ko maut se misaal di gayi hai, aur jaagna nayi zindagi hai.
+hawala: Sahih al-Bukhari 6312
+verify: bukhari 6312
+tags: subah ki dua, so kar uthne ki dua, morning dua, alhamdulillah, waking up dua
+
+# 003-la-hawla
+title: Jannat Ka Khazana Sirf Ek Jumle Mein | La Hawla Wala Quwwata
+hook: JANNAT KA | KHAZANA | Sirf ek jumle mein
+hook_ur: کیا آپ کو جنت کا ایک خزانہ چاہیے؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے ایک صحابی سے فرمایا، | Nabi Kareem | ne ek sahabi se farmaya | saw
+intro: ایک کلمہ ہے، | EK KALIMA | hai
+intro: جو جنت کے خزانوں میں سے ایک خزانہ ہے۔ | EK KHAZANA | Jannat ke khazanon mein se | swap
+source: Sahih al-Bukhari 6384
+recite: لَا حَوْلَ وَلَا قُوَّةَ | La hawla wa la quwwata
+recite: إِلَّا بِاللّٰهِ | illa billah
+times: 3
+meaning: برائی سے بچنے کی طاقت، اور نیکی کرنے کی قوت، | Burai se bachna, neki karna | har taqat
+meaning: صرف اللہ کی مدد سے ہے۔ | Sirf Allah ki | madad se hai | 2
+end: جب ہمت ٹوٹے، یہ پڑھیے۔ کمنٹ میں آمین لکھیے۔ | Jab himmat toote, parhiye | Comment mein likhiye | Ameen
+scenes: lamps mihrab beads-black lamps
+about: Nabi Kareem ﷺ ne Hazrat Abu Musa Ashari (RA) ko yeh kalima bataya aur farmaya ke yeh Jannat ke khazanon mein se ek khazana hai.
+hawala: Sahih al-Bukhari 6384
+verify: bukhari 6384
+tags: la hawla wala quwwata illa billah, jannat ka khazana, la hawla, mushkil ki dua
+
+# 004-samundar-ki-jhaag
+title: Gunah Samundar Ki Jhaag Jitne Hon Tab Bhi | Roz 100 Dafa Yeh Zikr
+hook: SAMUNDAR KI JHAAG | JITNE GUNAH | Phir bhi maaf
+hook_ur: گناہ سمندر کی جھاگ جتنے ہوں، تب بھی مایوس نہ ہوں۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو شخص دن میں سو بار یہ پڑھے، | DIN MEIN 100 BAAR | jo shakhs yeh parhe
+intro: اس کے گناہ معاف کر دیے جاتے ہیں، | GUNAH MAAF | kar diye jate hain
+intro: چاہے سمندر کی جھاگ کے برابر ہوں۔ | Samundar ki jhaag | ke barabar hon
+source: Sahih al-Bukhari 6405
+recite: سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ | SubhanAllahi wa bihamdihi
+times: 3
+meaning: اللہ پاک ہے، اور سب تعریف اسی کی ہے۔ | Allah paak hai | aur sab tareef usi ki hai | 1
+end: آج سو بار مکمل کیجیے۔ کمنٹ میں سبحان اللہ لکھیے۔ | Aaj 100 poore karein | Comment mein likhiye | SubhanAllah
+scenes: sea sea beads-blue sea
+about: Nabi Kareem ﷺ ne farmaya ke jo din mein 100 baar SubhanAllahi wa bihamdihi parhe, us ke gunah maaf kar diye jate hain, chahe samundar ki jhaag ke barabar hon.
+hawala: Sahih al-Bukhari 6405
+verify: bukhari 6405
+tags: subhanallahi wa bihamdihi 100 times, gunah ki maafi, istighfar, samundar ki jhaag, subhanallah
+
+# 005-hazrat-yunus
+title: Machhli Ke Pet Mein Hazrat Yunus (AS) Ne Kya Parha? | Ayat e Karima
+hook: MACHHLI KE PET MEIN | YEH DUA | Hazrat Yunus (AS)
+hook_ur: مچھلی کے پیٹ میں، اندھیرے میں، حضرت یونس علیہ السلام نے کیا پڑھا؟
+intro: ہر طرف اندھیرا تھا، کوئی راستہ نہیں تھا۔ | Har taraf andhera | koi raasta nahi
+intro: انہوں نے اللہ کو پکارا، | Allah ko pukara | unhon ne
+intro: اور اللہ نے انہیں غم سے نجات دی۔ | GHAM SE NAJAAT | aur Allah ne di
+source: Quran 21:87-88
+recite: لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ | La ilaha illa anta subhanaka
+recite: إِنِّي كُنْتُ مِنَ الظَّالِمِينَ | inni kuntu minaz zalimeen
+times: 3
+meaning: تیرے سوا کوئی معبود نہیں، تو پاک ہے، | Tere siwa koi maabood nahi | tu paak hai | 1
+meaning: بے شک میں ہی قصوروار تھا۔ | Main hi qasoorwar tha | be shak | 2
+end: مشکل میں یہ دعا پڑھیے۔ کمنٹ میں آمین لکھیے۔ | Mushkil mein parhiye | Comment mein likhiye | Ameen
+scenes: sea sea beads-green sea
+about: Hazrat Yunus (AS) ne machhli ke pet ke andhere mein Allah ko in alfaaz se pukara, aur Allah ne unhein gham se najaat di (Surah Al-Anbiya).
+hawala: Quran 21:87-88, Jami at-Tirmidhi 3505
+verify: quran 21:87
+tags: ayat e karima, hazrat yunus ki dua, la ilaha illa anta subhanaka, mushkil ki dua, dua e yunus
+
+# 006-ghar-se-nikalne-ki-dua
+title: Ghar Se Nikalte Waqt Yeh Parh Lein | Hifazat Ki Dua
+hook: GHAR SE NIKALTE WAQT | YEH PARHEIN | Hifazat ki dua
+hook_ur: گھر سے نکل رہے ہیں؟ ایک لمحہ رکیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو گھر سے نکلتے وقت یہ دعا پڑھ لے، | YEH DUA | jo ghar se nikalte parh le
+intro: اس سے کہا جاتا ہے، تجھے ہدایت ملی، | HIDAYAT MILI | us se kaha jata hai
+intro: تو کافی کیا گیا، اور تو بچا لیا گیا۔ | BACHA LIYA GAYA | aur tu | swap
+source: Sunan Abi Dawud 5095
+recite: بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ | Bismillahi tawakkaltu alallah
+recite: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ | la hawla wa la quwwata illa billah
+times: 2
+meaning: اللہ کے نام سے، میں نے اللہ پر بھروسا کیا، | Allah par bharosa kiya | Allah ke naam se | 1
+meaning: ہر طاقت اور قوت صرف اللہ ہی کی ہے۔ | Har taqat | sirf Allah hi ki hai | 2
+end: گھر والوں کو بھی سکھائیے۔ کمنٹ میں بسم اللہ لکھیے۔ | Ghar walon ko sikhaiye | Comment mein likhiye | Bismillah
+scenes: arch-dawn mihrab beads arch-dawn
+about: Nabi Kareem ﷺ ne farmaya ke jo ghar se nikalte waqt yeh dua parhe, us se kaha jata hai: tujhe hidayat mili, tu kaafi kiya gaya aur bacha liya gaya, aur shaitan us se door ho jata hai.
+hawala: Sunan Abi Dawud 5095
+verify: abudawud 5095
+tags: ghar se nikalne ki dua, bismillahi tawakkaltu, safar ki dua, hifazat ki dua, daily dua
+
+# 007-hasbunallah
+title: Aag Mein Daale Gaye To Yeh Parha | Hasbunallahu Wa Ni'mal Wakeel
+hook: AAG KE SAAMNE | EK JUMLA | Hazrat Ibrahim (AS)
+hook_ur: جب حضرت ابراہیم علیہ السلام کو آگ میں ڈالا گیا، تو انہوں نے کیا کہا؟
+intro: انہوں نے صرف ایک جملہ کہا۔ | SIRF EK JUMLA | unhon ne kaha
+intro: یہی جملہ نبی کریم صلی اللہ علیہ وسلم نے بھی کہا، | Nabi Kareem | ne bhi yehi kaha | saw
+intro: جب لوگوں نے کہا، دشمن جمع ہو چکے ہیں۔ | Dushman jama hain | jab logon ne kaha
+source: Sahih al-Bukhari 4563
+recite: حَسْبُنَا اللّٰهُ | Hasbunallahu
+recite: وَنِعْمَ الْوَكِيلُ | wa ni'mal wakeel
+times: 3
+meaning: ہمیں اللہ کافی ہے، | Humein Allah kaafi hai | . | 1
+meaning: اور وہ بہترین کارساز ہے۔ | Behtareen kaarsaaz | aur woh | 2
+end: جب ڈر لگے، یہ پڑھیے۔ کمنٹ میں لکھیے، اللہ کافی ہے۔ | Jab darr lage, parhiye | Comment mein likhiye | Allah kaafi hai
+scenes: desert desert beads-black desert
+about: Hazrat Ibn Abbas (RA) farmate hain ke yeh jumla Hazrat Ibrahim (AS) ne us waqt kaha jab unhein aag mein daala gaya, aur Nabi Kareem ﷺ ne tab kaha jab logon ne dushman ke jama hone ki khabar di.
+hawala: Quran 3:173, Sahih al-Bukhari 4563
+verify: quran 3:173 ; bukhari 4563
+tags: hasbunallah wa nimal wakeel, hasbunallah, hazrat ibrahim, khauf ki dua, pareshani ki dua
+
+# 008-sone-ki-dua
+title: Sone Se Pehle Sirf Yeh Do Lafz | Sone Ki Dua
+hook: SONE SE PEHLE | EK DUA | Phone rakhne se pehle
+hook_ur: فون رکھنے سے پہلے، سونے کی یہ دعا پڑھ لیجیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم جب بستر پر جاتے، | Nabi Kareem | jab bistar par jate | saw
+intro: تو یہ مختصر سی دعا پڑھتے۔ | MUKHTASAR DUA | yeh parhte
+source: Sahih al-Bukhari 6312
+recite: بِاسْمِكَ أَمُوتُ وَأَحْيَا | Bismika amootu wa ahya
+times: 3
+meaning: اے اللہ، تیرے ہی نام سے مرتا ہوں، اور تیرے ہی نام سے جیتا ہوں۔ | Tere hi naam se | marta hoon aur jeeta hoon | 1
+end: اب سکون سے سو جائیے۔ کمنٹ میں آمین لکھیے۔ | Sukoon se so jaiye | Comment mein likhiye | Ameen
+scenes: arch lamps beads-blue arch
+about: Nabi Kareem ﷺ bistar par jate waqt yeh mukhtasar dua parhte the.
+hawala: Sahih al-Bukhari 6312
+verify: bukhari 6312
+tags: sone ki dua, sleeping dua, raat ki dua, bismika amootu wa ahya, bedtime dua
+
+# 009-walidain-ki-dua
+title: Maa Baap Ke Liye Yeh Dua Kabhi Na Bhoolein | Rabbir Hamhuma
+hook: MAA BAAP KE LIYE | EK DUA | Allah ne khud sikhayi
+hook_ur: ماں باپ کے لیے یہ دعا اللہ نے خود سکھائی ہے۔
+intro: انہوں نے ہمیں تب پالا، جب ہم کچھ نہیں کر سکتے تھے۔ | Unhon ne humein paala | jab hum chhote the
+intro: قرآن میں حکم ہے، ان کے لیے یوں دعا کرو۔ | QURAN KA HUKM | un ke liye yun dua karo
+source: Quran 17:24
+recite: رَبِّ ارْحَمْهُمَا | Rabbir hamhuma
+recite: كَمَا رَبَّيَانِي صَغِيرًا | kama rabbayani sagheera
+times: 3
+meaning: اے میرے رب، ان دونوں پر رحم فرما، | Un dono par reham farma | Aye mere Rab | 1
+meaning: جیسے انہوں نے مجھے بچپن میں پالا۔ | Jaise unhon ne | bachpan mein mujhe paala | 2
+end: اپنے ماں باپ کے لیے کمنٹ میں آمین لکھیے۔ | Maa baap ke liye | Comment mein likhiye | Ameen
+scenes: palm mihrab beads-pearl palm
+about: Surah Bani Israil mein Allah ne maa baap ke liye yeh dua sikhayi hai. Zinda hon ya duniya se ja chuke hon, yeh dua un ke liye tohfa hai.
+hawala: Quran 17:24
+verify: quran 17:24
+tags: walidain ki dua, maa baap ki dua, rabbir hamhuma, dua for parents, quran ki dua
+
+# 010-nakhla-jannat
+title: Jannat Mein Khajoor Ka Darakht Lagaiye | Sirf Ek Zikr
+hook: JANNAT MEIN | APNA DARAKHT | Abhi lagaiye
+hook_ur: جنت میں اپنا ایک درخت لگائیے، ابھی۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جس نے یہ کلمہ پڑھا، | YEH KALIMA | jis ne parha
+intro: اس کے لیے جنت میں کھجور کا ایک درخت لگا دیا جاتا ہے۔ | KHAJOOR KA DARAKHT | us ke liye Jannat mein
+source: Jami at-Tirmidhi 3464
+recite: سُبْحَانَ اللّٰهِ الْعَظِيمِ | SubhanAllahil Azeemi
+recite: وَبِحَمْدِهِ | wa bihamdihi
+times: 3
+meaning: عظمت والا اللہ پاک ہے، اور سب تعریف اسی کی ہے۔ | Azmat wala Allah paak hai | aur sab tareef usi ki
+end: آپ نے کتنے درخت لگائے؟ کمنٹ میں بتائیے۔ | Kitne darakht lagaye? | Comment mein | Bataiye
+scenes: palm palm beads-green palm
+about: Nabi Kareem ﷺ ne farmaya ke jo yeh kalima parhe us ke liye Jannat mein khajoor ka ek darakht laga diya jata hai.
+hawala: Jami at-Tirmidhi 3464
+verify: tirmidhi 3464
+tags: subhanallahil azeem wa bihamdihi, jannat mein darakht, khajoor ka darakht, jannat, tasbeeh
+
+# 011-char-kalime
+title: Allah Ko Sab Se Pyare 4 Kalime | Sahih Muslim
+hook: ALLAH KO SAB SE PYARE | 4 KALIME | Kya aap jante hain?
+hook_ur: اللہ کو سب سے پیارے چار کلمے کون سے ہیں؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: اللہ کو سب سے زیادہ پسند چار کلمے ہیں۔ | CHAR KALIME | Allah ko sab se pasand
+intro: جس سے چاہو شروع کرو۔ | Jis se chaho | shuru karo
+source: Sahih Muslim 2137
+recite: سُبْحَانَ اللّٰهِ | SubhanAllah
+recite: وَالْحَمْدُ لِلّٰهِ | wal hamdu lillah
+recite: وَلَا إِلٰهَ إِلَّا اللّٰهُ | wa la ilaha illallah
+recite: وَاللّٰهُ أَكْبَرُ | wallahu akbar
+times: 1
+meaning: اللہ پاک ہے، سب تعریف اللہ کی ہے، | Allah paak hai | sab tareef usi ki hai | 1
+meaning: اللہ کے سوا کوئی معبود نہیں، اور اللہ سب سے بڑا ہے۔ | Allah sab se bara hai | us ke siwa koi maabood nahi | 4
+end: آپ کس سے شروع کریں گے؟ کمنٹ میں لکھیے۔ | Aap kis se shuru karenge? | Comment mein | Likhiye
+scenes: lamps scale beads arch
+about: Nabi Kareem ﷺ ne farmaya ke Allah ko sab se pyare kalam chaar hain, aur in mein se jis se chaho shuru karo.
+hawala: Sahih Muslim 2137
+verify: muslim 5601
+tags: subhanallah alhamdulillah allahu akbar, teesra kalma, char kalime, tasbeeh, la ilaha illallah
+
+# 012-dil-ki-dua
+title: Dil Badal Jata Hai, Is Liye Yeh Dua Parhiye | Ya Muqallibal Quloob
+hook: DIL BADALTE | DER NAHI LAGTI | Yeh dua yaad kar lein
+hook_ur: دل بدلتے دیر نہیں لگتی۔
+intro: حضرت ام سلمہ رضی اللہ عنہا فرماتی ہیں، | Hazrat Umme Salma (RA) | farmati hain
+intro: نبی کریم صلی اللہ علیہ وسلم سب سے زیادہ یہ دعا پڑھتے تھے۔ | SAB SE ZYADA | Nabi Kareem yeh dua parhte | saw
+source: Jami at-Tirmidhi 3522
+recite: يَا مُقَلِّبَ الْقُلُوبِ | Ya muqallibal quloob
+recite: ثَبِّتْ قَلْبِي عَلَى دِينِكَ | sabbit qalbi ala deenik
+times: 3
+meaning: اے دلوں کو پھیرنے والے، | Aye dilon ko | pherne wale | 1
+meaning: میرے دل کو اپنے دین پر جما دے۔ | Mere dil ko | apne deen par jama de | 2
+end: دل سے آمین کہیے، اور کمنٹ میں لکھیے۔ | Dil se kahiye | Comment mein likhiye | Ameen
+scenes: arch lamps beads-black arch
+about: Hazrat Umme Salma (RA) farmati hain ke Nabi Kareem ﷺ aksar yeh dua parhte the, kyun ke dil Allah ke ikhtiyar mein hain.
+hawala: Jami at-Tirmidhi 3522
+verify: tirmidhi 3522
+tags: ya muqallibal quloob, dil ki dua, imaan ki dua, dua for heart, deen par sabit qadmi
+
+# 013-rabbi-zidni-ilma
+title: Parhai Se Pehle Sirf 3 Lafz | Ilm Ki Dua
+hook: PARHAI SE PEHLE | SIRF 3 LAFZ | Ilm barhane ki dua
+hook_ur: پڑھائی شروع کرنے سے پہلے صرف تین لفظ۔
+intro: قرآن میں اللہ نے اپنے نبی صلی اللہ علیہ وسلم سے فرمایا، | QURAN MEIN | Allah ne apne Nabi se farmaya | saw
+intro: دعا کیجیے کہ علم میں اضافہ ہو۔ | ILM MEIN IZAFA | dua kijiye ke ho
+source: Quran 20:114
+recite: رَبِّ زِدْنِي عِلْمًا | Rabbi zidni ilma
+times: 3
+meaning: اے میرے رب، میرے علم میں اضافہ فرما۔ | Mere ilm mein izafa farma | Aye mere Rab | 1
+end: طالب علم کو یہ ویڈیو بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Kisi student ko bhejiye | Comment mein likhiye | Ameen
+scenes: mihrab lamps beads-pearl mihrab
+about: Surah Taha mein Allah ne apne Nabi ﷺ ko yeh dua sikhayi: Aye mere Rab, mere ilm mein izafa farma.
+hawala: Quran 20:114
+verify: quran 20:114
+tags: rabbi zidni ilma, ilm ki dua, parhai ki dua, exam ki dua, dua for students
+
+# 014-gham-aur-fikr
+title: Gham, Fikr, Qarz Aur Susti Se Panah Ki Dua | Sahih Bukhari
+hook: GHAM AUR FIKR | SE PANAH | Ek mukammal dua
+hook_ur: غم، فکر یا قرض نے گھیر رکھا ہے؟
+intro: نبی کریم صلی اللہ علیہ وسلم اللہ سے، | Nabi Kareem | Allah se | saw
+intro: ان سب چیزوں سے پناہ مانگا کرتے تھے۔ | PANAH MAANGTE | in sab cheezon se
+source: Sahih al-Bukhari 6369
+recite: اللّٰهُمَّ إِنِّي أَعُوذُ بِكَ | Allahumma inni a'oozu bika
+recite: مِنَ الْهَمِّ وَالْحَزَنِ | minal hammi wal hazan
+recite: وَالْعَجْزِ وَالْكَسَلِ | wal ajzi wal kasal
+recite: وَالْجُبْنِ وَالْبُخْلِ | wal jubni wal bukhl
+recite: وَضَلَعِ الدَّيْنِ | wa dala'id dain
+recite: وَغَلَبَةِ الرِّجَالِ | wa ghalabatir rijaal
+times: 1
+meaning: اے اللہ، میں تیری پناہ مانگتا ہوں، فکر اور غم سے، | Fikr aur gham se | teri panah maangta hoon
+meaning: بے بسی، سستی، بزدلی اور کنجوسی سے، | Susti aur buzdili se | be basi aur kanjoosi se
+meaning: قرض کے بوجھ، اور لوگوں کے دباؤ سے۔ | Qarz ke bojh se | aur logon ke dabao se
+end: پریشان دوست کو بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Pareshan dost ko bhejiye | Comment mein likhiye | Ameen
+scenes: sea arch beads-blue sea
+about: Nabi Kareem ﷺ gham, fikr, be basi, susti, buzdili, kanjoosi, qarz ke bojh aur logon ke dabao se Allah ki panah maangte the.
+hawala: Sahih al-Bukhari 6369
+verify: bukhari 6369
+tags: gham ki dua, qarz ki dua, pareshani ki dua, tension ki dua, allahumma inni auzubika
+
+# 015-darood
+title: Ek Dafa Parhiye, Allah Ki 10 Rahmatein | Darood Shareef
+hook: EK DAFA PARHIYE | 10 RAHMATEIN | Darood Shareef
+hook_ur: ایک بار پڑھیے، اور اللہ کی دس رحمتیں پائیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو مجھ پر ایک بار درود بھیجے، | EK BAAR DAROOD | jo mujh par bheje
+intro: اللہ اس پر دس رحمتیں نازل فرماتا ہے۔ | 10 RAHMATEIN | Allah us par nazil farmata hai
+source: Sahih Muslim 408
+recite: اللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ | Allahumma salli ala Muhammadin
+recite: وَعَلَى آلِ مُحَمَّدٍ | wa ala aali Muhammad
+times: 3
+meaning: اے اللہ، رحمت نازل فرما محمد صلی اللہ علیہ وسلم پر، | Rahmat nazil farma | Muhammad ﷺ par | 1
+meaning: اور ان کی آل پر۔ | Aur un ki aal par | . | 2
+end: آج کتنی بار درود پڑھا؟ کمنٹ میں لکھیے۔ | Aaj kitni baar parha? | Comment mein likhiye | Darood Shareef
+scenes: lamps mihrab beads-green lamps
+about: Nabi Kareem ﷺ ne farmaya: jo mujh par ek baar darood bheje, Allah us par das rahmatein nazil farmata hai. Yeh alfaaz Darood e Ibrahimi ke shuru ke hain.
+hawala: Sahih Muslim 408, darood ke alfaaz: Sahih al-Bukhari 6357
+verify: bukhari 6357
+tags: darood shareef, durood, allahumma salli ala muhammad, salawat, darood ki fazilat
+
+# 016-jawami-tasbeeh
+title: 3 Dafa Parhiye Aur Sawab Ghanton Ka | Sahih Muslim
+hook: 3 DAFA PARHIYE | BHAARI SAWAB | Hazrat Juwairiya (RA)
+hook_ur: چار جملے، جو گھنٹوں کی عبادت پر بھاری تھے۔
+intro: حضرت جویریہ رضی اللہ عنہا فجر سے دن چڑھے تک ذکر میں بیٹھی رہیں۔ | Hazrat Juwairiya (RA) | subah se zikr mein baithi thin
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: میں نے چار کلمے تین بار کہے، جو اس سب پر بھاری ہیں۔ | IS SAB PAR BHAARI | 4 kalime, 3 baar | swap tilt
+source: Sahih Muslim 2726
+recite: سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ | SubhanAllahi wa bihamdihi
+recite: عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ | adada khalqihi wa rida nafsihi
+recite: وَزِنَةَ عَرْشِهِ | wa zinata arshihi
+recite: وَمِدَادَ كَلِمَاتِهِ | wa midada kalimatihi
+times: 1
+meaning: اللہ پاک ہے، اس کی مخلوق کی گنتی کے برابر، اس کی رضا کے برابر، | Makhlooq ki ginti | aur us ki raza ke barabar
+meaning: اس کے عرش کے وزن، اور اس کے کلمات کی سیاہی کے برابر۔ | Arsh ke wazan | aur kalimat ki siyahi ke barabar
+end: یہ تین بار پڑھیے، اور کمنٹ میں سبحان اللہ لکھیے۔ | Ab 3 baar parhiye | Comment mein likhiye | SubhanAllah
+scenes: arch-dawn scale beads-pearl arch-dawn
+about: Nabi Kareem ﷺ ne Hazrat Juwairiya (RA) se farmaya ke main ne chaar kalime teen baar kahe, agar unhein tumhare subah se kiye zikr ke saath tola jaye to woh bhaari honge.
+hawala: Sahih Muslim 2726
+verify: muslim 6913
+tags: subhanallahi wa bihamdihi adada khalqihi, subah ka zikr, hazrat juwairiya, bhaari tasbeeh
+
+# 017-rabbana-atina
+title: Duniya Aur Akhirat Dono Ek Dua Mein | Rabbana Atina
+hook: DUNIYA AUR AKHIRAT | EK HI DUA | Sab kuch maang lijiye
+hook_ur: ایک ہی دعا میں دنیا بھی، آخرت بھی۔
+intro: حضرت انس رضی اللہ عنہ فرماتے ہیں، | Hazrat Anas (RA) | farmate hain
+intro: نبی کریم صلی اللہ علیہ وسلم یہ دعا مانگا کرتے تھے۔ | Nabi Kareem | yeh dua maanga karte | saw
+source: Quran 2:201
+recite: رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً | Rabbana atina fid dunya hasanah
+recite: وَفِي الْآخِرَةِ حَسَنَةً | wa fil akhirati hasanah
+recite: وَقِنَا عَذَابَ النَّارِ | wa qina azaban naar
+times: 1
+meaning: اے ہمارے رب، ہمیں دنیا میں بھلائی دے، | Duniya mein bhalai | Aye hamare Rab, humein de
+meaning: اور آخرت میں بھی بھلائی دے، | Akhirat mein bhalai | aur humein de | 2
+meaning: اور ہمیں آگ کے عذاب سے بچا۔ | Aag ke azaab se | humein bacha | 3
+end: ہر نماز میں یاد رکھیے۔ کمنٹ میں آمین لکھیے۔ | Har dua mein shamil karein | Comment mein likhiye | Ameen
+scenes: mihrab arch beads mihrab
+about: Quran ki yeh dua Nabi Kareem ﷺ bhi maanga karte the. Is mein duniya aur akhirat dono ki bhalai hai.
+hawala: Quran 2:201, Sahih al-Bukhari 4522
+verify: quran 2:201
+tags: rabbana atina fid dunya hasanah, quran ki dua, duniya aur akhirat, rabbana dua, best dua
+
+# 018-hifazat-subah-sham
+title: Subah Aur Shaam 3 Dafa, Har Nuqsan Se Hifazat | Bismillahil Lazi
+hook: SUBAH AUR SHAAM | 3 DAFA | Hifazat ki dua
+hook_ur: صبح اور شام، تین تین بار یہ دعا پڑھیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو صبح و شام تین بار یہ پڑھے، | 3 BAAR | jo subah o shaam yeh parhe
+intro: اسے کوئی چیز نقصان نہیں پہنچائے گی۔ | KOI NUQSAN NAHI | use pohnchega
+source: Jami at-Tirmidhi 3388
+recite: بِسْمِ اللّٰهِ الَّذِي لَا يَضُرُّ | Bismillahil lazi la yadurru
+recite: مَعَ اسْمِهِ شَيْءٌ | ma'asmihi shai'un
+recite: فِي الْأَرْضِ وَلَا فِي السَّمَاءِ | fil ardi wa la fis sama
+recite: وَهُوَ السَّمِيعُ الْعَلِيمُ | wa huwas samee'ul aleem
+times: 1
+meaning: اللہ کے نام سے، جس کے نام کے ساتھ کوئی چیز نقصان نہیں دیتی، | Allah ke naam se | jis ke saath koi cheez nuqsan nahi deti
+meaning: زمین میں، نہ آسمان میں، اور وہ سننے والا، جاننے والا ہے۔ | Sunne wala, jaanne wala | na zameen mein, na aasman mein | 4
+end: بچوں کو بھی یاد کرائیے۔ کمنٹ میں بسم اللہ لکھیے۔ | Bachon ko yaad karaiye | Comment mein likhiye | Bismillah
+scenes: arch-dawn desert beads-black arch-dawn
+about: Nabi Kareem ﷺ ne farmaya ke jo subah aur shaam teen baar yeh dua parhe use koi cheez nuqsan nahi pohnchati.
+hawala: Jami at-Tirmidhi 3388
+verify: tirmidhi 3388
+tags: bismillahil lazi la yadurru, hifazat ki dua, subah sham ki dua, morning evening azkar
+
+# 019-alhamdulillah
+title: Ek Lafz Jo Tarazu Ko Bhar Deta Hai | Alhamdulillah
+hook: EK LAFZ | TARAZU BHAR DE | Kaunsa lafz?
+hook_ur: کون سا لفظ ترازو کو بھر دیتا ہے؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: پاکیزگی آدھا ایمان ہے، | Paakeezgi | aadha imaan hai
+intro: اور الحمدللہ ترازو کو بھر دیتا ہے۔ | TARAZU BHAR DETA HAI | aur Alhamdulillah | swap tilt
+source: Sahih Muslim 223
+recite: الْحَمْدُ لِلّٰهِ | Alhamdulillah
+times: 3
+meaning: سب تعریف اللہ ہی کے لیے ہے۔ | Sab tareef | Allah hi ke liye hai | 1
+end: آج کس بات کا شکر ہے؟ کمنٹ میں لکھیے۔ | Aaj kis baat ka shukar? | Comment mein likhiye | Alhamdulillah
+scenes: palm scale beads-green palm
+about: Nabi Kareem ﷺ ne farmaya: paakeezgi aadha imaan hai, aur Alhamdulillah tarazu ko bhar deta hai.
+hawala: Sahih Muslim 223
+verify: muslim 534
+tags: alhamdulillah, shukar, alhamdulillah ki fazilat, gratitude, tarazu
+
+# 020-laylatul-qadr-maafi
+title: Maafi Ki Sab Se Pyari Dua | Allahumma Innaka Afuwwun
+hook: MAAFI KI | PYARI DUA | Hazrat Aisha (RA) ka sawal
+hook_ur: حضرت عائشہ رضی اللہ عنہا نے پوچھا، شب قدر ملے تو کیا مانگوں؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے مال نہیں، | Nabi Kareem | ne maal nahi bataya | saw
+intro: صرف معافی مانگنا سکھایا۔ | SIRF MAAFI | maangna sikhaya
+source: Jami at-Tirmidhi 3513
+recite: اللّٰهُمَّ إِنَّكَ عَفُوٌّ | Allahumma innaka afuwwun
+recite: تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي | tuhibbul afwa fa'fu anni
+times: 3
+meaning: اے اللہ، تو معاف کرنے والا ہے، | Tu maaf karne wala hai | Aye Allah | 1
+meaning: معافی کو پسند کرتا ہے، پس مجھے معاف فرما دے۔ | Mujhe maaf farma de | tu maafi ko pasand karta hai | 2
+end: سب کی معافی کے لیے کمنٹ میں آمین لکھیے۔ | Sab ki maafi ke liye | Comment mein likhiye | Ameen
+scenes: arch mihrab beads-blue arch
+about: Hazrat Aisha (RA) ne poocha ke Laylatul Qadr mile to kya kahoon? Nabi Kareem ﷺ ne maafi ki yeh dua sikhayi.
+hawala: Jami at-Tirmidhi 3513
+verify: tirmidhi 3513
+tags: allahumma innaka afuwwun, maafi ki dua, laylatul qadr dua, shab e qadr, tauba ki dua
+
+# 021-hazrat-musa
+title: Jab Kuch Paas Na Tha, Hazrat Musa (AS) Ki Dua | Rabbi Inni Lima
+hook: JAB KUCH | PAAS NA THA | Hazrat Musa (AS) ki dua
+hook_ur: گھر نہیں، کام نہیں، کھانا نہیں۔ حضرت موسیٰ علیہ السلام نے کیا مانگا؟
+intro: وہ مدین پہنچے، تھکے ہوئے، اکیلے۔ | Madyan mein akele | thake hue
+intro: پہلے دوسروں کی مدد کی، | Pehle madad ki | doosron ki
+intro: پھر سائے میں بیٹھ کر یہ دعا مانگی۔ | YEH DUA MAANGI | phir saaye mein baith kar
+source: Quran 28:24
+recite: رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ | Rabbi inni lima anzalta ilayya
+recite: مِنْ خَيْرٍ فَقِيرٌ | min khairin faqeer
+times: 3
+meaning: اے میرے رب، تو جو بھلائی بھی مجھ پر اتارے، | Tu jo bhalai utaare | Aye mere Rab | 1
+meaning: میں اس کا محتاج ہوں۔ | Main us ka mohtaj hoon | . | 2
+end: رزق اور گھر کی دعا کے لیے کمنٹ میں آمین لکھیے۔ | Rizq aur ghar ke liye | Comment mein likhiye | Ameen
+scenes: desert palm beads-pearl desert
+about: Madyan pohanch kar Hazrat Musa (AS) ne do khawateen ke janwaron ko paani pilaya, phir saaye mein baith kar yeh dua maangi (Surah Al-Qasas).
+hawala: Quran 28:24
+verify: quran 28:24
+tags: rabbi inni lima anzalta, hazrat musa ki dua, rizq ki dua, naukri ki dua, shadi ki dua
+
+# 022-namaz-ke-baad
+title: Namaz Ke Baad Yeh Dua Kabhi Na Chhorein | Allahumma A'inni
+hook: NAMAZ KE BAAD | NA CHHOREIN | Mohabbat wali naseehat
+hook_ur: ہر نماز کے بعد یہ دعا کبھی نہ چھوڑیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے حضرت معاذ سے فرمایا، | Nabi Kareem | ne Hazrat Muaz (RA) se farmaya | saw
+intro: اللہ کی قسم، میں تم سے محبت کرتا ہوں۔ | MOHABBAT KARTA HOON | main tum se
+intro: ہر نماز کے بعد یہ دعا پڑھنا مت چھوڑنا۔ | Har namaz ke baad | yeh dua mat chhorna
+source: Sunan Abi Dawud 1522
+recite: اللّٰهُمَّ أَعِنِّي عَلَى ذِكْرِكَ | Allahumma a'inni ala zikrika
+recite: وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ | wa shukrika wa husni ibadatik
+times: 3
+meaning: اے اللہ، میری مدد فرما، کہ میں تیرا ذکر کروں، | Meri madad farma | ke tera zikr karoon | 1
+meaning: تیرا شکر کروں، اور اچھی عبادت کروں۔ | Tera shukar karoon | aur achi ibadat karoon | 2
+end: اگلی نماز کے بعد پڑھیے گا۔ کمنٹ میں آمین لکھیے۔ | Agli namaz ke baad | Comment mein likhiye | Ameen
+scenes: mihrab mihrab beads lamps
+about: Nabi Kareem ﷺ ne Hazrat Muaz (RA) ka haath pakar kar farmaya ke main tum se mohabbat karta hoon, har namaz ke baad yeh dua parhna mat chhorna.
+hawala: Sunan Abi Dawud 1522
+verify: abudawud 1522
+tags: allahumma ainni ala zikrika, namaz ke baad ki dua, dua after salah, hazrat muaz, namaz
+
+# 023-panah-ki-dua
+title: Kahin Bhi Thehrein To Yeh Parh Lein | Panah Ki Dua
+hook: KAHIN BHI THEHREIN | YEH PARH LEIN | Har shar se panah
+hook_ur: سفر میں ہوں یا کسی نئی جگہ، یہ پڑھ لیجیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو کسی جگہ ٹھہر کر یہ پڑھ لے، | YEH PARH LE | jo kisi jagah thehar kar
+intro: وہاں سے جانے تک اسے کوئی چیز نقصان نہیں دے گی۔ | KOI NUQSAN NAHI | wahan se jane tak
+source: Sahih Muslim 2708
+recite: أَعُوذُ بِكَلِمَاتِ اللّٰهِ التَّامَّاتِ | A'oozu bi kalimatillahit tammati
+recite: مِنْ شَرِّ مَا خَلَقَ | min sharri ma khalaq
+times: 3
+meaning: میں اللہ کے کامل کلمات کی پناہ لیتا ہوں، | Allah ke kaamil kalimat | ki panah leta hoon | 1
+meaning: ہر اس چیز کے شر سے، جو اس نے پیدا کی۔ | Har cheez ke shar se | jo us ne paida ki | 2
+end: مسافر دوست کو بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Musafir dost ko bhejiye | Comment mein likhiye | Ameen
+scenes: desert desert beads-black desert
+about: Nabi Kareem ﷺ ne farmaya ke jo kisi jagah thehre aur yeh dua parhe, use wahan se jane tak koi cheez nuqsan nahi deti.
+hawala: Sahih Muslim 2708
+verify: muslim 6878
+tags: auzu bi kalimatillahit tammati, panah ki dua, safar ki dua, hifazat ki dua, nazar ki dua
+
+# 024-hidayat-taqwa
+title: Ek Dua Mein 4 Naimatein | Hidayat, Taqwa, Paakdamni, Be Niyazi
+hook: EK DUA MEIN | 4 NAIMATEIN | Zindagi badal de
+hook_ur: ایک چھوٹی سی دعا، جس میں چار بڑی نعمتیں ہیں۔
+intro: نبی کریم صلی اللہ علیہ وسلم یہ دعا مانگا کرتے تھے، | Nabi Kareem | yeh dua maanga karte | saw
+intro: ہدایت، تقویٰ، پاک دامنی، اور بے نیازی۔ | 4 NAIMATEIN | hidayat, taqwa, paakdamni, be niyazi
+source: Sahih Muslim 2721
+recite: اللّٰهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى | Allahumma inni as'alukal huda
+recite: وَالتُّقَى وَالْعَفَافَ وَالْغِنَى | wat tuqa wal afafa wal ghina
+times: 3
+meaning: اے اللہ، میں تجھ سے مانگتا ہوں ہدایت اور تقویٰ، | Hidayat aur taqwa | main tujh se maangta hoon | 1
+meaning: پاک دامنی، اور لوگوں سے بے نیازی۔ | Paakdamni aur be niyazi | . | 2
+end: آپ کو سب سے زیادہ کیا چاہیے؟ کمنٹ میں لکھیے۔ | Aap ko kya chahiye? | Comment mein | Likhiye
+scenes: lamps arch beads-green lamps
+about: Nabi Kareem ﷺ Allah se hidayat, taqwa, paakdamni aur be niyazi maanga karte the.
+hawala: Sahih Muslim 2721
+verify: muslim 6904
+tags: allahumma inni asalukal huda, hidayat ki dua, taqwa, nabi ki dua, youth ki dua
+
+# 025-hazrat-adam
+title: Insaan Ki Sab Se Pehli Tauba | Hazrat Adam (AS) Ki Dua
+hook: SAB SE PEHLI | TAUBA | Hazrat Adam (AS) ki dua
+hook_ur: انسان نے سب سے پہلے توبہ کیسے کی؟
+intro: حضرت آدم اور حضرت حوا سے بھول ہوئی، | Bhool hui | Hazrat Adam aur Hawwa se
+intro: انہوں نے بہانہ نہیں کیا، معافی مانگی۔ | MAAFI MAANGI | bahana nahi kiya
+source: Quran 7:23
+recite: رَبَّنَا ظَلَمْنَا أَنْفُسَنَا | Rabbana zalamna anfusana
+recite: وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا | wa il lam taghfir lana wa tarhamna
+recite: لَنَكُونَنَّ مِنَ الْخَاسِرِينَ | lanakoonanna minal khasireen
+times: 1
+meaning: اے ہمارے رب، ہم نے اپنی جانوں پر ظلم کیا، | Hum ne khud par zulm kiya | Aye hamare Rab | 1
+meaning: اگر تو نے ہمیں معاف نہ کیا، اور رحم نہ کیا، | Agar tu ne maaf na kiya | aur reham na kiya
+meaning: تو ہم نقصان اٹھانے والوں میں ہوں گے۔ | Nuqsan uthane wale | ho jayenge
+end: غلطی مان لینا ہی پہلا قدم ہے۔ کمنٹ میں آمین لکھیے۔ | Ghalti maan lena pehla qadam | Comment mein likhiye | Ameen
+scenes: palm mihrab beads-pearl palm
+about: Hazrat Adam (AS) aur Hazrat Hawwa (AS) ne bhool ke baad in alfaaz se Allah se maafi maangi (Surah Al-A'raf).
+hawala: Quran 7:23
+verify: quran 7:23
+tags: rabbana zalamna anfusana, tauba ki dua, hazrat adam ki dua, maafi ki dua, quran ki dua
+
+# 026-majlis-ka-kaffara
+title: Mehfil Se Uthne Se Pehle Yeh Parh Lein | Majlis Ka Kaffara
+hook: MEHFIL SE UTHNE SE PEHLE | YEH PARH LEIN | Bohat se log nahi jante
+hook_ur: دوستوں کی محفل سے اٹھنے لگے ہیں؟ یہ پڑھ لیجیے۔
+intro: باتوں میں کوئی فضول بات ہو ہی جاتی ہے۔ | Fuzool baatein | ho hi jati hain
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو اٹھنے سے پہلے یہ پڑھے، اس مجلس کی خطائیں معاف ہو جاتی ہیں۔ | KHATAYEIN MAAF | jo uthne se pehle parhe
+source: Jami at-Tirmidhi 3433
+recite: سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ | Subhanakallahumma wa bihamdika
+recite: أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا أَنْتَ | ash-hadu al la ilaha illa anta
+recite: أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ | astaghfiruka wa atoobu ilaik
+times: 1
+meaning: اے اللہ، تو پاک ہے، اور تیری ہی تعریف ہے، | Tu paak hai | aur teri hi tareef hai | 1
+meaning: تیرے سوا کوئی معبود نہیں، میں تجھ سے معافی مانگتا ہوں، اور توبہ کرتا ہوں۔ | Tujh se maafi | aur tauba karta hoon | 3
+end: دوستوں کے گروپ میں بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Doston ko bhejiye | Comment mein likhiye | Ameen
+scenes: lamps lamps beads-blue arch
+about: Nabi Kareem ﷺ ne farmaya ke jo majlis se uthne se pehle yeh dua parhe, us majlis mein jo khata hui woh maaf kar di jati hai.
+hawala: Jami at-Tirmidhi 3433
+verify: tirmidhi 3433
+tags: majlis ki dua, kaffara majlis, mehfil ki dua, subhanakallahumma wa bihamdika, astaghfar
+
+# 027-la-ilaha-wahdahu
+title: 100 Dafa Parhne Par Din Bhar Hifazat | Sahih Bukhari
+hook: DIN BHAR | SHAITAN SE HIFAZAT | Ek zikr, 100 baar
+hook_ur: سارا دن شیطان سے حفاظت چاہیے؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو دن میں سو بار یہ پڑھے، اسے سو نیکیاں ملتی ہیں، | 100 NEKIYAN | jo din mein 100 baar parhe
+intro: سو گناہ مٹائے جاتے ہیں، | 100 GUNAH | mitaye jate hain
+intro: اور شام تک شیطان سے حفاظت رہتی ہے۔ | HIFAZAT | shaam tak shaitan se
+source: Sahih al-Bukhari 6403
+recite: لَا إِلٰهَ إِلَّا اللّٰهُ | La ilaha illallahu
+recite: وَحْدَهُ لَا شَرِيكَ لَهُ | wahdahu la shareeka lah
+recite: لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ | lahul mulku wa lahul hamd
+recite: وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ | wa huwa ala kulli shai'in qadeer
+times: 1
+meaning: اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، | Woh akela hai | us ka koi shareek nahi | 2
+meaning: بادشاہی اور تعریف اسی کی ہے، اور وہ ہر چیز پر قادر ہے۔ | Har cheez par qadir | baadshahi aur tareef usi ki
+end: آج سے شروع کیجیے۔ کمنٹ میں لا الہ الا اللہ لکھیے۔ | Aaj se shuru karein | Comment mein likhiye | La ilaha illallah
+scenes: arch-dawn arch beads arch-dawn
+about: Nabi Kareem ﷺ ne farmaya ke jo din mein 100 baar yeh parhe use das ghulam azaad karne ka sawab, 100 nekiyan, 100 gunahon ki maafi aur shaam tak shaitan se hifazat milti hai.
+hawala: Sahih al-Bukhari 6403
+verify: bukhari 6403
+tags: la ilaha illallahu wahdahu la sharika lahu, chautha kalma, shaitan se hifazat, 100 baar zikr
+
+# 028-sayyidul-istighfar
+title: Maafi Ki Sab Se Afzal Dua | Sayyidul Istighfar
+hook: MAAFI KI | SARDAR DUA | Sayyidul Istighfar
+hook_ur: معافی مانگنے کی سب سے افضل دعا کون سی ہے؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو یقین کے ساتھ دن میں پڑھے، اور اسی دن فوت ہو جائے، وہ جنتی ہے۔ | YAQEEN KE SAATH | parhne wala Jannati hai
+source: Sahih al-Bukhari 6306
+recite: اللّٰهُمَّ أَنْتَ رَبِّي لَا إِلٰهَ إِلَّا أَنْتَ | Allahumma anta Rabbi la ilaha illa anta
+recite: خَلَقْتَنِي وَأَنَا عَبْدُكَ | khalaqtani wa ana abduka
+recite: وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ | wa ana ala ahdika wa wa'dika mas-tata't
+recite: أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ | a'oozu bika min sharri ma sana't
+recite: أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ | aboo'u laka bi ni'matika alayya
+recite: وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي | wa aboo'u laka bi zambi faghfir li
+recite: فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ | fa innahu la yaghfiruz zunooba illa anta
+times: 1
+meaning: اے اللہ، تو میرا رب ہے، اور میں تیرا بندہ ہوں، | Tu mera Rab hai | main tera banda hoon
+meaning: میں تیری نعمت، اور اپنے گناہ کا اقرار کرتا ہوں، مجھے بخش دے۔ | Mujhe bakhsh de | apne gunah ka iqrar karta hoon
+end: محفوظ کر لیجیے، روز پڑھیے۔ کمنٹ میں آمین لکھیے۔ | Save karein, roz parhiye | Comment mein likhiye | Ameen
+scenes: arch mihrab beads-black arch
+about: Nabi Kareem ﷺ ne ise istighfar ki sardar dua farmaya: jo yaqeen ke saath din mein parhe aur us din faut ho jaye woh Jannati hai, aur raat ko parhe to bhi.
+hawala: Sahih al-Bukhari 6306
+verify: bukhari 6306
+tags: sayyidul istighfar, istighfar, maafi ki dua, tauba, sab se afzal dua
