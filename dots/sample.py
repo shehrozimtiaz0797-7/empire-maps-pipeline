@@ -2,7 +2,7 @@
 import json,math,os,pickle,subprocess,sys
 import numpy as np,cv2,shapely,pyproj
 from PIL import Image,ImageDraw,ImageFont
-W,H,FPS=1080,1920,60;V='/home/claude/mo/sv/';PB='/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf';PM=PB.replace('Bold','Medium')
+W,H,FPS=1080,1920,60;V='sv/';PB=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','fonts','Poppins-Bold.ttf');PM=PB.replace('Bold','Medium')
 E=[dict(k='spain',n='SPANISH EMPIRE',y='1810',a=13.7,c=(255,190,60),cap=(-99.1,19.4)),dict(k='qing',n='QING CHINA',y='1790',a=14.7,c=(255,122,60),cap=(116.4,39.9)),dict(k='russia',n='RUSSIAN EMPIRE',y='1895',a=22.8,c=(96,170,255),cap=(30.3,59.9)),dict(k='mongol',n='MONGOL EMPIRE',y='1270',a=24.0,c=(60,224,150),cap=(102.8,47.2)),dict(k='britain',n='BRITISH EMPIRE',y='1920',a=35.5,c=(255,70,92),cap=(-.1,51.5))]
 # ---- dots: a hexagonal grid on the Equal Earth map, one dot per 20,000 km2
 if not os.path.exists('dots.npz'):
