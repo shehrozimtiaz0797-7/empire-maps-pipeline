@@ -1,0 +1,12 @@
+gemini voice Charon ok: 3 lines, 3.3 s
+HEARD 100 gemini-3.8-flash آپ نے پڑھا؟ |  | There is no Arabic spoken in the audio (the sentence is entirely Urdu); the Urdu pronunciation is completely correct and sounds natural.
+listen 101 gemini-3.8-flash HTTPError 503
+HEARD 101 gemini-3.5-flash کمنٹ میں سُبْحَانَ اللّٰہ لکھیے۔ |  | No, the Arabic letter Ḥāʾ (ح) is pronounced as a standard Urdu/English 'h' ([h]) rather than the pharyngeal fricative [ħ] required in Arabic, but it sounds completely natural for an Urdu speaker.
+listen 0 gemini-3.8-flash TimeoutError 
+listen 0 gemini-3.5-flash TimeoutError 
+listen 2 gemini-3.8-flash TimeoutError 
+HEARD 2 gemini-3.5-flash میرے ساتھ پڑھیے۔ |  | No Arabic was spoken in this clip (only the Urdu phrase "میرے ساتھ پڑھیے" - "Read with me"). Therefore, there are no Arabic letters or vowels to evaluate for correctness; the Urdu phrase is pronounced correctly and sounds natural.
+listen 6 gemini-3.8-flash TimeoutError 
+HEARD 6 gemini-3.5-flash **Urdu:**   | اللہ پاک ہے اپنی تعریف کے ساتھ۔ اللہ پاک ہے بڑی عظمت والا۔ |  | **English:**   | No Arabic was spoken in the audio (only Urdu was spoken). The Urdu pronunciation is correct and sounds natural.
+listen 7 gemini-3.8-flash TimeoutError 
+HEARD 7 gemini-3.5-flash آپ نے پڑھا؟ کمنٹ میں سُبْحَانَ اللَّه لکھئے۔ |  | **Evaluation:** | * **Arabic Pronunciation:** Yes, every Arabic letter and vowel in "سُبْحَانَ اللَّه" is pronounced correctly with accurate makharij (articulation points) and proper heavy/light rules. | * **Naturalness:** Yes, the speech sounds completely natural and fluent.
