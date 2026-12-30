@@ -623,3 +623,6 @@
 
 ## 30 December 2026, owner OK (21:45)
 After one day: game 537 views, aura 111, map Shorts 29 to 62. The game stays every day (11 AM). Aura is not daily: 1 or 2 times a week, from 7 January, after the 7-day comparison of the four kinds. Until 6 January the plan stays as it is.
+
+## 30 December 2026: "dot world" style (owner: "bhot mazy ki bani hai")
+Sample "The 5 biggest empires ever, ranked": dots/sample.py. Every dot = 20,000 km2 (Equal Earth map); borders from historical-basemaps: Spain 1800 (SUBJECTO Spain), Qing 1800, Russia 1900, Mongols 1279 (Mongol Empire and its khanates), Britain 1920 (SUBJECTO United Kingdom plus the dominions and colonies that have their own name). Areas shown: Taagepera (13.7, 14.7, 22.8, 24.0, 35.5 million km2). In no schedule yet: proposal is the 7 PM time after the test ends on 6 January, with the channel's own voice.
