@@ -1,22 +1,30 @@
 name: Zikr login check
-on: {workflow_dispatch: {}}
+# set=yes also writes zikr/description.txt as the channel description; every other channel setting is sent back unchanged
+on: {workflow_dispatch: {inputs: {set: {description: "yes = write the description", default: "no"}}}}
 permissions: {contents: read}
 jobs:
   go:
     runs-on: ubuntu-latest
     timeout-minutes: 4
-    env: {I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com, S: "${{ secrets.YT_CHAT_CLIENT_SECRET }}", R: "${{ secrets.ZIKR_YT_REFRESH_TOKEN }}"}
+    env: {I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com, S: "${{ secrets.YT_CHAT_CLIENT_SECRET }}", R: "${{ secrets.ZIKR_YT_REFRESH_TOKEN }}", SET: "${{ inputs.set }}"}
     steps:
+      - uses: actions/checkout@v4
       - run: |
           python3 - <<'E'
           import os,json,urllib.request as q,urllib.parse as p,urllib.error
-          def go(u,b=None,h={}):
-              try: return json.load(q.urlopen(q.Request(u,b,h),timeout=40))
+          def go(u,b=None,h={},m=None):
+              try: return json.load(q.urlopen(q.Request(u,b,h,method=m),timeout=40))
               except urllib.error.HTTPError as e: return {'http':e.code,'body':e.read().decode()[:300]}
           t=go('https://oauth2.googleapis.com/token',p.urlencode(dict(client_id=os.environ['I'],client_secret=os.environ['S'],refresh_token=os.environ['R'].strip(),grant_type='refresh_token')).encode())
           a=t.get('access_token')
           if not a: print('RESULT login failed',t.get('http'),t.get('body')); raise SystemExit(1)
           print('RESULT scope',t.get('scope'),'| login expires in',t.get('refresh_token_expires_in','never'))
+          H={'Authorization':'Bearer '+a,'Content-Type':'application/json'}
+          if os.environ['SET']=='yes':
+              x=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,brandingSettings&mine=true',None,H)['items'][0]
+              assert x['snippet'].get('customUrl','').lower()=='@zikrminute'
+              ch=dict(x['brandingSettings']['channel'],description=open('zikr/description.txt',encoding='utf8').read().strip())
+              r=go('https://www.googleapis.com/youtube/v3/channels?part=brandingSettings',json.dumps({'id':x['id'],'brandingSettings':{'channel':ch}}).encode(),H,'PUT'); print('RESULT set',r.get('http','ok'),r.get('body',''))
           c=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,status,brandingSettings&mine=true',None,{'Authorization':'Bearer '+a})
           for x in c.get('items',[]): print('RESULT channel',x['id'],x['snippet']['title'],x['snippet'].get('customUrl'),x['statistics'],x['status'],json.dumps(x['brandingSettings'].get('channel',{}),ensure_ascii=True)[:900],'banner' ,bool(x['brandingSettings'].get('image')))
           if not c.get('items'): print('RESULT',c)
