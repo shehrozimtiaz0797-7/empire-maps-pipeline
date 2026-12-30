@@ -1,0 +1,40 @@
+name: Dot world Short
+# 30 Dec 2026, owner: "upload karo": renders dots/sample.py with the channel's voice and uploads it as an extra scheduled Short (game/tests.json, key dots-1). The daily Shorts stay as they are.
+on:
+  workflow_dispatch:
+    inputs: {up: {description: "yes = upload, no = only render", default: "no"}, use: {description: "run id whose finished film is uploaded", default: ""}}
+permissions: {contents: write, actions: read}
+concurrency: {group: dots}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: |
+          for i in 1 2 3 4; do timeout 90 sudo apt-get update -qq -o Acquire::Retries=3 || true; timeout 200 sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg >/dev/null && break; sleep 8; done; which ffmpeg
+          pip -q install numpy opencv-python-headless pillow shapely pyproj
+      - if: inputs.use == ''
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_2: "${{ secrets.GEMINI_API_KEY_2 }}"}
+        run: |
+          set -e; mkdir w; cd w; python ../dots/data.py; python ../dots/voice.py; python ../dots/sample.py snd; N=$(python -c "import wave;print(int(wave.open('mix.wav').getnframes()/48000*60))"); echo frames $N
+          for k in 0 1 2 3; do (for a in $(seq $((k*100)) 400 $N); do python ../dots/sample.py part $a $((a+100)) >/dev/null; done) & done; wait
+          ls p*.mp4 | sed "s/.*/file '&'/" > l.txt; ffmpeg -v error -y -f concat -safe 0 -i l.txt -i mix.wav -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=0" -ar 48000 -c:a aac -b:a 192k -movflags +faststart -shortest film.mp4
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 film.mp4; mkdir s; ffmpeg -v error -y -i film.mp4 -vf "fps=1/2,scale=220:-2,tile=16x1" -frames:v 1 s/sheet.jpg; ffmpeg -v error -y -i film.mp4 -vf scale=480:-2 -r 30 -crf 27 -c:a aac -b:a 96k s/small.mp4
+          cd s; git init -q -b check; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "dot world"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" check
+      - if: inputs.use == ''
+        uses: actions/upload-artifact@v4
+        with: {name: film, path: w/film.mp4, retention-days: 7}
+      - if: inputs.use != ''
+        uses: actions/download-artifact@v4
+        with: {name: film, path: w, run-id: "${{ inputs.use }}", github-token: "${{ github.token }}"}
+      - if: inputs.up == 'yes'
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
+        run: |
+          set -e; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 w/film.mp4 | cut -d. -f1); [ $D -ge 22 ] && [ $D -le 40 ]; node game/upload.js w/film.mp4 dots-1
+          cp game/done.json /tmp/done.json; git config user.name github-actions; git config user.email actions@github.com
+          for i in 1 2 3 4; do git fetch -q origin main; git reset -q --hard origin/main; cp /tmp/done.json game/done.json; git add game/done.json; git commit -qm "dot world: uploaded" || exit 0; git push -q origin HEAD:main && exit 0; sleep 4; done
