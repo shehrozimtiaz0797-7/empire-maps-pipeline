@@ -1,19 +1,25 @@
-"""Voice for style samples: Edge voice with the time of every word -> branch sample-voice (s0.mp3 ..., words.json)."""
-import asyncio, json, os, edge_tts
-L = ["Your car is sinking. You have about sixty seconds.", "One. Open the door.", "Two. Open the window.", "Three. Call for help.", "Choose. Now.", "The door? The water is pushing it shut.",
-     "Calling first? That costs the seconds you need.", "Seat belt off. Window down. Get out. Before the water reaches the glass.", "Did you pick number two?"]
-async def go(voice):
-    out = []; os.makedirs('sv', exist_ok=True)
+"""Voice for style samples: Edge voice with the time of every word -> branch sample-voice (NAME/s0.mp3 ..., NAME/words.json)."""
+import asyncio, json, os, time, edge_tts
+SETS = {
+ 'nobody': (['en-US-AndrewNeural', 'en-US-ChristopherNeural', 'en-GB-RyanNeural'], '-2%', '-10Hz', [
+  "This building has three cameras. Tonight, my screen shows four.", "Camera one. The hallway. Watch the doors.", "Camera two. The old nursery. That chair was facing the wall.",
+  "Camera three. The stairs. Nobody is allowed on the stairs.", "He only moves when the picture breaks.", "And camera four?", "Camera four... is behind me."]),
+ 'blocky': (['en-US-BrianMultilingualNeural', 'en-US-BrianNeural', 'en-US-GuyNeural'], '+18%', '+4Hz', [
+  "Three dads came home tonight. Only one of them is real.", "Number one is smiling.", "Number two is waving.", "Number three is crying.", "Look at the floor. One of them has no shadow.",
+  "Did you find him?", "It's number two. And now, he knows that you know."]),
+}
+async def go(name, voice, rate, pitch, L):
+    out = []; os.makedirs('sv/' + name, exist_ok=True)
     for i, t in enumerate(L):
         w = []
-        with open('sv/s%d.mp3' % i, 'wb') as f:
-            async for c in edge_tts.Communicate(t, voice, rate='+10%', boundary='WordBoundary').stream():
+        with open('sv/%s/s%d.mp3' % (name, i), 'wb') as f:
+            async for c in edge_tts.Communicate(t, voice, rate=rate, pitch=pitch, boundary='WordBoundary').stream():
                 if c['type'] == 'audio': f.write(c['data'])
                 elif c['type'] == 'WordBoundary': w.append([c['text'], c['offset'] / 1e7, c['duration'] / 1e7])
-        out.append({'text': t, 'words': w}); print(i, len(w))
-    json.dump(out, open('sv/words.json', 'w'))
-import time
-for v in ('en-US-ChristopherNeural', 'en-US-EricNeural', 'en-US-BrianNeural', 'en-US-GuyNeural') * 3:
-    try: asyncio.run(go(v)); print('voice', v); break
-    except Exception as e: print(v, type(e).__name__); time.sleep(8)
-else: raise SystemExit('no voice')
+        assert w; out.append({'text': t, 'words': w})
+    json.dump(out, open('sv/%s/words.json' % name, 'w'))
+for n, (V, r, p, L) in SETS.items():
+    for v in V * 3:
+        try: asyncio.run(go(n, v, r, p, L)); print(n, 'voice', v); break
+        except Exception as e: print(v, type(e).__name__); time.sleep(8)
+    else: raise SystemExit('no voice')
