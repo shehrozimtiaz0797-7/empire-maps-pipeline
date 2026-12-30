@@ -23,6 +23,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       DRY: ${{ inputs.dry }}
+      PUSH: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - run: |
