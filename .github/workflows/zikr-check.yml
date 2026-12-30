@@ -1,31 +1,25 @@
-name: Zikr login check
-# set=yes also writes zikr/description.txt as the channel description; every other channel setting is sent back unchanged
-on: {workflow_dispatch: {inputs: {set: {description: "yes = write the description", default: "no"}}}}
+name: Zikr check
+# Tells what is on the channel and what comes next: RESULT lines in the log. Changes nothing.
+on: {workflow_dispatch: {}}
 permissions: {contents: read}
 jobs:
   go:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
-    env: {I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com, S: "${{ secrets.YT_CHAT_CLIENT_SECRET }}", R: "${{ secrets.ZIKR_YT_REFRESH_TOKEN }}", SET: "${{ inputs.set }}"}
+    timeout-minutes: 8
+    env:
+      ZIKR_CLIENT_ID: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com   # public app number, not a secret
+      ZIKR_CLIENT_SECRET: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+      ZIKR_YT_REFRESH_TOKEN: ${{ secrets.ZIKR_YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - run: |
+          pip install -q --break-system-packages numpy pillow opencv-python-headless
           python3 - <<'E'
-          import os,json,urllib.request as q,urllib.parse as p,urllib.error
-          def go(u,b=None,h={},m=None):
-              try: return json.load(q.urlopen(q.Request(u,b,h,method=m),timeout=40))
-              except urllib.error.HTTPError as e: return {'http':e.code,'body':e.read().decode()[:300]}
-          t=go('https://oauth2.googleapis.com/token',p.urlencode(dict(client_id=os.environ['I'],client_secret=os.environ['S'],refresh_token=os.environ['R'].strip(),grant_type='refresh_token')).encode())
-          a=t.get('access_token')
-          if not a: print('RESULT login failed',t.get('http'),t.get('body')); raise SystemExit(1)
-          print('RESULT scope',t.get('scope'),'| login expires in',t.get('refresh_token_expires_in','never'))
-          H={'Authorization':'Bearer '+a,'Content-Type':'application/json'}
-          if os.environ['SET']=='yes':
-              x=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,brandingSettings&mine=true',None,H)['items'][0]
-              assert x['snippet'].get('customUrl','').lower()=='@zikrminute'
-              ch=dict(x['brandingSettings']['channel'],description=open('zikr/description.txt',encoding='utf8').read().strip())
-              r=go('https://www.googleapis.com/youtube/v3/channels?part=brandingSettings',json.dumps({'id':x['id'],'brandingSettings':{'channel':ch}}).encode(),H,'PUT'); print('RESULT set',r.get('http','ok'),r.get('body',''),json.dumps(r)[:700])
-          c=go('https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,status,brandingSettings&mine=true',None,{'Authorization':'Bearer '+a})
-          for x in c.get('items',[]): print('RESULT description now:',repr(x['snippet'].get('description'))[:200]); print('RESULT channel',x['id'],x['snippet']['title'],x['snippet'].get('customUrl'),x['statistics'],x['status'],json.dumps(x['brandingSettings'].get('channel',{}),ensure_ascii=True)[:900],'banner' ,bool(x['brandingSettings'].get('image')))
-          if not c.get('items'): print('RESULT',c)
+          import sys,json,os;sys.path.insert(0,'zikr')
+          import up,make
+          s=json.load(open('zikr/state.json')) if os.path.exists('zikr/state.json') else {'slots':{}};D=make.items();u={r['item'] for r in s['slots'].values()}|set(s.get('skip',[]))
+          print('RESULT unused items',len([n for n in D if n not in u]))
+          for k,r in sorted(s['slots'].items())[-10:]: print('RESULT slot',k,r)
+          for v in up.mine(up.login())[:14]: print('RESULT video',v)
           E
+          echo "RESULT items check"; python3 zikr/check.py | sed 's/^/RESULT /' | grep -v ' OK$' || echo "RESULT all items OK"
