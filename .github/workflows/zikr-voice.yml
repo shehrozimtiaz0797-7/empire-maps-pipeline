@@ -1,0 +1,18 @@
+name: Voice test (zikr)
+on:
+  workflow_dispatch:
+    inputs:
+      v: {description: "Gemini voice", default: "Charon"}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GEMINI_API_KEY_2: "${{ secrets.GEMINI_API_KEY_2 }}", V: "${{ inputs.v }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3 4; do timeout 90 sudo apt-get update -qq -o Acquire::http::Timeout=20 || true; timeout 200 sudo apt-get install -y -qq -o Acquire::http::Timeout=20 ffmpeg python3-numpy > /dev/null && break; sleep 5; done
+          python3 tools/zikr_voice.py | tee zv.log; cp zv.log zv/ || true
+          cd zv; git init -q -b zikr; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm voice
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" zikr
