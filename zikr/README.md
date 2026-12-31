@@ -16,3 +16,4 @@ Four Shorts a day, Pakistan time 7 AM, 1 PM, 6 PM, 10 PM (UTC 02, 08, 13, 17). E
 4. Urdu that everybody understands, 2 to 5 intro lines, 1 to 4 meaning lines. Every film another topic and another hook. Comment word: something good to say (Ameen, SubhanAllah), never "write it or something bad happens".
 5. Scenes: arch, arch-dawn, sea, palm, desert, lamps, mihrab, scale (second place only), beads in five colours (third place). Not the same set twice in a row.
 6. Keep at least 20 unused items.
+7. Easy ones only (owner, 31 Dec 2026: no film that cannot be read, no difficult words): well-known short zikr, tasbeeh, Darood Shareef, short duas; one or two short Arabic lines with words that ordinary people know (four only when each is a very short well-known kalima). Long or difficult duas stay in `skip`. Every vowel mark must be clearly readable on every screen; a film where it is not does not go up.
