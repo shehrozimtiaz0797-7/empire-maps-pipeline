@@ -1,0 +1,36 @@
+name: Zikr care
+# job "exam": hears the finished films again, strictly (zikr/examine.py). job "comments": reads YouTube comments; "reply": answers one.
+on:
+  workflow_dispatch:
+    inputs:
+      job: {description: "exam, comments or reply", default: "comments"}
+      items: {description: "exam: item names, empty = all films", default: ""}
+      comment: {description: "reply: comment id", default: ""}
+      text: {description: "reply: text", default: ""}
+permissions: {contents: read}
+concurrency: {group: "zikr-care-${{ inputs.job }}"}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ZIKR_CLIENT_SECRET: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+      ZIKR_YT_REFRESH_TOKEN: ${{ secrets.ZIKR_YT_REFRESH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      JOB: ${{ inputs.job }}
+      ITEMS: ${{ inputs.items }}
+      COMMENT: ${{ inputs.comment }}
+      TEXT: ${{ inputs.text }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          export ZIKR_CLIENT_ID=$(grep -m1 -oP "ZIKR_CLIENT_ID: \K\S+" .github/workflows/zikr-check.yml)   # the public app number, kept in one place
+          case "$JOB" in
+            exam)
+              for i in 1 2 3; do timeout 90 sudo apt-get update -qq || true; timeout 200 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 5; done
+              pip install -q --break-system-packages numpy pillow opencv-python-headless
+              python3 zikr/examine.py $ITEMS ;;
+            comments) python3 zikr/comments.py list ;;
+            reply) python3 zikr/comments.py reply "$COMMENT" ;;
+          esac
