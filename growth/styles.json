@@ -1,0 +1,1592 @@
+{
+ "about": "Written every evening by the channel watch. Compare only videos of the same age, with the median. median_24h/48h/72h = videos that were 24, 48 or 72 h old (plus or minus 6 h) at the snapshot of that evening. snapshots: views by video id, so that later runs can read the views at an age.",
+ "log": [
+  {
+   "date": "2026-12-31",
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "since": "2026-12-31",
+   "videos": 3,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "first 3 videos at 0 views after 1 to 13 h; the style before had a median of 3.5, so low numbers are not new. Uploads fine. First verdict about 6 January."
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "since": "2026-12-31",
+   "videos": 4,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "295, 17, 12 and 4 views after 11, 14, 4 and 2 h. First verdict about 6 January."
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "since": "2026-12-31",
+   "videos": 3,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "907, 427 and 180 views after 14, 12 and 10 h; the last 5 old stories with 9 to 64 after 24 to 48 h. First verdict about 6 January."
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "since": "2026-12-25",
+   "videos": 31,
+   "videos_older_48h": 20,
+   "median_24h": {
+    "median": 483,
+    "videos": 3
+   },
+   "median_48h": {
+    "median": 16.5,
+    "videos": 2
+   },
+   "median_72h": {
+    "median": 427.5,
+    "videos": 2
+   },
+   "median_now_of_older_48h": 260.5,
+   "decision": "not growing: move to the kind that works",
+   "note": "Median 260.5 against 1019 of 18 to 24 December. Views only go up, so the present numbers are at least the 48 h numbers; growth.json shows 569 to 2830 for old videos within about 36 h. Inside the style: skits about plans, resolutions, New Year or the calendar median 133.5 (8 videos), somebody does something silly right now median 752.0 (12 videos). Sorted after the fact, small numbers, and the plan skits are mostly the later ones: that is why it is tested 2 against 2. Dave and Kevin 289.5 (10) against one-offs 165.5 (10): no clear winner. Since about 21 to 24 December new videos of other channels also get less, so the kind is not the only possible reason.",
+   "change": {
+    "new_kind": "right now",
+    "test": "2 of 4 slots on 1, 2 and 3 January; growth.json marks every video with kind now or mix",
+    "next_change_not_before": "2027-01-07",
+    "judge_on": "2027-01-05"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "Empire Maps",
+   "style": "game",
+   "since": "2026-12-29",
+   "videos": 2,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "owner test until 6 January: nothing changed. The four kinds of the test: fast, game, collage, full/engraving."
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "since": "2026-12-30",
+   "videos": 3,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": 375,
+    "videos": 1
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "375, 201 and 8 views after 20, 5 and 11 h."
+  }
+ ],
+ "videos": {
+  "zzNK7mUQyL4": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-23T00:00Z"
+  },
+  "iPUgewWVaDo": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-23T03:00Z"
+  },
+  "CJYfOUsuVHw": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-23T12:00Z"
+  },
+  "aEyExbBImS4": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-23T10:00Z"
+  },
+  "fnNMhnqs0sk": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-24T00:00Z"
+  },
+  "p28dVi3VM5E": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-24T10:00Z"
+  },
+  "o-06okoAgjE": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-24T03:00Z"
+  },
+  "U52EWWHG8ss": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-24T12:00Z"
+  },
+  "FxR_hXet7fc": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-25T10:00Z"
+  },
+  "T78lRW3ikRE": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-25T03:00Z"
+  },
+  "OtwUyxS3l-g": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-25T12:00Z"
+  },
+  "aodjoj0tlHg": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-25T00:00Z"
+  },
+  "mq986IHpFeA": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-26T00:00Z"
+  },
+  "PLsyqv7BhQY": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-26T03:00Z"
+  },
+  "_t7LlociUd8": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-26T12:00Z"
+  },
+  "pP72g6l0kzg": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-26T10:00Z"
+  },
+  "vi4ubqmr2Kg": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-27T12:30Z"
+  },
+  "4hbhS0vqmsA": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-27T14:00Z"
+  },
+  "VqwpLv49cTA": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-27T15:30Z"
+  },
+  "Sb0A2vquDtE": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-27T17:00Z"
+  },
+  "Q0fqSE6r_dI": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-27T23:00Z"
+  },
+  "Ye5NHU6FPV8": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-28T02:00Z"
+  },
+  "OSrsJyLx_CU": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-28T11:00Z"
+  },
+  "JnawP2A77_g": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-28T09:00Z"
+  },
+  "7y2OD8jAWac": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-28T23:00Z"
+  },
+  "eAi0Qq7o9dw": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-29T11:00Z"
+  },
+  "1zKEI0n74ao": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-29T02:00Z"
+  },
+  "jm3GBVUkiio": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-29T09:00Z"
+  },
+  "Oy14yYd-1EE": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-30T02:00Z"
+  },
+  "RUpZFRDIEAg": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-30T11:00Z"
+  },
+  "1Yp02gPKXXY": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-30T09:00Z"
+  },
+  "YftXedi476A": {
+   "channel": "Blocky Nightmares",
+   "style": "town and older stories",
+   "public": "2026-12-29T23:00Z"
+  },
+  "X4pNmTbZtmU": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2026-12-30T23:00Z"
+  },
+  "4-EoQdeQM5A": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2026-12-31T02:00Z"
+  },
+  "7t3JQDG1ve8": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2026-12-31T09:00Z"
+  },
+  "cmyRWVe7OzY": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2026-12-31T11:00Z"
+  },
+  "GeawlxktB2A": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-23T00:00Z"
+  },
+  "S0O6n4J0z0k": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-23T10:00Z"
+  },
+  "jhU6AQ3FgwE": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-23T12:00Z"
+  },
+  "ULtuBE24ZIo": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-23T03:00Z"
+  },
+  "VBp7tfiZnTg": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-24T10:00Z"
+  },
+  "UPAk86DLHgE": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-24T03:00Z"
+  },
+  "ELFE6pWJczY": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-24T00:00Z"
+  },
+  "R6-IT3PNMGk": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-24T12:00Z"
+  },
+  "2Ee1-CuUnAY": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T00:00Z"
+  },
+  "6GFjSPgov9g": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T03:00Z"
+  },
+  "HoNk-EWs5DQ": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T10:00Z"
+  },
+  "UwcNSjZxUKE": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T12:00Z"
+  },
+  "9pWfz28uJYQ": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-27T00:00Z"
+  },
+  "if1d9fsgMqw": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-27T12:00Z"
+  },
+  "JQC0VeABGVI": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T14:00Z"
+  },
+  "58zDDdaIj9I": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-25T23:00Z"
+  },
+  "NUa53LzWsXc": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-26T02:00Z"
+  },
+  "xXjL3OJpOng": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-26T09:00Z"
+  },
+  "A7wZYt7wQmE": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-26T11:00Z"
+  },
+  "BG3I1xW1WKQ": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-27T03:00Z"
+  },
+  "U5NLQmoalLM": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-27T14:00Z"
+  },
+  "4VQ3wfEyPPM": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-28T00:00Z"
+  },
+  "awC541WUgMg": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-28T03:00Z"
+  },
+  "ABlF-35WfWI": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-28T12:00Z"
+  },
+  "MSqQFHU9qLg": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-28T14:00Z"
+  },
+  "wUb3HwyT0Ic": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-29T00:00Z"
+  },
+  "YouN_cND7lw": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-29T03:00Z"
+  },
+  "6w1a4qeBqc8": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-29T12:00Z"
+  },
+  "Yyvplp35Gto": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-29T14:00Z"
+  },
+  "vKCxbSKmJWY": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-30T00:00Z"
+  },
+  "K6_rbgbaxo4": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-30T03:00Z"
+  },
+  "Z1ufc9rAe5E": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-30T12:00Z"
+  },
+  "UpualgryoYE": {
+   "channel": "Would You Survive",
+   "style": "phone and older stories",
+   "public": "2026-12-30T14:00Z"
+  },
+  "KxNNeIPym3k": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2026-12-31T03:00Z"
+  },
+  "Ei-2-XkbLzc": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2026-12-31T12:00Z"
+  },
+  "HSsZhNx8PA4": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2026-12-31T00:00Z"
+  },
+  "uH_ULgIFFyw": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-19T13:00Z"
+  },
+  "oORNT-gd1-w": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-19T23:00Z"
+  },
+  "uwz2hHf4zm8": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-20T01:00Z"
+  },
+  "_Hsht0sey_8": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-20T03:00Z"
+  },
+  "Vvd_78bWaeA": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-20T13:00Z"
+  },
+  "JFjS3vVZnNg": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-20T23:00Z"
+  },
+  "Cl4GHxx56pM": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-21T01:00Z"
+  },
+  "ip1XRHqdc_c": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-21T03:00Z"
+  },
+  "1ws-yjiVIV4": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-21T13:00Z"
+  },
+  "B0nOh5sztes": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-21T23:00Z"
+  },
+  "TX2UIjtbqYw": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-22T01:00Z"
+  },
+  "HLpRgz6Jm_g": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-22T03:00Z"
+  },
+  "invgu6SKYjc": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-22T13:00Z"
+  },
+  "USwyiuJUK7M": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-22T23:00Z"
+  },
+  "SrA-8zQOC6A": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-23T01:00Z"
+  },
+  "pZlpelsiKu0": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-23T03:00Z"
+  },
+  "o5iUqeb5C68": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-23T13:00Z"
+  },
+  "a5Be2yfYs1g": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-23T23:00Z"
+  },
+  "uap_cHlAMQs": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-24T01:00Z"
+  },
+  "_EqCY0tQ4mY": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-24T03:00Z"
+  },
+  "FYsx9MlkZ9s": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-24T13:00Z"
+  },
+  "8-1FdY_AS8o": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-24T23:00Z"
+  },
+  "LwGJ6glBJnE": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-25T01:00Z"
+  },
+  "4dV9ZZvGigc": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-25T03:00Z"
+  },
+  "WELdoiSAkRQ": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-25T13:00Z"
+  },
+  "Cisj8qQSmdE": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-25T23:00Z"
+  },
+  "mqNuXaaO0Fk": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-26T01:00Z"
+  },
+  "Y1SZthXgnQE": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-26T03:00Z"
+  },
+  "UPoYgXhnTek": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-26T13:00Z"
+  },
+  "NlSajI-M12A": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-26T23:00Z"
+  },
+  "FgXiMtTG7g4": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-27T01:00Z"
+  },
+  "YbLHQ31daPs": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-27T03:00Z"
+  },
+  "Wlj0zLj2Mi8": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-27T13:00Z"
+  },
+  "qk1qyF7kih0": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-27T23:00Z"
+  },
+  "HCFVLvZF3kQ": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-28T01:00Z"
+  },
+  "hvKZ_vaN3Fw": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-28T03:00Z"
+  },
+  "_15cmKZ3myo": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-28T13:00Z"
+  },
+  "0FhOi_KWjLU": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-28T23:00Z"
+  },
+  "DHisXi3UqD4": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-29T01:00Z"
+  },
+  "OGm8NFRBLyk": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-29T03:00Z"
+  },
+  "Y5_DKg9MVjA": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-29T13:00Z"
+  },
+  "ZDb1CC3xPvM": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-29T23:00Z"
+  },
+  "GoqiSTaL-lU": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-30T01:00Z"
+  },
+  "-4fXA3u4H-o": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-30T03:00Z"
+  },
+  "F0hqJvVTbQE": {
+   "channel": "Nobody Leaves",
+   "style": "stickman horror stories",
+   "public": "2026-12-30T13:00Z"
+  },
+  "Db0Q1HFUqz0": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2026-12-31T01:00Z"
+  },
+  "9BFUE8ztv6M": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2026-12-30T23:00Z"
+  },
+  "apQwMZ4l3Dw": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2026-12-31T03:00Z"
+  },
+  "UgoiGtccD9s": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-18T00:00Z"
+  },
+  "obc40s8NfRY": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-18T03:00Z"
+  },
+  "RNUV4C6siC0": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-18T12:00Z"
+  },
+  "Q380cvz76dA": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-19T00:00Z"
+  },
+  "O7Qt3FmTm-U": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-19T03:00Z"
+  },
+  "QPghDGdKo7Y": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-19T12:00Z"
+  },
+  "bHVuZsktwi8": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-20T00:00Z"
+  },
+  "mDMkHAeguN0": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-20T03:00Z"
+  },
+  "6KmPoex1wtU": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-20T12:00Z"
+  },
+  "k3nwN3Zs9wo": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-20T15:00Z"
+  },
+  "ud3F3uC_ido": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-19T18:14Z"
+  },
+  "lxiCXL0Ehno": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-21T00:00Z"
+  },
+  "XeWGvsh6u6o": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-21T12:00Z"
+  },
+  "2RRRp0SiJVY": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-21T10:00Z"
+  },
+  "mFVjLDdVuAo": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-21T03:00Z"
+  },
+  "MJk0JnrzNag": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-22T00:00Z"
+  },
+  "orMEqRh6jZo": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-22T03:00Z"
+  },
+  "hDLmkgH-d-Q": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-22T12:00Z"
+  },
+  "kpXPKs4RAk0": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-22T10:00Z"
+  },
+  "IBHEc5PhEiU": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-23T00:00Z"
+  },
+  "W_C6XSvrCkc": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-23T12:00Z"
+  },
+  "sx9vLtmA7F0": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-23T10:00Z"
+  },
+  "6PukuR9XEu8": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-23T03:00Z"
+  },
+  "7vgDEItzmZ8": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-24T00:00Z"
+  },
+  "eQ2qyPKfFj8": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-24T03:00Z"
+  },
+  "E2TIiDxPWxY": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-24T12:00Z"
+  },
+  "jtHtyzyG-KQ": {
+   "channel": "Stick Happens",
+   "style": "stickman one-off skits",
+   "public": "2026-12-24T10:00Z"
+  },
+  "cu_sAF_eYeg": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-25T00:00Z"
+  },
+  "DSAGw-Lnykg": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-25T03:00Z"
+  },
+  "64jUOT-hYeY": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-25T12:00Z"
+  },
+  "twTDsxUd07k": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-25T10:00Z"
+  },
+  "w9Yaap0Gt_4": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-26T00:00Z"
+  },
+  "V_Xe07lwtUY": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-26T03:00Z"
+  },
+  "kN7JkAPlF4I": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-26T12:00Z"
+  },
+  "36FBQX6ykAw": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-26T10:00Z"
+  },
+  "UVqjg4fWN3s": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-27T00:00Z"
+  },
+  "QK4k4QsIXh8": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-27T03:00Z"
+  },
+  "OdVbmzu2Csk": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-27T12:00Z"
+  },
+  "NtOZg047db0": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-27T10:00Z"
+  },
+  "A9gwF1uNTB0": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-28T00:00Z"
+  },
+  "5hlqeDGmeSA": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-28T03:00Z"
+  },
+  "aRI-katYahU": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-28T12:00Z"
+  },
+  "Xwm-df21AYg": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-28T10:00Z"
+  },
+  "WNBamQjJFjY": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-29T00:00Z"
+  },
+  "uVpC434kbBY": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-29T03:00Z"
+  },
+  "HWtPy8uuHLQ": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-29T12:00Z"
+  },
+  "mOppxGNj3Bc": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-29T10:00Z"
+  },
+  "pvTgqdvwzTg": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T00:00Z"
+  },
+  "Ufw4ObSzLSM": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T03:00Z"
+  },
+  "eS7o93Pef8A": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T10:00Z"
+  },
+  "gtK8yBx3lYI": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T00:00Z"
+  },
+  "2zAfinO7QzU": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T03:00Z"
+  },
+  "taW29PXJfNc": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T12:00Z"
+  },
+  "17_1GqyQtfQ": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-30T10:00Z"
+  },
+  "Eb_sTeVs52Y": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-31T00:00Z"
+  },
+  "9Ubk7xouPis": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-31T03:00Z"
+  },
+  "u-Z1inFgzXI": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-31T12:00Z"
+  },
+  "CEVFgzWTHZA": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2026-12-31T10:00Z"
+  },
+  "Mo-pi0PC1Ck": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-17T17:45Z"
+  },
+  "7OTjRz8opAQ": {
+   "channel": "Empire Maps",
+   "style": "brands",
+   "public": "2026-12-17T16:30Z"
+  },
+  "Xtp3kEec-Gs": {
+   "channel": "Empire Maps",
+   "style": "comedy",
+   "public": "2026-12-17T21:00Z"
+  },
+  "LhUuuyoHnfU": {
+   "channel": "Empire Maps",
+   "style": "brands",
+   "public": "2026-12-17T19:00Z"
+  },
+  "3wySv-jXzpE": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-18T17:45Z"
+  },
+  "oOkSJwNpwCs": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-18T16:30Z"
+  },
+  "gRQkS456kiU": {
+   "channel": "Empire Maps",
+   "style": "brands",
+   "public": "2026-12-18T16:00Z"
+  },
+  "7zuDjwRR8zU": {
+   "channel": "Empire Maps",
+   "style": "versus",
+   "public": "2026-12-18T23:00Z"
+  },
+  "CR64B-hlivY": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-19T03:00Z"
+  },
+  "eykJCqpV7Eo": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-19T11:00Z"
+  },
+  "KAdENgnSMK0": {
+   "channel": "Empire Maps",
+   "style": "comedy",
+   "public": "2026-12-19T16:00Z"
+  },
+  "lQ8MueQHHbo": {
+   "channel": "Empire Maps",
+   "style": "versus",
+   "public": "2026-12-19T23:00Z"
+  },
+  "cTgqwJUY0Qs": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-20T03:00Z"
+  },
+  "-9XQBnAyadY": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-20T11:00Z"
+  },
+  "njOgzbliLB0": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-20T16:00Z"
+  },
+  "NRvvA15ftGU": {
+   "channel": "Empire Maps",
+   "style": "versus",
+   "public": "2026-12-20T23:00Z"
+  },
+  "6mrNCz53mPk": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-21T03:00Z"
+  },
+  "tI43o85I8qg": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-21T11:00Z"
+  },
+  "HiJx57kTm9c": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-21T16:00Z"
+  },
+  "AQmkpXh_wpA": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-21T23:00Z"
+  },
+  "zCX6aXBUNFc": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-22T03:00Z"
+  },
+  "0VQGaz0IPpI": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-22T11:00Z"
+  },
+  "O5jm1VyykDM": {
+   "channel": "Empire Maps",
+   "style": "comedy",
+   "public": "2026-12-22T16:00Z"
+  },
+  "z-yMn4rte3k": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-22T21:00Z"
+  },
+  "X0uMtELyp9A": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-23T13:00Z"
+  },
+  "tbCII42ihlY": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-23T15:00Z"
+  },
+  "UmQAa5JtQgA": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-23T17:00Z"
+  },
+  "1cleR4a3hFU": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-23T21:00Z"
+  },
+  "7t1Ivt8AFYM": {
+   "channel": "Empire Maps",
+   "style": "biggest",
+   "public": "2026-12-24T13:00Z"
+  },
+  "BjS2Ho3_jRA": {
+   "channel": "Empire Maps",
+   "style": "truesize",
+   "public": "2026-12-24T15:00Z"
+  },
+  "VZ-GGEgcOP0": {
+   "channel": "Empire Maps",
+   "style": "comedy",
+   "public": "2026-12-24T16:00Z"
+  },
+  "8ZrhymONVqc": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-24T23:00Z"
+  },
+  "Bze_dsx1iiw": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-25T03:00Z"
+  },
+  "y24fDoUmy6w": {
+   "channel": "Empire Maps",
+   "style": "engraving",
+   "public": "2026-12-25T11:00Z"
+  },
+  "t3KYEBcQQ9I": {
+   "channel": "Empire Maps",
+   "style": "rise",
+   "public": "2026-12-25T16:00Z"
+  },
+  "JopXpUSPFQY": {
+   "channel": "Empire Maps",
+   "style": "versus",
+   "public": "2026-12-25T23:00Z"
+  },
+  "arjuDSvyubs": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2026-12-26T03:00Z"
+  },
+  "fxuEPVyiBnw": {
+   "channel": "Empire Maps",
+   "style": "engraving",
+   "public": "2026-12-26T11:00Z"
+  },
+  "Or8mCDHC670": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-26T16:00Z"
+  },
+  "2UdY9L_6zVM": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-26T23:00Z"
+  },
+  "Wf-5UUCc_YM": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2026-12-27T03:00Z"
+  },
+  "Ug4M3lYup1k": {
+   "channel": "Empire Maps",
+   "style": "engraving",
+   "public": "2026-12-27T11:00Z"
+  },
+  "j0wFPQeF4gk": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-27T16:00Z"
+  },
+  "6p0Hg1romAg": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-27T23:00Z"
+  },
+  "3nmvP2qqUZA": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-28T03:00Z"
+  },
+  "p90-cxWt-Z8": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-28T11:00Z"
+  },
+  "XjHWsK6B_48": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-28T16:00Z"
+  },
+  "1piQtj3N8h4": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-28T23:00Z"
+  },
+  "W0yX1cuEdzY": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-29T03:00Z"
+  },
+  "hyhaDNYV1Zs": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-29T11:00Z"
+  },
+  "0a-L9YBnd-Y": {
+   "channel": "Empire Maps",
+   "style": "full",
+   "public": "2026-12-29T16:00Z"
+  },
+  "ovJjeUh6Qdg": {
+   "channel": "Empire Maps",
+   "style": "fast",
+   "public": "2026-12-29T23:00Z"
+  },
+  "wc7SBKJtYcg": {
+   "channel": "Empire Maps",
+   "style": "game",
+   "public": "2026-12-30T03:00Z"
+  },
+  "TVHP273p-RE": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2026-12-30T11:00Z"
+  },
+  "u20RMm4WxXg": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2026-12-30T16:00Z"
+  },
+  "J4l2MDGwYPY": {
+   "channel": "Empire Maps",
+   "style": "fast",
+   "public": "2026-12-30T23:00Z"
+  },
+  "iiuuSOVZWk4": {
+   "channel": "Empire Maps",
+   "style": "game",
+   "public": "2026-12-31T03:00Z"
+  },
+  "hvg4kH-GvzU": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2026-12-31T11:00Z"
+  },
+  "jC31nhgIxLM": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2026-12-30T17:00Z"
+  },
+  "NEKsR9DAmUU": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2026-12-31T02:00Z"
+  },
+  "0qRdVkZDLWA": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2026-12-31T08:00Z"
+  }
+ },
+ "snapshots": [
+  {
+   "time": "2026-12-31T12:46Z",
+   "views": {
+    "zzNK7mUQyL4": 7,
+    "iPUgewWVaDo": 155,
+    "CJYfOUsuVHw": 8,
+    "aEyExbBImS4": 380,
+    "fnNMhnqs0sk": 75,
+    "p28dVi3VM5E": 4,
+    "o-06okoAgjE": 114,
+    "U52EWWHG8ss": 527,
+    "FxR_hXet7fc": 51,
+    "T78lRW3ikRE": 122,
+    "OtwUyxS3l-g": 145,
+    "aodjoj0tlHg": 12,
+    "mq986IHpFeA": 8,
+    "PLsyqv7BhQY": 92,
+    "_t7LlociUd8": 69,
+    "pP72g6l0kzg": 138,
+    "vi4ubqmr2Kg": 1260,
+    "4hbhS0vqmsA": 1067,
+    "VqwpLv49cTA": 1189,
+    "Sb0A2vquDtE": 991,
+    "Q0fqSE6r_dI": 176,
+    "Ye5NHU6FPV8": 66,
+    "OSrsJyLx_CU": 77,
+    "JnawP2A77_g": 99,
+    "7y2OD8jAWac": 197,
+    "eAi0Qq7o9dw": 10,
+    "1zKEI0n74ao": 256,
+    "jm3GBVUkiio": 35,
+    "Oy14yYd-1EE": 14,
+    "RUpZFRDIEAg": 6,
+    "1Yp02gPKXXY": 26,
+    "YftXedi476A": 285,
+    "X4pNmTbZtmU": 16,
+    "4-EoQdeQM5A": 300,
+    "7t3JQDG1ve8": 151,
+    "cmyRWVe7OzY": 4,
+    "GeawlxktB2A": 61,
+    "S0O6n4J0z0k": 13,
+    "jhU6AQ3FgwE": 1,
+    "ULtuBE24ZIo": 5,
+    "VBp7tfiZnTg": 1,
+    "UPAk86DLHgE": 4,
+    "ELFE6pWJczY": 0,
+    "R6-IT3PNMGk": 0,
+    "2Ee1-CuUnAY": 0,
+    "6GFjSPgov9g": 0,
+    "HoNk-EWs5DQ": 4,
+    "UwcNSjZxUKE": 7,
+    "9pWfz28uJYQ": 7,
+    "if1d9fsgMqw": 2,
+    "JQC0VeABGVI": 2,
+    "58zDDdaIj9I": 5,
+    "NUa53LzWsXc": 17,
+    "xXjL3OJpOng": 14,
+    "A7wZYt7wQmE": 9,
+    "BG3I1xW1WKQ": 3,
+    "U5NLQmoalLM": 6,
+    "4VQ3wfEyPPM": 1,
+    "awC541WUgMg": 4,
+    "ABlF-35WfWI": 2,
+    "MSqQFHU9qLg": 0,
+    "wUb3HwyT0Ic": 5,
+    "YouN_cND7lw": 1,
+    "6w1a4qeBqc8": 0,
+    "Yyvplp35Gto": 0,
+    "vKCxbSKmJWY": 0,
+    "K6_rbgbaxo4": 3,
+    "Z1ufc9rAe5E": 3,
+    "UpualgryoYE": 6,
+    "KxNNeIPym3k": 0,
+    "Ei-2-XkbLzc": 0,
+    "HSsZhNx8PA4": 0,
+    "uH_ULgIFFyw": 193,
+    "oORNT-gd1-w": 638,
+    "uwz2hHf4zm8": 879,
+    "_Hsht0sey_8": 380,
+    "Vvd_78bWaeA": 309,
+    "JFjS3vVZnNg": 174,
+    "Cl4GHxx56pM": 489,
+    "ip1XRHqdc_c": 944,
+    "1ws-yjiVIV4": 680,
+    "B0nOh5sztes": 630,
+    "TX2UIjtbqYw": 312,
+    "HLpRgz6Jm_g": 222,
+    "invgu6SKYjc": 355,
+    "USwyiuJUK7M": 305,
+    "SrA-8zQOC6A": 233,
+    "pZlpelsiKu0": 198,
+    "o5iUqeb5C68": 225,
+    "a5Be2yfYs1g": 70,
+    "uap_cHlAMQs": 149,
+    "_EqCY0tQ4mY": 156,
+    "FYsx9MlkZ9s": 68,
+    "8-1FdY_AS8o": 233,
+    "LwGJ6glBJnE": 266,
+    "4dV9ZZvGigc": 85,
+    "WELdoiSAkRQ": 406,
+    "Cisj8qQSmdE": 90,
+    "mqNuXaaO0Fk": 63,
+    "Y1SZthXgnQE": 84,
+    "UPoYgXhnTek": 67,
+    "NlSajI-M12A": 218,
+    "FgXiMtTG7g4": 3,
+    "YbLHQ31daPs": 19,
+    "Wlj0zLj2Mi8": 33,
+    "qk1qyF7kih0": 43,
+    "HCFVLvZF3kQ": 9,
+    "hvKZ_vaN3Fw": 71,
+    "_15cmKZ3myo": 13,
+    "0FhOi_KWjLU": 28,
+    "DHisXi3UqD4": 16,
+    "OGm8NFRBLyk": 34,
+    "Y5_DKg9MVjA": 8,
+    "ZDb1CC3xPvM": 21,
+    "GoqiSTaL-lU": 8,
+    "-4fXA3u4H-o": 28,
+    "F0hqJvVTbQE": 64,
+    "Db0Q1HFUqz0": 427,
+    "9BFUE8ztv6M": 907,
+    "apQwMZ4l3Dw": 180,
+    "UgoiGtccD9s": 1437,
+    "obc40s8NfRY": 1353,
+    "RNUV4C6siC0": 1094,
+    "Q380cvz76dA": 1085,
+    "O7Qt3FmTm-U": 1214,
+    "QPghDGdKo7Y": 1028,
+    "bHVuZsktwi8": 702,
+    "mDMkHAeguN0": 1234,
+    "6KmPoex1wtU": 1005,
+    "k3nwN3Zs9wo": 3,
+    "ud3F3uC_ido": 1019,
+    "lxiCXL0Ehno": 1224,
+    "XeWGvsh6u6o": 724,
+    "2RRRp0SiJVY": 1035,
+    "mFVjLDdVuAo": 1050,
+    "MJk0JnrzNag": 2842,
+    "orMEqRh6jZo": 913,
+    "hDLmkgH-d-Q": 943,
+    "kpXPKs4RAk0": 1004,
+    "IBHEc5PhEiU": 1121,
+    "W_C6XSvrCkc": 168,
+    "sx9vLtmA7F0": 124,
+    "6PukuR9XEu8": 1032,
+    "7vgDEItzmZ8": 725,
+    "eQ2qyPKfFj8": 924,
+    "E2TIiDxPWxY": 239,
+    "jtHtyzyG-KQ": 727,
+    "cu_sAF_eYeg": 741,
+    "DSAGw-Lnykg": 844,
+    "64jUOT-hYeY": 763,
+    "twTDsxUd07k": 513,
+    "w9Yaap0Gt_4": 89,
+    "V_Xe07lwtUY": 1098,
+    "kN7JkAPlF4I": 137,
+    "36FBQX6ykAw": 767,
+    "UVqjg4fWN3s": 247,
+    "QK4k4QsIXh8": 190,
+    "OdVbmzu2Csk": 194,
+    "NtOZg047db0": 47,
+    "A9gwF1uNTB0": 305,
+    "5hlqeDGmeSA": 799,
+    "aRI-katYahU": 782,
+    "Xwm-df21AYg": 73,
+    "WNBamQjJFjY": 274,
+    "uVpC434kbBY": 31,
+    "HWtPy8uuHLQ": 33,
+    "mOppxGNj3Bc": 0,
+    "pvTgqdvwzTg": 156,
+    "Ufw4ObSzLSM": 55,
+    "eS7o93Pef8A": 483,
+    "gtK8yBx3lYI": 759,
+    "2zAfinO7QzU": 17,
+    "taW29PXJfNc": 165,
+    "17_1GqyQtfQ": 752,
+    "Eb_sTeVs52Y": 20,
+    "9Ubk7xouPis": 15,
+    "u-Z1inFgzXI": 3,
+    "CEVFgzWTHZA": 1,
+    "Mo-pi0PC1Ck": 673,
+    "7OTjRz8opAQ": 18,
+    "Xtp3kEec-Gs": 109,
+    "LhUuuyoHnfU": 128,
+    "3wySv-jXzpE": 815,
+    "oOkSJwNpwCs": 803,
+    "gRQkS456kiU": 71,
+    "7zuDjwRR8zU": 796,
+    "CR64B-hlivY": 768,
+    "eykJCqpV7Eo": 921,
+    "KAdENgnSMK0": 798,
+    "lQ8MueQHHbo": 832,
+    "cTgqwJUY0Qs": 974,
+    "-9XQBnAyadY": 801,
+    "njOgzbliLB0": 233,
+    "NRvvA15ftGU": 921,
+    "6mrNCz53mPk": 720,
+    "tI43o85I8qg": 94,
+    "HiJx57kTm9c": 290,
+    "AQmkpXh_wpA": 37,
+    "zCX6aXBUNFc": 153,
+    "0VQGaz0IPpI": 55,
+    "O5jm1VyykDM": 274,
+    "z-yMn4rte3k": 174,
+    "X0uMtELyp9A": 167,
+    "tbCII42ihlY": 124,
+    "UmQAa5JtQgA": 11,
+    "1cleR4a3hFU": 128,
+    "7t1Ivt8AFYM": 160,
+    "BjS2Ho3_jRA": 437,
+    "VZ-GGEgcOP0": 432,
+    "8ZrhymONVqc": 119,
+    "Bze_dsx1iiw": 184,
+    "y24fDoUmy6w": 414,
+    "t3KYEBcQQ9I": 102,
+    "JopXpUSPFQY": 178,
+    "arjuDSvyubs": 65,
+    "fxuEPVyiBnw": 46,
+    "Or8mCDHC670": 125,
+    "2UdY9L_6zVM": 51,
+    "Wf-5UUCc_YM": 81,
+    "Ug4M3lYup1k": 236,
+    "j0wFPQeF4gk": 1109,
+    "6p0Hg1romAg": 1007,
+    "3nmvP2qqUZA": 41,
+    "p90-cxWt-Z8": 90,
+    "XjHWsK6B_48": 90,
+    "1piQtj3N8h4": 63,
+    "W0yX1cuEdzY": 33,
+    "hyhaDNYV1Zs": 63,
+    "0a-L9YBnd-Y": 50,
+    "ovJjeUh6Qdg": 181,
+    "wc7SBKJtYcg": 189,
+    "TVHP273p-RE": 4,
+    "u20RMm4WxXg": 6,
+    "J4l2MDGwYPY": 46,
+    "iiuuSOVZWk4": 25,
+    "hvg4kH-GvzU": 0,
+    "jC31nhgIxLM": 375,
+    "NEKsR9DAmUU": 8,
+    "0qRdVkZDLWA": 208
+   }
+  }
+ ]
+}
