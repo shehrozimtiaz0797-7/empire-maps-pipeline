@@ -1,5 +1,31 @@
 # Ideas from competitors (newest on top)
 
+## 2026-12-31
+Judged by title, description, length and views (08:06-08:53 UTC); the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Nothing new that fits us: the World War II minute is now 6.1x (436K), the rest are wars or politics. Zack D. Films "Why pigeons bob their heads" 1.6x (38 s): an everyday thing nobody can explain, but still below our line of 2x.
+- Our own feed: the quizzes "Can You Guess All 5 Empires?" 563 and "Europe's Map Used to Look Like THIS, Guess All 5" 184, against 1-6 for the two statement videos of 30 December ("... Deleted a Whole Day", "... McDonald's Gave Up"). (One "How the ..." video, the Ottomans, has 171 too.) Second day in the same direction: the viewer should have something to answer.
+- Idea (collage world, as a question): "Three islands. On one of them it is already tomorrow. Which one? 1, 2 or 3." Answer: Big Diomede, about 4 km from Little Diomede and 21 hours ahead (20 in summer). Writer: check distance and hours again.
+**Nobody Leaves**
+- STRONG, from our own feed: "This Building Has 3 Cameras. My Screen Shows 4" has 903 views after 10 hours (34 s), "The School Is Empty Tonight. So Who Moved The Chairs?" 368 after 8 hours (28 s), "This Hospital Closed 10 Years Ago" 93 after 6 hours. The last 12 "POV ... (Part N)" videos have 8-71. Early, but clear: a fact that cannot be true in the title, no part number, and the viewer picks camera 1, 2, 3 or 4.
+- Couple of Horrorz: the two Christmas rules videos are 58 and 60 seconds long. The new "Follow the Rules" WITHOUT a special night has only 13K after 13 hours (0.2x): early, but it looks like the known night carried the hits, not the rules alone.
+- Idea 1 (cameras): "Camera 2 is eleven seconds behind the others." The guard sees himself walk past on 1, 3 and 4, and on camera 2 somebody walks behind him. Which camera is right?
+- Idea 2 (cameras + a known night, 1 January): the office is closed for the holiday, all four cameras show empty rooms, and in one of them the wall calendar already says 2 January.
+**Would You Survive?**
+- Fake Text Horror: the watch on the desk is now 4.0x (921 views in 2 days, 18 s). Device alarms so far: tracker 4.8x, watch 4.0x, car camera 2.8x. Would You Survive? (choice): ski test 2.3x (72K), "Which water?" still 1.2x, lifeguard test 4 only 0.1x after a day. A choice between three THINGS beats the fourth round of the same test.
+- Our own feed: all 15 last videos have 0-6 views, whatever the topic, so the topic alone cannot explain it, and new ideas alone will not fix it. The two new "Door, Window Or Phone?" and "Water, Flour Or The Lid?" videos (0 so far) are the right pattern: judge them after two days.
+- Idea (phone story): the smart scale in the bathroom sends "New weight saved: 0 kg", then "Second person detected". You live alone and you are in the kitchen. A: go and look. B: leave the flat. The clue: the time of the first message is a minute from now.
+**Blocky Nightmares**
+- Fibblox: "never come home late" (a double is home first) is now 1.1x (31K, 176 s), the best of its last six; the mirror, "nobody says I love you" and the empty boat have 6-10K each. The double at the family door is what people click on, and that is our own 9 PM town.
+- Roblox Shortzzz and DailyRoblox: nothing new for us (jokes, memes).
+- Our own feed: "Grandma And Her Sisters Are Outside. One Is NOT Alive" 260 after 7 hours (19 s); the same quiz with Dad and his brothers only 12 after 10 hours; Parts 14-16 have 6-26. So the pick-a-number quiz is not a sure thing yet: wait for more before changing the series.
+- Idea for the town: your school photo hangs in the hall, 1 to 4 in the back row. Every morning one child in it has turned to face the wall. Which one was not in your class yesterday? One detail (the shadow) gives it away from the first second.
+**Stick Happens**
+- Survival Animated: "Mom's slipper never misses" 1.5x (15K, 41 s), the thermostat 2.7x. Its videos of the last day are still too fresh. joshiiwuh is back, but with a film character: skip.
+- Our own feed: "My Coworker Ate 40 Cookies Before His Diet" 752, "Leaving In 5 Minutes" 755, "Out Of Office" 782, "Fold A Fitted Sheet" 456; plans and resolutions (gym, 10,000 steps, 400 emails) 16-33. A person doing something silly NOW beats a joke about a plan.
+- Idea for 2 January: Kevin takes one "last" chocolate from the office tin, again and again, and each time folds the empty wrapper back so carefully that Dave proudly offers the tin to the boss.
+**List**: added Mort (Nobody: English animated horror, long videos, 49-337K, about one a week; true-story collections, so topics only). Took MJV Animations and IMR Scary Tales off WYS (they stay with Nobody): their collections filled the WYS list. WYS has 8 now. Looked at and not taken: 60TOLIVE (one video so far, 1.3K in 9 days: look again), Night Rules Stories (silent since 23 November), Amberlight and Night Shift Rules (silent since early December), Stick Alive, StoriesFYP, Rescue Rick (stopped or under 100 views).
+
 ## 2026-12-30
 Judged by title, description and views (length where the page gave it); the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
