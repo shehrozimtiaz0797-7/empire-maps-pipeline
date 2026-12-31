@@ -20,6 +20,10 @@ def text(lines, glow=(255, 170, 60), g=.55, wide=960):
         if not t: continue
         kw = {'direction': 'rtl', 'language': 'ar'} if k == 'ar' else {}; f = fo(k, s)
         while d.textlength(t, font=f, **kw) > wide: s -= 2; f = fo(k, s)
+        if k != 'ar' and 'ﷺ' in t:          # Poppins has no ﷺ (an empty box stood there, 31 Dec): this sign comes from the Arabic font
+            q = [(x, fo('ar', int(s * 1.25)) if x == 'ﷺ' else f) for x in re.split('(ﷺ)', t) if x]; u = [d.textlength(x, font=z) for x, z in q]; x0 = W / 2 - sum(u) / 2
+            for (x, z), v in zip(q, u): d.text((x0, y), x, font=z, fill=(*c, 255), anchor='lm'); x0 += v
+            continue
         d.text((W / 2, y), t, font=f, fill=(*c, 255), anchor='mm', **kw)
     a = np.asarray(im).astype(np.float32) / 255; al = a[..., 3:]; sh = cv2.GaussianBlur(al, (0, 0), 14)
     gl = cv2.GaussianBlur(al, (0, 0), 26)[..., None] * np.array(glow, np.float32) / 255 * g
