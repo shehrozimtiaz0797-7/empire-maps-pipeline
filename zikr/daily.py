@@ -1,7 +1,7 @@
 """Zikr Minute: fills the upload times of the next 38 hours (Pakistan 7 AM, 1 PM, 6 PM, 10 PM) with new films. Films go up private with a publish time, so a late or failed run breaks nothing: the next run fills the gap.
 Used items and slots are kept in zikr/state.json. python zikr/daily.py [most films] [first item]"""
 import datetime as dt, json, os, subprocess, sys, traceback
-sys.path.insert(0, 'zikr'); import check, make, up, voice
+sys.path.insert(0, 'zikr'); import check, examine, make, up, voice
 UTC = dt.timezone.utc; HOURS = (2, 8, 13, 17); S = 'zikr/state.json'; BASE = ['zikr', 'zikr minute', 'azkar', 'dhikr', 'dua', 'hadith in urdu', 'islamic shorts', 'zikr in urdu']
 sh = lambda *a, **k: subprocess.run(a, **k)
 iso = lambda t: t.strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -48,6 +48,8 @@ def main(most=4, first=None, dry=False):
                 out = 'out/%s.mp4' % name; os.makedirs('out', exist_ok=True); P = make.film(it, wav, out); make.film(it, wav, out[:-4] + '.jpg', [])
                 i = float(sh('ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out, capture_output=True, text=True).stdout)
                 if abs(i - P['T']) > .3 or not 18 < i < 81: raise RuntimeError('film length %.1f' % i)
+                g, votes = examine.arabic(out, it)          # 31 Dec: second, strict listening of the finished film; no clear yes, no upload
+                if g is not True: raise RuntimeError('second listening: %s' % ('a mistake in the Arabic %s' % [v[2] for v in votes if not v[1]] if g is False else 'nobody could listen'))
                 vid = 'dry' if dry else up.upload(tok, out, it['title'], words(it), list(dict.fromkeys(it['tags'] + BASE)), iso(t))
                 print('RESULT', iso(t), name, vid, '%.1f s' % i, 'voice', who, flush=True); titles.add(it['title']); done = True
                 if not dry: keep(iso(t), dict(item=name, id=vid, voice=who, seconds=round(i, 1), title=it['title'], about=it['about'], hawala=it['hawala'], url=film_url(name, out)))
