@@ -167,7 +167,10 @@ class Film:
                 if q and now: hold = q[3] + (.5 if s.it.get('times', 3) > 1 and j < n - 1 else .3); hold = max(hold, P['seg'][[x[:2] for x in P['seg']].index((r, min(n - 1, pg * 2 + 1)))][3] + .3) if s.it.get('times', 3) > 1 else hold; put(fr, L[1], o * pin * sm((t - q[2] + .05) / .2) * sm((hold + .3 - t) / .35))
             if now and s.it.get('times', 3) > 1: u = t - P['round'][r]; put(fr, s.num[r], o * sm(u / .2), -14 * math.sin(max(0, min(1, u / .3)) * math.pi))
             for a, b in P['wait']: put(fr, s.now, o * vis(t, a, b + .15, .2, .2))
-        for (a, b), L in zip(P['mean'], s.mean): put(fr, L, vis(t, a, b, .3, .25))
+        for (a, b), L, x in zip(P['mean'], s.mean, s.it['meaning']):
+            o = vis(t, a, b, .3, .25)
+            if o > 0 and x.get('ar') is not None and s.it['scenes'][3].startswith('arch'): fr[960:1200] *= 1 - .88 * o * np.minimum(1, np.minimum(np.arange(240), np.arange(240)[::-1]) / 45.)[:, None, None].astype(np.float32)          # 31 Dec: the lit windows of the city stood behind the vowel marks (film 008)
+            put(fr, L, o)
         put(fr, s.end, vis(t, P['end'], 999), 16 * (1 - sm((t - P['end']) / .35)))
         return (np.clip(fr * (.25 + .75 * sm((P['T'] - t) / .35)), 0, 1) ** .94 * 255).astype(np.uint8)
 
