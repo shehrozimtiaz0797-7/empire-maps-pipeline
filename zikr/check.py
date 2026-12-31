@@ -28,6 +28,9 @@ def check(it):
     s = it['scenes']
     if len(s) != 4 or s[2] not in BE or any(x not in SC for x in (s[0], s[1], s[3])) or 'scale' in (s[0], s[3]): E.append('scenes')
     if it.get('times', 3) not in (1, 2, 3) or it.get('times', 3) > 1 and len(it['recite']) > 2: E.append('times: more than 2 Arabic lines are said once')
+    scr = it['hook'] + [it.get('source', '')] + [x[k] for x in it['intro'] + it['meaning'] for k in ('big', 'small')] + [x['tr'] for x in it['recite']] + [it['end'][k] for k in 'abc']
+    for x in scr:
+        if re.search('[^ -~…–’ﷺ]', x): E.append('a sign on the screen that the font does not have: ' + x)
     for k in ('hook_ur', 'source', 'about', 'hawala', 'tags', 'end'):
         if not it.get(k): E.append(k + ' missing')
     return E
