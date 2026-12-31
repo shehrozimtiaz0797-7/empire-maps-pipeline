@@ -1,0 +1,128 @@
+{
+ "id": "engraving_german_empire",
+ "title": "This Empire Was Born and Broken in the Same Room 🪞 #shorts",
+ "description": "On 18 January 1871, after Prussia beat France, the German Empire was proclaimed in the Hall of Mirrors of the Palace of Versailles, near Paris. By 1914 it reached from the Rhine to East Prussia. It lost the First World War in 1918, and on 28 June 1919 the peace treaty was signed in the same Hall of Mirrors. Germany lost about 13 percent of its territory (about 68,000 km²) and all its colonies.\n\nSources: Palace of Versailles (Proclamation of the German Empire 1871; Treaty of Versailles 1919), National Geographic (Treaty of Versailles).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #germany #versailles #europe #shorts",
+ "tags": [
+  "german empire",
+  "germany",
+  "versailles",
+  "hall of mirrors",
+  "treaty of versailles",
+  "1871",
+  "1919",
+  "prussia",
+  "european history",
+  "history maps",
+  "animated map"
+ ],
+ "hero": {
+  "label": "GERMAN EMPIRE",
+  "names": [
+   "German Empire",
+   "Germany"
+  ],
+  "labels": {
+   "1920": "GERMANY"
+  }
+ },
+ "hook": "erase",
+ "hook_map": 1914,
+ "zoom_max": 1.0,
+ "names_show": {
+  "France": "FRANCE",
+  "Russian Empire": "RUSSIA",
+  "Austro-Hungarian Empire": "AUSTRIA-HUNGARY",
+  "Poland": "POLAND",
+  "Denmark": "DENMARK"
+ },
+ "beats": [
+  {
+   "say": "This empire was born in a palace in France, and broken in the same room.",
+   "erase": "broken"
+  },
+  {
+   "say": "In 1871, Prussia beat France in a war.",
+   "map": 1880,
+   "year": "1871",
+   "sub": "PRUSSIA WINS",
+   "mood": "tense",
+   "cities": [
+    {
+     "n": "Berlin",
+     "lon": 13.4,
+     "lat": 52.52,
+     "word": "Prussia"
+    },
+    {
+     "n": "Paris",
+     "lon": 2.35,
+     "lat": 48.86,
+     "word": "France"
+    }
+   ]
+  },
+  {
+   "say": "Then the German Empire was declared in the Hall of Mirrors at Versailles.",
+   "year": "1871",
+   "sub": "HALL OF MIRRORS",
+   "sheet": {
+    "title": "PROCLAMATION OF EMPIRE",
+    "date": "18 January 1871"
+   },
+   "mood": "major",
+   "cities": [
+    {
+     "n": "Versailles",
+     "lon": 2.12,
+     "lat": 48.8,
+     "word": "Versailles"
+    }
+   ]
+  },
+  {
+   "say": "By 1914, it reached from the Rhine deep into the east.",
+   "map": 1914,
+   "year": "1914",
+   "sub": "AT ITS HEIGHT"
+  },
+  {
+   "say": "But in 1918, it lost the First World War.",
+   "year": "1918",
+   "sub": "DEFEAT",
+   "mood": "tense"
+  },
+  {
+   "say": "In 1919, the peace treaty was signed in that very same Hall of Mirrors.",
+   "year": "1919",
+   "sub": "THE SAME ROOM",
+   "sheet": {
+    "title": "TREATY OF VERSAILLES",
+    "date": "28 June 1919"
+   },
+   "mood": "quiet",
+   "cities": [
+    {
+     "n": "Versailles",
+     "lon": 2.12,
+     "lat": 48.8,
+     "word": "Mirrors"
+    }
+   ]
+  },
+  {
+   "say": "Germany lost about 13 percent of its land, and all of its colonies.",
+   "map": 1920,
+   "hit": "lost",
+   "year": "1919",
+   "sub": "ABOUT 13% LOST"
+  },
+  {
+   "say": "Which room in history changed the map the most?"
+  }
+ ],
+ "center": [
+  5.5,
+  49.5
+ ],
+ "width_km": 2000
+}

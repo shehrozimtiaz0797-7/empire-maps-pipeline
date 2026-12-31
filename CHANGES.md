@@ -5,6 +5,24 @@
 
 # Changes
 
+## 2026-12-31 (20:20 MY) Growth task: UPI world question first, German Empire engraving (no slot, time or style change)
+- Numbers (stats 11:12 UTC): 103,226 views, 308 subs (30 Dec 11:13 UTC: 102,553 / 307; +673 / +1). Today's uploads OK: Carthage fast (7 AM)
+  40 / 12 h, game steppe (11 AM) 25 / 8 h, world question New Year (7 PM, public 11:00 UTC). Tonight 12 AM = engraving Indonesia (turn after Samoa).
+  Same age: games 564 / 52 h and 189 / 32 h, fast stories 177 / 36 h; the collage engine is nearly dead: world McDonald's 1 / 24 h,
+  collage Samoa 6 / 19 h (earlier collage 32-80 in days, engravings 45-412). Told the owner and ASKED whether the 7 PM world question should become
+  a 2nd game; nothing changed without him. YouTube quota was used up before this run (11:14 UTC), so only stats.json numbers.
+- Trend research: viral "UPI Goes OUT OF THE WORLD! 10 Countries Now Accepting India's UPI" 1.0M; quiz "Guess Country By Missing Letters" 708K;
+  Google Trends US: New Year's Eve, sport. Trends pages for IN, PK, ID, BR, PH, TR, GB could not be read this run.
+- collage/world/002d_upi_abroad.json (NEW, stills checked): "Where Your UPI Works Outside India" - Bhutan 2021 first, UAE, Singapore 2023 (PayNow),
+  Nepal, Sri Lanka, Mauritius, Qatar 2025, Cambodia 2026 (4.5 million shops), France 2024 first in Europe (Eiffel Tower first merchant), "only some shops".
+  Greece and Maldives left out (sources disagree / transfers only). Sources: NPCI 2 Feb 2024, YourStory 13 Jul 2021, Business Today 2 Sep 2026,
+  Vajiram & Ravi Dec 2026, EaseMyTrip Dec 2026. Named 002d so it is the next world question (1 Jan, public 7 PM MY). Unused world questions: 5.
+- engraving/queue/003c_german_empire.json (NEW, stills checked): "This Empire Was Born and Broken in the Same Room" - proclaimed in the Hall of Mirrors
+  18 Jan 1871, peak 1914, lost the war 1918, treaty signed in the same hall 28 Jun 1919, about 13% of its land and all colonies lost (maps 1880, 1914, 1920).
+  Sources: Palace of Versailles (1871 and 1919 pages), National Geographic. Unused engravings: 6 (5 after tonight).
+- collage/queue still has 4 unused (Run/Manhattan, Zanzibar, Pig War, Pheasant Island); not refilled today because collage events are the weakest
+  format, waiting for the owner's answer.
+
 ## 2026-12-30 (19:30 MY) Growth task: New Year world question, Samoa tonight (no slot, time or style change)
 - Numbers (stats 11:13 UTC): 102,553 views, 307 subs (29 Dec 11:11 UTC: 101,339 / 306; +1,214 / +1). Today's uploads OK:
   Ottoman fast start (7 AM) 70 / 12 h, game Europe (11 AM) 82 / 8 h, world question McDonald's (7 PM, public 11:00 UTC); 12 AM run tonight.

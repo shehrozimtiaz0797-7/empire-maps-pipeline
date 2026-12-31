@@ -1,0 +1,846 @@
+{
+ "id": "world_upi_abroad",
+ "title": "Where Your UPI Works Outside India 📱 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "India's UPI now works outside India. Bhutan was first in July 2021 (UPI standards for its QR codes, BHIM app), then shops in the UAE, Singapore (linked with PayNow in 2023), Nepal, Sri Lanka and Mauritius, Qatar in 2025 and Cambodia in 2026 (KHQR codes at more than 4.5 million shops). In February 2024 France became the first European country to accept UPI, starting with tickets for the Eiffel Tower. Only participating shops take it, so check before you travel.\n\nSources: NPCI press release (UPI in France, 2 Feb 2024), YourStory (Bhutan, 13 Jul 2021), Business Today (2 Sep 2026), Vajiram & Ravi (Dec 2026), EaseMyTrip (Dec 2026).\n\nSubscribe for a new map story every day.\n\n#upi #india #geography #maps #shorts",
+ "tags": [
+  "upi",
+  "upi abroad",
+  "upi countries",
+  "countries that accept upi",
+  "india",
+  "digital payments",
+  "geography",
+  "maps",
+  "world map",
+  "did you know",
+  "shorts",
+  "bhutan",
+  "france",
+  "singapore"
+ ],
+ "sheets": {
+  "as": {
+   "ext": [
+    38,
+    -34,
+    114,
+    38
+   ],
+   "par": [
+    -10,
+    30
+   ],
+   "dots": [
+    [
+     103.8,
+     1.35,
+     9
+    ],
+    [
+     57.55,
+     -20.25,
+     9
+    ]
+   ],
+   "labels": [
+    [
+     78,
+     22,
+     "INDIA",
+     80,
+     18,
+     0
+    ],
+    [
+     75,
+     -8,
+     "INDIAN OCEAN",
+     90,
+     20,
+     0
+    ],
+    [
+     100,
+     32,
+     "CHINA",
+     70,
+     14,
+     0
+    ],
+    [
+     45,
+     15,
+     "ARABIA",
+     60,
+     12,
+     0
+    ]
+   ],
+   "states": [
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan",
+        "United Arab Emirates"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan",
+        "United Arab Emirates",
+        "Singapore"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan",
+        "United Arab Emirates",
+        "Singapore",
+        "Nepal",
+        "Sri Lanka",
+        "Mauritius"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan",
+        "United Arab Emirates",
+        "Singapore",
+        "Nepal",
+        "Sri Lanka",
+        "Mauritius",
+        "Qatar"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "India"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bhutan",
+        "United Arab Emirates",
+        "Singapore",
+        "Nepal",
+        "Sri Lanka",
+        "Mauritius",
+        "Qatar",
+        "Cambodia"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "eu": {
+   "ext": [
+    -12,
+    36,
+    20,
+    56
+   ],
+   "par": [
+    40,
+    50
+   ],
+   "labels": [
+    [
+     -8,
+     45,
+     "ATLANTIC",
+     70,
+     14,
+     0
+    ],
+    [
+     10,
+     51,
+     "GERMANY",
+     50,
+     8,
+     0
+    ],
+    [
+     -4,
+     40,
+     "SPAIN",
+     60,
+     10,
+     0
+    ],
+    [
+     -2,
+     53,
+     "BRITAIN",
+     50,
+     8,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "France"
+       ],
+       "clip": [
+        -6,
+        41,
+        10,
+        52
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "India's UPI works outside India now. But where?",
+   "sheet": "as",
+   "state": 0,
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      80,
+      20,
+      0.28
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      80,
+      19,
+      0.3
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "UPI",
+     "at": 0,
+     "size": 170,
+     "rot": -0.03,
+     "y": 430,
+     "style": "yellow",
+     "hold": 0
+    },
+    {
+     "type": "tiles",
+     "text": "WHERE?",
+     "at": "where",
+     "x": 540,
+     "y": 1150,
+     "size": 160
+    }
+   ]
+  },
+  {
+   "say": "First came tiny Bhutan, in 2021.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      88,
+      25,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "bhutan",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1200,
+    "from": [
+     90.4,
+     27.5
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "bhutan",
+     "ll": [
+      90.4,
+      27.4
+     ],
+     "r": [
+      120,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Bhutan",
+     "at": "bhutan",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      90.4,
+      27.5
+     ],
+     "dy": -150
+    },
+    {
+     "type": "tiles",
+     "text": "2021",
+     "at": "2021",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "Then shops in the UAE started taking it.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      56,
+      23,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "uae",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1200,
+    "from": [
+     54.3,
+     24
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "UAE",
+     "at": "uae",
+     "size": 120,
+     "rot": 0.03,
+     "ll": [
+      54.3,
+      24
+     ],
+     "dy": -150
+    }
+   ]
+  },
+  {
+   "say": "In 2023, Singapore linked its own phone payments to UPI.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      103.8,
+      3,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "singapore",
+    "to": 3,
+    "dur": 1.4,
+    "reach": 900,
+    "from": [
+     103.8,
+     1.35
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2023",
+     "at": "2023",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    },
+    {
+     "type": "ring",
+     "at": "singapore",
+     "ll": [
+      103.8,
+      1.35
+     ],
+     "r": [
+      90,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Singapore",
+     "at": "singapore",
+     "size": 96,
+     "rot": -0.03,
+     "ll": [
+      103.8,
+      1.35
+     ],
+     "dy": -150
+    }
+   ]
+  },
+  {
+   "say": "Then Nepal, Sri Lanka and the island of Mauritius joined.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.8,
+     "to": [
+      72,
+      8,
+      0.3
+     ]
+    }
+   ],
+   "paint": {
+    "at": "nepal",
+    "to": 4,
+    "dur": 2,
+    "reach": 1800,
+    "from": [
+     80,
+     10
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Nepal",
+     "at": "nepal",
+     "size": 74,
+     "rot": -0.03,
+     "ll": [
+      84,
+      28.3
+     ],
+     "dy": -90
+    },
+    {
+     "type": "card",
+     "text": "Sri Lanka",
+     "at": "sri",
+     "size": 74,
+     "rot": 0.03,
+     "ll": [
+      80.7,
+      7.8
+     ],
+     "dx": 110,
+     "dy": 60
+    },
+    {
+     "type": "ring",
+     "at": "mauritius",
+     "ll": [
+      57.55,
+      -20.25
+     ],
+     "r": [
+      80,
+      80
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Mauritius",
+     "at": "mauritius",
+     "size": 74,
+     "rot": -0.03,
+     "ll": [
+      57.55,
+      -20.25
+     ],
+     "dy": -120
+    }
+   ]
+  },
+  {
+   "say": "Qatar came in 2025.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      52,
+      25,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "qatar",
+    "to": 5,
+    "dur": 1.2,
+    "reach": 900,
+    "from": [
+     51.2,
+     25.3
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Qatar",
+     "at": "qatar",
+     "size": 100,
+     "rot": 0.03,
+     "ll": [
+      51.2,
+      25.3
+     ],
+     "dy": -150
+    },
+    {
+     "type": "tiles",
+     "text": "2025",
+     "at": "2025",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "And in 2026, Cambodia opened millions of shop codes to it.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      104.9,
+      12.5,
+      0.6
+     ]
+    }
+   ],
+   "paint": {
+    "at": "cambodia",
+    "to": 6,
+    "dur": 1.4,
+    "reach": 1200,
+    "from": [
+     104.9,
+     12.5
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2026",
+     "at": "2026",
+     "x": 540,
+     "y": 360,
+     "size": 210
+    },
+    {
+     "type": "card",
+     "text": "Cambodia",
+     "at": "cambodia",
+     "size": 96,
+     "rot": -0.03,
+     "ll": [
+      104.9,
+      12.5
+     ],
+     "dy": -150
+    },
+    {
+     "type": "card",
+     "text": "4.5 MILLION SHOPS",
+     "at": "millions",
+     "size": 80,
+     "rot": 0.02,
+     "y": 1150,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "But the biggest surprise is in Europe.",
+   "sheet": "eu",
+   "state": 0,
+   "drop": "surprise",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      3,
+      47,
+      0.5
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      2.5,
+      47,
+      0.55
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "EUROPE?",
+     "at": "europe",
+     "size": 130,
+     "rot": -0.04,
+     "y": 1150,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "In 2024, France became the first European country to accept UPI.",
+   "paint": {
+    "at": "france",
+    "to": 1,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     2.35,
+     48.86
+    ]
+   },
+   "items": [
+    {
+     "type": "tiles",
+     "text": "2024",
+     "at": "2024",
+     "x": 540,
+     "y": 360,
+     "size": 210
+    },
+    {
+     "type": "card",
+     "text": "France",
+     "at": "france",
+     "size": 110,
+     "rot": -0.03,
+     "ll": [
+      2.5,
+      46.5
+     ],
+     "dy": 0
+    },
+    {
+     "type": "card",
+     "text": "FIRST IN EUROPE",
+     "at": "first",
+     "size": 84,
+     "rot": 0.02,
+     "y": 1150,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "The first shop to take it? The Eiffel Tower.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      2.35,
+      48.5,
+      0.85
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pin",
+     "at": "eiffel",
+     "ll": [
+      2.29,
+      48.86
+     ]
+    },
+    {
+     "type": "card",
+     "text": "Eiffel Tower",
+     "at": "eiffel",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      2.29,
+      48.86
+     ],
+     "dy": -160
+    },
+    {
+     "type": "card",
+     "text": "TICKETS BY UPI",
+     "at": "tower",
+     "size": 84,
+     "rot": 0.02,
+     "y": 1150,
+     "style": "black"
+    }
+   ]
+  },
+  {
+   "say": "Only some shops take it, so check before you go.",
+   "items": [
+    {
+     "type": "card",
+     "text": "ONLY SOME SHOPS",
+     "at": "only",
+     "size": 96,
+     "rot": -0.03,
+     "y": 450,
+     "style": "paper"
+    }
+   ]
+  },
+  {
+   "say": "Which country should be next?",
+   "sheet": "as",
+   "state": 6,
+   "cut": true,
+   "hit": "next",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      78,
+      8,
+      0.27
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      78,
+      8,
+      0.29
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "tiles",
+     "text": "NEXT?",
+     "at": "next",
+     "x": 540,
+     "y": 1150,
+     "size": 170
+    }
+   ]
+  }
+ ]
+}

@@ -801,5 +801,60 @@
    "hwriter NEWYEAR +3 trend themes",
    "ask owner again: drop '(Part N)'"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "time_utc": "12:20",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 308,
+   "subs_yday": 307,
+   "total_views": 103226,
+   "total_views_yday": 102553,
+   "views_day": 673,
+   "views_now": {
+    "world_new_year_0h": 0,
+    "aura_biggest5_4h": 4,
+    "game_steppe_8h": 25,
+    "fast_carthage_12h": 40,
+    "collage_samoa_19h": 6,
+    "world_mcdonalds_24h": 1,
+    "game_europe_32h": 189,
+    "fast_ottoman_36h": 177,
+    "full_mamluk_43h": 50,
+    "game_guess5_52h": 564,
+    "full_safavid_56h": 33
+   }
+  },
+  "decision": [
+   "today's 3 uploads OK (Carthage fast, game steppe, world New Year); 22:50 run tonight = engraving Indonesia (turn)",
+   "collage-engine Shorts nearly dead: McDonald's 1 / 24 h, Samoa 6 / 19 h -> told owner, asked about a 2nd game instead (not changed)",
+   "world question 002d UPI abroad to front (1 Jan 7 PM)",
+   "engraving 003c German Empire / Versailles queued",
+   "YouTube API quota already used up at 11:14 UTC: numbers from stats.json only"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "time_utc": "12:20",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 17,
+   "subs_yday": 15,
+   "channel_views": 12203,
+   "channel_views_yday": 12091,
+   "views_day": 112,
+   "views_now": {
+    "nc_four_cameras_12h": 907,
+    "nc_empty_school_10h": 400,
+    "nc_hospital_8h": 148,
+    "part51_tree_22h": 60,
+    "part50_static_32h": 28
+   }
+  },
+  "decision": [
+   "new night-camera style far ahead of old stickman (907/12h vs best old 60/22h)",
+   "12 checked items unused, nightcam.yml schedules them; no change today"
+  ]
  }
 ]

@@ -673,5 +673,50 @@
   "channel": "both",
   "idea": "none fit honestly",
   "status": "noted"
+ },
+ {
+  "date": "2026-12-31",
+  "trend": "Viral geography Shorts (Hooked list): 'UPI Goes OUT OF THE WORLD! 10 Countries Now Accepting India's UPI' 1.0M, 'Guess Country By Missing Letters' quiz 708K, countryballs Spanish/Portuguese 0.5-1.0M, 'Three Countries Repeatedly' 1.6M",
+  "source": "hooked.so/viral-videos/youtube/geography (no dates on page)",
+  "region": "India / LatAm / global",
+  "channel": "empire-maps",
+  "idea": "WORLD QUESTION 'Where Your UPI Works Outside India' (collage/world/002d, public 1 Jan 7 PM MY); quizzes keep winning -> game format",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-31",
+  "trend": "Google Trends US 24h: new year's eve 200K+, NBA/college sport, 'power grid emergency declared', 'rose parade', 'pro bowl 2027'",
+  "source": "trends.google.com/trending realtime geo=US",
+  "region": "US",
+  "channel": "both",
+  "idea": "New Year already covered by world_new_year_first (public today 11:00 UTC); nothing else fits honestly",
+  "status": "noted"
+ },
+ {
+  "date": "2026-12-31",
+  "trend": "Google Trends IN/PK/ID/BR/PH/TR/GB: pages not reachable from this run (permission timeout)",
+  "source": "trends.google.com",
+  "region": "IN,PK,ID,BR,PH,TR,GB",
+  "channel": "both",
+  "idea": "-",
+  "status": "not read"
+ },
+ {
+  "date": "2026-12-31",
+  "trend": "Earlier week: 'The German Empire Is HOW Many Countries Today?' 424K, fall-of-empire Shorts 150-190K",
+  "source": "growth/trends.json 30 Dec",
+  "region": "global",
+  "channel": "empire-maps",
+  "idea": "ENGRAVING 'Born and Broken in the Same Room' (German Empire, Versailles 1871/1919), engraving/queue/003c",
+  "status": "used"
+ },
+ {
+  "date": "2026-12-31",
+  "trend": "Own channel: new night-camera Shorts 907 / 12 h, 400 / 10 h, 148 / 8 h vs old stickman 8-60 at 24 h",
+  "source": "stats.json 11:12 UTC",
+  "region": "own",
+  "channel": "nobody-leaves",
+  "idea": "keep night cameras; 12 checked items in stock (3 days)",
+  "status": "noted"
  }
 ]
