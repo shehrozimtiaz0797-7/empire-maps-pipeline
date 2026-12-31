@@ -5,6 +5,7 @@ Four Shorts a day, Pakistan time 7 AM, 1 PM, 6 PM, 10 PM (UTC 02, 08, 13, 17). E
 - `items/*.txt`: the films, used once each, in order. `state.json`: which film went to which time. `skip` in state.json: names never to use.
 - `check.py`: every Arabic line must stand letter by letter in the source it names. Run it after every change of the items; nothing is made from an item that fails.
 - `voice.py`: Gemini voice Charon; Gemini listens to every line afterwards. No checked Arabic, no film.
+- `examine.py` (31 Dec 2026, the owner wants not even a small mistake): the finished film is heard a second time, strictly, with a trap among the texts; no clear yes, no upload. Workflow "Zikr care": job `exam` (all films or named ones), `comments` (YouTube comments), `reply`.
 - `make.py`: the film. `scenes.py` + workflow "Zikr plates": the 3D scenes, rendered once (branch zikr-plates).
 - `daily.py` + workflow "Zikr daily": fills the next 38 hours, private with a publish time. Small copies of the last films: branch zikr-see.
 
