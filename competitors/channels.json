@@ -100,16 +100,14 @@
    "id": "UCZvpRu_dNQz1EiFMs4_RNbw",
    "name": "IMR Scary Tales",
    "for": [
-    "nobody",
-    "wys"
+    "nobody"
    ]
   },
   {
    "id": "UCewhVXvwUtIczThrKiiD-NQ",
    "name": "MJV Animations",
    "for": [
-    "nobody",
-    "wys"
+    "nobody"
    ]
   },
   {
@@ -232,6 +230,13 @@
    "name": "Textify",
    "for": [
     "wys"
+   ]
+  },
+  {
+   "id": "UCCFKfO6XSZ_qEd3kZeOK2Ew",
+   "name": "Mort",
+   "for": [
+    "nobody"
    ]
   }
  ]
