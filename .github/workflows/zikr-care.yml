@@ -1,9 +1,9 @@
 name: Zikr care
-# job "exam": hears the finished films again, strictly (zikr/examine.py). job "comments": reads YouTube comments; "reply": answers one.
+# job "exam": hears the finished films again, strictly (zikr/examine.py). job "comments": reads YouTube comments; "reply": answers one; "hide": makes a film with a PROVEN mistake private (items = its name, text = the mistake and the source).
 on:
   workflow_dispatch:
     inputs:
-      job: {description: "exam, comments or reply", default: "comments"}
+      job: {description: "exam, comments, reply or hide", default: "comments"}
       items: {description: "exam: item names, empty = all films", default: ""}
       comment: {description: "reply: comment id", default: ""}
       text: {description: "reply: text", default: ""}
@@ -33,4 +33,5 @@ jobs:
               python3 zikr/examine.py $ITEMS ;;
             comments) python3 zikr/comments.py list ;;
             reply) python3 zikr/comments.py reply "$COMMENT" ;;
+            hide) python3 zikr/hide.py "$ITEMS" ;;
           esac
