@@ -90,13 +90,13 @@
     "videos": 2
    },
    "median_now_of_older_48h": 260.5,
-   "decision": "not growing: move to the kind that works",
-   "note": "Median 260.5 against 1019 of 18 to 24 December. Views only go up, so the present numbers are at least the 48 h numbers; growth.json shows 569 to 2830 for old videos within about 36 h. Inside the style: skits about plans, resolutions, New Year or the calendar median 133.5 (8 videos), somebody does something silly right now median 752.0 (12 videos). Sorted after the fact, small numbers, and the plan skits are mostly the later ones: that is why it is tested 2 against 2. Dave and Kevin 289.5 (10) against one-offs 165.5 (10): no clear winner. Since about 21 to 24 December new videos of other channels also get less, so the kind is not the only possible reason.",
+   "decision": "not growing: change proposed, not started",
+   "note": "Median 260.5 against 1019 of 18 to 24 December. Views only go up, so the present numbers are at least the 48 h numbers; growth.json shows 569 to 2830 for old videos within about 36 h. Inside the style: skits about plans, resolutions, New Year or the calendar median 133.5 (8 videos), somebody does something silly right now median 752.0 (12 videos). Sorted after the fact, small numbers, and the plan skits are mostly the later ones: that is why a test of 2 against 2 is proposed. Dave and Kevin 289.5 (10) against one-offs 165.5 (10): no clear winner. Since about 21 to 24 December new videos of other channels also get less, so the kind is not the only possible reason.",
    "change": {
+    "status": "proposed; the writer task could not be changed in the scheduled run, waits for the owner",
     "new_kind": "right now",
-    "test": "2 of 4 slots on 1, 2 and 3 January; growth.json marks every video with kind now or mix",
-    "next_change_not_before": "2027-01-07",
-    "judge_on": "2027-01-05"
+    "test": "3 days, 2 of 4 slots",
+    "started": null
    }
   },
   {
