@@ -298,6 +298,26 @@ hawala: Sahih Muslim 408, darood ke alfaaz: Sahih al-Bukhari 6357
 verify: bukhari 6357
 tags: darood shareef, durood, allahumma salli ala muhammad, salawat, darood ki fazilat
 
+# 015-darood-b
+title: Ek Baar Darood Parhiye, Allah Ki 10 Rahmatein | Darood Shareef
+hook: EK DAFA PARHIYE | 10 RAHMATEIN | Darood Shareef
+hook_ur: ایک بار پڑھیے، اور اللہ کی دس رحمتیں پائیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جو مجھ پر ایک بار درود بھیجے، | EK BAAR DAROOD | jo mujh par bheje
+intro: اللہ اس پر دس رحمتیں نازل فرماتا ہے۔ | 10 RAHMATEIN | Allah us par nazil farmata hai
+source: Sahih Muslim 408
+recite: اللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ | Allahumma salli ala Muhammadin
+recite: وَعَلَى آلِ مُحَمَّدٍ | wa ala aali Muhammad
+times: 3
+meaning: اے اللہ، رحمت نازل فرما محمد صلی اللہ علیہ وسلم پر، | Rahmat nazil farma | Muhammad ﷺ par | 1
+meaning: اور ان کی آل پر۔ | Aur un ki aal par | . | 2
+end: آج کتنی بار درود پڑھا؟ کمنٹ میں لکھیے۔ | Aaj kitni baar parha? | Comment mein likhiye | Darood Shareef
+scenes: lamps mihrab beads-green lamps
+about: Nabi Kareem ﷺ ne farmaya: jo mujh par ek baar darood bheje, Allah us par das rahmatein nazil farmata hai. Yeh alfaaz Darood e Ibrahimi ke shuru ke hain.
+hawala: Sahih Muslim 408, darood ke alfaaz: Sahih al-Bukhari 6357
+verify: bukhari 6357
+tags: darood shareef, durood, allahumma salli ala muhammad, salawat, darood ki fazilat
+
 # 016-jawami-tasbeeh
 title: 3 Dafa Parhiye Aur Sawab Ghanton Ka | Sahih Muslim
 hook: 3 DAFA PARHIYE | BHAARI SAWAB | Hazrat Juwairiya (RA)
