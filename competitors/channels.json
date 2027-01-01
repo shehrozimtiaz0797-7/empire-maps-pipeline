@@ -120,7 +120,7 @@
   },
   {
    "id": "UC3C_Zy4aMx4LZ5-UqtNHihw",
-   "name": "Would You Survive? (choice)",
+   "name": "Split Second Test",
    "for": [
     "wys"
    ]
@@ -214,8 +214,7 @@
    "id": "UCgxR9oEE-UFndAGuSc3rj3A",
    "name": "Scary Story Time",
    "for": [
-    "wys",
-    "nobody"
+    "wys"
    ]
   },
   {
@@ -235,6 +234,13 @@
   {
    "id": "UCCFKfO6XSZ_qEd3kZeOK2Ew",
    "name": "Mort",
+   "for": [
+    "nobody"
+   ]
+  },
+  {
+   "id": "UCSYsB0lnHhuGRy2eAx2g-FA",
+   "name": "NightProtocol",
    "for": [
     "nobody"
    ]
