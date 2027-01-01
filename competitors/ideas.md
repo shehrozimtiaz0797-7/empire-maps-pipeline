@@ -1,5 +1,35 @@
 # Ideas from competitors (newest on top)
 
+## 2027-01-01
+Judged by title, description, length and views (report 01:28 UTC, own feeds and some others again about 08:50 UTC); the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Zack D. Films "How Vending Machines Work" 2.5x (5.8M in 27 hours, 57 s): the hidden inside of a thing everybody uses. The rest is wars, politics or the known speedruns.
+- Our own feed CORRECTS the last two days: a quiz is not enough by itself. "Can You Guess All 5 Empires?" 565 and "Guess All 5" 207, but "5 Horse Empires ... Name Them!" only 59 after 30 hours and "3 Seconds Each" 14 after 6. And a big empire FALLING does as well as most quizzes: Ottomans "lost 3 continents" 206, Byzantium "slowly vanished" 113 after 10 hours, Carthage "lost everything" 91; rise and rule only 53-64. Small world facts as a statement: 5-19.
+- Idea 1 (quiz + fall): "Three empires. One of them was still alive when Columbus sailed. Which one?" Choose three names everybody knows, one clear answer. Writer: check all the dates.
+- Idea 2 (collage world, for 12-13 January): "These people celebrate New Year twice." Two calendars, 1 and 14 January, Serbia at the end (the old Julian calendar; 14 January 2027 in two sources, not a public holiday). Writer: check the 13 days again.
+**Nobody Leaves**
+- STRONG, our own feed: the camera videos hold. Six of them have 586-1,024 views ("One Swing Starts To Move" 985 after 6 hours, "3 Cameras In My House. The App Shows 4" 952 after 10, "The Dolls ... Must Face The Wall" 769), 27-34 s; the last POV parts mostly 9-34. Only "Rule 1 Of This Night Job: Never Look At Machine 4" is at 100 after 8 hours. So: a picture of ONE thing that is wrong beats a rule in the title.
+- The same at Couple of Horrorz: "Follow the rules" for New Year's Eve 13K after 17 hours (0.2x), the one without a special night 64K (1.0x). Only the two Christmas ones were hits: do not build a series on rule lists.
+- NEW: NightProtocol (English, 3D animated horror, Shorts 66-76 s, usually about 28K): a made-up "you were born as this old legend" 10x (281K, 6 days), "if you hit a spider, don't let it escape" 5.4x (152K, 4 days). Pattern of the second: a small careless act everybody has done, and it comes back for you. Warning: the same with a rat, a worm and a seagull has only 5-6K, so the fear must be one everybody has. Its 12-minute rule stories have 450-780.
+- Idea 1 (cameras): "I threw a snail over the garden wall. Camera 1 found it again." Each night it is one camera nearer to the bedroom, and it is not the size of a snail any more. Which camera is it on tonight?
+- Idea 2 (cameras): the guard wipes one hand print off the glass of camera 3. Now all four pictures have a hand print, and it is on the inside.
+**Would You Survive?**
+- Split Second Test (new name of "Would You Survive? (choice)"): ski test 2.9x (91K), "Which water?" 1.2x (37K), the paramedic on New Year's Eve 8K after 12 hours (0.3x, but 1.8K seven hours earlier), lifeguard test 4 0.1x. Same as yesterday: three things or three ways to go. Fake Text Horror: nothing new.
+- Our own feed: the last 15 videos, both phone stories and the new survival choices, have 0-9 views. The first two choices are at 0 after about 30 hours. A topic cannot do that; it looks as if the channel is hardly shown at all. The owner should look at the channel in YouTube Studio before more ideas are judged by their views.
+- Idea (choice): you wake up in a tent and the air is heavy; a small barbecue still glows inside. 1: sleep on. 2: open it and get out. 3: pour water on it. The clue is the barbecue in the first second. Writer: take the answer from official carbon monoxide advice.
+- Idea (phone story): the family map shows everybody at home, and your own dot is in the cellar. You are on the sofa. A: call your number. B: leave the house. The clue: the dot has your photo, but taken tonight.
+**Blocky Nightmares**
+- Fibblox: "nobody says I love you" went from 15K to 28K in 7 hours (1.1x, 165 s). Pattern: the rule is there out of love, not out of evil, and it has a price you can count. "Never stop singing" 2K after 14 hours: early. The FatCat's shadow story in episodes: 0.1-0.6x, so episodes lose again.
+- Our own feed: "3 Boys Say They Are Max. One Of Them Is LYING" 454 after a day, Grandma and her sisters 365; the cousins 63, the teachers 22, the bus stop 18 (7-22 hours). The name of the quiz is the same, so the best one is different in this: three people CLAIM something and the viewer catches a liar.
+- Idea 1 (quiz): three friends say they have just walked home through the snow. One is lying: one pair of shoes is dry. Same kind: three children say they slept badly, one bed was never touched.
+- Idea 2 (town, one complete story): nobody here may ask the night bus driver his name. Everybody thinks he is dangerous. The reason: each time he says it he forgets one stop, and he is the one who brings the lost children home.
+**Stick Happens**
+- joshiiwuh: toddlers every 10 seconds, part 6: 2.6x (1.0M in 14 hours, 70 s). One type of person, many quick examples, a clock that runs. Survival Animated: "We have that at home" 0.7x after 15 hours, still growing.
+- Our own feed: "Dave Locked Our Phones For Family Time" 870 after 9 hours (32 s), our best of the week; the New Year jokes (grapes, resolution, cake, full phone, polar plunge) 12-120. New Year is over: everyday life with Dave and Kevin doing something silly NOW.
+- Idea for Monday 4 January: first day back, with a clock. 9:00 Kevin greets everybody, 9:04 he asks when lunch is, 9:07 he asks for holiday. Dave has his coat on the whole time.
+- Idea 2: the lunch box Kevin left in the office fridge in December. Dave introduces it to the boss as the new colleague.
+**List**: added NightProtocol (Nobody). Took Scary Story Time off Nobody (stays with WYS). Renamed "Would You Survive? (choice)" to Split Second Test. Looked at and not taken: Don't Click (rule Shorts, all about 1.3K, silent since 19 December), Rule 13 and Nightfall Rules (stopped), Do Not Answer (under 300 views), This Town Has Rules and five more "In This Town" channels (tiny or stopped), Darkbox (not our subject), 60TOLIVE (still one video).
+
 ## 2026-12-31
 Judged by title, description, length and views (08:06-08:53 UTC); the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
