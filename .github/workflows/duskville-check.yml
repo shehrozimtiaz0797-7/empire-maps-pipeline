@@ -1,0 +1,25 @@
+name: Duskville login check
+# Says only whether the Duskville upload login (secret DUSK_YT_REFRESH_TOKEN, tools/duskville-login.js) works and which channel it is. Prints no login data, sends nothing.
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          T: ${{ secrets.DUSK_YT_REFRESH_TOKEN }}
+          I: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com
+          S: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+        run: |
+          cat > c.js <<'E'
+          (async () => {
+            const e = process.env; if (!e.S) return console.log('RESULT: secret YT_CHAT_CLIENT_SECRET is missing'); if (!e.T) return console.log('RESULT: secret DUSK_YT_REFRESH_TOKEN is missing');
+            const k = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: e.I, client_secret: e.S, refresh_token: e.T.trim(), grant_type: 'refresh_token' }) })).json();
+            if (!k.access_token) return console.log('RESULT: login refused:', k.error);
+            const c = await (await fetch('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true', { headers: { Authorization: 'Bearer ' + k.access_token } })).json();
+            console.log('RESULT: ok, channel', ((c.items || [])[0] || { snippet: {} }).snippet.title || (c.error || {}).message, 'scope', k.scope);
+          })();
+          E
+          node c.js
