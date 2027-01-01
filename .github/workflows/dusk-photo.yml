@@ -1,0 +1,23 @@
+name: Duskville - photographs
+# Draws the old photographs that lie on tables in the stories (dusk/pics/src.json) and saves them in dusk/pics.
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          pip install -q numpy pillow opencv-python-headless; sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          cd dusk; python - <<'Q'
+          import json,os,subprocess
+          s=json.load(open('pics/src.json'));n=len(s['shots']);json.dump(dict(words=[],shots=[[i,i+1] for i in range(n)]),open('/tmp/p.json','w'))
+          for i,x in enumerate(s['shots']):
+              if os.path.exists('pics/'+x['file']):continue
+              f=i*24+12;subprocess.run(['python','render.py','pics/src.json','/tmp/p.json',str(i),f'{f}-{f}','/tmp/o','24','1200'],env=dict(os.environ,PHOTO='1'),stdout=subprocess.DEVNULL,check=True);subprocess.run(['python','oldphoto.py',f'/tmp/o/f{f:05d}.png','pics/'+x['file'],x['text']],check=True);print('RESULT',x['file'])
+          Q
+          git config user.name github-actions; git config user.email actions@github.com; git add pics/*.jpg; git commit -qm "Duskville: photographs" && git pull -q --rebase && git push -q
