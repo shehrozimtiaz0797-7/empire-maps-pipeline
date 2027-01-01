@@ -391,5 +391,176 @@
    "colonial empires",
    "empire map"
   ]
+ },
+ {
+  "id": "mongol",
+  "peak": 1279,
+  "brk": 1200,
+  "hook1": "This was the largest land empire ever.",
+  "hook2": "It began with one outcast boy.",
+  "screen1": [
+   "THE BIGGEST",
+   "LAND EMPIRE EVER"
+  ],
+  "screen2": "IT BEGAN WITH A BOY",
+  "question": [
+   "HOW DID THE MONGOLS",
+   "GET THIS BIG?"
+  ],
+  "years": [
+   1200,
+   1279,
+   1279,
+   1279
+  ],
+  "lines": [
+   "In 1206, Genghis Khan united the warring tribes.",
+   "His heirs rode all the way to Hungary.",
+   "One grandson sacked Baghdad, another conquered China.",
+   "Then the family turned on itself."
+  ],
+  "markers": [
+   [],
+   [
+    {
+     "name": "Hungary",
+     "lat": 47.5,
+     "lon": 19.04
+    }
+   ],
+   [
+    {
+     "name": "Baghdad",
+     "lat": 33.31,
+     "lon": 44.37
+    }
+   ],
+   []
+  ],
+  "title": "How One Outcast Boy Built the Largest Land Empire 🐎",
+  "description": "Mongol Empire expansion map: from the tribes of the steppe to the largest land empire in history.",
+  "tags": [
+   "mongol empire",
+   "mongol empire map history",
+   "genghis khan",
+   "kublai khan",
+   "largest empire in history",
+   "history of empires",
+   "empire map"
+  ]
+ },
+ {
+  "id": "mughal",
+  "peak": 1700,
+  "brk": 1530,
+  "hook1": "This empire built the Taj Mahal.",
+  "hook2": "It started much smaller.",
+  "screen1": [
+   "THEY BUILT",
+   "THE TAJ MAHAL"
+  ],
+  "screen2": "IT STARTED SMALL",
+  "question": [
+   "HOW DID THE MUGHALS",
+   "TAKE INDIA?"
+  ],
+  "years": [
+   1530,
+   1650,
+   1700,
+   1715
+  ],
+  "lines": [
+   "Babur won Delhi in 1526, with cannons.",
+   "Shah Jahan built the Taj Mahal for his wife.",
+   "Aurangzeb fought for decades to take the south.",
+   "He died in 1707, and the empire began to crack."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Delhi",
+     "lat": 28.65,
+     "lon": 77.23
+    }
+   ],
+   [
+    {
+     "name": "Agra",
+     "lat": 27.18,
+     "lon": 78.02
+    }
+   ],
+   [],
+   []
+  ],
+  "title": "How the Mughal Empire Took Almost All of India 🕌",
+  "description": "Mughal Empire expansion map: from Babur in Delhi to its greatest extent under Aurangzeb.",
+  "tags": [
+   "mughal empire",
+   "mughal empire map history",
+   "taj mahal",
+   "babur",
+   "aurangzeb",
+   "history of india",
+   "empire map"
+  ]
+ },
+ {
+  "id": "alexander",
+  "peak": -323,
+  "brk": -300,
+  "hook1": "He conquered all this, then died at 32.",
+  "hook2": "His generals tore it apart.",
+  "screen1": [
+   "HE TOOK ALL THIS",
+   "AND DIED AT 32"
+  ],
+  "screen2": "TORN APART",
+  "question": [
+   "WHAT HAPPENED AFTER",
+   "ALEXANDER DIED?"
+  ],
+  "years": [
+   -323,
+   -300,
+   -200,
+   -100
+  ],
+  "lines": [
+   "Alexander the Great died in Babylon in 323 BC.",
+   "He left no strong heir, so his generals fought.",
+   "One general's family became pharaohs of Egypt.",
+   "By 100 BC, their families held only this."
+  ],
+  "markers": [
+   [
+    {
+     "name": "Babylon",
+     "lat": 32.54,
+     "lon": 44.42
+    }
+   ],
+   [],
+   [
+    {
+     "name": "Alexandria",
+     "lat": 31.2,
+     "lon": 29.92
+    }
+   ],
+   []
+  ],
+  "title": "What Happened After Alexander the Great Died? 👑",
+  "description": "Alexander the Great's empire map at its greatest extent, and how his generals divided it.",
+  "tags": [
+   "alexander the great",
+   "alexander the great empire map",
+   "macedonian empire",
+   "seleucid empire",
+   "ptolemaic egypt",
+   "ancient history",
+   "empire map"
+  ]
  }
 ]
