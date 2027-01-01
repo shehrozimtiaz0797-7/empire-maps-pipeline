@@ -1,0 +1,4 @@
+{"lines":[],"shots":[
+{"file":"founding-1926.jpg","text":"DUSKVILLE, 1926","set":"town","opt":{"booth":false,"time":[12,0]},"light":"soft","who":[{"c":"man","at":[-1.35,0.1],"turn":8,"face":"serious"},{"c":"mom","at":[0.35,0],"pose":"front","face":"smile"},{"c":"man","at":[1.95,0.1],"turn":-8,"face":"neutral","pose":"hips"}],"focus":1,"cam":{"p":[0.3,-8.2,2.3],"to":[0.3,0,2.25],"lens":62,"f":6,"fo":[0,0,2]},"move":"still"},
+{"file":"mom-1926.jpg","text":"1926","set":"town","opt":{"booth":false,"time":[12,0]},"light":"soft","who":[{"c":"mom","at":[0.35,0],"pose":"front","face":"smile"}],"cam":{"p":[0.35,-5.2,2.35],"to":[0.35,0,2.3],"lens":78,"f":5,"fo":[0,-0.3,2.3]},"move":"still"}
+]}
