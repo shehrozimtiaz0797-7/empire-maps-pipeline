@@ -144,6 +144,149 @@
    "median_now_of_older_48h": null,
    "decision": "too early",
    "note": "375, 201 and 8 views after 20, 5 and 11 h."
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "since": "2026-12-31",
+   "videos": 7,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": 0.0,
+    "videos": 2
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "7 videos public, all 0 or 1 views after up to 37 h; the 32 older ones have a median of 3. All are public, processed and not marked as made for kids, uploads fine. Not a question of style alone: the channel page in Studio should be looked at. First verdict about 6 January."
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "since": "2026-12-31",
+   "videos": 8,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": 295.5,
+    "videos": 2
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "8 videos. The best are 516 (three Max) and 372 (grandma) after 28 and 35 h; older town stories have a median of 95.5. First verdict about 6 January."
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "since": "2026-12-31",
+   "videos": 7,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": 769,
+    "videos": 1
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "7 videos, 276 to 1046 views within 10 to 38 h; the last POV parts mostly stayed under 140. Strong start. First verdict about 6 January."
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "since": "2026-12-25",
+   "videos": 35,
+   "videos_older_48h": 27,
+   "median_24h": {
+    "median": 85.5,
+    "videos": 2
+   },
+   "median_48h": {
+    "median": 651,
+    "videos": 3
+   },
+   "median_72h": {
+    "median": 17.5,
+    "videos": 2
+   },
+   "median_now_of_older_48h": 247,
+   "decision": "not growing: no further change today",
+   "note": "27 videos older than 48 h, median 247 against 1019 of the style before; second half of them lower than the first (185 against 305). Plans, resolutions, New Year and calendar skits median 74 (9), somebody does something silly right now 696 (18); sorted after the fact. On 1 January the writer already made skits of actions instead of plans (874, 139, 14 and 1 views after 13, 3, 10 and 1 h), so the kind is moving by itself. Writer task still not changed: the question to the owner of 31 December is open. Next look at 48 h: 3 January.",
+   "change": {
+    "status": "proposed 31 December, waits for the owner; the writer moved to actions by itself on 1 January",
+    "new_kind": "right now",
+    "started": null
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Empire Maps",
+   "style": "game",
+   "since": "2026-12-29",
+   "videos": 3,
+   "videos_older_48h": 1,
+   "median_24h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_48h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": 207,
+   "decision": "too early",
+   "note": "owner test until 6 January: nothing changed. The four kinds of the test: fast, game, collage, full/engraving. Style here = game."
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "since": "2026-12-30",
+   "videos": 7,
+   "videos_older_48h": 0,
+   "median_24h": {
+    "median": 12,
+    "videos": 3
+   },
+   "median_48h": {
+    "median": 387,
+    "videos": 1
+   },
+   "median_72h": {
+    "median": null,
+    "videos": 0
+   },
+   "median_now_of_older_48h": null,
+   "decision": "too early",
+   "note": "7 videos: 387 and 339 are the best, 3 to 27 the weakest; very uneven. Nothing changed."
   }
  ],
  "videos": {
@@ -1341,6 +1484,136 @@
    "channel": "Zikr Minute",
    "style": "zikr minute",
    "public": "2026-12-31T08:00Z"
+  },
+  "0K3BbjI-PSI": {
+   "channel": "Empire Maps",
+   "style": "collage",
+   "public": "2027-01-01T11:00Z"
+  },
+  "bnsnyvAxqzQ": {
+   "channel": "Empire Maps",
+   "style": "game",
+   "public": "2027-01-01T03:00Z"
+  },
+  "CdHpPqE34Xw": {
+   "channel": "Empire Maps",
+   "style": "fast",
+   "public": "2026-12-31T23:00Z"
+  },
+  "44F5cizqy9g": {
+   "channel": "Empire Maps",
+   "style": "engraving",
+   "public": "2026-12-31T16:00Z"
+  },
+  "Nb9mlAeXE-w": {
+   "channel": "Empire Maps",
+   "style": "dots",
+   "public": "2026-12-31T07:00Z"
+  },
+  "2qCIuWVwf9Q": {
+   "channel": "Empire Maps",
+   "style": "aura",
+   "public": "2026-12-29T13:00Z"
+  },
+  "-udJBlsVXlk": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2027-01-01T03:00Z"
+  },
+  "fX2jofWr65w": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2027-01-01T01:00Z"
+  },
+  "tl6FFjEMe9M": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2026-12-31T23:00Z"
+  },
+  "ebxT6y-ckns": {
+   "channel": "Nobody Leaves",
+   "style": "night cameras",
+   "public": "2026-12-31T13:00Z"
+  },
+  "ytVSjDj4ufk": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2027-01-01T12:00Z"
+  },
+  "b90j8AcmVmo": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2027-01-01T10:00Z"
+  },
+  "hqSGgkW7MAQ": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2027-01-01T03:00Z"
+  },
+  "Ad_y-V-styw": {
+   "channel": "Stick Happens",
+   "style": "dave and kevin days",
+   "public": "2027-01-01T00:00Z"
+  },
+  "B9mX0gkylHM": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2027-01-01T08:00Z"
+  },
+  "QCG98fR4m9E": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2027-01-01T02:00Z"
+  },
+  "eenRJYRKMAs": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2026-12-31T17:00Z"
+  },
+  "GJbyG8ZA7V4": {
+   "channel": "Zikr Minute",
+   "style": "zikr minute",
+   "public": "2026-12-31T13:00Z"
+  },
+  "aem7NRtq_KQ": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2027-01-01T11:00Z"
+  },
+  "X7IGMz9rBqc": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2027-01-01T09:00Z"
+  },
+  "m9Uasl30uf0": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2027-01-01T02:00Z"
+  },
+  "1Rq5MwkAodQ": {
+   "channel": "Blocky Nightmares",
+   "style": "which one is not human",
+   "public": "2026-12-31T23:00Z"
+  },
+  "ZMqZ5EE2mmI": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2027-01-01T12:00Z"
+  },
+  "huoZhmEgSpM": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2027-01-01T03:00Z"
+  },
+  "uxHqLPVIWCc": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2027-01-01T00:00Z"
+  },
+  "_CXYuVebz3E": {
+   "channel": "Would You Survive",
+   "style": "choice shorts",
+   "public": "2026-12-31T14:00Z"
   }
  },
  "snapshots": [
@@ -1586,6 +1859,276 @@
     "jC31nhgIxLM": 375,
     "NEKsR9DAmUU": 8,
     "0qRdVkZDLWA": 208
+   }
+  },
+  {
+   "time": "2027-01-01T12:43Z",
+   "views": {
+    "zzNK7mUQyL4": 7,
+    "iPUgewWVaDo": 155,
+    "CJYfOUsuVHw": 8,
+    "aEyExbBImS4": 381,
+    "fnNMhnqs0sk": 75,
+    "p28dVi3VM5E": 4,
+    "o-06okoAgjE": 114,
+    "U52EWWHG8ss": 527,
+    "FxR_hXet7fc": 51,
+    "T78lRW3ikRE": 122,
+    "OtwUyxS3l-g": 145,
+    "aodjoj0tlHg": 12,
+    "mq986IHpFeA": 8,
+    "PLsyqv7BhQY": 92,
+    "_t7LlociUd8": 69,
+    "pP72g6l0kzg": 138,
+    "vi4ubqmr2Kg": 1263,
+    "4hbhS0vqmsA": 1067,
+    "VqwpLv49cTA": 1189,
+    "Sb0A2vquDtE": 991,
+    "Q0fqSE6r_dI": 176,
+    "Ye5NHU6FPV8": 66,
+    "OSrsJyLx_CU": 77,
+    "JnawP2A77_g": 99,
+    "7y2OD8jAWac": 195,
+    "eAi0Qq7o9dw": 10,
+    "1zKEI0n74ao": 256,
+    "jm3GBVUkiio": 39,
+    "Oy14yYd-1EE": 14,
+    "RUpZFRDIEAg": 8,
+    "1Yp02gPKXXY": 28,
+    "YftXedi476A": 284,
+    "X4pNmTbZtmU": 35,
+    "4-EoQdeQM5A": 372,
+    "7t3JQDG1ve8": 516,
+    "cmyRWVe7OzY": 75,
+    "GeawlxktB2A": 61,
+    "S0O6n4J0z0k": 13,
+    "jhU6AQ3FgwE": 1,
+    "ULtuBE24ZIo": 5,
+    "VBp7tfiZnTg": 1,
+    "UPAk86DLHgE": 4,
+    "ELFE6pWJczY": 0,
+    "R6-IT3PNMGk": 0,
+    "2Ee1-CuUnAY": 0,
+    "6GFjSPgov9g": 0,
+    "HoNk-EWs5DQ": 4,
+    "UwcNSjZxUKE": 7,
+    "9pWfz28uJYQ": 11,
+    "if1d9fsgMqw": 2,
+    "JQC0VeABGVI": 2,
+    "58zDDdaIj9I": 5,
+    "NUa53LzWsXc": 17,
+    "xXjL3OJpOng": 14,
+    "A7wZYt7wQmE": 9,
+    "BG3I1xW1WKQ": 3,
+    "U5NLQmoalLM": 6,
+    "4VQ3wfEyPPM": 1,
+    "awC541WUgMg": 4,
+    "ABlF-35WfWI": 2,
+    "MSqQFHU9qLg": 0,
+    "wUb3HwyT0Ic": 7,
+    "YouN_cND7lw": 1,
+    "6w1a4qeBqc8": 0,
+    "Yyvplp35Gto": 0,
+    "vKCxbSKmJWY": 0,
+    "K6_rbgbaxo4": 3,
+    "Z1ufc9rAe5E": 3,
+    "UpualgryoYE": 9,
+    "KxNNeIPym3k": 0,
+    "Ei-2-XkbLzc": 0,
+    "HSsZhNx8PA4": 0,
+    "uH_ULgIFFyw": 193,
+    "oORNT-gd1-w": 638,
+    "uwz2hHf4zm8": 879,
+    "_Hsht0sey_8": 380,
+    "Vvd_78bWaeA": 309,
+    "JFjS3vVZnNg": 174,
+    "Cl4GHxx56pM": 489,
+    "ip1XRHqdc_c": 944,
+    "1ws-yjiVIV4": 680,
+    "B0nOh5sztes": 630,
+    "TX2UIjtbqYw": 312,
+    "HLpRgz6Jm_g": 222,
+    "invgu6SKYjc": 355,
+    "USwyiuJUK7M": 305,
+    "SrA-8zQOC6A": 233,
+    "pZlpelsiKu0": 198,
+    "o5iUqeb5C68": 225,
+    "a5Be2yfYs1g": 70,
+    "uap_cHlAMQs": 149,
+    "_EqCY0tQ4mY": 156,
+    "FYsx9MlkZ9s": 68,
+    "8-1FdY_AS8o": 233,
+    "LwGJ6glBJnE": 266,
+    "4dV9ZZvGigc": 85,
+    "WELdoiSAkRQ": 406,
+    "Cisj8qQSmdE": 90,
+    "mqNuXaaO0Fk": 63,
+    "Y1SZthXgnQE": 84,
+    "UPoYgXhnTek": 67,
+    "NlSajI-M12A": 218,
+    "FgXiMtTG7g4": 3,
+    "YbLHQ31daPs": 19,
+    "Wlj0zLj2Mi8": 33,
+    "qk1qyF7kih0": 43,
+    "HCFVLvZF3kQ": 10,
+    "hvKZ_vaN3Fw": 71,
+    "_15cmKZ3myo": 14,
+    "0FhOi_KWjLU": 27,
+    "DHisXi3UqD4": 15,
+    "OGm8NFRBLyk": 34,
+    "Y5_DKg9MVjA": 9,
+    "ZDb1CC3xPvM": 21,
+    "GoqiSTaL-lU": 17,
+    "-4fXA3u4H-o": 28,
+    "F0hqJvVTbQE": 134,
+    "Db0Q1HFUqz0": 1031,
+    "9BFUE8ztv6M": 1027,
+    "apQwMZ4l3Dw": 650,
+    "UgoiGtccD9s": 1437,
+    "obc40s8NfRY": 1353,
+    "RNUV4C6siC0": 1094,
+    "Q380cvz76dA": 1085,
+    "O7Qt3FmTm-U": 1214,
+    "QPghDGdKo7Y": 1028,
+    "bHVuZsktwi8": 702,
+    "mDMkHAeguN0": 1234,
+    "6KmPoex1wtU": 1005,
+    "k3nwN3Zs9wo": 3,
+    "ud3F3uC_ido": 1019,
+    "lxiCXL0Ehno": 1225,
+    "XeWGvsh6u6o": 724,
+    "2RRRp0SiJVY": 1036,
+    "mFVjLDdVuAo": 1050,
+    "MJk0JnrzNag": 2842,
+    "orMEqRh6jZo": 913,
+    "hDLmkgH-d-Q": 943,
+    "kpXPKs4RAk0": 1004,
+    "IBHEc5PhEiU": 1121,
+    "W_C6XSvrCkc": 168,
+    "sx9vLtmA7F0": 124,
+    "6PukuR9XEu8": 1032,
+    "7vgDEItzmZ8": 725,
+    "eQ2qyPKfFj8": 924,
+    "E2TIiDxPWxY": 239,
+    "jtHtyzyG-KQ": 727,
+    "cu_sAF_eYeg": 741,
+    "DSAGw-Lnykg": 844,
+    "64jUOT-hYeY": 763,
+    "twTDsxUd07k": 513,
+    "w9Yaap0Gt_4": 89,
+    "V_Xe07lwtUY": 1098,
+    "kN7JkAPlF4I": 137,
+    "36FBQX6ykAw": 767,
+    "UVqjg4fWN3s": 247,
+    "QK4k4QsIXh8": 190,
+    "OdVbmzu2Csk": 203,
+    "NtOZg047db0": 47,
+    "A9gwF1uNTB0": 305,
+    "5hlqeDGmeSA": 802,
+    "aRI-katYahU": 781,
+    "Xwm-df21AYg": 74,
+    "WNBamQjJFjY": 272,
+    "uVpC434kbBY": 31,
+    "HWtPy8uuHLQ": 33,
+    "mOppxGNj3Bc": 2,
+    "pvTgqdvwzTg": 206,
+    "Ufw4ObSzLSM": 64,
+    "eS7o93Pef8A": 651,
+    "gtK8yBx3lYI": 763,
+    "2zAfinO7QzU": 32,
+    "taW29PXJfNc": 164,
+    "17_1GqyQtfQ": 748,
+    "Eb_sTeVs52Y": 49,
+    "9Ubk7xouPis": 60,
+    "u-Z1inFgzXI": 120,
+    "CEVFgzWTHZA": 51,
+    "Mo-pi0PC1Ck": 673,
+    "7OTjRz8opAQ": 18,
+    "Xtp3kEec-Gs": 109,
+    "LhUuuyoHnfU": 128,
+    "3wySv-jXzpE": 815,
+    "oOkSJwNpwCs": 803,
+    "gRQkS456kiU": 71,
+    "7zuDjwRR8zU": 797,
+    "CR64B-hlivY": 768,
+    "eykJCqpV7Eo": 921,
+    "KAdENgnSMK0": 798,
+    "lQ8MueQHHbo": 834,
+    "cTgqwJUY0Qs": 974,
+    "-9XQBnAyadY": 801,
+    "njOgzbliLB0": 233,
+    "NRvvA15ftGU": 921,
+    "6mrNCz53mPk": 720,
+    "tI43o85I8qg": 94,
+    "HiJx57kTm9c": 290,
+    "AQmkpXh_wpA": 37,
+    "zCX6aXBUNFc": 153,
+    "0VQGaz0IPpI": 55,
+    "O5jm1VyykDM": 275,
+    "z-yMn4rte3k": 174,
+    "X0uMtELyp9A": 167,
+    "tbCII42ihlY": 124,
+    "UmQAa5JtQgA": 11,
+    "1cleR4a3hFU": 127,
+    "7t1Ivt8AFYM": 160,
+    "BjS2Ho3_jRA": 437,
+    "VZ-GGEgcOP0": 430,
+    "8ZrhymONVqc": 119,
+    "Bze_dsx1iiw": 185,
+    "y24fDoUmy6w": 413,
+    "t3KYEBcQQ9I": 101,
+    "JopXpUSPFQY": 177,
+    "arjuDSvyubs": 64,
+    "fxuEPVyiBnw": 47,
+    "Or8mCDHC670": 133,
+    "2UdY9L_6zVM": 51,
+    "Wf-5UUCc_YM": 81,
+    "Ug4M3lYup1k": 236,
+    "j0wFPQeF4gk": 1113,
+    "6p0Hg1romAg": 1007,
+    "3nmvP2qqUZA": 41,
+    "p90-cxWt-Z8": 102,
+    "XjHWsK6B_48": 93,
+    "1piQtj3N8h4": 63,
+    "W0yX1cuEdzY": 34,
+    "hyhaDNYV1Zs": 64,
+    "0a-L9YBnd-Y": 53,
+    "ovJjeUh6Qdg": 207,
+    "wc7SBKJtYcg": 207,
+    "TVHP273p-RE": 5,
+    "u20RMm4WxXg": 6,
+    "J4l2MDGwYPY": 94,
+    "iiuuSOVZWk4": 65,
+    "hvg4kH-GvzU": 21,
+    "jC31nhgIxLM": 387,
+    "NEKsR9DAmUU": 27,
+    "0qRdVkZDLWA": 339,
+    "0K3BbjI-PSI": 16,
+    "bnsnyvAxqzQ": 19,
+    "CdHpPqE34Xw": 126,
+    "44F5cizqy9g": 24,
+    "Nb9mlAeXE-w": 10,
+    "2qCIuWVwf9Q": 130,
+    "-udJBlsVXlk": 1046,
+    "fX2jofWr65w": 276,
+    "tl6FFjEMe9M": 990,
+    "ebxT6y-ckns": 769,
+    "ytVSjDj4ufk": 1,
+    "b90j8AcmVmo": 139,
+    "hqSGgkW7MAQ": 14,
+    "Ad_y-V-styw": 874,
+    "B9mX0gkylHM": 168,
+    "QCG98fR4m9E": 7,
+    "eenRJYRKMAs": 3,
+    "GJbyG8ZA7V4": 12,
+    "aem7NRtq_KQ": 157,
+    "X7IGMz9rBqc": 173,
+    "m9Uasl30uf0": 43,
+    "1Rq5MwkAodQ": 60,
+    "ZMqZ5EE2mmI": 0,
+    "huoZhmEgSpM": 1,
+    "uxHqLPVIWCc": 0,
+    "_CXYuVebz3E": 0
    }
   }
  ]
