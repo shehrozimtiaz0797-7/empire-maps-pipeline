@@ -1,0 +1,64 @@
+name: Duskville - make a film
+# Voices, pictures (3D, many short jobs), sound. The finished film goes to the release "duskville-films". Uploads nothing to YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      story: {description: 'name of the story file, e.g. 001-midnight-call', required: true}
+      lanes: {description: 'how many render jobs at the same time', default: '7'}
+run-name: Duskville film ${{ inputs.story }}
+permissions: {contents: write}
+concurrency: {group: dusk-make, cancel-in-progress: false}
+env: {STORY: '${{ inputs.story }}'}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: {jobs: '${{ steps.p.outputs.jobs }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          pip install -q edge-tts; cd dusk; python3 voice.py "stories/$STORY.json" v; echo "jobs=$(cat v/jobs.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: voice, path: dusk/v, retention-days: 5}
+  draw:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(inputs.lanes) }}
+      matrix: {j: '${{ fromJSON(needs.voice.outputs.jobs) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/download-artifact@v4
+        with: {name: voice, path: dusk/v}
+      - env: {P: '${{ matrix.j.p }}', N: '${{ matrix.j.n }}'}
+        run: |
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          cd dusk; mkdir -p o
+          for x in $P; do s=${x%%:*}; r=${x#*:}; echo "shot $s frames $r $(date +%T)"; python render.py "stories/$STORY.json" v/plan.json $s $r o 2>&1 | grep -vE "^Fra|^Saved|^Time|^ *$" | tail -5
+            for f in $(seq ${r%-*} ${r#*-}); do [ -s o/f$(printf %05d $f).png ] || { echo "missing $f, again"; python render.py "stories/$STORY.json" v/plan.json $s $f-$f o > /dev/null 2>&1; }; done; done
+          A=${P%% *}; A=${A#*:}; A=${A%-*}; python -c "import glob;f=sorted(glob.glob('o/f*.png'));n=[int(x[3:8]) for x in f];assert n==list(range(n[0],n[0]+len(n))),n;print('RESULT',len(n),'frames from',n[0])"
+          mkdir -p p; ffmpeg -v error -framerate 24 -start_number $A -i o/f%05d.png -c:v libx264 -crf 8 -pix_fmt yuv420p p/p$(printf %05d $A).mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: 'part-${{ matrix.j.n }}', path: dusk/p, retention-days: 3}
+  finish:
+    needs: [voice, draw]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: voice, path: dusk/v}
+      - uses: actions/download-artifact@v4
+        with: {pattern: part-*, path: dusk/p, merge-multiple: true}
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; pip install -q --break-system-packages numpy pillow opencv-python-headless
+          cd dusk; mkdir -p f; python3 finish.py "stories/$STORY.json" v p "f/$STORY.mp4"
+          gh release view duskville-films > /dev/null 2>&1 || gh release create duskville-films --latest=false -t "Duskville films" -n "Finished films, waiting for their upload."
+          gh release upload duskville-films "f/$STORY.mp4" "f/$STORY.jpg" --clobber; echo "RESULT film ready"
