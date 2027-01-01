@@ -1,0 +1,785 @@
+{
+ "id": "world_euro_outside",
+ "title": "They Pay in Euros, But They're Not in the EU 💶 #shorts",
+ "years": [
+  2026
+ ],
+ "description": "The euro is not only EU money. Montenegro and Kosovo have used it since 2002 without any deal (before that, the German mark). Andorra, Monaco, San Marino and the Vatican signed deals with the EU and may mint a few euro coins with their own designs. Saint Pierre and Miquelon near Canada and Saint Barthelemy in the Caribbean belong to France but not to the EU, and they pay in euros too. On 1 January 2026 Bulgaria became the 21st member of the euro area.\n\nSources: European Central Bank (The euro outside Europe), European Union (The euro outside the euro area), Banque de France (Bulgaria, 21st member of the euro area, 29 Dec 2025), Wikipedia (Montenegro and the euro; International status and usage of the euro).\n\nSubscribe for a new map story every day.\n\n#euro #geography #maps #worldmap #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "world map",
+  "geography facts",
+  "did you know",
+  "map animation",
+  "shorts",
+  "euro",
+  "countries that use the euro",
+  "eurozone",
+  "montenegro",
+  "kosovo",
+  "monaco",
+  "vatican",
+  "bulgaria euro"
+ ],
+ "sheets": {
+  "eu": {
+   "ext": [
+    -16,
+    27,
+    36,
+    59
+   ],
+   "par": [
+    35,
+    55
+   ],
+   "dots": [
+    [
+     7.42,
+     43.74,
+     5
+    ],
+    [
+     12.45,
+     43.94,
+     5
+    ],
+    [
+     12.45,
+     41.9,
+     4
+    ]
+   ],
+   "labels": [
+    [
+     2,
+     46.5,
+     "FRANCE",
+     70,
+     14,
+     0
+    ],
+    [
+     10,
+     51,
+     "GERMANY",
+     64,
+     12,
+     0
+    ],
+    [
+     -4,
+     40,
+     "SPAIN",
+     64,
+     12,
+     0
+    ],
+    [
+     17,
+     38.5,
+     "MEDITERRANEAN",
+     56,
+     10,
+     0
+    ],
+    [
+     -9,
+     48,
+     "ATLANTIC",
+     56,
+     10,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Montenegro"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Montenegro",
+        "Kosovo"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Montenegro",
+        "Kosovo"
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Andorra",
+        "Monaco",
+        "San Marino",
+        "Vatican"
+       ],
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Montenegro",
+        "Kosovo"
+       ],
+       "color": "red"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Andorra",
+        "Monaco",
+        "San Marino",
+        "Vatican"
+       ],
+       "color": "yellow"
+      },
+      {
+       "src": "now",
+       "names": [
+        "Bulgaria"
+       ],
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "at": {
+   "ext": [
+    -84,
+    0,
+    -38,
+    55
+   ],
+   "par": [
+    20,
+    45
+   ],
+   "dots": [
+    [
+     -56.3,
+     46.9,
+     7
+    ],
+    [
+     -62.84,
+     17.9,
+     6
+    ]
+   ],
+   "labels": [
+    [
+     -68,
+     49,
+     "CANADA",
+     70,
+     14,
+     0
+    ],
+    [
+     -55,
+     33,
+     "ATLANTIC OCEAN",
+     70,
+     14,
+     0
+    ],
+    [
+     -70,
+     24,
+     "CARIBBEAN",
+     50,
+     10,
+     0
+    ],
+    [
+     -78,
+     38,
+     "USA",
+     60,
+     12,
+     0
+    ]
+   ],
+   "states": [
+    {},
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saint Pierre and Miquelon"
+       ],
+       "color": "red"
+      }
+     ]
+    },
+    {
+     "fills": [
+      {
+       "src": "now",
+       "names": [
+        "Saint Pierre and Miquelon",
+        "Saint Barthelemy"
+       ],
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "say": "You can pay with euros here. But this country is not in the EU.",
+   "sheet": "eu",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      19.3,
+      42.6,
+      0.9
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3.4,
+     "to": [
+      19.3,
+      42.6,
+      1.0
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": 0,
+     "y": 470,
+     "s": 0.8,
+     "coin": "€",
+     "hold": 0
+    },
+    {
+     "type": "ring",
+     "at": "here",
+     "ll": [
+      19.3,
+      42.8
+     ],
+     "r": [
+      170,
+      170
+     ]
+    },
+    {
+     "type": "card",
+     "text": "NOT IN THE EU",
+     "at": "not",
+     "size": 110,
+     "rot": -0.04,
+     "y": 1150,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "Montenegro simply started using the euro in 2002, with no deal at all.",
+   "paint": {
+    "at": "montenegro",
+    "to": 1,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     19.3,
+     42.8
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Montenegro",
+     "at": "montenegro",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      19.3,
+      42.8
+     ],
+     "dy": -140
+    },
+    {
+     "type": "tiles",
+     "text": "2002",
+     "at": "2002",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    },
+    {
+     "type": "card",
+     "text": "NO DEAL",
+     "at": "deal",
+     "size": 110,
+     "rot": 0.04,
+     "y": 420,
+     "style": "black"
+    }
+   ]
+  },
+  {
+   "say": "Kosovo did the same.",
+   "paint": {
+    "at": "kosovo",
+    "to": 2,
+    "dur": 1.4,
+    "reach": 1300,
+    "from": [
+     20.9,
+     42.6
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Kosovo",
+     "at": "kosovo",
+     "size": 100,
+     "rot": 0.03,
+     "ll": [
+      20.9,
+      42.6
+     ],
+     "dx": 60,
+     "dy": 140
+    }
+   ]
+  },
+  {
+   "say": "Before the euro, both used the German mark.",
+   "items": [
+    {
+     "type": "card",
+     "text": "DEUTSCHE MARK",
+     "at": "german",
+     "size": 110,
+     "rot": -0.04,
+     "y": 480,
+     "style": "paper"
+    },
+    {
+     "type": "cross",
+     "at": "mark",
+     "y": 480,
+     "r": [
+      330,
+      120
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Four tiny countries signed a deal instead: Andorra, Monaco, San Marino and the Vatican.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      7.5,
+      43.2,
+      0.5
+     ]
+    }
+   ],
+   "paint": [
+    {
+     "at": "andorra",
+     "to": 3,
+     "dur": 2.2,
+     "reach": 1800,
+     "from": [
+      1.5,
+      42.5
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "ring",
+     "at": "andorra",
+     "ll": [
+      1.52,
+      42.5
+     ],
+     "r": [
+      80,
+      80
+     ]
+    },
+    {
+     "type": "ring",
+     "at": "monaco",
+     "ll": [
+      7.42,
+      43.74
+     ],
+     "r": [
+      70,
+      70
+     ]
+    },
+    {
+     "type": "ring",
+     "at": "marino",
+     "ll": [
+      12.45,
+      43.94
+     ],
+     "r": [
+      70,
+      70
+     ]
+    },
+    {
+     "type": "ring",
+     "at": "vatican",
+     "ll": [
+      12.45,
+      41.9
+     ],
+     "r": [
+      70,
+      70
+     ]
+    },
+    {
+     "type": "names",
+     "at": "vatican",
+     "list": [
+      [
+       "Andorra",
+       1.5,
+       41.6
+      ],
+      [
+       "Monaco",
+       7.4,
+       44.6
+      ],
+      [
+       "San Marino",
+       12.5,
+       44.9
+      ],
+      [
+       "Vatican",
+       13.6,
+       41.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They may even mint a few euro coins with their own designs.",
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "mint",
+     "y": 470,
+     "s": 0.75,
+     "coin": "€"
+    },
+    {
+     "type": "card",
+     "text": "OWN COINS",
+     "at": "designs",
+     "size": 120,
+     "rot": 0.03,
+     "y": 1150,
+     "style": "yellow"
+    }
+   ]
+  },
+  {
+   "say": "The euro even crossed the ocean.",
+   "sheet": "at",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      -60,
+      31,
+      0.34
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 3,
+     "to": [
+      -60,
+      31,
+      0.36
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "ship",
+     "at": "crossed",
+     "y": 700,
+     "s": 0.6,
+     "move": "sail"
+    }
+   ]
+  },
+  {
+   "say": "Saint Pierre and Miquelon, French islands next to Canada, pay in euros.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -57,
+      46,
+      0.7
+     ]
+    }
+   ],
+   "paint": {
+    "at": "pierre",
+    "to": 1,
+    "dur": 1.6,
+    "reach": 1300,
+    "from": [
+     -56.3,
+     46.9
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "pierre",
+     "ll": [
+      -56.3,
+      46.9
+     ],
+     "r": [
+      90,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "St Pierre & Miquelon",
+     "at": "islands",
+     "size": 70,
+     "rot": -0.03,
+     "ll": [
+      -56.3,
+      46.9
+     ],
+     "dy": 160
+    }
+   ]
+  },
+  {
+   "say": "They belong to France, but not to the EU.",
+   "items": [
+    {
+     "type": "card",
+     "text": "FRANCE: YES",
+     "at": "france",
+     "size": 110,
+     "rot": -0.03,
+     "y": 420,
+     "style": "paper"
+    },
+    {
+     "type": "card",
+     "text": "EU: NO",
+     "at": "eu",
+     "size": 120,
+     "rot": 0.04,
+     "y": 1150,
+     "style": "red"
+    }
+   ]
+  },
+  {
+   "say": "Saint Barthelemy in the Caribbean does the same.",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.6,
+     "to": [
+      -62.8,
+      18.2,
+      0.75
+     ]
+    }
+   ],
+   "paint": {
+    "at": "barthelemy",
+    "to": 2,
+    "dur": 1.6,
+    "reach": 1300,
+    "from": [
+     -62.84,
+     17.9
+    ]
+   },
+   "items": [
+    {
+     "type": "ring",
+     "at": "barthelemy",
+     "ll": [
+      -62.84,
+      17.9
+     ],
+     "r": [
+      90,
+      90
+     ]
+    },
+    {
+     "type": "card",
+     "text": "St Barthelemy",
+     "at": "caribbean",
+     "size": 80,
+     "rot": 0.03,
+     "ll": [
+      -62.84,
+      17.9
+     ],
+     "dy": -160
+    }
+   ]
+  },
+  {
+   "say": "And on 1 January 2026, Bulgaria became the euro area's 21st member.",
+   "sheet": "eu",
+   "state": 3,
+   "cut": true,
+   "drop": "bulgaria",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      24,
+      42.8,
+      0.6
+     ]
+    },
+    {
+     "at": "start",
+     "dur": 4,
+     "to": [
+      24,
+      42.8,
+      0.66
+     ]
+    }
+   ],
+   "paint": {
+    "at": "bulgaria",
+    "to": 4,
+    "dur": 1.8,
+    "reach": 1500,
+    "from": [
+     25.3,
+     42.7
+    ]
+   },
+   "items": [
+    {
+     "type": "card",
+     "text": "Bulgaria",
+     "at": "bulgaria",
+     "size": 100,
+     "rot": -0.03,
+     "ll": [
+      25.3,
+      42.7
+     ],
+     "dy": -150
+    },
+    {
+     "type": "tiles",
+     "text": "21ST",
+     "at": "21st",
+     "x": 540,
+     "y": 1150,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "say": "Would you swap your money for the euro?",
+   "hit": "euro",
+   "cam": [
+    {
+     "at": "start",
+     "dur": 1.4,
+     "to": [
+      13,
+      44,
+      0.4
+     ]
+    }
+   ],
+   "items": [
+    {
+     "type": "pic",
+     "pic": "coins",
+     "at": "swap",
+     "y": 470,
+     "s": 0.75,
+     "coin": "€"
+    },
+    {
+     "type": "tiles",
+     "text": "YOUR MONEY?",
+     "at": "money",
+     "x": 540,
+     "y": 1150,
+     "size": 140
+    }
+   ]
+  }
+ ]
+}

@@ -718,5 +718,77 @@
   "channel": "nobody-leaves",
   "idea": "keep night cameras; 12 checked items in stock (3 days)",
   "status": "noted"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "This Island SWITCHES Countries Every 6 Months 944K (26 Dec)",
+  "source": "YouTube search viewCount since 25 Dec",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "our Pheasant Island collage to the front: tonight 12 AM",
+  "status": "done"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "Countries And Their Money, But In 3D 2.3M (25 Dec)",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "world question: euro used outside the EU (007)",
+  "status": "queued"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "What If Countries With the Same Last 4 Letters Became One Country? 2.8M; Countries ending in IA 914K",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "what-if name games are not honest map facts; skip",
+  "status": "skipped"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "How Many Countries Fit on the Sun / Moon / Mercury 0.5-1.9M",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "TRUE SIZE engine could do a Moon/Sun comparison (idea for the owner)",
+  "status": "idea"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "There's Nothing We Can Do... fall of Mongol 376K, Ottoman 278K, German 177K; They Forgot About Mongolia 1.6M",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "fast-start fall stories and engraving German Empire already queued",
+  "status": "noted"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "The Last Ottoman Prince Paid $350 Rent in New York 349K",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "empire-maps",
+  "idea": "possible collage story about the last Ottoman dynasty in exile (needs 2 sources)",
+  "status": "idea"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "CCTV Camera Number 4 143K (Hindi), Camera 4 Is the Room You're In 23K, Raat 2 Baje CCTV 23K",
+  "source": "YouTube search",
+  "region": "YouTube worldwide",
+  "channel": "nobody-leaves",
+  "idea": "exactly our night-camera format; keep",
+  "status": "noted"
+ },
+ {
+  "date": "2027-01-01",
+  "trend": "Google Trends daily pages (US, UK, IN, PK, ID, BR, PH, TR) not readable this run",
+  "source": "WebSearch",
+  "region": "Google Trends",
+  "channel": "both",
+  "idea": "-",
+  "status": "failed"
  }
 ]

@@ -5,6 +5,24 @@
 
 # Changes
 
+## 2027-01-01 (19:40 MY) Growth task: Pheasant Island tonight (trend), euro world question (no slot, time or style change)
+- Numbers (stats 11:11 UTC): 103,643 views, 308 subs (31 Dec 11:12 UTC: 103,226 / 308; +417 / +0). Today's uploads OK: Byzantine fast (7 AM)
+  126 / 12 h (best fast start at 12 h: Ottoman 70, Carthage 40), game ancient (11 AM) 19 / 8 h (steppe 25, Europe 82 at 8 h), world question UPI
+  (7 PM, public 11:00 UTC). Tonight 12 AM = collage turn (after engraving Indonesia 24 / 19 h). Collage-engine world questions stay weak:
+  New Year 17 / 24 h, McDonald's 5 / 48 h, Samoa 6 / 43 h. The owner's answer on a 2nd game at 7 PM is still open; nothing changed without him.
+  YouTube per-video numbers from stats.json (3 YouTube searches + 2 detail calls for trends only).
+- Trend research (YouTube Shorts since 25 Dec, by views): "Who eliminates more countries when rotating..." (Spanish) 3.1M, "What If Countries With the Same
+  Last 4 Letters Became One Country?" 2.8M, "Countries And Their Money, But In 3D" 2.3M, "How Many Countries Fit on the Sun?" 1.9M,
+  "This Island SWITCHES Countries Every 6 Months" 944K, "They Forgot About Mongolia" 1.6M, "There's Nothing We Can Do... Fall of the Mongol / Ottoman /
+  German Empire" 376K / 278K / 177K, "The Last Ottoman Prince Paid $350 Rent in New York" 349K. Google Trends daily pages could not be read this run.
+- CHANGE 1: collage/queue 006_pheasant_island renamed 001c_ so tonight's 12 AM event (16:00 UTC) is the Pheasant Island story (same topic did 944K this week;
+  our own script and pictures). Fixed one fact while checking: Louis XIV met Maria Theresa on the island on 7 June 1660, so "The same year" is now
+  "A year later" (Wikipedia: Meeting on the Isle of Pheasants; Maria Theresa of Spain). Stills looked at.
+- collage/world/007_euro_outside.json (NEW, stills looked at): "They Pay in Euros, But They're Not in the EU" - Montenegro and Kosovo since 2002 with no deal
+  (German mark before), Andorra, Monaco, San Marino, Vatican by agreement and may mint a few own coins, Saint Pierre and Miquelon and Saint Barthelemy
+  (France but not EU), Bulgaria 21st member 1 Jan 2026. Akrotiri/Dhekelia left out (only one source). Sources: ECB, EU, Banque de France 29 Dec 2025,
+  Wikipedia (2 pages). Tied to the "money" trend (2.3M). Unused world questions: 5 again. Unused: collage/queue 4, engraving 5, game 5.
+
 ## 2026-12-31 (20:20 MY) Growth task: UPI world question first, German Empire engraving (no slot, time or style change)
 - Numbers (stats 11:12 UTC): 103,226 views, 308 subs (30 Dec 11:13 UTC: 102,553 / 307; +673 / +1). Today's uploads OK: Carthage fast (7 AM)
   40 / 12 h, game steppe (11 AM) 25 / 8 h, world question New Year (7 PM, public 11:00 UTC). Tonight 12 AM = engraving Indonesia (turn after Samoa).

@@ -856,5 +856,63 @@
    "new night-camera style far ahead of old stickman (907/12h vs best old 60/22h)",
    "12 checked items unused, nightcam.yml schedules them; no change today"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "time_utc": "11:40",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 308,
+   "subs_yday": 308,
+   "total_views": 103643,
+   "total_views_yday": 103226,
+   "views_day": 417,
+   "views_now": {
+    "world_upi_0h": 0,
+    "game_ancient_8h": 19,
+    "fast_byzantine_12h": 126,
+    "engraving_indonesia_19h": 24,
+    "world_new_year_24h": 17,
+    "game_steppe_32h": 59,
+    "fast_carthage_36h": 91,
+    "collage_samoa_43h": 6,
+    "world_mcdonalds_48h": 5,
+    "game_europe_56h": 207,
+    "fast_ottoman_60h": 207
+   }
+  },
+  "decision": [
+   "today's 3 uploads OK; tonight 12 AM = collage turn",
+   "Pheasant Island collage moved to front for tonight (trend 944K), 1660 fact fixed",
+   "world question 007 euro outside the EU queued (stock 5)",
+   "fast start Byzantine 126/12h best of the fast stories",
+   "owner's answer on 7 PM slot still open"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "time_utc": "11:40",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 25,
+   "subs_yday": 17,
+   "channel_views": 15260,
+   "channel_views_yday": 12203,
+   "views_day": 3057,
+   "views_now": {
+    "nc_swing_8h": 1046,
+    "nc_machine4_10h": 233,
+    "nc_home_cams_12h": 990,
+    "nc_dolls_22h": 769,
+    "nc_hospital_32h": 662,
+    "nc_school_34h": 1031,
+    "nc_four_cameras_36h": 1024
+   }
+  },
+  "decision": [
+   "night cameras keep growing the channel (+3,057 views, +8 subs in a day)",
+   "15 checked items unused, nightcam.yml ran 21:36 and 06:24 UTC; no change today",
+   "trend 'CCTV Camera Number 4' 143K and 'Camera 4 Is the Room You're In' confirm the format"
+  ]
  }
 ]
