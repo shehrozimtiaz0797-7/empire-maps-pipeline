@@ -1,0 +1,303 @@
+# 029-khane-se-pehle-bismillah
+title: Khane Par Bismillah Bhool Gaye? Yeh Parh Lein | Khane Ki Dua
+hook: BISMILLAH | BHOOL GAYE? | Khana shuru kar diya
+hook_ur: کھانا شروع کر دیا، اور بسم اللہ پڑھنا بھول گئے؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جب کوئی کھائے تو اللہ کا نام لے، | ALLAH KA NAAM | khate waqt lein
+intro: اور اگر شروع میں بھول جائے، تو یہ کہے۔ | YEH KAHEIN | agar shuru mein bhool jayein | swap
+source: Sunan Abi Dawud 3767
+recite: بِسْمِ اللّٰهِ أَوَّلَهُ وَآخِرَهُ | Bismillahi awwalahu wa akhirah
+times: 3
+meaning: اللہ کے نام سے، شروع میں بھی، اور آخر میں بھی۔ | Allah ke naam se | shuru mein bhi, aakhir mein bhi | 1
+end: گھر والوں کو بھی بتائیے۔ کمنٹ میں بسم اللہ لکھیے۔ | Ghar walon ko bhi bataiye | Comment mein likhiye | Bismillah
+scenes: palm lamps beads-green palm
+about: Nabi Kareem ﷺ ne farmaya ke jab koi khaye to Allah ka naam le, aur agar shuru mein bhool jaye to yeh kahe.
+hawala: Sunan Abi Dawud 3767
+verify: abudawud 3767
+tags: khane ki dua, bismillah, bismillahi awwalahu wa akhirahu, khana khane ki dua, bismillah bhool jaye
+
+# 030-rabbish-rahli-sadri
+title: Bara Kaam Saamne Ho To Hazrat Musa (AS) Ki Dua | Rabbish Rahli Sadri
+hook: BARA KAAM | SAAMNE HAI? | Hazrat Musa (AS) ki dua
+hook_ur: کوئی بڑا کام سامنے ہے، اور دل گھبرا رہا ہے؟
+intro: حضرت موسیٰ علیہ السلام کو حکم ہوا، کہ فرعون کے پاس جاؤ۔ | Firaun ke paas jao | Hazrat Musa (AS) ko hukm hua
+intro: تو انہوں نے اپنے رب سے یہ مانگا۔ | YEH DUA | unhon ne apne Rab se maangi
+source: Quran 20:25-26
+recite: رَبِّ اشْرَحْ لِي صَدْرِي | Rabbish rahli sadri
+recite: وَيَسِّرْ لِي أَمْرِي | wa yassir li amri
+times: 3
+meaning: اے میرے رب، میرا سینہ کھول دے، | Mera seena khol de | Aye mere Rab | 1
+meaning: اور میرا کام میرے لیے آسان کر دے۔ | Mera kaam | mere liye aasaan kar de | 2
+end: جس کا امتحان ہو، اسے بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Imtihan wale ko bhejiye | Comment mein likhiye | Ameen
+scenes: desert mihrab beads-pearl desert
+about: Hazrat Musa (AS) ko jab Firaun ke paas jane ka hukm hua to unhon ne Allah se yeh dua maangi (Surah Taha).
+hawala: Quran 20:25-26
+verify: quran 20:25 ; quran 20:26
+tags: rabbish rahli sadri, hazrat musa ki dua, aasani ki dua, imtihan ki dua, interview ki dua
+
+# 031-masjid-mein-dakhil
+title: Masjid Mein Qadam Rakhte Hi Yeh Parhiye | Masjid Ki Dua
+hook: MASJID MEIN | QADAM RAKHTE HI | Yeh dua parhiye
+hook_ur: مسجد میں قدم رکھتے ہی یہ دعا پڑھیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جب تم میں سے کوئی مسجد میں داخل ہو، تو یہ کہے۔ | YEH KAHE | jo masjid mein dakhil ho
+source: Sahih Muslim 713
+recite: اللّٰهُمَّ افْتَحْ لِي | Allahummaf tah li
+recite: أَبْوَابَ رَحْمَتِكَ | abwaba rahmatik
+times: 3
+meaning: اے اللہ، میرے لیے کھول دے، | Mere liye khol de | Aye Allah | 1
+meaning: اپنی رحمت کے دروازے۔ | Rahmat ke darwaze | apni | 2
+end: اگلی نماز میں یاد رکھیے۔ کمنٹ میں آمین لکھیے۔ | Agli namaz mein yaad rakhein | Comment mein likhiye | Ameen
+scenes: mihrab arch beads-blue mihrab
+about: Nabi Kareem ﷺ ne farmaya ke jab koi masjid mein dakhil ho to yeh kahe: Aye Allah, mere liye apni rahmat ke darwaze khol de.
+hawala: Sahih Muslim 713
+verify: muslim 1652
+tags: masjid mein dakhil hone ki dua, allahummaftah li abwaba rahmatik, masjid ki dua, namaz, rahmat ke darwaze
+
+# 032-hazrat-ayyub
+title: Takleef Mein Hazrat Ayyub (AS) Ne Kya Kaha? | Quran Ki Dua
+hook: TAKLEEF MEIN | KYA KAHA? | Hazrat Ayyub (AS) ki dua
+hook_ur: تکلیف میں حضرت ایوب علیہ السلام نے کیا کہا؟
+intro: انہوں نے اپنے رب کو پکارا، | Rab ko pukara | unhon ne apne
+intro: اللہ نے ان کی دعا قبول کی، | DUA QABOOL | Allah ne un ki ki
+intro: اور ان کی تکلیف دور کر دی۔ | TAKLEEF DOOR | aur un ki kar di
+source: Quran 21:83-84
+recite: أَنِّي مَسَّنِيَ الضُّرُّ | Anni massaniyad durru
+recite: وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ | wa anta arhamur rahimeen
+times: 3
+meaning: مجھے تکلیف پہنچی ہے، | Mujhe takleef | pohnchi hai | 1
+meaning: اور تو سب رحم کرنے والوں سے بڑھ کر رحم کرنے والا ہے۔ | Sab se barh kar | reham karne wala tu hai | 2
+end: ہر بیمار کے لیے کمنٹ میں آمین لکھیے۔ | Har beemar ke liye | Comment mein likhiye | Ameen
+scenes: sea lamps beads-black sea
+about: Hazrat Ayyub (AS) ne takleef mein apne Rab ko in alfaaz se pukara, aur Allah ne dua qabool kar ke takleef door kar di (Surah Al-Anbiya).
+hawala: Quran 21:83-84
+verify: quran 21:83
+tags: hazrat ayyub ki dua, beemari ki dua, shifa ki dua, arhamur rahimeen, sabr
+
+# 033-poora-salam
+title: Salam Par 10, 20 Ya 30? | Poora Salam Kahiye
+hook: SALAM PAR | 10, 20 YA 30? | Aap kitna kehte hain?
+hook_ur: آپ سلام پورا کہتے ہیں، یا آدھا؟
+intro: ایک شخص نے کہا، السلام علیکم۔ نبی کریم صلی اللہ علیہ وسلم نے فرمایا، دس۔ | DAS | Assalamu alaikum par farmaya | saw
+intro: دوسرے نے ورحمۃ اللہ بھی کہا، فرمایا، بیس۔ | BEES | wa rahmatullah par farmaya
+intro: تیسرے نے پورا سلام کہا، فرمایا، تیس۔ | TEES | poore salam par farmaya
+source: Jami at-Tirmidhi 2689
+recite: السَّلَامُ عَلَيْكُمْ | Assalamu alaikum
+recite: وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ | wa rahmatullahi wa barakatuh
+times: 3
+meaning: تم پر سلامتی ہو، | Tum par salamti ho | . | 1
+meaning: اور اللہ کی رحمت، اور اس کی برکتیں۔ | Allah ki rahmat | aur us ki barkatein | 2
+end: آج سب کو پورا سلام کیجیے۔ کمنٹ میں سلام لکھیے۔ | Aaj sab ko poora salam | Comment mein likhiye | Assalamu alaikum
+scenes: arch-dawn palm beads arch-dawn
+about: Ek shakhs ne Assalamu alaikum kaha to Nabi Kareem ﷺ ne farmaya: das. Doosre ne wa rahmatullah bhi kaha to farmaya: bees. Teesre ne wa barakatuh bhi kaha to farmaya: tees.
+hawala: Jami at-Tirmidhi 2689
+verify: tirmidhi 2689
+tags: assalamu alaikum, salam karna, salam ki fazilat, wa rahmatullahi wa barakatuh, sunnat
+
+# 034-qabooliyat-ki-dua
+title: Kaaba Banate Waqt Yeh Dua Maangi | Rabbana Taqabbal Minna
+hook: KAABA BANATE WAQT | KYA MAANGA? | Hazrat Ibrahim (AS) ki dua
+hook_ur: کعبہ کی بنیادیں اٹھاتے وقت کیا دعا مانگی گئی؟
+intro: حضرت ابراہیم اور حضرت اسماعیل علیہما السلام، | Hazrat Ibrahim (AS) | aur Hazrat Ismail (AS)
+intro: بیت اللہ کی بنیادیں اٹھا رہے تھے، | Baitullah ki | bunyadein utha rahe the
+intro: اور یہ دعا کر رہے تھے۔ | YEH DUA | kar rahe the
+source: Quran 2:127
+recite: رَبَّنَا تَقَبَّلْ مِنَّا | Rabbana taqabbal minna
+recite: إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ | innaka antas samee'ul aleem
+times: 3
+meaning: اے ہمارے رب، ہم سے قبول فرما، | Hum se qabool farma | Aye hamare Rab | 1
+meaning: بے شک تو ہی سننے والا، جاننے والا ہے۔ | Sunne wala, jaanne wala | be shak tu hi hai | 2
+end: اللہ ہماری نیکیاں قبول کرے۔ کمنٹ میں آمین لکھیے۔ | Allah qabool kare | Comment mein likhiye | Ameen
+scenes: desert arch beads-green desert
+about: Hazrat Ibrahim (AS) aur Hazrat Ismail (AS) Baitullah ki bunyadein uthate waqt yeh dua kar rahe the (Surah Al-Baqarah).
+hawala: Quran 2:127
+verify: quran 2:127
+tags: rabbana taqabbal minna, kaaba, hazrat ibrahim ki dua, qabooliyat ki dua, quran ki dua
+
+# 035-ya-hayyu-ya-qayyum
+title: Jab Koi Baat Pareshan Kare To Yeh Parhiye | Ya Hayyu Ya Qayyum
+hook: KOI BAAT | PARESHAN KARE? | Yeh do naam pukariye
+hook_ur: کوئی بات پریشان کر رہی ہے؟
+intro: حضرت انس رضی اللہ عنہ فرماتے ہیں، | Hazrat Anas (RA) | farmate hain
+intro: نبی کریم صلی اللہ علیہ وسلم کو جب کوئی معاملہ پریشان کرتا، | Nabi Kareem | ko jab koi baat pareshan karti | saw
+intro: تو آپ یہ کہتے تھے۔ | YEH KEHTE | to aap
+source: Jami at-Tirmidhi 3524
+recite: يَا حَيُّ يَا قَيُّومُ | Ya Hayyu Ya Qayyum
+recite: بِرَحْمَتِكَ أَسْتَغِيثُ | birahmatika astagheeth
+times: 3
+meaning: اے ہمیشہ زندہ، اے سب کو قائم رکھنے والے، | Aye hamesha zinda | sab ko qaim rakhne wale | 1
+meaning: میں تیری رحمت سے مدد مانگتا ہوں۔ | Teri rahmat se | madad maangta hoon | 2
+end: کسی پریشان کو بھیجیے۔ کمنٹ میں یا حی یا قیوم لکھیے۔ | Kisi pareshan ko bhejiye | Comment mein likhiye | Ya Hayyu Ya Qayyum
+scenes: lamps mihrab beads-black lamps
+about: Hazrat Anas (RA) farmate hain ke Nabi Kareem ﷺ ko jab koi maamla pareshan karta to aap yeh kehte the.
+hawala: Jami at-Tirmidhi 3524
+verify: tirmidhi 3524
+tags: ya hayyu ya qayyum, birahmatika astagheeth, pareshani ki dua, mushkil ki dua, asma ul husna
+
+# 036-barish-ki-dua
+title: Barish Dekhte Hi Sirf Do Lafz Parhiye | Barish Ki Dua
+hook: BARISH DEKH KAR | SIRF 2 LAFZ | Barish ki dua
+hook_ur: بارش دیکھتے ہی صرف دو لفظ پڑھیے۔
+intro: حضرت عائشہ رضی اللہ عنہا فرماتی ہیں، | Hazrat Aisha (RA) | farmati hain
+intro: نبی کریم صلی اللہ علیہ وسلم جب بارش دیکھتے، تو یہ کہتے۔ | Nabi Kareem | barish dekh kar kehte | saw
+source: Sahih al-Bukhari 1032
+recite: صَيِّبًا نَافِعًا | Sayyiban naafi'a
+times: 3
+meaning: یہ خوب برسنے والی، فائدہ دینے والی بارش ہو۔ | Faida dene wali | khoob barasne wali barish ho | 1
+end: اگلی بارش کے لیے یاد کر لیجیے۔ کمنٹ میں آمین لکھیے۔ | Agli barish ke liye yaad karein | Comment mein likhiye | Ameen
+scenes: sea palm beads-blue sea
+about: Hazrat Aisha (RA) farmati hain ke Nabi Kareem ﷺ jab barish dekhte to yeh kehte the.
+hawala: Sahih al-Bukhari 1032
+verify: bukhari 1032
+tags: barish ki dua, sayyiban nafia, rain dua, barish, sunnat
+
+# 037-jazakallah
+title: Shukriya Ke Saath Yeh Dua Bhi Dijiye | Jazakallahu Khaira
+hook: SHUKRIYA KE SAATH | YEH DUA DIJIYE | Jazakallahu khaira
+hook_ur: کسی نے اچھا کام کیا؟ اسے یہ دعا دیجیے۔
+intro: حضرت عبداللہ بن عمر رضی اللہ عنہما فرماتے ہیں، | Hazrat Ibn Umar (RA) | farmate hain
+intro: جب میرے والد حضرت عمر زخمی ہوئے، تو لوگوں نے ان کی تعریف کی، | Hazrat Umar (RA) | ki logon ne tareef ki
+intro: اور انہیں یہ دعا دی۔ | YEH DUA | aur unhein di
+source: Sahih Muslim 1823
+recite: جَزَاكَ اللّٰهُ خَيْرًا | Jazakallahu khaira
+times: 3
+meaning: اللہ آپ کو اچھا بدلہ دے۔ | Allah aap ko | acha badla de | 1
+end: جس نے آپ کی مدد کی، اسے بھیجیے۔ کمنٹ میں جزاک اللہ لکھیے۔ | Madad karne wale ko bhejiye | Comment mein likhiye | Jazakallah
+scenes: arch lamps beads-pearl arch
+about: Hazrat Ibn Umar (RA) farmate hain ke jab un ke walid Hazrat Umar (RA) zakhmi hue to logon ne un ki tareef ki aur yeh dua di.
+hawala: Sahih Muslim 1823
+verify: muslim 4713
+tags: jazakallah, jazakallahu khairan, shukriya ki dua, jazakallah ka matlab, achi dua
+
+# 038-hazrat-zakariya
+title: Aulad Ke Liye Hazrat Zakariya (AS) Ki Dua | Rabbi La Tazarni
+hook: AULAD KE LIYE | QURAN KI DUA | Hazrat Zakariya (AS) ki dua
+hook_ur: اولاد کی خواہش ہے؟ ایک نبی کی دعا سنیے۔
+intro: حضرت زکریا علیہ السلام نے اپنے رب کو پکارا، | Hazrat Zakariya (AS) | ne apne Rab ko pukara
+intro: اللہ نے دعا قبول کی، | DUA QABOOL | Allah ne ki
+intro: اور انہیں حضرت یحییٰ علیہ السلام عطا کیے۔ | Hazrat Yahya (AS) | unhein ata kiye
+source: Quran 21:89-90
+recite: رَبِّ لَا تَذَرْنِي فَرْدًا | Rabbi la tazarni farda
+recite: وَأَنْتَ خَيْرُ الْوَارِثِينَ | wa anta khairul wariseen
+times: 3
+meaning: اے میرے رب، مجھے اکیلا نہ چھوڑ، | Mujhe akela na chhor | Aye mere Rab | 1
+meaning: اور تو سب سے بہتر وارث ہے۔ | Sab se behtar waris | tu hai | 2
+end: ہر بے اولاد کے لیے کمنٹ میں آمین لکھیے۔ | Har be aulad ke liye | Comment mein likhiye | Ameen
+scenes: mihrab palm beads-green mihrab
+about: Hazrat Zakariya (AS) ne Allah se yeh dua maangi, aur Allah ne dua qabool kar ke unhein Hazrat Yahya (AS) ata kiye (Surah Al-Anbiya).
+hawala: Quran 21:89-90
+verify: quran 21:89
+tags: aulad ki dua, hazrat zakariya ki dua, rabbi la tazarni fardan, dua for children, quran ki dua
+
+# 039-astaghfirullah
+title: Din Mein 70 Baar Se Zyada | Astaghfirullah
+hook: DIN MEIN 70 BAAR | SE BHI ZYADA | Kaunsa zikr?
+hook_ur: دن میں ستر بار سے بھی زیادہ، کون سا ذکر؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: اللہ کی قسم، میں دن میں ستر بار سے زیادہ، | 70 BAAR SE ZYADA | main din mein
+intro: اللہ سے معافی مانگتا، اور توبہ کرتا ہوں۔ | MAAFI AUR TAUBA | Allah ke huzoor karta hoon
+source: Sahih al-Bukhari 6307
+recite: أَسْتَغْفِرُ اللّٰهَ | Astaghfirullaha
+recite: وَأَتُوبُ إِلَيْهِ | wa atoobu ilaih
+times: 3
+meaning: میں اللہ سے معافی مانگتا ہوں، | Allah se | maafi maangta hoon | 1
+meaning: اور اسی کی طرف توبہ کرتا ہوں۔ | Usi ki taraf | tauba karta hoon | 2
+end: ابھی ایک بار پڑھیے۔ کمنٹ میں استغفراللہ لکھیے۔ | Abhi ek baar parhiye | Comment mein likhiye | Astaghfirullah
+scenes: arch sea beads arch
+about: Nabi Kareem ﷺ ne farmaya: Allah ki qasam, main din mein 70 baar se zyada Allah se maafi maangta aur tauba karta hoon.
+hawala: Sahih al-Bukhari 6307
+verify: bukhari 6307
+tags: astaghfirullah, istighfar, tauba, astaghfirullah wa atubu ilaih, maafi
+
+# 040-beemar-ko-dekh-kar
+title: Beemar Ka Haal Poochne Jayein To Yeh Kahein | Ayadat Ki Dua
+hook: BEEMAR KE PAAS | KYA KAHEIN? | Sunnat ke alfaaz
+hook_ur: بیمار کا حال پوچھنے جائیں، تو کیا کہیں؟
+intro: نبی کریم صلی اللہ علیہ وسلم جب کسی بیمار کا حال پوچھنے جاتے، | Nabi Kareem | jab beemar ke paas jate | saw
+intro: تو اس سے یہ کہتے۔ | YEH KEHTE | to us se
+source: Sahih al-Bukhari 5656
+recite: لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللّٰهُ | La ba'sa tahoorun in sha Allah
+times: 3
+meaning: کوئی حرج نہیں، اللہ نے چاہا تو یہ پاک کرنے والی ہے۔ | Koi harj nahi | yeh paak karne wali hai, in sha Allah | 1
+end: سب بیماروں کی شفا کے لیے کمنٹ میں آمین لکھیے۔ | Sab beemaron ke liye | Comment mein likhiye | Ameen
+scenes: lamps arch beads-blue lamps
+about: Nabi Kareem ﷺ jab kisi beemar ka haal poochne jate to yeh alfaaz kehte the.
+hawala: Sahih al-Bukhari 5656
+verify: bukhari 5656
+tags: beemar ki dua, la basa tahoorun in sha allah, ayadat ki dua, shifa, sunnat
+
+# 041-mashaallah
+title: Apni Naimat Dekh Kar Yeh Kahiye | MashaAllah La Quwwata Illa Billah
+hook: APNI NAIMAT | DEKH KAR KAHIYE | Surah Kahf ka sabaq
+hook_ur: اپنی نعمت دیکھ کر کیا کہیں؟
+intro: سورۂ کہف میں ایک باغ والے کا قصہ ہے، جو غرور کرتا تھا۔ | EK BAAGH WALA | ghuroor karta tha
+intro: اس کے ساتھی نے کہا، اپنے باغ میں آتے وقت، | Us ke saathi ne kaha | baagh mein aate waqt
+intro: تو نے یہ کیوں نہ کہا؟ | YEH KYUN NA KAHA? | tu ne
+source: Quran 18:39
+recite: مَا شَاءَ اللّٰهُ | Ma sha Allahu
+recite: لَا قُوَّةَ إِلَّا بِاللّٰهِ | la quwwata illa billah
+times: 3
+meaning: جو اللہ نے چاہا، وہی ہوا، | Jo Allah ne chaha | wohi hua | 1
+meaning: اللہ کے بغیر کوئی قوت نہیں۔ | Koi quwwat nahi | Allah ke baghair | 2
+end: اپنی کسی نعمت پر کمنٹ میں ماشاءاللہ لکھیے۔ | Apni naimat ke liye | Comment mein likhiye | MashaAllah
+scenes: palm arch beads-pearl palm
+about: Surah Kahf mein baagh wale ke saathi ne us se kaha ke apne baagh mein aate waqt tu ne yeh kyun na kaha.
+hawala: Quran 18:39
+verify: quran 18:39
+tags: mashaallah, la quwwata illa billah, surah kahf, naimat ka shukar, mashallah ka matlab
+
+# 042-seedha-rasta
+title: Yeh Dua Aap Har Namaz Mein Maangte Hain | Ihdinas Siratal Mustaqeem
+hook: HAR NAMAZ MEIN | YEH DUA | Kya matlab maloom hai?
+hook_ur: یہ دعا آپ ہر نماز میں مانگتے ہیں۔ کیا مطلب معلوم ہے؟
+intro: سورۂ فاتحہ میں اللہ نے ہمیں یہ دعا سکھائی۔ | SURAH FATIHA | Allah ne yeh dua sikhayi
+intro: اگلی بار، اسے سمجھ کر پڑھیے۔ | Samajh kar | agli baar parhiye | swap
+source: Quran 1:6
+recite: اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ | Ihdinas siratal mustaqeem
+times: 3
+meaning: ہمیں سیدھا راستہ دکھا۔ | Humein seedha rasta | dikha | 1
+end: دل سے مانگیے۔ کمنٹ میں آمین لکھیے۔ | Dil se maangiye | Comment mein likhiye | Ameen
+scenes: arch-dawn mihrab beads-black arch-dawn
+about: Surah Fatiha ki yeh dua hum har namaz mein maangte hain: humein seedha rasta dikha.
+hawala: Quran 1:6
+verify: quran 1:6
+tags: ihdinas siratal mustaqeem, surah fatiha, seedha rasta, hidayat ki dua, namaz ka matlab
+
+# 043-char-cheezein
+title: Islam Lane Wale Ko Yeh Dua Sikhayi Jati Thi | Allahummaghfir Li
+hook: CHAR LAFZ | CHAR DUAEIN | Maafi, rahmat, hidayat, rizq
+hook_ur: ایک ہی دعا میں معافی، رحمت، ہدایت اور رزق۔
+intro: جو شخص اسلام قبول کرتا، | Jo Islam lata | us ko
+intro: نبی کریم صلی اللہ علیہ وسلم اسے یہ دعا سکھاتے تھے۔ | Nabi Kareem | use yeh dua sikhate | saw
+source: Sahih Muslim 2697
+recite: اللّٰهُمَّ اغْفِرْ لِي وَارْحَمْنِي | Allahummagh firli warhamni
+recite: وَاهْدِنِي وَارْزُقْنِي | wahdini warzuqni
+times: 3
+meaning: اے اللہ، مجھے بخش دے، اور مجھ پر رحم فرما، | Mujhe bakhsh de | aur mujh par reham farma | 1
+meaning: مجھے ہدایت دے، اور مجھے رزق دے۔ | Mujhe hidayat de | aur mujhe rizq de | 2
+end: سب کے لیے کمنٹ میں آمین لکھیے۔ | Sab ke liye | Comment mein likhiye | Ameen
+scenes: mihrab lamps beads mihrab
+about: Jo shakhs Islam qabool karta, Nabi Kareem ﷺ use yeh dua sikhate the.
+hawala: Sahih Muslim 2697
+verify: muslim 6849
+tags: allahummaghfirli warhamni, rizq ki dua, maafi ki dua, hidayat ki dua, chhoti dua
+
+# 044-inna-lillahi
+title: Museebat Ke Waqt Sabr Walon Ke Alfaaz | Inna Lillahi
+hook: MUSEEBAT AAYE | TO YEH KAHEIN | Sabr walon ke alfaaz
+hook_ur: مصیبت آ جائے، تو صبر والے کیا کہتے ہیں؟
+intro: قرآن میں صبر کرنے والوں کو خوشخبری ہے، | KHUSHKHABRI | sabr karne walon ko
+intro: جو مصیبت کے وقت یہ کہتے ہیں۔ | YEH KEHTE HAIN | jo museebat ke waqt
+intro: ان پر ان کے رب کی عنایتیں اور رحمت ہے۔ | RAB KI RAHMAT | aur inayatein un par hain
+source: Quran 2:155-157
+recite: إِنَّا لِلّٰهِ | Inna lillahi
+recite: وَإِنَّا إِلَيْهِ رَاجِعُونَ | wa inna ilaihi raji'oon
+times: 3
+meaning: ہم اللہ ہی کے ہیں، | Hum Allah hi ke hain | . | 1
+meaning: اور ہم اسی کی طرف لوٹ کر جانے والے ہیں۔ | Usi ki taraf | laut kar jane wale hain | 2
+end: اللہ سب کو صبر دے۔ کمنٹ میں آمین لکھیے۔ | Allah sab ko sabr de | Comment mein likhiye | Ameen
+scenes: sea desert beads-pearl sea
+about: Quran mein un sabr karne walon ke liye khushkhabri hai jo museebat ke waqt yeh kehte hain. Un par un ke Rab ki inayatein aur rahmat hai (Surah Al-Baqarah).
+hawala: Quran 2:155-157
+verify: quran 2:156
+tags: inna lillahi wa inna ilaihi rajioon, sabr, museebat ki dua, quran, sabr ki dua
