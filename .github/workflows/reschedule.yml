@@ -31,7 +31,9 @@ jobs:
           st = v["status"]; print(v["snippet"]["title"], st.get("privacyStatus"), st.get("publishAt"))
           if st.get("privacyStatus") != "private" or not st.get("publishAt"):
               sys.exit("REFUSING: video is not a private scheduled video")
-          st["publishAt"] = os.environ["AT"]
+          # "none" (2 Jan 2027, owner: only four styles): the planned video stays private and is not published
+          if os.environ["AT"] == "none": st.pop("publishAt")
+          else: st["publishAt"] = os.environ["AT"]
           body = json.dumps({"id": v["id"], "status": {k: st[k] for k in ("privacyStatus", "publishAt", "selfDeclaredMadeForKids", "embeddable", "license", "publicStatsViewable") if k in st}}).encode()
           r = json.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=status", body, H, method="PUT")))
           print("now:", r["status"].get("privacyStatus"), r["status"].get("publishAt"))
