@@ -91,12 +91,12 @@ const RIVALS = [
   // France-Russia 0.56/13.3 -> 11.2/21.5, Japan-Russia 0.36/16.4 -> 0.67/21.5, France-Spain 0.46/2.08 -> 11.2/0.84, USA-Russia
   // 1.98/16.4 -> 9.27/21.5, Austria-Russia 0.52/13.3 -> 0.65/21.5. British pairs left out: the data undercounts Britain before 1914.
   ['usa', 'spanish', [1783, 1800, 1815, 1878]],
-  ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
   ['french', 'russian', [1700, 1783, 1815, 1914]],
   ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' } }],
   ['french', 'spanish', [1530, 1600, 1700, 1783, 1815, 1914]],
   ['usa', 'russian', [1800, 1815, 1878, 1900, 1914]],
   ['austria', 'russian', [1700, 1783, 1815, 1880, 1914]],
+  ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
@@ -259,7 +259,7 @@ function pickTopic(wanted) {
   if (wanted && String(wanted).toLowerCase().startsWith('made_')) { const b = BRANDS.find(x => x.id === String(wanted).toLowerCase()); if (b) return brandPick(b); }
   if (wanted && String(wanted).toLowerCase().startsWith('vs_')) { const r = RIVALS.find(x => x.id === String(wanted).toLowerCase()); if (r) return versusPick(r); }
   if (wanted && String(wanted).toLowerCase().startsWith('world_')) { const w = WORLD.find(x => x.id === String(wanted).toLowerCase()); if (w) return worldPick(w); }
-  if (!wanted) { const b = hitTurn() || worldTurn() || biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
+  if (!wanted) { const b = (process.env.FORCE_VERSUS === '1' && versusTurn()) || hitTurn() || worldTurn() || biggestTurn() || brandTurn() || versusTurn(); if (b) return b; }
   const done = readHistory().map(h => `${h.topic}:${h.angle}`);
   const recent = readHistory().slice(-6).map(h => h.topic);
   const all = [];
