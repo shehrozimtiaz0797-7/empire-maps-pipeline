@@ -1,0 +1,98 @@
+{
+ "id": "engraving_hawaii",
+ "title": "Hawaii Was a Kingdom With Its Own Queen 👑 #shorts",
+ "description": "Hawaii was once an independent kingdom. Its last monarch was Queen Liliʻuokalani. On 17 January 1893 a group led by American sugar planters overthrew her, while US Marines had been landed from the cruiser USS Boston. The US took Hawaii in 1898, and it became the 50th US state in 1959.\n\nSources: HISTORY (Americans overthrow Hawaiian monarchy, 17 January 1893), National Geographic (How white planters usurped the last Hawaiian queen).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #hawaii #kingdom #pacific #shorts",
+ "tags": [
+  "hawaii",
+  "kingdom of hawaii",
+  "hawaiian kingdom",
+  "queen liliuokalani",
+  "1893",
+  "hawaii history",
+  "pacific",
+  "history maps",
+  "animated map"
+ ],
+ "hero": {
+  "label": "KINGDOM OF HAWAII",
+  "names": [
+   "Kingdom of Hawaii"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": 1880,
+ "zoom_max": 1.0,
+ "names_show": {},
+ "beats": [
+  {
+   "say": "Hawaii was once a country, with its own queen.",
+   "erase": "once"
+  },
+  {
+   "say": "By 1815, all of these islands were one kingdom, with its own rulers.",
+   "map": 1815,
+   "year": "1815",
+   "sub": "ONE KINGDOM",
+   "cities": [
+    {
+     "n": "Honolulu",
+     "lon": -157.86,
+     "lat": 21.31,
+     "word": "islands"
+    }
+   ]
+  },
+  {
+   "say": "Its last ruler was a woman, Queen Liliʻuokalani.",
+   "map": 1880,
+   "mood": "major",
+   "cities": [
+    {
+     "n": "Honolulu",
+     "lon": -157.86,
+     "lat": 21.31,
+     "word": "Queen"
+    }
+   ],
+   "sub": "THE LAST QUEEN",
+   "year": "1893"
+  },
+  {
+   "say": "But a group of rich American sugar planters wanted to take control.",
+   "year": "1893",
+   "sub": "THE PLANTERS",
+   "mood": "tense"
+  },
+  {
+   "say": "On 17 January 1893, they overthrew her, while US Marines were landed on Oahu.",
+   "year": "1893",
+   "sub": "OVERTHROWN",
+   "sheet": {
+    "title": "END OF THE MONARCHY",
+    "date": "17 January 1893"
+   },
+   "strike": "overthrew"
+  },
+  {
+   "say": "In 1898, the United States took the islands for itself.",
+   "year": "1898",
+   "sub": "TAKEN BY THE US",
+   "erase": "took"
+  },
+  {
+   "say": "And in 1959, Hawaii became the 50th American state.",
+   "year": "1959",
+   "sub": "50TH STATE",
+   "mood": "quiet"
+  },
+  {
+   "say": "Did you know Hawaii once had its own queen and kingdom?"
+  }
+ ],
+ "center": [
+  -157.4,
+  20.6
+ ],
+ "width_km": 750,
+ "note": "Island outlines are simplified."
+}

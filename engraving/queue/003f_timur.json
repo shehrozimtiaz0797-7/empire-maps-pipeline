@@ -1,0 +1,117 @@
+{
+ "id": "engraving_timurid",
+ "title": "He Died on His Way to Conquer China 🐎 #shorts",
+ "description": "Timur (Tamerlane) ruled from his capital Samarkand. In 1398-99 he invaded India and sacked Delhi; later his armies ravaged Syria and Anatolia. In February 1405 he died at Otrar, in today's Kazakhstan, on his way to attack Ming China. The China campaign was called off, and his empire did not survive him in one piece: it shrank fast.\n\nSources: World History Encyclopedia (Timur), History Today (The Death of Tamerlane).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #timur #tamerlane #samarkand #shorts",
+ "tags": [
+  "timur",
+  "tamerlane",
+  "timurid empire",
+  "samarkand",
+  "central asia",
+  "ming china",
+  "otrar",
+  "history maps",
+  "animated map",
+  "empire"
+ ],
+ "hero": {
+  "label": "TIMURID EMPIRE",
+  "names": [
+   "Timurid Empire",
+   "Timurid Emirates"
+  ],
+  "labels": {
+   "1492": "TIMURIDS"
+  }
+ },
+ "hook": "grow",
+ "hook_map": 1400,
+ "zoom_max": 1.3,
+ "names_show": {
+  "Ottoman Empire": "OTTOMANS",
+  "Sultanate of Delhi": "DELHI",
+  "Mamluke Sultanate": "MAMLUKS",
+  "Ming Chinese Empire": "MING CHINA"
+ },
+ "beats": [
+  {
+   "say": "He raided from India to Syria, then died marching on China."
+  },
+  {
+   "say": "His name was Timur, and from his capital Samarkand he ruled much of Central Asia.",
+   "map": 1400,
+   "year": "1400",
+   "sub": "SAMARKAND",
+   "mood": "major",
+   "cities": [
+    {
+     "n": "Samarkand",
+     "lon": 66.97,
+     "lat": 39.65,
+     "word": "Samarkand"
+    }
+   ]
+  },
+  {
+   "say": "In 1398, his army marched into India and sacked Delhi.",
+   "year": "1398",
+   "sub": "DELHI",
+   "mood": "tense",
+   "cities": [
+    {
+     "n": "Delhi",
+     "lon": 77.2,
+     "lat": 28.6,
+     "word": "Delhi"
+    }
+   ]
+  },
+  {
+   "say": "Then he turned west, and his armies ravaged Syria and Anatolia.",
+   "notes": [
+    {
+     "text": "Aleppo",
+     "lon": 37.16,
+     "lat": 36.2,
+     "word": "Syria"
+    }
+   ],
+   "year": "1401",
+   "sub": "TURNING WEST"
+  },
+  {
+   "say": "Finally, as an old man, he set out with a huge army to conquer Ming China.",
+   "sub": "TARGET: CHINA",
+   "year": "1405"
+  },
+  {
+   "say": "But in February 1405, he died at Otrar, still far from China, and the campaign was called off.",
+   "year": "1405",
+   "sub": "DEATH AT OTRAR",
+   "mood": "quiet",
+   "cities": [
+    {
+     "n": "Otrar",
+     "lon": 68.3,
+     "lat": 42.85,
+     "word": "Otrar"
+    }
+   ]
+  },
+  {
+   "say": "Without him, his empire quickly shrank and broke apart.",
+   "map": 1492,
+   "hit": "shrank",
+   "year": "1492",
+   "sub": "WHAT WAS LEFT"
+  },
+  {
+   "say": "If he had reached China, who would have won?"
+  }
+ ],
+ "center": [
+  60,
+  34
+ ],
+ "width_km": 5200
+}

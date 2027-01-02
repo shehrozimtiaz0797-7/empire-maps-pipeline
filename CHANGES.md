@@ -12,6 +12,30 @@
 
 # Changes
 
+## 2027-01-02 (20:20 MY) Growth task: 4 new engravings, engraving order for spacing, Ottoman vs Mughal pair (no slot, time or style change)
+- Numbers (stats 11:08 UTC): Empire 104,223 views, 308 subs (1 Jan 11:11 UTC: 103,643 / 308; +580 / +0). Nobody Leaves 19,689 views, 28 subs (+4,429 / +3).
+  Today's Empire uploads: 7 AM Chola fast 103 YT, 11 AM game India 39, 7 PM emu cartoon (public 11:00 UTC); tonight 12 AM = engraving German Empire
+  (first day of the top-3 plan). Nothing broke. YouTube quota was used up before this run (403 quotaExceeded), so per-video numbers come from stats.json
+  and growth/styles.json snapshots (1 Jan 12:43 UTC).
+- Styles, YouTube (ages differ, the new plan only started today): engraving Poland 413 (8 d), Austria-Hungary 236 (6 d), Indonesia 50 (2 d), Carthage 47 (7 d):
+  median 143, average 187. Versus USA-Spain 177 on YouTube (8 d; most of its 4,028 came from Facebook/Instagram); older versus 797-921. Country cartoon Navy
+  20 YouTube + 357 Facebook after about 8 h. First fair 24 h / 48 h comparison of the three styles: 4 and 5 January.
+- engraving/queue NEW (stills looked at, FAKE_TTS): 003f_timur "He Died on His Way to Conquer China" (Central Asia; World History Encyclopedia + History Today:
+  Samarkand, Delhi 1398, died at Otrar Feb 1405 on the way to Ming China; Ankara and Damascus left out, only one source each), 003g_hawaii "Hawaii Was a Kingdom
+  With Its Own Queen" (Pacific; HISTORY + National Geographic: 17 Jan 1893, Liliuokalani, US Marines, 1898, 1959; Kauai is missing from the 1815 map file, note
+  on screen), 003h_venice "This Country Voted Itself Out of Existence" (Europe; Wikipedia + History Walks Venice + Boglewood: 12 May 1797, Great Council, Manin,
+  more than 1,000 years), 003i_zanzibar "The Shortest War in History Lasted Less Than an Hour" (Africa; Guinness 45 min, History Today and Historic UK 38 min,
+  so "less than an hour"; the island is not in the map file, note on screen).
+- Engraving order: the rule "same empire not twice within 3 weeks" was broken by the queue (Byzantine fast 31 Dec, Ottoman fast 29 Dec), so 004_byzantine ->
+  090_byzantine and 006_ottomans -> 091_ottomans (use after about 20 January), 005_inca -> 003d_inca, 007_baltic -> 003e_baltic. Order now: tonight German
+  Empire; 3 Jan Inca, Baltic; 4 Jan Timur, Hawaii; 5 Jan Venice, Zanzibar; then Byzantine, Ottomans. Unused after tonight: 8. New specs go before 090_.
+- RIVALS: NEW Ottoman vs Mughal (1530, 1600, 1650, 1700; land checked in historical-basemaps today: 5.45/1.50 -> 5.07/3.95 million km2). Order: French-Russian
+  (3 Jan, Napoleon), Ottoman-Mughal, Japan-Russian, Rome-Carthage, USA-Russian, French-Spanish, Austria-Russian: 7 unused, no empire twice in a row. The
+  3-week rule cannot be kept fully in versus (Russia is in 4 of 7 pairs): new pairs without Russia are needed next.
+- Trends (12 searches): Google Trends US 1 Jan = New Year, sport (nothing for maps); other countries' daily pages could not be read. 2027 anniversaries (CFR):
+  euro 25 years (done 1 Jan), Justinian crowned 1,500 years ago (1 Aug 527). Evergreen viral: "shortest war in history" (Zanzibar spec). Competitors (2 Jan):
+  things people can USE and big-empire falls beat curiosities; Vijayanagara / Talikota 1565 engraving idea kept for after 19 January (full story 29 Dec).
+
 ## 2027-01-01 (19:40 MY) Growth task: Pheasant Island tonight (trend), euro world question (no slot, time or style change)
 - Numbers (stats 11:11 UTC): 103,643 views, 308 subs (31 Dec 11:12 UTC: 103,226 / 308; +417 / +0). Today's uploads OK: Byzantine fast (7 AM)
   126 / 12 h (best fast start at 12 h: Ottoman 70, Carthage 40), game ancient (11 AM) 19 / 8 h (steppe 25, Europe 82 at 8 h), world question UPI

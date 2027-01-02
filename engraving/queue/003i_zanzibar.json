@@ -1,0 +1,93 @@
+{
+ "id": "engraving_zanzibar",
+ "title": "The Shortest War in History Lasted Less Than an Hour ⏱️ #shorts",
+ "description": "Zanzibar had been a British protectorate since 1890. When Sultan Hamad bin Thuwaini died on 25 August 1896, Khalid bin Barghash took the palace without British approval. Britain gave him until 9 am on 27 August to leave. At 9 am British ships opened fire, and the war was over in under an hour (38 minutes in most accounts, 45 in Guinness World Records).\n\nSources: Guinness World Records (Shortest war), History Today (The Anglo-Zanzibar War), Historic UK (The Shortest War in History).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #zanzibar #africa #shortestwar #shorts",
+ "tags": [
+  "anglo-zanzibar war",
+  "shortest war in history",
+  "zanzibar",
+  "sultanate of zanzibar",
+  "1896",
+  "african history",
+  "east africa",
+  "history maps",
+  "animated map"
+ ],
+ "hero": {
+  "label": "ZANZIBAR",
+  "names": [
+   "Sultanate of Zanzibar",
+   "Zanzibar"
+  ]
+ },
+ "hook": "grow",
+ "hook_map": 1880,
+ "zoom_max": 1.0,
+ "names_show": {},
+ "beats": [
+  {
+   "say": "The shortest war in history was over in less than an hour."
+  },
+  {
+   "say": "It happened in Zanzibar, a sultanate on the East African coast, ruled from an island.",
+   "map": 1880,
+   "year": "1880",
+   "sub": "ZANZIBAR",
+   "cities": [
+    {
+     "n": "Zanzibar Town",
+     "lon": 39.19,
+     "lat": -6.16,
+     "word": "island"
+    }
+   ]
+  },
+  {
+   "say": "Since 1890, it had been under British protection, but it still had its own sultan.",
+   "year": "1890",
+   "sub": "BRITISH PROTECTORATE"
+  },
+  {
+   "say": "On 25 August 1896, the sultan suddenly died.",
+   "year": "1896",
+   "sub": "THE SULTAN DIES",
+   "mood": "quiet"
+  },
+  {
+   "say": "Within hours, Khalid bin Barghash took the palace, without British approval.",
+   "year": "1896",
+   "sub": "A NEW SULTAN?",
+   "mood": "tense"
+  },
+  {
+   "say": "Britain told him: leave the palace by 9 am on 27 August.",
+   "year": "1896",
+   "sub": "THE ULTIMATUM",
+   "sheet": {
+    "title": "ULTIMATUM",
+    "date": "27 August 1896, 9 am"
+   }
+  },
+  {
+   "say": "He stayed. At 9 am, British ships opened fire.",
+   "year": "1896",
+   "sub": "9:00 AM",
+   "mood": "tense"
+  },
+  {
+   "say": "Less than an hour later, it was all over.",
+   "year": "1896",
+   "sub": "UNDER 1 HOUR",
+   "strike": "over"
+  },
+  {
+   "say": "What is the shortest war you know?"
+  }
+ ],
+ "center": [
+  39.3,
+  -5.8
+ ],
+ "width_km": 1600,
+ "note": "The island itself is too small to draw on this map."
+}

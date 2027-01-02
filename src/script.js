@@ -93,12 +93,16 @@ const RIVALS = [
   ['usa', 'spanish', [1783, 1800, 1815, 1878]],
   // 2 Jan 2027: versus is the 7 AM video every day. opt.focus = [lon0, lat0, lon1, lat1]: the picture stays on this part of the map (a whole-world view is tiny on a phone);
   // the land bar still counts all land. Close neighbours first, whole-world pairs last.
-  ['austria', 'russian', [1700, 1783, 1815, 1880, 1914], { focus: [2, 36, 62, 66] }],
+  // 2 Jan 19:40 MY (growth task): order for spacing (no empire twice in a row) and audience. Napoleon-Russia first. NEW Ottoman vs Mughal, land
+  // checked in historical-basemaps on 2 Jan (million km2, Ottoman / Mughal): 1530 5.45/1.50, 1600 5.45/1.50, 1650 5.49/2.73, 1700 5.07/3.95 (1715 left out:
+  // the Ottoman shape drops to 2.47 there, a data gap). No lead change, but the gap closes; huge Turkish, Indian and Pakistani audience.
+  ['french', 'russian', [1700, 1783, 1815, 1914], { focus: [-10, 32, 62, 66] }],
+  ['ottoman', 'mughal', [1530, 1600, 1650, 1700], { focus: [25, 5, 92, 48] }],
   ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' }, focus: [100, 24, 158, 60] }],
   ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
-  ['french', 'russian', [1700, 1783, 1815, 1914], { focus: [-10, 32, 62, 66] }],
-  ['french', 'spanish', [1530, 1600, 1700, 1783, 1815, 1914]],
   ['usa', 'russian', [1800, 1815, 1878, 1900, 1914]],
+  ['french', 'spanish', [1530, 1600, 1700, 1783, 1815, 1914]],
+  ['austria', 'russian', [1700, 1783, 1815, 1880, 1914], { focus: [2, 36, 62, 66] }],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {

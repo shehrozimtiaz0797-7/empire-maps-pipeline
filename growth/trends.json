@@ -790,5 +790,77 @@
   "channel": "both",
   "idea": "-",
   "status": "failed"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Google Trends US 1 Jan: New Year's Day, Ball Drop 2027, college football, NBA",
+  "source": "newstodayworld (Google Trends US copy)",
+  "region": "US",
+  "channel": "both",
+  "idea": "nothing mappable",
+  "status": "noted"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Google Trends daily pages for UK, IN, PK, ID, BR, PH, TR",
+  "source": "WebSearch",
+  "region": "Google Trends",
+  "channel": "both",
+  "idea": "-",
+  "status": "failed"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Shortest war in history (Anglo-Zanzibar War) - evergreen viral topic on many sites",
+  "source": "WebSearch",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "engraving 003i_zanzibar (queued 5 Jan)",
+  "status": "used"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "2027 anniversaries: euro notes 25 years (1 Jan), Justinian crowned 1,500 years (1 Aug 527), Saratoga 250 years",
+  "source": "CFR Ten Anniversaries to Note in 2027",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "Justinian / Byzantine engraving near 1 August",
+  "status": "idea"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Hawaiian monarchy overthrown 17 Jan 1893 (anniversary in 2 weeks)",
+  "source": "HISTORY, National Geographic",
+  "region": "US",
+  "channel": "empire-maps",
+  "idea": "engraving 003g_hawaii (queued 4 Jan)",
+  "status": "used"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Competitors: useful-to-viewer facts and big-empire falls ahead of curiosities; Vijayanagara / Talikota 1565 idea",
+  "source": "competitors/ideas.md 2 Jan",
+  "region": "YouTube",
+  "channel": "empire-maps",
+  "idea": "Vijayanagara engraving after 19 Jan (3-week rule)",
+  "status": "idea"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Napoleon vs Russia, Ottoman vs Mughal comparisons (big audiences FR/RU, TR/IN/PK)",
+  "source": "own data (versus is the best style on FB/IG)",
+  "region": "worldwide",
+  "channel": "empire-maps",
+  "idea": "RIVALS: French-Russian first, Ottoman-Mughal added",
+  "status": "used"
+ },
+ {
+  "date": "2027-01-02",
+  "trend": "Camera ideas: lift camera one more person each floor; baby monitor waving hand",
+  "source": "competitors/ideas.md 2 Jan",
+  "region": "YouTube",
+  "channel": "nobody-leaves",
+  "idea": "night-camera items (for the nightcam task)",
+  "status": "idea"
  }
 ]

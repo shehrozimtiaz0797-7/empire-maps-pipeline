@@ -914,5 +914,72 @@
    "15 checked items unused, nightcam.yml ran 21:36 and 06:24 UTC; no change today",
    "trend 'CCTV Camera Number 4' 143K and 'Camera 4 Is the Room You're In' confirm the format"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "time_utc": "12:20",
+  "channel": "empire-maps",
+  "numbers": {
+   "subs": 308,
+   "subs_yday": 308,
+   "total_views": 104223,
+   "total_views_yday": 103643,
+   "views_day": 580,
+   "views_now": {
+    "fast_chola_20h": 103,
+    "game_india_8h": 39,
+    "cartoon_navy_8h_yt": 20,
+    "cartoon_navy_8h_fb": 357,
+    "battle_harbor_4h": 9,
+    "engraving_indonesia_44h": 50,
+    "engraving_poland_8d": 413,
+    "engraving_austria_hungary_6d": 236,
+    "engraving_carthage_7d": 47,
+    "versus_usa_spain_8d": 177
+   },
+   "styles_yt": {
+    "engraving": {
+     "median": 143,
+     "avg": 187,
+     "n": 4
+    },
+    "versus": {
+     "last": 177,
+     "older": "797-921"
+    },
+    "cartoon": "too early"
+   }
+  },
+  "decision": [
+   "today's uploads OK; tonight 12 AM = engraving German Empire (first day of top-3 plan)",
+   "4 new engraving specs (Timur, Hawaii, Venice, Zanzibar), Byzantine/Ottomans moved back for the 3-week rule: 8 unused after tonight",
+   "RIVALS: Ottoman vs Mughal added, order changed for spacing; 7 unused",
+   "YouTube quota used up before the run: numbers from stats.json"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "time_utc": "12:20",
+  "channel": "nobody-leaves",
+  "numbers": {
+   "subs": 28,
+   "subs_yday": 25,
+   "channel_views": 19689,
+   "channel_views_yday": 15260,
+   "views_day": 4429,
+   "views_now": {
+    "nc_swing_32h": 1203,
+    "nc_home_cams_36h": 1001,
+    "nc_machine4_34h": 852,
+    "nc_parking4_22h": 823,
+    "nc_rule4_12h": 480,
+    "nc_room12_8h": 10,
+    "nc_ward6_10h": 2
+   }
+  },
+  "decision": [
+   "night cameras keep growing (+4,429 views, +3 subs); today's 2 uploads are slow so far (10 and 2 views)",
+   "no change; nightcam.yml makes them"
+  ]
  }
 ]

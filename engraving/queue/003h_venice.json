@@ -1,0 +1,101 @@
+{
+ "id": "engraving_venice",
+ "title": "This Country Voted Itself Out of Existence 🗳️ #shorts",
+ "description": "The Republic of Venice lasted more than 1,000 years. On 12 May 1797, with Napoleon's army on the mainland, its Great Council voted to end the Republic. The last Doge, Ludovico Manin, gave up, French troops were brought into the city, and in the same year Venice was handed to Austria.\n\nSources: Wikipedia (Fall of the Republic of Venice), History Walks Venice (A Chronology of the Fall of Venice), Boglewood (The Republic of Venice: 727-1797).\nMap borders: historical-basemaps by André Ourednik (GPL-3.0). Narration: AI voice.\n\n#history #venice #italy #napoleon #shorts",
+ "tags": [
+  "republic of venice",
+  "venice",
+  "venice history",
+  "doge",
+  "napoleon",
+  "1797",
+  "italian history",
+  "european history",
+  "history maps",
+  "animated map"
+ ],
+ "hero": {
+  "label": "VENICE",
+  "names": [
+   "Venice",
+   "Venetia"
+  ]
+ },
+ "hook": "erase",
+ "hook_map": 1500,
+ "zoom_max": 1.6,
+ "names_show": {
+  "Ottoman Empire": "OTTOMANS",
+  "Holy Roman Empire": "HOLY ROMAN EMPIRE",
+  "Milan": "MILAN",
+  "Papal States": "PAPAL STATES"
+ },
+ "beats": [
+  {
+   "say": "This country lasted more than 1,000 years, then voted itself out of existence.",
+   "erase": "voted"
+  },
+  {
+   "say": "It was the Republic of Venice, a city of merchants ruled by a Doge.",
+   "map": 1500,
+   "year": "1500",
+   "sub": "THE REPUBLIC",
+   "cities": [
+    {
+     "n": "Venice",
+     "lon": 12.33,
+     "lat": 45.44,
+     "word": "Venice"
+    }
+   ]
+  },
+  {
+   "say": "Its ships and trade made it one of the richest states in Europe.",
+   "year": "1500",
+   "sub": "MERCHANT POWER",
+   "mood": "major"
+  },
+  {
+   "say": "By 1783 it still ruled its lands on the mainland.",
+   "map": 1783,
+   "year": "1783",
+   "sub": "STILL STANDING"
+  },
+  {
+   "say": "Then Napoleon's army arrived in northern Italy.",
+   "year": "1797",
+   "sub": "NAPOLEON ARRIVES",
+   "mood": "tense"
+  },
+  {
+   "say": "On 12 May 1797, the Great Council voted to end the Republic.",
+   "year": "1797",
+   "sub": "THE LAST VOTE",
+   "sheet": {
+    "title": "END OF THE REPUBLIC",
+    "date": "12 May 1797"
+   },
+   "erase": "end",
+   "mood": "quiet"
+  },
+  {
+   "say": "The last Doge, Ludovico Manin, gave up, and French troops came in.",
+   "year": "1797",
+   "sub": "THE LAST DOGE",
+   "strike": "gave"
+  },
+  {
+   "say": "That same year, Venice was handed to Austria.",
+   "year": "1797",
+   "sub": "GIVEN AWAY"
+  },
+  {
+   "say": "Would you have voted yes or no?"
+  }
+ ],
+ "center": [
+  12.5,
+  44.8
+ ],
+ "width_km": 900
+}
