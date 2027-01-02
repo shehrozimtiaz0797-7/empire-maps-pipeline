@@ -1,5 +1,34 @@
 # Ideas from competitors (newest on top)
 
+## 2027-01-02
+Judged by title, description and views (report 08:08 UTC, own feeds about 08:55 UTC; no lengths today); the videos themselves were not watched. x = against that channel's own usual views.
+**Empire Maps**
+- Zack D. Films "Why Scientists Gave Chickens Fake Tails" 1.7x after only 15 hours (4.6M, now 5.0M), the fastest of its new ones. "Turning the pyramid into a ball drop" 3.8x was New Year: over. Pattern: a picture that looks like a joke, and a serious reason behind it. The rest is wars, politics or known speedruns.
+- Our own feed: "Where Your UPI Works Outside India" 195 in 22 hours, the Byzantine fall 190 in 34, "How the Chola Empire Sent Warships" 75 in 10. The quiz "Who Ruled India? Name All 5" has 12 after 6 hours, the island that changes country 25 after 17. Early: something the viewer can USE, and how a big empire fell, are ahead of curiosities and "name them" quizzes.
+- Idea 1 (collage world, useful): "You land with only Indian rupees. In which of these three countries can you still pay?" Nepal and Bhutan are the candidates. Writer: the rules for notes above 100 changed in late 2025, so check RBI and the Nepal side for today's limits first.
+- Idea 2 (engraving, fall): "One of the richest cities on Earth was emptied after one battle": Vijayanagara and Talikota, 1565. Not looked up today. Writer: check date, causes and how fast the city was left.
+**Nobody Leaves**
+- Competitors: nothing new. "Follow the rules" without a special night is 1.2x (72K, slow now), the New Year's Eve one 0.4x. NightProtocol's spider has stopped at 152K.
+- Our own feed: the camera videos still hold, but they flatten at about 800-1,200 after a day (swing 1,196, chairs 1,028, 3 cameras 1,025, parking level 4 817 after 20 hours). CORRECTION to yesterday: "Never Look At Machine 4" went from 100 to 770, so a rule in the title is only slower, not dead. "Rule 4 Is Crossed Out" 386 after 10 hours. Do not judge before 24 hours.
+- Idea 1 (cameras): the lift camera shows the doors opening on every floor, and each time one more person stands inside, all facing the wall. The next floor is yours. How many are in there now?
+- Idea 2 (cameras): the baby monitor shows the cot, and the baby waves at the camera. The camera stands on a shelf; the hand that waves back comes from under it.
+**Would You Survive?**
+- Split Second Test: paramedic on New Year's Eve went from 0.3x to 0.9x (30K) in a day, the ski test is 3.2x (100K). "Pilot test 2" 0.1x after 14 hours, the earlier pilot one was weak too: a picture everybody understands beats a job with special knowledge. Fake Text Horror: nothing new.
+- Our own feed: still 0-3 views on all of the last 15, and five of them went out within the same hour this morning. New ideas cannot be judged here until the channel is shown to people (see 1 January: look in YouTube Studio).
+- Idea (choice): three people come out of the snow, one shivers hard, one has stopped shivering and is opening his jacket, one cries loudly. Who first? 1, 2 or 3. The clue is the open jacket. Writer: take the answer from official hypothermia advice.
+- Idea (phone story): the parcel app says "Delivered. Signed by: you", with your own signature, a minute ago. You have not opened the door. A: open and look. B: call the driver. The clue: the photo of the parcel is taken from inside the hall.
+**Blocky Nightmares**
+- NEW: Nickeezz ("In my town", Roblox-like, English): 5 of its last 15 have 27-32K, the other ten 0.1-4.8K. The five: the air outside kills, the sun melts you, the bunker closes in nine minutes, a monster comes when your heart beats over 100, a house that walks. So about 10x its usual. Pattern: a deadly limit you understand in one sentence, often with a NUMBER, and then "would you open the door?". Christmas towns, "everyone has a copy" and known characters stayed at 1.5-2.8K. Some of its stories use other people's characters or SCP: take the pattern only.
+- Our own feed: "3 Boys Say They Are Max" 839, "Mom And Her Sisters Smile. One NEVER Blinks" 524 after 22 hours, Grandma 402; strangers (delivery men 186, bus stop 174, teachers 145) are lower, uncles 42 and snow friends 36 after 7-10 hours. Close family plus ONE thing to look at (the eyes) beats strangers.
+- Idea 1 (town, one complete story): after 9 PM each house may make only ten sounds. A counter on the wall goes down: a spoon, a step, a cough. At one, the baby wakes up. What do you do?
+- Idea 2 (quiz): Dad sits at the table three times. Each one smiles with you, but one smiles a second too late. Which one?
+**Stick Happens**
+- joshiiwuh: toddlers part 6 is now 11.6x (2.3M in 2 days; it was 2.6x yesterday): the strongest mover of all lists. The pattern of yesterday holds: one type of person, many quick examples, a clock that runs. Survival Animated: "never step on Grandpa's grass" 0.9x after half a day: a tiny household rule taken far too seriously, the same kind as its thermostat (2.1x).
+- Our own feed: "Dry January Means No Water" 835 in 23 hours, phones locked 980, the chocolate tin 311 after 9. Kevin's cake slice 108, "still writes 2026" 31 after 6. Dave misunderstanding ONE simple thing and going through with it is our best kind.
+- Idea 1: Dave at work, one thing every 10 seconds: a clock in the corner, six tiny disasters on his first Monday, each bigger than the last, and it is only 9:01.
+- Idea 2: the doctor tells Dave to "watch his weight". He sits in front of the scale all night, and Kevin brings popcorn.
+**List**: added Nickeezz (Blocky). No watched channel has been silent for 45 days. Looked at and not taken: Would You Survive? (A, B or C; silent for 5 weeks), Would Wy Survive? (silent for 6 weeks), Survival POV (under 400 views), In This World Stories (silent for 10 days, powers and adventure rather than horror), 60TOLIVE (still one video), Scary Shorts (stopped long ago), ScaryStoryTime (true history, under 50 views). No new English animated horror or phone-story channel found.
+
 ## 2027-01-01
 Judged by title, description, length and views (report 01:28 UTC, own feeds and some others again about 08:50 UTC); the videos themselves were not watched. x = against that channel's own usual views.
 **Empire Maps**
@@ -163,16 +192,3 @@ Judged by title, description, length and views; the videos themselves were not w
 - joshiiwuh: Christmas parents 8.5x (75 s) and the obnoxious kid 9.6x (90 s) still growing; toddlers 10.3x. One type of person, several quick examples. Idea: "That one friend on New Year's Eve": Kevin starts the countdown too early, three times. Second: Dave's New Year's resolutions, each one broken faster than the last.
 - AnimatedShortsYT hits use known songs, a game and trends: skip.
 **List**: added IMR Scary Tales and MJV Animations (active, animated horror in English); removed LIGHTS ARE OFF (no video since 6 September). Text-message, "would you survive" and English Roblox-like horror are still thin: the channels found today were too small, stopped or not in English.
-
-## 2026-12-26
-**Empire Maps**
-- GeoGlobeTales: usual Short about 2 million views. Titles start with "Why", "What is", "The difference between", "How a tiny island...": one odd thing about today's world, explained. Same direction as our best "stayed to watch" (Roblox banned, brands). Use it for collage/world: remote islands, time zones, a sea that is a lake, strange fences and borders. Own angle and own facts.
-- Geo Map Animations: "Where ... is BANNED or NOT (2026 map)" is its strongest pattern (New Year map 6.7x). Fits our 7 AM question.
-- MrSpherical: one country story told very fast ("speedrun") 8x and 6x. For comedy: the whole fall of one empire in 40 seconds.
-**Stick Happens**
-- joshiiwuh: "That one ... at CHRISTMAS", "Parents in Christmas movies..." 8-10x: a type of person everybody knows + the season. Next season: New Year's Eve, resolutions, back to school and work.
-- The Land Of Boggs: "Too old for the kids table" 3.7x: a small family moment.
-**Blocky Nightmares**
-- The FatCat: "The friend who does not exist really comes to school" 21x, "Which one is the fake? 100 steps in the mirror house" 5x: a rule or a fake person among friends. Fits the town series: someone in town who should not exist.
-**Nobody Leaves / Would You Survive?**
-- No clear hit yet: the list of active horror channels is thin. First job of the watcher: find better ones.
