@@ -129,7 +129,11 @@ jobs:
       - name: Make and upload a Short
         env:
           TOPIC: ${{ inputs.topic }}
-          FAST: ${{ inputs.fast }}
+          # owner 2 Jan 2027: "empire map par ab sy ye styles chaly gy 4 bs": one a day each: map story (7 AM), guessing game (11 AM),
+          # paper question about today's world (7 PM), battle with one question (12 AM). Fast start, engraving and old events are off.
+          FAST: ${{ inputs.fast || 'off' }}
+          ENGRAVING_ON: "0"
+          GH_TOKEN: ${{ github.token }}
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
           TRUESIZE_FORCE: ${{ inputs.truesize }}
@@ -158,6 +162,20 @@ jobs:
             if grep -q "Uploaded: https" logs/pipeline.log; then echo "it is on YouTube already, no second video"; exit 0; fi
             rm -rf output/game
             echo "Game failed, making a normal map Short so the slot is not lost"
+          fi
+          # 2 Jan 2027: BATTLE ("one battle, one question"), ready-made film, 22:50 run (public 12 AM). No film left = a normal map story.
+          BA=""
+          if [ -z "$TOPIC" ]; then BA=$(python cartoon/battle-next.py) || BA=""; fi
+          if [ -n "$BA" ]; then
+            echo "Battle: $BA"; mkdir -p output/battle logs
+            if gh release download cartoon-films -p "$BA.mp4" -O output/battle/final.mp4 --clobber && [ "$(stat -c %s output/battle/final.mp4)" -gt 2000000 ]; then
+              if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
+              if node cartoon/upload.js "cartoon/$BA" output/battle/final.mp4 > logs/pipeline.log 2>&1; then tail -3 logs/pipeline.log; exit 0; fi
+              tail -20 logs/pipeline.log || true
+              if grep -q "Uploaded: https" logs/pipeline.log; then echo "it is on YouTube already, no second video"; exit 0; fi
+            fi
+            rm -rf output/battle
+            echo "Battle failed or not ready, making a normal map Short so the slot is not lost"
           fi
           # 26 Dec (owner, after the Napoleon sample: "ye style and music aj sy upload hony chaye"): COLLAGE format (cut paper on an old map),
           # one a day in the 08:50 MY run (public 11 AM MY). If it fails, the slot goes on with a normal map Short.
