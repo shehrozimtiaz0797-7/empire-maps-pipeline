@@ -91,19 +91,21 @@ const RIVALS = [
   // France-Russia 0.56/13.3 -> 11.2/21.5, Japan-Russia 0.36/16.4 -> 0.67/21.5, France-Spain 0.46/2.08 -> 11.2/0.84, USA-Russia
   // 1.98/16.4 -> 9.27/21.5, Austria-Russia 0.52/13.3 -> 0.65/21.5. British pairs left out: the data undercounts Britain before 1914.
   ['usa', 'spanish', [1783, 1800, 1815, 1878]],
-  ['french', 'russian', [1700, 1783, 1815, 1914]],
-  ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' } }],
+  // 2 Jan 2027: versus is the 7 AM video every day. opt.focus = [lon0, lat0, lon1, lat1]: the picture stays on this part of the map (a whole-world view is tiny on a phone);
+  // the land bar still counts all land. Close neighbours first, whole-world pairs last.
+  ['austria', 'russian', [1700, 1783, 1815, 1880, 1914], { focus: [2, 36, 62, 66] }],
+  ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' }, focus: [100, 24, 158, 60] }],
+  ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
+  ['french', 'russian', [1700, 1783, 1815, 1914], { focus: [-10, 32, 62, 66] }],
   ['french', 'spanish', [1530, 1600, 1700, 1783, 1815, 1914]],
   ['usa', 'russian', [1800, 1815, 1878, 1900, 1914]],
-  ['austria', 'russian', [1700, 1783, 1815, 1880, 1914]],
-  ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
 ].map(([a, b, years, opt]) => ({ id: `vs_${a}_${b}`, a, b, years, opt: opt || {} }));
 const topicById = id => TOPICS.find(t => t.id === id);
 function versusPick(r) {
   const VS_LABEL = { russian: 'RUSSIAN EMPIRE', french: 'FRANCE' }; // short on-map names for the rivalry
   const lab = (t, o = {}) => ({ ...t, label: o.label || VS_LABEL[t.id] || t.label, name: o.name || t.name, names: [...t.names, ...(o.names || [])] });
   const A = lab(topicById(r.a), r.opt.a), B = lab(topicById(r.b), r.opt.b);
-  return { topic: { id: r.id, label: A.label, name: `${A.name} and ${B.name}`, names: A.names, a: A, b: B }, angle: 'versus', years: r.years };
+  return { topic: { id: r.id, label: A.label, name: `${A.name} and ${B.name}`, names: A.names, a: A, b: B, focus: r.opt.focus || null }, angle: 'versus', years: r.years };
 }
 function versusTurn() {
   const done = new Set(readHistory().map(h => h.topic));
@@ -377,7 +379,7 @@ This Short is a RIVALRY: ${A.name} (shown in RED) versus ${B.name} (shown in BLU
 Write:
 - "lines": exactly ${n + 1} narration lines. Line 1 goes with the map of ${yearText(p.years[0])}, line 2 with ${yearText(p.years[1])}, and so on; the LAST line is extra and goes with the final map.
   * Line 1 is the hook: set up the rivalry so people stay, e.g. "Two empires, one border, four hundred years of war. Who really came out on top?"
-  * Each middle line starts with its year ("By 1600, ...") and says what happened between the two rivals around then: wars, treaties, lost or won lands, famous rulers. Name real places, battles and rulers. Say "red" or "blue" at most once in the whole script.
+  * Each middle line starts with its year ("By 1600, ...") and says what happened between the two rivals around then: wars, treaties, lost or won lands, famous rulers. Name real places, battles and rulers. Never name a colour. Never talk about "this map" showing something else than the two rivals.${p.topic.focus ? ` The picture shows only longitudes ${p.topic.focus[0]} to ${p.topic.focus[2]} and latitudes ${p.topic.focus[1]} to ${p.topic.focus[3]}: every place, marker and arrow must lie inside it.` : ''}
   * The last line says who ended up stronger by the final map, in one strong sentence, then asks viewers which rivalry they want next.
   * 10 to 18 words per line. ${Math.round((n + 1) * 13)} to ${Math.round((n + 1) * 16)} words in total. Simple, vivid English, like a great documentary narrator.
   * Only well-known, true history. No made-up numbers, no area or population numbers. Neutral tone: no praise or hate of any religion, nation or people.
@@ -604,7 +606,7 @@ function finish(p, s) {
   const vs = p.angle === 'versus';
   return {
     topic: { id: p.topic.id, label: vs ? p.topic.a.label : p.topic.label, name: p.topic.name, names: vs ? p.topic.a.names : p.topic.names, ...(p.angle === 'world' ? { legend: p.topic.world.legend, as_of: p.topic.world.as_of, total_label: p.topic.world.total_label || '' } : {}) },
-    ...(vs ? { topic2: { id: p.topic.b.id, label: p.topic.b.label, names: p.topic.b.names } } : {}),
+    ...(vs ? { topic2: { id: p.topic.b.id, label: p.topic.b.label, names: p.topic.b.names }, focus: p.topic.focus || null } : {}),
     angle: p.angle, years: p.years, mode: p.angle === 'brands' ? 'brands' : vs ? 'versus' : p.angle === 'biggest' ? 'biggest' : p.angle === 'world' ? 'world' : 'map',
     lines: s.lines, scenes, hook_text: s.hook_text,
     title: s.title, description: `${s.description}\n\n${credit}`.trim(), tags: s.tags,
