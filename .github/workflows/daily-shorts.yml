@@ -32,6 +32,14 @@ on:
         description: "force = fast start (src/fast.js) now, off = never, empty = by the slot"
         required: false
         default: ""
+      cartoon:
+        description: "true = the next COUNTRY CARTOON (ready film) now"
+        required: false
+        default: "false"
+      at:
+        description: "public at this time, e.g. 2027-01-02T11:00:00Z (empty = by the slot)"
+        required: false
+        default: ""
       game:
         description: "force = the next guessing game (game/queue) now, off = never, empty = by the slot"
         required: false
@@ -129,17 +137,23 @@ jobs:
       - name: Make and upload a Short
         env:
           TOPIC: ${{ inputs.topic }}
-          # owner 2 Jan 2027: "empire map par ab sy ye styles chaly gy 4 bs": one a day each: map story (7 AM), guessing game (11 AM),
-          # paper question about today's world (7 PM), battle with one question (12 AM). Fast start, engraving and old events are off.
+          # owner 2 Jan 2027, 16:09: "jo top 1-3 styles chal rahy hai jiske views high hai wohi use karo daily cherro videos par", "aj sy he".
+          # 7 AM = two empires side by side (versus), 11 AM and 12 AM = engraving, 7 PM = country cartoon. Everything else is off.
+          # A missing film or spec = versus; no versus left = a plain map story, so that no slot stays empty.
+          FORCE_VERSUS: "1"
+          BATTLE: "off"
+          COLLAGE_ON: "0"
+          CARTOON_FORCE: ${{ inputs.cartoon }}
+          PUBLISH_AT: ${{ inputs.at }}
           FAST: ${{ inputs.fast || 'off' }}
-          ENGRAVING_ON: "0"
+          ENGRAVING_ON: "1"
           GH_TOKEN: ${{ github.token }}
           DO_UPLOAD: ${{ inputs.upload }}
           COMEDY_FORCE: ${{ inputs.comedy }}
           TRUESIZE_FORCE: ${{ inputs.truesize }}
           ENGRAVING_FORCE: ${{ inputs.engraving }}
           COLLAGE_FORCE: ${{ inputs.collage }}
-          GAME: ${{ inputs.game }}
+          GAME: ${{ inputs.game || 'off' }}
           # owner 17 Dec ("hn ok"): test Empire Comedy Shorts 3x a week in the 22:50 slot (public 05:00 MY), replacing that map Short
           # (22:49 he confirmed: comedy stays on Empire; the NEW channel gets different, non-empire content)
           COMEDY_DAYS: ""   # 26 Dec: paused, owner wants exactly 2 old-style + 2 new-style a day (was Tue,Thu,Sat)
@@ -162,6 +176,20 @@ jobs:
             if grep -q "Uploaded: https" logs/pipeline.log; then echo "it is on YouTube already, no second video"; exit 0; fi
             rm -rf output/game
             echo "Game failed, making a normal map Short so the slot is not lost"
+          fi
+          # 2 Jan 2027: COUNTRY CARTOON, ready-made film, 12:50 run (public 7 PM). No film left = versus.
+          CA=""
+          if [ -z "$TOPIC" ]; then CA=$(python cartoon/next.py $([ "$CARTOON_FORCE" = "true" ] && echo force)) || CA=""; fi
+          if [ -n "$CA" ]; then
+            echo "Cartoon: $CA"; mkdir -p output/cartoon logs
+            if gh release download cartoon-films -p "$CA.mp4" -O output/cartoon/final.mp4 --clobber && [ "$(stat -c %s output/cartoon/final.mp4)" -gt 2000000 ]; then
+              if [ "$DO_UPLOAD" = "false" ]; then exit 0; fi
+              if node cartoon/upload.js "cartoon/$CA" output/cartoon/final.mp4 > logs/pipeline.log 2>&1; then tail -3 logs/pipeline.log; exit 0; fi
+              tail -20 logs/pipeline.log || true
+              if grep -q "Uploaded: https" logs/pipeline.log; then echo "it is on YouTube already, no second video"; exit 0; fi
+            fi
+            rm -rf output/cartoon
+            echo "Cartoon failed or not ready, making a normal map Short so the slot is not lost"
           fi
           # 2 Jan 2027: BATTLE ("one battle, one question"), ready-made film, 22:50 run (public 12 AM). No film left = a normal map story.
           BA=""
