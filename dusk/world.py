@@ -48,7 +48,7 @@ def item(kind,par,arg=None):
         e=emp((0,-.10,.12),par);o=cyl((0,0,0),.07,.42,M((.05,.05,.06),.4,me=.6),rot=(PI/2,0,0));o.parent=e;o=cyl((0,-.24,0),.11,.10,M((1,.9,.65),.3,em=8,ec=(1,.85,.55)),rot=(PI/2,0,0));o.parent=e
         l=bpy.data.lights.new('t','SPOT');l.energy=420;l.color=(1,.86,.60);l.spot_size=.75;l.spot_blend=.7;l.shadow_soft_size=.05;o=bpy.data.objects.new('t',l);bpy.context.collection.objects.link(o);o.parent=e;o.location=(0,-.34,0);o.rotation_euler=(PI/2+.08,0,0);return e
     if kind=='box':e=emp((0,-.20,.16),par);c=M((.42,.27,.14),.9);pb((.86,.58,.46),(0,0,0),c,e,.01);pb((.12,.60,.47),(0,0,.002),M((.62,.50,.32),.7),e,.004);return e
-    if kind=='book':e=emp((0,-.06,.20),par);e.rotation_euler[0]=-.5;pb((.66,.10,.80),(0,0,0),M((.30,.04,.05),.6),e,.02);pb((.60,.104,.74),(.03,.004,0),M((.78,.72,.58),.9),e,.004);o=write(str(arg or ''),(0,-.056,.12),.10,M((.85,.62,.25),.35,me=.8));o.parent=e;return e
+    if kind=='book':e=emp((0,-.17,.20),par);e.rotation_euler[0]=-.5;pb((.66,.10,.80),(0,0,0),M((.30,.04,.05),.6),e,.02);pb((.60,.104,.74),(.03,.004,0),M((.78,.72,.58),.9),e,.004);o=write(str(arg or ''),(0,-.056,.12),.10,M((.85,.62,.25),.35,me=.8));o.parent=e;return e
     raise SystemExit('unknown thing in hand: '+kind)
 def plamp(par,p,e,c,size=.1):
     l=bpy.data.lights.new('p','POINT');l.energy=e;l.color=c;l.shadow_soft_size=size;o=bpy.data.objects.new('p',l);bpy.context.collection.objects.link(o);o.parent=par;o.location=p;return l
