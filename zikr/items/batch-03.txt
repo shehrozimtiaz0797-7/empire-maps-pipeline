@@ -1,0 +1,312 @@
+# 045-chheenk-ka-jawab
+title: Chheenk Aaye To Dono Kya Kahein? | Yarhamukallah Ka Jawab
+hook: CHHEENK AAYE | TO KYA KAHEIN? | Dua, aur us ka jawab
+hook_ur: چھینک آئے، تو دعا اور اس کا جواب، دونوں یاد ہیں؟
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جسے چھینک آئے، وہ الحمدللہ کہے، | ALHAMDULILLAH | jise chheenk aaye, woh kahe
+intro: اس کا ساتھی پہلی دعا دے، اور وہ جواب میں دوسری دعا دے۔ | DUA AUR JAWAB | saathi pehli, woh doosri dua de
+source: Sahih al-Bukhari 6224
+recite: يَرْحَمُكَ اللّٰهُ | Yarhamukallah
+recite: يَهْدِيكُمُ اللّٰهُ وَيُصْلِحُ بَالَكُمْ | Yahdikumullahu wa yuslihu balakum
+times: 3
+meaning: اللہ تم پر رحم کرے۔ | Allah tum par | reham kare | 1
+meaning: اللہ تمہیں ہدایت دے، اور تمہارا حال درست کرے۔ | Allah hidayat de | aur tumhara haal durust kare | 2
+end: گھر میں سب کو سکھائیے۔ کمنٹ میں الحمدللہ لکھیے۔ | Ghar mein sab ko sikhaiye | Comment mein likhiye | Alhamdulillah
+scenes: arch palm beads-green arch
+about: Nabi Kareem ﷺ ne farmaya ke jise chheenk aaye woh Alhamdulillah kahe, us ka saathi Yarhamukallah kahe, aur phir woh jawab mein Yahdikumullahu wa yuslihu balakum kahe.
+hawala: Sahih al-Bukhari 6224
+verify: bukhari 6224
+tags: chheenk ki dua, yarhamukallah, yahdikumullah, chheenk ka jawab, sunnat
+
+# 046-masjid-se-nikalte
+title: Masjid Se Nikalte Waqt Yeh Parhiye | Allah Ka Fazal Maangein
+hook: MASJID SE | NIKALTE WAQT | Yeh chhoti si dua
+hook_ur: مسجد سے نکلتے وقت یہ چھوٹی سی دعا پڑھیے۔
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: جب تم میں سے کوئی مسجد سے نکلے، تو یہ کہے۔ | YEH KAHE | jo masjid se nikle
+source: Sahih Muslim 713
+recite: اللّٰهُمَّ إِنِّي أَسْأَلُكَ | Allahumma inni as'aluka
+recite: مِنْ فَضْلِكَ | min fadlik
+times: 3
+meaning: اے اللہ، میں تجھ سے مانگتا ہوں، | Tujh se maangta hoon | Aye Allah | 1
+meaning: تیرا فضل۔ | TERA FAZAL | . | 2
+end: اگلی نماز کے بعد یاد رکھیے۔ کمنٹ میں آمین لکھیے۔ | Agli namaz ke baad yaad rakhein | Comment mein likhiye | Ameen
+scenes: mihrab arch-dawn beads-pearl mihrab
+about: Nabi Kareem ﷺ ne farmaya ke jab koi masjid se nikle to yeh kahe: Aye Allah, main tujh se tera fazal maangta hoon.
+hawala: Sahih Muslim 713
+verify: muslim 1652
+tags: masjid se nikalne ki dua, allahumma inni asaluka min fadlik, allah ka fazal, masjid ki dua, namaz
+
+# 047-ashab-e-kahf
+title: Ghaar Mein Panah Lene Wale Naujawanon Ki Dua | Ashab e Kahf
+hook: GHAAR MEIN PANAH | KYA DUA KI? | Ashab e Kahf
+hook_ur: چند نوجوانوں نے غار میں پناہ لی، اور کیا دعا مانگی؟
+intro: سورۂ کہف میں ان نوجوانوں کا ذکر ہے، | SURAH KAHF | naujawanon ka zikr
+intro: جو ایک غار میں پناہ لینے آئے، | Ghaar mein | panah lene aaye
+intro: اور اپنے رب سے یہ دعا مانگی۔ | YEH DUA | apne Rab se maangi
+source: Quran 18:10
+recite: رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً | Rabbana atina mil ladunka rahmah
+recite: وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا | wa hayyi' lana min amrina rashada
+times: 3
+meaning: اے ہمارے رب، ہمیں اپنے پاس سے رحمت عطا فرما، | Apne paas se rahmat de | Aye hamare Rab | 1
+meaning: اور ہمارے معاملے میں ہمارے لیے سیدھی راہ مہیا فرما۔ | Seedhi raah | hamare maamle mein ata farma | 2
+end: ہر نوجوان کو بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Har naujawan ko bhejiye | Comment mein likhiye | Ameen
+scenes: desert lamps beads-black desert
+about: Surah Kahf mein hai ke chand naujawanon ne ghaar mein panah li aur apne Rab se rahmat aur seedhi raah maangi.
+hawala: Quran 18:10
+verify: quran 18:10
+tags: ashab e kahf, surah kahf, ashab e kahf ki dua, rabbana atina min ladunka rahmah, quran ki dua
+
+# 048-ruku-ki-tasbeeh
+title: Ruku Mein Aap Kya Kehte Hain? Matlab Jaaniye | Subhana Rabbiyal Azeem
+hook: RUKU KI TASBEEH | KYA MATLAB? | Aaj jaaniye
+hook_ur: رکوع میں ہم روز کیا کہتے ہیں؟ آج اس کا مطلب جانیے۔
+intro: حضرت حذیفہ رضی اللہ عنہ نے نبی کریم صلی اللہ علیہ وسلم کے ساتھ نماز پڑھی۔ | Hazrat Huzaifa (RA) | ne Nabi Kareem ke saath namaz parhi | saw
+intro: آپ رکوع میں یہ کہتے تھے۔ | RUKU MEIN | aap yeh kehte the
+source: Jami at-Tirmidhi 262
+recite: سُبْحَانَ رَبِّيَ الْعَظِيمِ | Subhana Rabbiyal Azeem
+times: 3
+meaning: میرا عظمت والا رب پاک ہے۔ | Mera Rab paak hai | bari azmat wala | 1
+end: اگلے رکوع میں یہ مطلب یاد رکھیے۔ کمنٹ میں سبحان اللہ لکھیے۔ | Agle ruku mein yaad rakhein | Comment mein likhiye | SubhanAllah
+scenes: arch-dawn arch beads-blue arch-dawn
+about: Hazrat Huzaifa (RA) ne Nabi Kareem ﷺ ke saath namaz parhi. Aap ruku mein Subhana Rabbiyal Azeem kehte the.
+hawala: Jami at-Tirmidhi 262
+verify: tirmidhi 262
+tags: ruku ki tasbeeh, subhana rabbiyal azeem, namaz ka matlab, ruku, namaz
+
+# 049-ghussa
+title: Ghussa Aaye To Yeh Ek Jumla | Aoozu Billah
+hook: GHUSSA AAYE | TO YEH KAHEIN | Sirf ek jumla
+hook_ur: غصہ آ رہا ہے؟ صرف ایک جملہ۔
+intro: دو آدمی جھگڑ رہے تھے، ایک کا چہرہ غصے سے سرخ ہو گیا۔ | Chehra surkh | ghusse se ho gaya
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: میں ایک کلمہ جانتا ہوں، اگر یہ کہہ لے، تو اس کا غصہ چلا جائے۔ | GHUSSA CHALA JAYE | agar yeh kalima keh le
+source: Sahih al-Bukhari 6115
+recite: أَعُوذُ بِاللّٰهِ | A'oozu billahi
+recite: مِنَ الشَّيْطَانِ الرَّجِيمِ | minash shaitanir rajeem
+times: 3
+meaning: میں اللہ کی پناہ مانگتا ہوں، | Allah ki panah | maangta hoon | 1
+meaning: شیطان مردود سے۔ | Shaitan mardood se | . | 2
+end: غصے میں یہ یاد رکھیے۔ کمنٹ میں اللہ کی پناہ لکھیے۔ | Ghusse mein yaad rakhein | Comment mein likhiye | Allah ki panah
+scenes: sea mihrab beads sea
+about: Do aadmi jhagar rahe the aur ek ka chehra ghusse se surkh tha. Nabi Kareem ﷺ ne farmaya ke main ek kalima janta hoon, agar yeh keh le to us ka ghussa chala jaye.
+hawala: Sahih al-Bukhari 6115
+verify: bukhari 6115
+tags: ghussa ki dua, auzu billah, ghussa kaise khatam karein, auzubillahi minash shaitanir rajeem, sunnat
+
+# 050-surah-ikhlas
+title: Chhoti Si Surah, Ek Tihai Quran Ke Barabar | Surah Ikhlas
+hook: CHHOTI SI SURAH | EK TIHAI QURAN | Kaunsi surah?
+hook_ur: کون سی چھوٹی سورت ایک تہائی قرآن کے برابر ہے؟
+intro: ایک صاحب بار بار سورۂ اخلاص پڑھ رہے تھے۔ | SURAH IKHLAS | ek sahib baar baar parhte
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: یہ ایک تہائی قرآن کے برابر ہے۔ | EK TIHAI QURAN | yeh barabar hai
+source: Sahih al-Bukhari 5013
+recite: قُلْ هُوَ اللّٰهُ أَحَدٌ | Qul huwallahu ahad
+recite: اللّٰهُ الصَّمَدُ | Allahus samad
+recite: لَمْ يَلِدْ وَلَمْ يُولَدْ | Lam yalid wa lam yoolad
+recite: وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ | wa lam yakul lahu kufuwan ahad
+times: 1
+meaning: کہو، وہ اللہ ایک ہے، اللہ بے نیاز ہے، | Woh Allah ek hai | Allah be niyaz hai | 1
+meaning: نہ اس کی کوئی اولاد ہے، نہ وہ کسی کی اولاد ہے، | Na us ki koi aulad | na woh kisi ki aulad | 3
+meaning: اور کوئی اس کا ہمسر نہیں۔ | Koi us ka | hamsar nahi | 4
+end: آج یہ سورت سمجھ کر پڑھیے۔ کمنٹ میں اللہ ایک ہے لکھیے۔ | Aaj samajh kar parhiye | Comment mein likhiye | Allah ek hai
+scenes: lamps desert beads-green lamps
+about: Ek sahib baar baar Surah Ikhlas parh rahe the. Nabi Kareem ﷺ ne farmaya ke yeh surah ek tihai Quran ke barabar hai.
+hawala: Quran 112, Sahih al-Bukhari 5013
+verify: quran 112:1 ; quran 112:2 ; quran 112:3 ; quran 112:4
+tags: surah ikhlas, qul huwallahu ahad, surah ikhlas ki fazilat, quran, ek tihai quran
+
+# 051-shadi-ki-mubarakbaad
+title: Dulha Ko Mubarakbaad Ke Sunnat Alfaaz | Shadi Ki Dua
+hook: SHADI MUBARAK | SUNNAT ALFAAZ | Dulha ko yeh dua dein
+hook_ur: شادی کی مبارک باد، نبی کریم صلی اللہ علیہ وسلم کے الفاظ میں۔
+intro: جب کسی کی شادی ہوتی، | Kisi ki shadi | jab hoti
+intro: تو نبی کریم صلی اللہ علیہ وسلم اسے مبارک باد دیتے ہوئے یہ کہتے۔ | Nabi Kareem | mubarakbaad mein yeh kehte | saw
+source: Sunan Abi Dawud 2130
+recite: بَارَكَ اللّٰهُ لَكَ وَبَارَكَ عَلَيْكَ | Barakallahu laka wa baraka alaika
+recite: وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ | wa jama'a bainakuma fi khair
+times: 3
+meaning: اللہ تمہارے لیے برکت دے، اور تم پر برکت نازل کرے، | Allah barkat de | tumhare liye, aur tum par | 1
+meaning: اور تم دونوں کو بھلائی میں جمع رکھے۔ | Tum dono ko | bhalai mein jama rakhe | 2
+end: کسی نئے جوڑے کو بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Naye jore ko bhejiye | Comment mein likhiye | Ameen
+scenes: palm arch-dawn beads-pearl palm
+about: Jab kisi ki shadi hoti to Nabi Kareem ﷺ use mubarakbaad dete hue yeh dua dete the.
+hawala: Sunan Abi Dawud 2130
+verify: abudawud 2130
+tags: shadi ki dua, nikah mubarak, barakallahu laka, shadi mubarak dua, dulha dulhan
+
+# 052-hazrat-yaqub-hifazat
+title: Apnon Ki Fikar Ho To Hazrat Yaqub (AS) Ka Jumla | Fallahu Khairun Hafiza
+hook: APNON KI FIKAR? | ALLAH KI HIFAZAT | Hazrat Yaqub (AS) ka jumla
+hook_ur: اپنے پیاروں کی فکر ہے؟
+intro: بیٹوں نے اپنے بھائی کو ساتھ لے جانے کی اجازت مانگی، | Beton ne ijazat maangi | bhai ko saath le jane ki
+intro: تو حضرت یعقوب علیہ السلام نے یہ فرمایا۔ | YEH FARMAYA | Hazrat Yaqub (AS) ne
+source: Quran 12:64
+recite: فَاللّٰهُ خَيْرٌ حَافِظًا | Fallahu khairun hafiza
+recite: وَهُوَ أَرْحَمُ الرَّاحِمِينَ | wa huwa arhamur rahimeen
+times: 3
+meaning: اللہ سب سے بہتر حفاظت کرنے والا ہے، | Sab se behtar | hifazat karne wala Allah hai | 1
+meaning: اور وہ سب سے بڑھ کر رحم کرنے والا ہے۔ | Sab se barh kar | reham karne wala hai | 2
+end: اپنے پیاروں کو اللہ کے سپرد کیجیے۔ کمنٹ میں آمین لکھیے۔ | Pyaron ko Allah ke supurd karein | Comment mein likhiye | Ameen
+scenes: desert mihrab beads-blue desert
+about: Jab beton ne apne bhai ko saath le jane ki ijazat maangi to Hazrat Yaqub (AS) ne yeh farmaya (Surah Yusuf).
+hawala: Quran 12:64
+verify: quran 12:64
+tags: fallahu khairun hafiza, hazrat yaqub, hifazat ki dua, surah yusuf, bachon ki hifazat
+
+# 053-farishte-likhne-ko
+title: 30 Se Zyada Farishte Likhne Ko Lapke | Rabbana Wa Lakal Hamd
+hook: 30 SE ZYADA | FARISHTE LAPKE | Kaunsa jumla tha?
+hook_ur: کون سا جملہ لکھنے کے لیے تیس سے زیادہ فرشتے لپکے؟
+intro: نماز میں رکوع سے اٹھ کر ایک صحابی نے یہ کہا۔ | Ek sahabi ne kaha | ruku se uth kar
+intro: نبی کریم صلی اللہ علیہ وسلم نے فرمایا، | Nabi Kareem | ne farmaya | saw
+intro: میں نے تیس سے زیادہ فرشتے دیکھے، جو لپک رہے تھے کہ کون اسے پہلے لکھے۔ | 30 SE ZYADA FARISHTE | lapke ke kaun pehle likhe
+source: Sahih al-Bukhari 799
+recite: رَبَّنَا وَلَكَ الْحَمْدُ | Rabbana wa lakal hamd
+recite: حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ | hamdan kaseeran tayyiban mubarakan feeh
+times: 3
+meaning: اے ہمارے رب، تیرے ہی لیے تعریف ہے، | Teri hi tareef hai | Aye hamare Rab | 1
+meaning: بہت زیادہ، پاکیزہ، اور برکت والی تعریف۔ | Bohat zyada tareef | paakeeza aur barkat wali | 2
+end: اسے یاد کر لیجیے۔ کمنٹ میں الحمدللہ لکھیے۔ | Ise yaad kar lijiye | Comment mein likhiye | Alhamdulillah
+scenes: arch lamps beads arch
+about: Ek sahabi ne ruku se uth kar yeh alfaaz kahe. Nabi Kareem ﷺ ne farmaya ke main ne 30 se zyada farishte dekhe jo lapak rahe the ke kaun ise pehle likhe.
+hawala: Sahih al-Bukhari 799
+verify: bukhari 799
+tags: rabbana wa lakal hamd, hamdan kaseeran tayyiban, farishte, namaz, ruku ke baad ki dua
+
+# 054-charhte-utarte
+title: Oopar Charhte Aur Neeche Utarte Yeh Kahiye | Sahaba Ka Amal
+hook: OOPAR CHARHTE | NEECHE UTARTE | Sahaba kya kehte the?
+hook_ur: اوپر چڑھتے، اور نیچے اترتے وقت، صحابہ کیا کہتے تھے؟
+intro: حضرت جابر رضی اللہ عنہ فرماتے ہیں، | Hazrat Jabir (RA) | farmate hain
+intro: جب ہم اوپر چڑھتے، تو اللہ کی بڑائی بیان کرتے، | OOPAR CHARHTE | Allah ki barai kehte
+intro: اور جب نیچے اترتے، تو اللہ کی پاکی بیان کرتے۔ | NEECHE UTARTE | Allah ki paaki kehte
+source: Sahih al-Bukhari 2993
+recite: اللّٰهُ أَكْبَرُ | Allahu Akbar
+recite: سُبْحَانَ اللّٰهِ | SubhanAllah
+times: 3
+meaning: اللہ سب سے بڑا ہے۔ | Allah sab se bara hai | oopar charhte waqt | 1
+meaning: اللہ پاک ہے۔ | Allah paak hai | neeche utarte waqt | 2
+end: آج سے عادت بنائیے۔ کمنٹ میں اللہ اکبر لکھیے۔ | Aaj se aadat banaiye | Comment mein likhiye | Allahu Akbar
+scenes: mihrab palm beads-black mihrab
+about: Hazrat Jabir (RA) farmate hain ke jab hum oopar charhte to takbeer (Allahu Akbar) kehte, aur jab neeche utarte to tasbeeh (SubhanAllah) kehte.
+hawala: Sahih al-Bukhari 2993
+verify: muslim 5601
+tags: allahu akbar, subhanallah, safar ka zikr, sahaba ka amal, takbeer
+
+# 055-sabr-ki-dua
+title: Firaun Ki Dhamki Par Yeh Dua Maangi | Sabr Ki Dua
+hook: FIRAUN KI DHAMKI | PAR YEH DUA | Sabr ki dua
+hook_ur: فرعون نے دھمکی دی، تو ایمان والوں نے کیا مانگا؟
+intro: جادوگر حضرت موسیٰ علیہ السلام کے رب پر ایمان لے آئے۔ | Jadugar imaan le aaye | Hazrat Musa (AS) ke Rab par
+intro: فرعون نے انہیں سخت سزا کی دھمکی دی، | DHAMKI | Firaun ne sakht saza ki di
+intro: تو انہوں نے یہ دعا مانگی۔ | YEH DUA | unhon ne maangi
+source: Quran 7:126
+recite: رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا | Rabbana afrigh alaina sabran
+recite: وَتَوَفَّنَا مُسْلِمِينَ | wa tawaffana muslimeen
+times: 3
+meaning: اے ہمارے رب، ہم پر صبر انڈیل دے، | Hum par sabr undel de | Aye hamare Rab | 1
+meaning: اور ہمیں اس حال میں موت دے کہ ہم مسلمان ہوں۔ | Islam par | humein maut de | 2
+end: جو آزمائش میں ہو، اسے بھیجیے۔ کمنٹ میں آمین لکھیے۔ | Aazmaish wale ko bhejiye | Comment mein likhiye | Ameen
+scenes: sea arch beads-green sea
+about: Jadugar Hazrat Musa (AS) ke Rab par imaan le aaye. Firaun ne sakht saza ki dhamki di to unhon ne yeh dua maangi (Surah Al-A'raf).
+hawala: Quran 7:121-126
+verify: quran 7:126
+tags: sabr ki dua, rabbana afrigh alaina sabran, hazrat musa, firaun, quran ki dua
+
+# 056-sajde-ki-tasbeeh
+title: Sajde Mein Aap Kya Kehte Hain? Matlab Jaaniye | Subhana Rabbiyal A'la
+hook: SAJDE MEIN | KYA KEHTE HAIN? | Dil se samjhiye
+hook_ur: سجدے میں آپ اپنے رب سے کیا کہتے ہیں؟
+intro: حضرت حذیفہ رضی اللہ عنہ بتاتے ہیں، | Hazrat Huzaifa (RA) | batate hain
+intro: کہ نبی کریم صلی اللہ علیہ وسلم سجدے میں یہ کہتے تھے۔ | Nabi Kareem | sajde mein yeh kehte | saw
+source: Jami at-Tirmidhi 262
+recite: سُبْحَانَ رَبِّيَ الأَعْلَى | Subhana Rabbiyal A'la
+times: 3
+meaning: میرا رب پاک ہے، جو سب سے بلند ہے۔ | Mera Rab paak hai | jo sab se buland hai | 1
+end: اگلے سجدے میں یہ مطلب یاد رکھیے۔ کمنٹ میں سبحان اللہ لکھیے۔ | Agle sajde mein yaad rakhein | Comment mein likhiye | SubhanAllah
+scenes: lamps arch-dawn beads-pearl lamps
+about: Hazrat Huzaifa (RA) batate hain ke Nabi Kareem ﷺ sajde mein Subhana Rabbiyal A'la kehte the.
+hawala: Jami at-Tirmidhi 262
+verify: tirmidhi 262
+tags: sajde ki tasbeeh, subhana rabbiyal ala, sajda, namaz ka matlab, namaz
+
+# 057-maamla-allah-ke-supurd
+title: Apna Maamla Allah Ke Supurd Kijiye | Ufawwidu Amri Ilallah
+hook: APNA MAAMLA | ALLAH KE SUPURD | Quran ka ek jumla
+hook_ur: جب بات آپ کے بس میں نہ ہو، تو یہ کہیے۔
+intro: فرعون کے لوگوں میں ایک شخص ایمان والا تھا۔ | Ek imaan wala | Firaun ke logon mein tha
+intro: اس نے اپنی قوم کو سمجھایا، اور پھر یہ کہا۔ | PHIR YEH KAHA | qaum ko samjha kar
+intro: اور اللہ نے اسے ان کی بری چالوں سے بچا لیا۔ | ALLAH NE BACHA LIYA | un ki buri chaalon se
+source: Quran 40:44-45
+recite: وَأُفَوِّضُ أَمْرِي إِلَى اللّٰهِ | Wa ufawwidu amri ilallah
+recite: إِنَّ اللّٰهَ بَصِيرٌ بِالْعِبَادِ | innallaha baseerum bil ibaad
+times: 3
+meaning: اور میں اپنا معاملہ اللہ کے سپرد کرتا ہوں، | Apna maamla | Allah ke supurd karta hoon | 1
+meaning: بے شک اللہ بندوں کو دیکھنے والا ہے۔ | Allah dekhne wala hai | bandon ko | 2
+end: اپنی فکر اللہ کے سپرد کیجیے۔ کمنٹ میں آمین لکھیے۔ | Fikar Allah ke supurd karein | Comment mein likhiye | Ameen
+scenes: palm desert beads-blue palm
+about: Firaun ke logon mein se ek imaan wale ne apni qaum ko samjhaya aur yeh kaha, aur Allah ne use un ki buri chaalon se bacha liya (Surah Ghafir).
+hawala: Quran 40:44-45
+verify: quran 40:44
+tags: ufawwidu amri ilallah, tawakkul, allah par bharosa, surah ghafir, quran ki dua
+
+# 058-salam-ke-baad
+title: Namaz Ke Baad Nabi Kareem ﷺ Kya Parhte The? | Allahumma Antas Salam
+hook: NAMAZ KE BAAD | KYA PARHTE THE? | Nabi Kareem ﷺ ka zikr
+hook_ur: نماز ختم ہوتے ہی نبی کریم صلی اللہ علیہ وسلم کیا پڑھتے تھے؟
+intro: حضرت ثوبان رضی اللہ عنہ فرماتے ہیں، | Hazrat Sauban (RA) | farmate hain
+intro: نبی کریم صلی اللہ علیہ وسلم نماز کے بعد تین بار استغفار کرتے، | 3 BAAR ISTIGHFAR | Nabi Kareem namaz ke baad karte | saw
+intro: اور یہ کہتے۔ | YEH KEHTE | aur
+source: Sahih Muslim 591
+recite: اللّٰهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ | Allahumma antas salamu wa minkas salam
+recite: تَبَارَكْتَ ذَا الْجَلَالِ وَالإِكْرَامِ | tabarakta zal jalali wal ikram
+times: 3
+meaning: اے اللہ، تو سلامتی والا ہے، اور سلامتی تجھی سے ہے، | Salamti tujhi se hai | Aye Allah, tu salamti wala hai | 1
+meaning: تو برکت والا ہے، اے بزرگی اور عزت والے۔ | Tu barkat wala hai | aye buzurgi aur izzat wale | 2
+end: اگلی نماز کے بعد پڑھیے۔ کمنٹ میں سبحان اللہ لکھیے۔ | Agli namaz ke baad parhiye | Comment mein likhiye | SubhanAllah
+scenes: arch mihrab beads-black arch
+about: Hazrat Sauban (RA) farmate hain ke Nabi Kareem ﷺ namaz se farigh ho kar teen baar istighfar karte aur yeh kehte the.
+hawala: Sahih Muslim 591
+verify: muslim 1334
+tags: allahumma antas salam, namaz ke baad ka zikr, salam ke baad ki dua, istighfar, namaz
+
+# 059-ghar-walon-ki-dua
+title: Ghar Walon Ke Liye Quran Ki Pyari Dua | Qurrata A'yun
+hook: GHAR WALON KE LIYE | EK PYARI DUA | Aankhon ki thandak
+hook_ur: گھر والوں کے لیے قرآن کی ایک پیاری دعا۔
+intro: قرآن میں رحمٰن کے بندوں کی نشانیاں بتائی گئیں، | RAHMAN KE BANDE | un ki nishaniyan
+intro: ان میں سے ایک یہ ہے، کہ وہ یہ دعا مانگتے ہیں۔ | YEH DUA | woh maangte hain
+source: Quran 25:74
+recite: رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا | Rabbana hab lana min azwajina
+recite: وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ | wa zurriyyatina qurrata a'yun
+times: 3
+meaning: اے ہمارے رب، ہمیں ہمارے شریک حیات، | Hamare shareek e hayat | Aye hamare Rab, humein de | 1
+meaning: اور ہماری اولاد سے آنکھوں کی ٹھنڈک عطا فرما۔ | Aankhon ki thandak | aur hamari aulad se | 2
+end: اپنے گھر والوں کے لیے کمنٹ میں آمین لکھیے۔ | Ghar walon ke liye | Comment mein likhiye | Ameen
+scenes: arch-dawn sea beads-green arch-dawn
+about: Surah Furqan mein Rahman ke bandon ki ek nishani yeh hai ke woh apne shareek e hayat aur aulad ke liye yeh dua maangte hain.
+hawala: Quran 25:74
+verify: quran 25:74
+tags: rabbana hab lana min azwajina, qurrata ayun, aulad ki dua, ghar walon ki dua, miyan biwi ki dua
+
+# 060-musafir-ko-rukhsat
+title: Musafir Ko Rukhsat Karte Waqt Yeh Dua Dijiye | Astawdi'ullah
+hook: MUSAFIR KO | RUKHSAT KARTE | Yeh dua dijiye
+hook_ur: کوئی سفر پر جا رہا ہے؟ اسے یہ دعا دے کر رخصت کیجیے۔
+intro: حضرت ابن عمر رضی اللہ عنہما سفر پر جانے والے سے کہتے، | Hazrat Ibn Umar (RA) | musafir se kehte
+intro: قریب آؤ، میں تمہیں اس طرح رخصت کروں، | QAREEB AAO | main tumhein rukhsat karoon
+intro: جیسے نبی کریم صلی اللہ علیہ وسلم ہمیں رخصت کرتے تھے۔ | Nabi Kareem | jaise humein rukhsat karte | saw
+source: Jami at-Tirmidhi 3443
+recite: أَسْتَوْدِعُ اللّٰهَ دِينَكَ وَأَمَانَتَكَ | Astawdi'ullaha deenaka wa amanataka
+recite: وَخَوَاتِيمَ عَمَلِكَ | wa khawateema amalik
+times: 3
+meaning: میں تمہارا دین، اور تمہاری امانت، اللہ کے سپرد کرتا ہوں، | Allah ke supurd | tumhara deen aur amanat | 1
+meaning: اور تمہارے عمل کا انجام بھی۔ | Tumhare amal ka | anjaam bhi | 2
+end: سفر پر جانے والے کو بھیجیے۔ کمنٹ میں فی امان اللہ لکھیے۔ | Musafir ko bhejiye | Comment mein likhiye | Fi Amanillah
+scenes: desert palm beads desert
+about: Hazrat Ibn Umar (RA) safar par jane wale ko yeh dua de kar rukhsat karte, jaise Nabi Kareem ﷺ unhein rukhsat karte the.
+hawala: Jami at-Tirmidhi 3443
+verify: tirmidhi 3443
+tags: safar ki dua, rukhsat ki dua, astawdiullah, musafir ki dua, khuda hafiz dua
