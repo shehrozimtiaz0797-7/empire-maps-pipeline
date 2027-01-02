@@ -1,0 +1,17 @@
+name: POV sample voices (no upload)
+on:
+  push:
+    branches: [pov-sample]
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: {GEMINI_API_KEY: "${{ secrets.DASTAN_GEMINI_KEY }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; pip install -q numpy edge-tts
+          python3 pov/say.py
+          cd pv; git init -q -b pov-voice; git add .; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm voice
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pov-voice
