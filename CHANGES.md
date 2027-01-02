@@ -667,3 +667,11 @@ After one day: game 537 views, aura 111, map Shorts 29 to 62. The game stays eve
 
 ## 30 December 2026: "dot world" style (owner: "bhot mazy ki bani hai")
 Sample "The 5 biggest empires ever, ranked": dots/sample.py. Every dot = 20,000 km2 (Equal Earth map); borders from historical-basemaps: Spain 1800 (SUBJECTO Spain), Qing 1800, Russia 1900, Mongols 1279 (Mongol Empire and its khanates), Britain 1920 (SUBJECTO United Kingdom plus the dominions and colonies that have their own name). Areas shown: Taagepera (13.7, 14.7, 22.8, 24.0, 35.5 million km2). In no schedule yet: proposal is the 7 PM time after the test ends on 6 January, with the channel's own voice.
+
+## 2 January 2027, 15:49 MY, owner: FOUR STYLES ONLY ("empire map par ab sy ye styles chaly gy 4 bs, daily ki 4 videos ek ek style par")
+From now on one video a day in each of these four styles, nothing else on Empire Maps (examples he chose in brackets):
+1. 7 AM (02:50 run): map story of one empire, the plain "full" map Short (How the Frankish Empire Forged Medieval Europe). Fast start is off.
+2. 11 AM (08:50 run): guessing game, game/queue (Can You Guess All 5 Empires?).
+3. 7 PM (12:50 run): paper question about today's world, collage/world (Where Your UPI Works Outside India).
+4. 12 AM (22:50 run): battle with one question, cartoon/bNN-name, drawn before and kept in the release cartoon-films; cartoon/battle-next.py takes the next one (The Harbor Was Locked). No film in stock = a normal map story.
+Off: fast start, engraving, old-event collage, country cartoons, aura, comedy, true size. Country cartoon 002 stays private. This replaces the test that should have run until 6 January.
