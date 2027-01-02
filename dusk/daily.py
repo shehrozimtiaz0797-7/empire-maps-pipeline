@@ -37,5 +37,5 @@ def upload():
     print('RESULT stock: %d films looked at and not used yet' % len(ready))
 def nxt(skip=''):
     F = films(); L = [x for x in stories() if x not in F and x != skip]; print('RESULT stories without a film:', L)
-    if L: sh('gh', 'workflow', 'run', 'dusk-make.yml', '-f', 'story=' + L[0], '-R', R); print('RESULT started', L[0])
+    if L: sh('gh', 'workflow', 'run', 'dusk-make.yml', '-f', 'story=' + L[0], '-f', 'lanes=9', '-R', R); print('RESULT started', L[0])
 if __name__ == '__main__': upload() if (sys.argv + ['upload'])[1] == 'upload' else nxt(*sys.argv[2:3])
