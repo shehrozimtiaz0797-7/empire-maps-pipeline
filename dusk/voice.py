@@ -1,6 +1,6 @@
 """Duskville: voices and the time plan.  python voice.py story.json OUT"""
 import sys,json,os,asyncio
-V=dict(n=('en-US-BrianMultilingualNeural','+12%','+0Hz'),eli=('en-US-BrianMultilingualNeural','+6%','+6Hz'),call=('en-US-BrianMultilingualNeural','-10%','-8Hz'),mom=('en-US-AvaMultilingualNeural','-8%','+0Hz'),dad=('en-US-AndrewMultilingualNeural','-4%','-6Hz'),ruby=('en-US-EmmaMultilingualNeural','+4%','+14Hz'),man=('en-US-ChristopherNeural','-4%','-8Hz'))
+V=dict(n=('en-US-BrianMultilingualNeural','+12%','+0Hz'),eli=('en-US-BrianMultilingualNeural','+6%','+6Hz'),call=('en-US-BrianMultilingualNeural','-10%','-8Hz'),mom=('en-US-AvaMultilingualNeural','-8%','+0Hz'),dad=('en-US-AndrewMultilingualNeural','-4%','-6Hz'),ruby=('en-US-EmmaMultilingualNeural','+4%','+14Hz'),man=('en-US-ChristopherNeural','-4%','-8Hz'),behind=('en-US-EmmaMultilingualNeural','-14%','+10Hz'),far=('en-US-ChristopherNeural','-16%','-12Hz'))
 def plan(st,W):
     t=0;S=[];words=[]
     for i,(l,w) in enumerate(zip(st['lines'],W)):
