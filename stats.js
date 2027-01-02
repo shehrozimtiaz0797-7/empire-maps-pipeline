@@ -94,10 +94,12 @@ async function main() {
   // Dastan-e-Saltanat stopped by the owner on 17 Dec 2026
   try { out.nobody = await other('UCMhJcTmQZvKaAXWhWbsWduQ', 'Nobody Leaves'); } catch (e) { console.error('nobody stats: ' + e.message.slice(0, 200)); }
   try { out.stick = await other('UCs1lPyPxwIF3Kk9BGd4ShmA', 'Stick Happens'); } catch (e) { console.error('stick stats: ' + e.message.slice(0, 200)); }
+  try { out.dusk = await other('UCFkdD-_fozLVEzZ8ik7bzKw', 'Welcome to Duskville'); } catch (e) { console.error('dusk stats: ' + e.message.slice(0, 200)); }   // 2 Jan 2027: also alone in dusk.json, which the client page reads
   try { out.zikr = await other('UC-IBtw-YbeG_u8P9tfw_Uhg', 'Zikr Minute'); } catch (e) { console.error('zikr stats: ' + e.message.slice(0, 200)); }   // 30 Dec 2026
   try { out.live = await liveNumbers(get); } catch (e) { console.error('live stats: ' + e.message.slice(0, 200)); if (PREV) out.live = PREV; }
   fs.mkdirSync('stats-out', { recursive: true });
   fs.writeFileSync('stats-out/stats.json', JSON.stringify(out, null, 1));
+  if (out.dusk) fs.writeFileSync('stats-out/dusk.json', JSON.stringify({ updated: out.updated || new Date().toISOString(), ...out.dusk }, null, 1));
   console.log(JSON.stringify(out));
 }
 main().catch((e) => { console.error(e.message); process.exit(1); });
