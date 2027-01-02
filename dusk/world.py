@@ -72,6 +72,9 @@ def s_kitchen(o):
 def s_hall(o):
     d=hall(bool(o.get('door')));d.rotation_euler[2]=1.75 if o.get('door') else 0;sc.view_settings.exposure=.95
     if o.get('table',True):table((1.9,.5,1.35))
+    if not o.get('door'):
+        light('SPOT',(-.5,4.4,4.3),520,(1,.66,.36),.15,(0,8,1.8));q=[z for z in bpy.data.objects if z.type=='LIGHT'][-1].data;q.spot_size=1.0;q.spot_blend=.9
+        if o.get('glow'):box((0,7.86,.03),(1.3,.04,.05),M((1,.1,.05),.5,em=30,ec=(1,.10,.03)),None,0);light('AREA',(0,7.6,.10),40,(1,.12,.05),.9,(0,5,.1))
     return d
 def s_clock(o):
     world((.02,.03,.07),.4);box((0,1,2),(9,.1,9),wallpaper((.20,.17,.10),(.30,.20,.09)),None,0);w=WOOD((.22,.10,.045));g=M((.78,.56,.24),.25,me=1);cyl((0,.80,2),.92,.16,w,bev=.05,rot=(PI/2,0,0));bpy.ops.mesh.primitive_torus_add(location=(0,.70,2),rotation=(PI/2,0,0),major_radius=.80,minor_radius=.055,major_segments=64);add(bpy.context.object,g)
@@ -171,14 +174,14 @@ def thing(o):
     elif k=='phone':phone((0,.2,.02),.0,True,(a and tuple(a)) or RED)
     elif k=='calendar':
         pb((1.9,2.1,.06),(0,0,.03),M((.80,.77,.68),.9),e,.01);pb((1.9,.5,.07),(0,.82,.032),M((.45,.05,.04),.7),e,.01);a=a or {};q=write(a.get('month','JANUARY'),(0,.82,.075),.28,M((.9,.86,.75)),(0,0,0));q.parent=e
-        for i in range(31):
+        for i in range((a or {}).get('days',31)):
             x=-.78+(i%7)*.26;y=.42-(i//7)*.30;q=write(str(i+1),(x,y,.065),.13,M((.10,.08,.07)),(0,0,0));q.parent=e
             if i+1==a.get('ring'):q=tube([(x+.13*C(t),y+.13*S(t),.07) for t in [2*PI*j/24 for j in range(24)]],.014,M((.7,.03,.03),.5),cyc=True);q.parent=e
             if i+1 in a.get('cross',[]):[setattr(tube([(x-.09*s,y-.09,.07),(x+.09*s,y+.09,.07)],.012,M((.7,.03,.03),.5)),'parent',e) for s in(-1,1)]
     elif k=='book':f=item('book',e,a);f.location=(0,0,.1);f.rotation_euler=(-PI/2,0,.1);f.scale=(2.1,2.1,2.1)
     else:raise SystemExit('unknown thing: '+k)
     light('AREA',(-1.9,-1.0,3.0),75,(1,.62,.30),.5,(0,0,0));light('AREA',(2.2,1.8,2.4),22,(.35,.5,1),.7,(0,0,0))
-MOOD=dict(warm=((1,.64,.34),72,(.32,.45,1),58),soft=((1,.72,.46),90,(.45,.55,1),45),cool=((.55,.68,1),62,(1,.60,.30),40),dark=((.60,.68,1),20,(.32,.45,1),50),red=((1,.03,.015),62,(1,.06,.03),30),candle=((1,.55,.22),30,(.30,.42,1),60))
+MOOD=dict(warm=((1,.64,.34),72,(.32,.45,1),58),soft=((1,.72,.46),90,(.45,.55,1),45),cool=((.55,.68,1),62,(1,.60,.30),40),dark=((.60,.68,1),20,(.32,.45,1),50),red=((1,.03,.015),62,(1,.06,.03),30),candle=((1,.64,.36),44,(.30,.42,1),60))
 def rigm(mood,x,y,rz):
     kc,ke,rc,re_=MOOD[mood];q=lambda a,b:(x+a*C(rz)-b*S(rz),y+a*S(rz)+b*C(rz));L=[]
     for (a,b,z),e,c,s in(((-1.6,-2.8,3.7),ke,kc,.9),((1.8,2.0,3.3),re_,rc,.6),((2.2,-2.4,2.6),ke*.28,kc,1.0)):light('AREA',(*q(a,b),z),e,c,s,(x,y,2.1))
