@@ -17,7 +17,7 @@ def sound():
         d=o if d is None else d;a=max(0,int(t*sr));x=x[:max(0,n-a)];d[a:a+len(x)]+=x*g
     U=lambda s:np.arange(int(s*sr))/sr
     for i,l in enumerate(LN):
-        fl=dict(call='highpass=f=420,lowpass=f=3100,acompressor=ratio=6:threshold=0.05:makeup=3').get(l['s'],'highpass=f=70,acompressor=ratio=2.5:threshold=0.1' if l['s'] in('n','eli') else 'highpass=f=70,aecho=0.8:0.5:45|90:0.18|0.09')
+        fl=dict(call='highpass=f=420,lowpass=f=3100,acompressor=ratio=6:threshold=0.05:makeup=3',behind='lowpass=f=1100,highpass=f=90,aecho=0.8:0.6:60|130:0.3|0.2',far='lowpass=f=2600,highpass=f=180,aecho=0.8:0.7:120|260:0.4|0.28').get(l['s'],'highpass=f=70,acompressor=ratio=2.5:threshold=0.1' if l['s'] in('n','eli') else 'highpass=f=70,aecho=0.8:0.5:45|90:0.18|0.09')
         x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{VD}/l{i:02d}.mp3','-af',fl,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float);x=x*(.165 if l['s']!='call' else .155)/np.sqrt((x[np.abs(x)>.02]**2).mean());add(x,S[i],1,v)
     CH=[(110,164.8,220,261.6),(87.3,174.6,220,261.6),(98,146.8,196,246.9),(110,164.8,220,246.9)];a=0;k=0
     while a<TENS:
