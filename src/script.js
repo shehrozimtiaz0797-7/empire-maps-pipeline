@@ -97,7 +97,8 @@ const RIVALS = [
   // checked in historical-basemaps on 2 Jan (million km2, Ottoman / Mughal): 1530 5.45/1.50, 1600 5.45/1.50, 1650 5.49/2.73, 1700 5.07/3.95 (1715 left out:
   // the Ottoman shape drops to 2.47 there, a data gap). No lead change, but the gap closes; huge Turkish, Indian and Pakistani audience.
   ['french', 'russian', [1700, 1783, 1815, 1914], { focus: [-10, 32, 62, 66] }],
-  ['ottoman', 'mughal', [1530, 1600, 1650, 1700], { focus: [25, 5, 92, 48] }],
+  // Test 2 Jan (run 53291222424, upload=false): in 1530 the two names overlap on the map, so 1530 is left out.
+  ['ottoman', 'mughal', [1600, 1650, 1700], { focus: [25, 5, 92, 48] }],
   ['japan', 'russian', [1800, 1878, 1900, 1914], { a: { label: 'JAPAN', name: 'Japan' }, focus: [100, 24, 158, 60] }],
   ['roman', 'carthage', [-400, -323, -300, -200], { a: { label: 'ROME', name: 'the Roman Republic' } }],
   ['usa', 'russian', [1800, 1815, 1878, 1900, 1914]],
