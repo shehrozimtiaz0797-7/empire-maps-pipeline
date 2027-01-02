@@ -52,6 +52,7 @@ class Actor:
         if p=='hips':m.arm(0,(-.62,-.30,.22),(-1,.2,-.1));m.arm(1,(.62,-.30,.22),(1,.2,-.1));return
         if p=='mouth':m.arm(0,(-.22,-.58,1.0),(-.9,0,-.8));m.arm(1,(.22,-.58,1.0),(.9,0,-.8));return
         if p=='point':m.arm(0,L0);m.arm(1,(.55,-.95,.92+w),(.9,0,-.6));return
+        if p=='wave' and d.get('mirror'):m.arm(1,R0);m.arm(0,(-.95-.10*S(t*11),-.25,1.45),(-.9,0,-.5));return
         if p=='wave':m.arm(0,L0);m.arm(1,(.95+.10*S(t*11),-.25,1.45),(.9,0,-.5));return
         if p=='reach':k=ez((u-.15)/.5);m.arm(0,L0);m.arm(1,mix((.75,-.3,.15),(.45,-.98,.72),k),(.9,.2,-.6));return
         if p=='knock':m.arm(0,L0);m.arm(1,(.38,-.80+.10*(S(t*16)>0),1.05),(.9,.2,-.6));return
