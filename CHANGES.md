@@ -1,3 +1,10 @@
+# 2 Jan 2027, 16:30 MY: ONLY THE THREE STRONGEST STYLES (owner, replaces "four styles only")
+- Owner 16:09: "jo top 1-3 styles chal rahy hai jiske views high hai wohi use karo daily cherro videos par", "aj sy he". Averages of the last 10 days, YouTube + Facebook + Instagram:
+  versus 4,028 (1 video), engraving 2,337 (4), country cartoon 2,108 (1); then rise 1,748, game 1,428, fast 1,225, full 982, paper 658. Small numbers, so compare again.
+- 7 AM versus (FORCE_VERSUS=1), 11 AM and 12 AM engraving (engraving/next.py), 7 PM country cartoon (cartoon/next.py, films from the release cartoon-films). Missing item = versus; no pair left = plain map story.
+- Off: game, collage/world, battle (b02-the-bowl stays in stock), fast start, full stories. Nothing deleted.
+- Today 7 PM: the emu cartoon instead of "Which Countries Still Have a King?" (kept private).
+
 # 31 Dec 2026 (read this first)
 - Owner chose NEW STYLES. **Nobody Leaves**: only night cameras (nightcam/ in khufia-ghar, workflow nightcam.yml, item stock in nightcam/items). The old stickman stories (hwriter.py, nlh-daily.yml, "(Part N)" titles) are over: do not start nlh-daily.yml, do not add THEMES. Trend ideas for Nobody go into new items (README in nightcam/).
 - **Would You Survive?**: only first-person choice Shorts (choice/ in blocky-nightmares). **Blocky Nightmares**: only "which one is not human" (fake/ in blocky-nightmares).
