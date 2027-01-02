@@ -31,6 +31,8 @@ async function channelName(token) {
 // the US sleeps or works (12:50 MY = 23:50 New York, 22:50 MY = 09:50 New York), so those uploads are scheduled
 // (private + publishAt) for US afternoon/evening. PUBLISH_SHIFT = "<MY slot hour>=<MY publish time>,...".
 function publishAt() {
+  const fixed = Date.parse(env('PUBLISH_AT', '')); // 2 Jan 2027: one exact time for one film (country cartoons, 9 PM Malaysia)
+  if (fixed && fixed > Date.now() + 15 * 60e3) return new Date(fixed).toISOString();
   const rules = Object.fromEntries(env('PUBLISH_SHIFT', '').split(',').filter(Boolean).map(r => r.split('=')));
   const MY = 8 * 3600e3, now = Date.now();
   const slot = String(new Date(now + MY - 20 * 60e3).getUTCHours()).padStart(2, '0'); // same rule as the workflow gate
