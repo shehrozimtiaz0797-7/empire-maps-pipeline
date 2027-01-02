@@ -26,6 +26,8 @@ def upload():
         for h in H:
             t = (now + dt.timedelta(days=d)).replace(hour=h, minute=0, second=0, microsecond=0); k = t.strftime('%Y-%m-%dT%H:%M:%SZ')
             if t >= start and dt.timedelta(minutes=50) < t - now < dt.timedelta(hours=34) and k not in s['slots']: T.append(k)
+    for k in s.get('extra', []):          # one-time extra publish times (owner, 2 Jan 2027: one now and one at 2 PM, only that day)
+        if k not in s['slots'] and dt.timedelta(minutes=4) < dt.datetime.fromisoformat(k.replace('Z', '+00:00')) - now < dt.timedelta(hours=34): T.append(k)
     for k in sorted(T):
         if not ready: print('RESULT NO FILM READY for', k); continue
         n = ready.pop(0); st = json.load(open('stories/%s.json' % n)); title = st['title']
