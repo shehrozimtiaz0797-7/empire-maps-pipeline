@@ -1,0 +1,49 @@
+name: Empire Maps - country cartoon
+# Owner 2 Jan 2027: "empire par lagao abi" (countries as cartoon characters). Draws the film, checks it, keeps it in the release "cartoon-films"; upload = true also puts it on YouTube at once.
+on:
+  workflow_dispatch:
+    inputs:
+      film: {description: 'folder name in cartoon/', required: true}
+      upload: {description: 'true = public on YouTube now', default: 'false'}
+run-name: Country cartoon ${{ inputs.film }}
+permissions: {contents: write}
+concurrency: {group: cartoon}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      F: ${{ inputs.film }}
+      GH_TOKEN: ${{ github.token }}
+      PRIVACY: public
+      YT_CATEGORY: "27"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Draw and check
+        run: |
+          O="-o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=4"
+          for i in 1 2 3; do timeout 150 sudo apt-get update -qq $O || true; timeout 240 sudo apt-get install -y -qq $O ffmpeg libgl1 libegl1 libfontconfig1 > /dev/null && break; sleep 8; done
+          pip install -q skia-python shapely numpy opencv-python-headless
+          cd "cartoon/$F"; unzip -qo v.zip -d v
+          python3 film.py still; python3 sound.py
+          N=$(python3 -c "import json;print(int(json.load(open('plan.json'))['T']*30))"); P=""; : > l.txt
+          for k in 0 1 2 3; do python3 film.py p$k.mp4 $((N*k/4)) $((N*(k+1)/4)) & P="$P $!"; echo "file 'p$k.mp4'" >> l.txt; done; for p in $P; do wait $p; done
+          ffmpeg -v error -y -f concat -safe 0 -i l.txt -i mix.wav -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4
+          G=$(ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 final.mp4 | tr -d ,); echo "RESULT frames $G of $N"; [ "$G" -ge $((N-2)) ]
+          ffmpeg -i final.mp4 -vf blackdetect=d=0.1 -af ebur128 -f null - 2>&1 | grep -E " I:|black_start" | tail -2
+          ffmpeg -v error -y -i final.mp4 -vf "fps=0.9,scale=270:-1,tile=7x4" -frames:v 1 sheet.jpg
+          # TikTok: a little smaller, so that its top bar covers nothing
+          ffmpeg -v error -y -i final.mp4 -filter_complex "[0:v]split[m][b];[b]boxblur=24:2[c];[m]scale=1014:1804[f];[c][f]overlay=(W-w)/2:H-h,format=yuv420p[v]" -map "[v]" -map 0:a -c:v libx264 -crf 20 -preset veryfast -c:a copy -movflags +faststart tiktok.mp4
+          gh release view cartoon-films > /dev/null 2>&1 || gh release create cartoon-films --title "Country cartoons" --notes "Finished films" --latest=false
+          cp final.mp4 "/tmp/$F.mp4"; cp tiktok.mp4 "/tmp/$F-tt.mp4"; cp sheet.jpg "/tmp/$F.jpg"; gh release upload cartoon-films "/tmp/$F.mp4" "/tmp/$F-tt.mp4" "/tmp/$F.jpg" --clobber
+      - name: YouTube
+        if: inputs.upload == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          node cartoon/upload.js "cartoon/$F" "cartoon/$F/final.mp4"
+          git config user.name empire-maps-bot; git config user.email empire-maps-bot@users.noreply.github.com
+          git add history.json; git commit -qm "Country cartoon $F on YouTube"; for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
