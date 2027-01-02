@@ -5,7 +5,7 @@
 // 1-2 YouTube quota units per call (public numbers only, read by id). Never reads stream keys.
 const fs = require('fs');
 const { accessToken } = require('./src/youtube');
-const CH = { empire: 'UCVdXw8lLp-Ap4OQR_S2LmRA', nobody: 'UCMhJcTmQZvKaAXWhWbsWduQ', stick: 'UCs1lPyPxwIF3Kk9BGd4ShmA', blocky: 'UC95WlWMspzSHq_1D3vmsnHg', wys: 'UCgXyut6f66tIalVXFvF7Tqg', zikr: 'UC-IBtw-YbeG_u8P9tfw_Uhg' };
+const CH = { empire: 'UCVdXw8lLp-Ap4OQR_S2LmRA', nobody: 'UCMhJcTmQZvKaAXWhWbsWduQ', stick: 'UCs1lPyPxwIF3Kk9BGd4ShmA', blocky: 'UC95WlWMspzSHq_1D3vmsnHg', wys: 'UCgXyut6f66tIalVXFvF7Tqg', zikr: 'UC-IBtw-YbeG_u8P9tfw_Uhg', dusk: 'UCFkdD-_fozLVEzZ8ik7bzKw' };
 const other = f => fetch('https://raw.githubusercontent.com/shehrozimtiaz0797-7/blocky-nightmares/stats/' + f + '?t=' + Date.now(), { signal: AbortSignal.timeout(8000) }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
 
 // Viewers who type an empire in the live chat: only their name and the empire go to now-out/chat.json (for the board between two wars, live/card.py), for 45 minutes.
@@ -87,7 +87,7 @@ async function main() {
   let old = {}; try { old = JSON.parse(fs.readFileSync('now-out/now.json', 'utf8')); } catch (_) {}
   const [b, w] = await Promise.all([other('stats.json'), other('stats-wys.json')]), token = await accessToken();
   const get = async (p, whole) => { const r = await fetch('https://www.googleapis.com/youtube/v3/' + p, { headers: { Authorization: `Bearer ${token}` } }), j = await r.json(); if (!r.ok) throw new Error(JSON.stringify(j).slice(0, 200)); return whole ? j : j.items || []; };
-  const ids = [...new Set([...on, ...[st, st.nobody, st.stick, st.zikr, b, w].flatMap(d => ((d && d.latest) || []).filter(v => !v.scheduled || Date.parse(v.scheduled) <= Date.now()).slice(0, 9).map(v => v.id))])].slice(0, 50);
+  const ids = [...new Set([...on, ...[st, st.nobody, st.stick, st.zikr, st.dusk, b, w].flatMap(d => ((d && d.latest) || []).filter(v => !v.scheduled || Date.parse(v.scheduled) <= Date.now()).slice(0, 9).map(v => v.id))])].slice(0, 50);
   const out = { at: new Date().toISOString(), streams: {}, ch: {}, vid: {} };
   let live = null;
   for (const v of await get('videos?part=liveStreamingDetails,statistics&id=' + ids.join(','))) {
