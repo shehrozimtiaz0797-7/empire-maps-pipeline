@@ -1,0 +1,24 @@
+name: POV sample pictures (no upload)
+on:
+  push:
+    branches: [pov-draw]
+permissions: {contents: write}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        p: ['0 0-40','0 41-81','1 82-120','2 121-165','2 166-210','3 211-252','3 253-294','4 295-342','5 343-377','5 378-412','6 413-446','6 447-480','7 481-530','7 531-580','8 581-626','9 627-662','10 663-700','10 701-738','11 739-790','11 791-841']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          pip install -q bpy==5.3.1 || pip install -q --extra-index-url https://download.blender.org/pypi/ bpy
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 > /dev/null
+          set -- ${{ matrix.p }}; mkdir -p o; cp dusk/NB.ttf dusk/kit.py pov/; python pov/pov.py pov/plan.json $1 $2 o 10 720 2>&1 | grep -iE "error|line [0-9]" | tail -3; F=${2%-*}; ls o | wc -l
+          ffmpeg -v error -framerate 24 -start_number $F -i o/f%05d.png -c:v libx264 -crf 8 -pix_fmt yuv420p p$(printf %05d $F).mp4
+          git config user.name github-actions; git config user.email actions@github.com; B=pov-out-$F; git checkout -q --orphan $B; git rm -rfq --cached .; git add -f p*.mp4; git commit -qm out; git push -qf origin $B
