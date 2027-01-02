@@ -1,0 +1,35 @@
+{
+ "updated": "2027-01-02T12:07:57.295Z",
+ "channel": "Welcome to Duskville",
+ "subscribers": 4,
+ "views": 0,
+ "videos": 3,
+ "likes": 36,
+ "comments": 0,
+ "latest": [
+  {
+   "id": "XemMvA0mqa8",
+   "title": "This Town Always Sets One Extra Plate At Dinner 🍽️ #shorts",
+   "published": "2027-01-02T10:00:00Z",
+   "views": 510,
+   "likes": 12,
+   "short": true
+  },
+  {
+   "id": "qlZau9mR82g",
+   "title": "In This Town, January Has 32 Days 📅 #shorts",
+   "published": "2027-01-02T06:00:39Z",
+   "views": 1065,
+   "likes": 13,
+   "short": true
+  },
+  {
+   "id": "8XA7ZlBK5rM",
+   "title": "Never Say Your Name After Midnight In This Town 🤫 #shorts",
+   "published": "2027-01-02T03:20:39Z",
+   "views": 1012,
+   "likes": 11,
+   "short": true
+  }
+ ]
+}
