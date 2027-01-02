@@ -13,7 +13,7 @@ Q, world, event, engr = [], left('collage/world'), left('collage/queue'), left('
 if len(sys.argv) > 1 and sys.argv[1] == 'force': Q = world if 'world' in sys.argv else event
 elif os.environ.get('COLLAGE_ON') != '0':
     if now.hour == 12: Q = world
-    elif now.hour == 22:
+    elif now.hour == 22 and os.environ.get('EVENTS_ON') == '1':   # 2 Jan 2027, owner: 12 AM is for battles now (cartoon/battle-next.py)
         prev = [h['angle'] for h in H if h.get('angle') == 'engraving' or (h.get('angle') == 'collage' and not str(h.get('topic')).startswith('world_'))][-1:]
         Q = [] if engr and prev == ['collage'] else event
 if Q: print(Q[0])
