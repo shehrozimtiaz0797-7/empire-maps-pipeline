@@ -1,19 +1,22 @@
-"""Voice test for a new family safety story (sample, no upload). One Gemini request per line; a second look by ear."""
-import base64, json, os, re, subprocess, sys, time, urllib.request
-sys.path.insert(0, 'src'); sys.path.insert(0, 'zikr'); import gvoice, numpy as np
-L = json.load(open('pov/lines.json')); os.makedirs('pv', exist_ok=True); R = []
-for i, l in enumerate(L):
-    x = None
+"""Voice test for a new family safety story (sample, no upload). One Gemini request per person (only the spoken words are sent), cut at the pauses, then heard again."""
+import base64, json, os, shutil, subprocess, sys, time
+sys.path.insert(0, 'src'); sys.path.insert(0, 'zikr'); import gvoice, voice
+L = json.load(open('pov/lines.json')); os.makedirs('pv', exist_ok=True); json.dump(L, open('pv/lines.json', 'w'), ensure_ascii=False)
+E = {'man': 'ur-IN-SalmanNeural', 'hamza': 'ur-PK-AsadNeural', 'ammi': 'ur-PK-UzmaNeural'}
+def edge(i, l):
+    subprocess.run(['edge-tts', '--voice', E[l['s']], '--rate', '+6%', '--text', l['ur'], '--write-media', 'pv/t.mp3'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'pv/t.mp3', '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', '-ar', '48000', '-ac', '1', 'pv/l%02d.wav' % i], check=True)
+for who in ('ammi', 'man', 'hamza'):
+    N = [i for i, l in enumerate(L) if l['s'] == who]; todo = N
     for k in range(3):
-        try: x = gvoice._ask('Perform this line like an actor in a tense family drama, in natural everyday Pakistani Urdu. %s Say only the line:\n%s' % (l['how'], l['ur']), l['voice']); break
-        except Exception as e: print('RESULT', i, 'try', k, e, flush=True); time.sleep(22)
-    p = 'pv/l%02d.wav' % i
-    if x is None:
-        v = {'man': 'ur-IN-SalmanNeural', 'hamza': 'ur-PK-AsadNeural', 'ammi': 'ur-PK-UzmaNeural'}[l['s']]; subprocess.run(['edge-tts', '--voice', v, '--text', l['ur'], '--write-media', 'pv/t.mp3'], check=True); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', 'pv/t.mp3', '-ar', '48000', '-ac', '1', p], check=True); R.append('edge')
-    else:
-        a = np.where(np.abs(x) > .02)[0]; x = x[max(0, a[0] - 900):a[-1] + 2400]; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-ar', '48000', p], input=x.astype('<f4').tobytes(), check=True); R.append('gemini')
-    d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout); print('RESULT line', i, l['s'], R[-1], round(d, 2), flush=True); time.sleep(8)
-try:
-    import voice; h = voice.hear(['pv/l%02d.wav' % i for i in range(len(L))]); json.dump(h, open('pv/heard.json', 'w'), ensure_ascii=False)
-    for l, q in zip(L, h or []): print('RESULT heard', round(voice.like(l['ur'], q.get('text', '')), 2), q.get('text'), '|', q.get('note'))
-except Exception as e: print('RESULT not heard', e)
+        if not todo: break
+        try:
+            d = 'tmp_%s_%d' % (who, k); os.makedirs(d, exist_ok=True); gvoice.speak([L[i]['ur'] for i in todo], d, L[todo[0]]['voice'], 1.04)
+            f = [d + '/l%d.wav' % j for j in range(len(todo))]; h = voice.hear(f) or []; left = []
+            for j, i in enumerate(todo):
+                s = voice.like(L[i]['ur'], h[j]['text']) if h else 0; print('RESULT', who, i, 'try', k, round(s, 2), h[j]['text'] if h else 'nobody listened', flush=True); shutil.copy(f[j], 'pv/l%02d.wav' % i)
+                if h and s < .85: left.append(i)
+            todo = left
+        except Exception as e: print('RESULT', who, 'try', k, str(e)[:200], flush=True)
+        time.sleep(30)
+    for i in todo: edge(i, L[i]); print('RESULT', who, i, 'edge voice', flush=True)
