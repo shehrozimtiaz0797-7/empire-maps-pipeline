@@ -1,0 +1,27 @@
+name: Duskville - daily upload
+# Uploads finished films that were looked at (dusk/state.json "ok") as private with a publish time: 7, 9, 11 AM, 9 PM Malaysia. Then starts the next missing film.
+on:
+  schedule:
+    - cron: "24 5,15,20 * * *"
+  workflow_dispatch:
+    inputs:
+      job: {description: 'upload, or next = only start the next film', default: upload}
+permissions: {contents: write, actions: write}
+concurrency: {group: dusk-daily}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DUSK_CLIENT_ID: 785702296354-lcq43tcotfkcqb6u2nbkl26sgvfchtkd.apps.googleusercontent.com   # public app number, not a secret
+      DUSK_CLIENT_SECRET: ${{ secrets.YT_CHAT_CLIENT_SECRET }}
+      DUSK_YT_REFRESH_TOKEN: ${{ secrets.DUSK_YT_REFRESH_TOKEN }}
+      JOB: ${{ inputs.job || 'upload' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com; cd dusk
+          [ "$JOB" = next ] || python3 daily.py upload
+          [ "$(gh run list -w dusk-make.yml --json status -q '[.[]|select(.status!="completed")]|length')" != 0 ] || python3 daily.py next
