@@ -11,10 +11,17 @@ def pl(fr,d=.9,b=5):u=U(d);return (np.sin(2*np.pi*fr*u)+.45*np.sin(4*np.pi*fr*u)
 m=lambda k:440*2**((k-69)/12)
 def snare(t,g):x=r.standard_normal(int(.09*sr));add(o,(x-lp(x,7))*np.exp(-U(.09)*38),t,g)
 def tune(a,b,mode):
-    C,F,G,A,D=[60,64,67],[60,65,69],[59,62,67],[57,60,64],[57,62,65];ch,bt,g={'fun':([C,F,G,C],.21,.045),'sad':([A,D],.3,.05),'march':([C,G],.2,.05),'chase':([A,A,D,G],.145,.042)}[mode];t=a;k=0
+    C,F,G,A,D=[60,64,67],[60,65,69],[59,62,67],[57,60,64],[57,62,65];ch,bt,g={'fun':([C,F,G,C],.21,.045),'sad':([A,D],.3,.05),'march':([C,G],.2,.05),'chase':([A,A,D,G],.145,.042),'epic':([[50,57,62],[50,57,65],[46,53,62],[45,52,61]],.3,.05),'epic2':([[50,57,62],[46,53,62],[48,55,64],[45,52,61]],.24,.055)}[mode];t=a;k=0
     while t<b-.05:
         c=ch[(k//8)%len(ch)]
-        if mode=='sad':
+        if mode in('epic','epic2'):
+            if k%8==0:
+                for q in c:
+                    u=U(bt*8+.6);e=np.minimum(1,u/.5)*np.minimum(1,(u[-1]-u)/.6);y=sum(np.sin(2*np.pi*m(q)*h*u*(1+.0015*d)+.02*np.sin(u*31))/h**1.3 for h in(1,2,3,4) for d in(-1,1));add(o,lp(y*e,25),t,g*.42)
+            if k%8 in((0,3,6) if mode=='epic2' else (0,)):u=U(.7);add(o,np.sin(2*np.pi*(52*u+3.4*(1-np.exp(-u*18))))*np.exp(-u*6.5),t,g*4.2)
+            if mode=='epic2' and k%2==0:x=lp(r.standard_normal(int(.12*sr)),30);add(o,x/x.std()*np.exp(-U(.12)*40),t,g*.5)
+            if mode=='epic2' or k%2==0:add(o,pl(m(c[[0,2,1,2,0,2,1,2][k%8]]+12),.9,4.5),t,g*(.55 if mode=='epic2' else .35))
+        elif mode=='sad':
             add(o,pl(m(c[[0,1,2,1,2,1,0,1][k%8]]+12),1.6,2.6),t,g*.9)
             if k%8==0:
                 for q in c:u=U(bt*8+.5);add(o,np.sin(2*np.pi*m(q)*u)*np.minimum(1,u/.4)*np.minimum(1,(u[-1]-u)/.5),t,g*.35)
@@ -45,6 +52,16 @@ def cue(t,k,g):
         for i,q in enumerate((523,523,659,784)):add(f,pl(q,.8,4)+.5*pl(q*1.5,.8,5),t+[0,.14,.28,.42][i],g)
     elif k=='chime':
         for q,d in((784,0),(988,.1),(1175,.2)):add(f,pl(q,1.6,3),t+d,g)
+    elif k=='clank':
+        u=U(.9);add(f,sum(np.sin(2*np.pi*q*u+i)*np.exp(-u*(7+2*i)) for i,q in enumerate((310,523,817,1290,2110)))*.5,t,g)
+        for d in(.07,.13,.2):x=r.standard_normal(int(.05*sr));add(f,(x-lp(x,7))*np.exp(-U(.05)*90)*.5,t+d,g)
+    elif k=='riser':u=U(1.1);x=lp(r.standard_normal(len(u)),14);add(f,x/x.std()*(u/1.1)**2.2*np.minimum(1,(1.1-u)/.06),t,g)
+    elif k=='bell':u=U(2.6);add(f,sum(np.sin(2*np.pi*196*q*u)*np.exp(-u*(1.2+q*.5))/q for q in(1,2,2.76,4.1)),t,g)
+    elif k=='wood':u=U(.14);a_=150*(.85+.35*r.random());add(f,(np.sin(2*np.pi*a_*u)+.5*np.sin(2*np.pi*a_*2.7*u))*np.exp(-u*42),t,g)
+    elif k=='heave':
+        u=U(.34);b_=r.standard_normal(len(u));y=0
+        for q in(98,123,147):y=y+np.sign(np.sin(2*np.pi*q*u*(1-.12*u)+.5*np.sin(u*20)))
+        add(f,(lp(y,60)+.15*lp(b_,20))*np.sin(np.pi*u/.34),t,g*.5)
     elif k=='sea':noi(4,110,t,g)
     elif k=='clink':u=U(.5);add(f,sum(np.sin(2*np.pi*q*u) for q in(2100,3170,4730))*np.exp(-u*13),t,g)
     else:raise SystemExit('unknown sound '+k)
