@@ -1,0 +1,62 @@
+[
+ {
+  "s": "man",
+  "voice": "Orus",
+  "how": "A man outside a closed front door at night, raises his voice, polite and official.",
+  "ur": "گیس والے ہیں۔ میٹر چیک کرنا ہے۔"
+ },
+ {
+  "s": "hamza",
+  "voice": "Puck",
+  "how": "A twenty year old son, half whisper, surprised and suspicious.",
+  "ur": "رات کے ساڑھے گیارہ بجے؟"
+ },
+ {
+  "s": "man",
+  "voice": "Orus",
+  "how": "The same man outside the door, now loud, urgent, pushing.",
+  "ur": "لیک کی شکایت آئی ہے۔ جلدی کھولیں، خطرہ ہے!"
+ },
+ {
+  "s": "ammi",
+  "voice": "Gacrux",
+  "how": "A frightened mother in her fifties, hurried, worried.",
+  "ur": "حمزہ، کھول دو بیٹا! کہیں سچ میں لیک نہ ہو!"
+ },
+ {
+  "s": "hamza",
+  "voice": "Puck",
+  "how": "The son stops her at the last second, fast and firm but quiet.",
+  "ur": "رکیں امی! شکایت آپ نے کی تھی؟"
+ },
+ {
+  "s": "ammi",
+  "voice": "Gacrux",
+  "how": "The mother, slowly understanding, voice getting quiet.",
+  "ur": "نہیں، میں نے تو نہیں کی۔"
+ },
+ {
+  "s": "hamza",
+  "voice": "Puck",
+  "how": "The son speaks loudly and calmly through the closed door.",
+  "ur": "بھائی، اپنا کارڈ دکھائیں۔ میں خود کمپنی کو کال کرتا ہوں۔"
+ },
+ {
+  "s": "man",
+  "voice": "Orus",
+  "how": "The man outside, caught out, hesitating, nervous.",
+  "ur": "کارڈ؟ کارڈ تو... گاڑی میں ہے۔"
+ },
+ {
+  "s": "hamza",
+  "voice": "Puck",
+  "how": "The son whispers, terrified.",
+  "ur": "امی، یہ اکیلا نہیں ہے۔"
+ },
+ {
+  "s": "hamza",
+  "voice": "Puck",
+  "how": "The son talks directly to the viewer, serious, tense.",
+  "ur": "آپ ہوتے تو کیا کرتے؟ دروازہ کھولتے؟"
+ }
+]
