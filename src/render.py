@@ -485,6 +485,14 @@ for fi in range(nframes):
             for px, py in placed:
                 if abs(py - ey) < 90 and abs(px - ex) < 700:
                     ey = py + 100 if py < 1100 else py - 100
+            for m in sc.get("markers") or []:   # 2 Jan 2027: the name makes room for a city
+                try:
+                    mx, my = to_frame(float(m["lon"]), float(m["lat"]), box)
+                except Exception:
+                    continue
+                if abs(mx - ex) < hw + 60 and -75 < ey - my < 55:
+                    ey = my - 95 if bk == "boxB" else my + 80
+            ey = min(max(ey, 470), 1220)
             placed.append((ex, ey))
             spaced(d, ex, ey, lab, fsz, (255, 244, 225, a), 4, stroke=6, sfill=sc_ + (a,))
     b = None if (VERSUS or BIGGEST) else layers[y_now]["box"]
