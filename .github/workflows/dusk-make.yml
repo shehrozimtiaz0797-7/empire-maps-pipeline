@@ -6,7 +6,7 @@ on:
       story: {description: 'name of the story file, e.g. 001-midnight-call', required: true}
       lanes: {description: 'how many render jobs at the same time', default: '7'}
 run-name: Duskville film ${{ inputs.story }}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 concurrency: {group: dusk-make, cancel-in-progress: false}
 env: {STORY: '${{ inputs.story }}'}
 jobs:
@@ -62,3 +62,12 @@ jobs:
           cd dusk; mkdir -p f; python3 finish.py "stories/$STORY.json" v p "f/$STORY.mp4"
           gh release view duskville-films > /dev/null 2>&1 || gh release create duskville-films --latest=false -t "Duskville films" -n "Finished films, waiting for their upload."
           gh release upload duskville-films "f/$STORY.mp4" "f/$STORY.jpg" --clobber; echo "RESULT film ready"
+  next:          # the next story that has no film yet
+    needs: finish
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: cd dusk; python3 daily.py next "$STORY"
