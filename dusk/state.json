@@ -1,7 +1,8 @@
 {
  "start": "2027-01-02T13:00:00Z",
  "ok": [
-  "001-midnight-call"
+  "001-midnight-call",
+  "002-one-door"
  ],
  "slots": {
   "2027-01-02T13:00:00Z": {
