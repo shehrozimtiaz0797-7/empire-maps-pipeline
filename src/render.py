@@ -162,6 +162,19 @@ for y in years:
         "nb": geo.neighbours(y),
     }
     prev_mask = m
+if VERSUS and spec.get("focus"):
+    # 2 Jan 2027: the camera stays on the part of the world where the two empires met
+    (fx0, fy1), (fx1, fy0) = geo.xy(*spec["focus"][:2]), geo.xy(*spec["focus"][2:])
+    fx0, fx1, fy0, fy1 = max(0, fx0), min(geo.W, fx1), max(0, fy0), min(geo.H, fy1)
+    for y in years:
+        for k in ("boxA", "boxB"):
+            b = layers[y][k]
+            if b and not (fx0 < b[4] < fx1 and fy0 < b[5] < fy1):   # the name stands on the part that is in the picture
+                part = np.asarray(layers[y]["mask" if k == "boxA" else "mask2"])[int(fy0):int(fy1), int(fx0):int(fx1)]
+                py, px = np.nonzero(part > 127)
+                if len(px):
+                    layers[y][k] = (b[0], b[1], b[2], b[3], float(np.median(px)) + fx0, float(np.median(py)) + fy0)
+        layers[y]["box"] = (fx0, fy0, fx1, fy1, (fx0 + fx1) / 2, (fy0 + fy1) / 2)
 log("layers ready", round(time.time() - t0, 1), "s")
 
 # ---------------- camera ----------------
