@@ -69,6 +69,31 @@ def s_kitchen(o):
     o2=M((.85,.35,.08),.3);cyl((-2.4,2.3,1.52),.20,.36,M((.45,.07,.05),.25),r2=.15);lathe([(0,0),(.16,.0),(.26,.14),(.27,.15)],(-.6,2.2,1.33),M((.7,.66,.58),.3))
     for i in range(3):ball((-.68+.13*i,2.18,1.46),.085,o2)
     cyl((0,.9,4.45),.02,.7,M((.03,.03,.03)));lampshade((0,.9,4.0),70,r=.42)
+    if o.get('plates'):dinner(o)
+def plate(p,food=True,par=None,k=1.0):
+    'a white plate with a blue ring, a fork and, if food, pasta with sauce'
+    e=emp(p,par);e.scale=(k,k,k);lathe([(0,.012),(.20,.012),(.31,.045),(.33,.05),(.325,.03),(.21,0),(0,0)],(0,0,0),M((.80,.77,.70),.25)).parent=e;tube([(.285*C(t),.285*S(t),.046) for t in [2*PI*i/40 for i in range(40)]],.010,M((.08,.20,.45),.4),cyc=True).parent=e
+    g=M((.70,.68,.62),.25,me=1)
+    for o in(pb((.028,.40,.012),(.43,-.02,.012),g,e,.004),pb((.10,.03,.012),(.43,.17,.012),g,e,.004),*[pb((.016,.13,.012),(.43+.035*q,.24,.012),g,e,.003) for q in(-1,0,1)]):o.parent=e
+    if food:
+        y=M((.85,.55,.16),.5);r_=random.Random(int(p[0]*100)+7)
+        for i in range(9):b=r_.uniform(0,6.28);r=r_.uniform(.05,.14);cx,cy=r_.uniform(-.05,.05),r_.uniform(-.05,.05);tube([(cx+r*C(t+b),cy+r*S(t+b),.04+.012*i+.01*S(3*t)) for t in [2*PI*j/20 for j in range(20)]],.020,y,cyc=True).parent=e
+        ball((0,0,.155),(.10,.10,.045),M((.55,.05,.02),.35),rough=.25).parent=e
+    return e
+def chair(x,y,rz=0):
+    e=emp((x,y,0));e.rotation_euler[2]=rz;w=WOOD((.30,.14,.06));pb((.85,.80,.10),(0,0,1.0),w,e,.03)
+    for a in(-1,1):
+        pb((.10,.10,1.0),(.36*a,-.33,.5),w,e,.02);pb((.10,.10,2.5),(.36*a,.34,1.25),w,e,.02)
+    for z in(1.5,1.9,2.3):pb((.66,.06,.20),(0,.34,z),w,e,.03)
+def dinner(o):
+    'opt plates: number, or a list of 1 (food) and 0 (empty); opt chairs: list of [x, turn]'
+    P=o['plates'];P=[1]*P if isinstance(P,int) else P;w=WOOD((.28,.13,.055));L=max(3.0,.98*len(P)+.3);box((0,-1.0,1.24),(L,1.25,.12),w,None,.04)
+    for a in(-1,1):
+        for b in(-1,1):box((a*(L/2-.25),-1.0+b*.45,.6),(.14,.14,1.2),w,None,.02)
+    for i,f in enumerate(P):plate(((i-(len(P)-1)/2)*.98-.06,-1.05,1.31),bool(f))
+    for x,t in o.get('chairs',[]):chair(x,-.02,math.radians(t))
+    if o.get('spot'):
+        light('SPOT',(-.9,-2.6,4.3),900*o['spot'],(1,.78,.50),.2,(0,-.3,1.4));q=[z for z in bpy.data.objects if z.type=='LIGHT'][-1].data;q.spot_size=.75;q.spot_blend=.8;light('AREA',(2.6,-.5,3.2),60*o['spot'],(.45,.58,1),.9,(0,.2,1.5))
 def s_hall(o):
     d=hall(bool(o.get('door')));d.rotation_euler[2]=1.75 if o.get('door') else 0;sc.view_settings.exposure=.95
     if o.get('table',True):table((1.9,.5,1.35))
@@ -179,6 +204,9 @@ def thing(o):
             if i+1==a.get('ring'):q=tube([(x+.13*C(t),y+.13*S(t),.07) for t in [2*PI*j/24 for j in range(24)]],.014,M((.7,.03,.03),.5),cyc=True);q.parent=e
             if i+1 in a.get('cross',[]):[setattr(tube([(x-.09*s,y-.09,.07),(x+.09*s,y+.09,.07)],.012,M((.7,.03,.03),.5)),'parent',e) for s in(-1,1)]
     elif k=='book':f=item('book',e,a);f.location=(0,0,.1);f.rotation_euler=(-PI/2,0,.1);f.scale=(2.1,2.1,2.1)
+    elif k=='plates':
+        P=a if isinstance(a,list) else [1]*int(a or 5);X={1:[(0,0)],3:[(-.62,.1),(.62,.1),(0,-.75)],4:[(-.52,.55),(.52,.55),(-.52,-.45),(.52,-.45)],5:[(-.52,.85),(.52,.85),(-.52,0),(.52,0),(0,-.85)]}[len(P)]
+        for (x,y),f in zip(X,P):plate((x-.05,y,.01),bool(f),e,{1:2.4}.get(len(P),1.12))
     else:raise SystemExit('unknown thing: '+k)
     light('AREA',(-1.9,-1.0,3.0),75,(1,.62,.30),.5,(0,0,0));light('AREA',(2.2,1.8,2.4),22,(.35,.5,1),.7,(0,0,0))
 MOOD=dict(warm=((1,.64,.34),72,(.32,.45,1),58),soft=((1,.72,.46),90,(.45,.55,1),45),cool=((.55,.68,1),62,(1,.60,.30),40),dark=((.60,.68,1),20,(.32,.45,1),50),red=((1,.03,.015),62,(1,.06,.03),30),candle=((1,.64,.36),44,(.30,.42,1),60))
